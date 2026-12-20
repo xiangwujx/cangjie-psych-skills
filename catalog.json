@@ -1,0 +1,278 @@
+{
+  "m186": {
+    "book": "《超越自由与尊严》 B.F.斯金纳",
+    "skills": [
+      "cangjie-m186-abc-functional-analysis",
+      "cangjie-m186-claim-evidence-layering",
+      "cangjie-m186-countercontrol-preflight",
+      "cangjie-m186-credit-dignity-check",
+      "cangjie-m186-freedom-exit-cost-map",
+      "cangjie-m186-punishment-redesign",
+      "cangjie-m186-small-step-design-test"
+    ]
+  },
+  "m187": {
+    "book": "《游戏与现实》 D.W.温尼科特",
+    "skills": [
+      "cangjie-m187-compliance-cost-screen",
+      "cangjie-m187-good-enough-failure-calibration",
+      "cangjie-m187-middle-zone-liveness-check",
+      "cangjie-m187-object-survival-trust-test",
+      "cangjie-m187-paradox-holding-check",
+      "cangjie-m187-play-criterion-check",
+      "cangjie-m187-transitional-bridge-guard"
+    ]
+  },
+  "m188": {
+    "book": "《实验心理学史》 E.G.波林",
+    "skills": [
+      "cangjie-m188-dual-origin-convergence-map",
+      "cangjie-m188-eight-question-field-template",
+      "cangjie-m188-framework-evidence-audit",
+      "cangjie-m188-presentism-misreading-check",
+      "cangjie-m188-sq3r-five-layer-recall",
+      "cangjie-m188-thought-history-five-step",
+      "cangjie-m188-zeitgeist-greatperson-attribution"
+    ]
+  },
+  "m189": {
+    "book": "《创伤与复原》 朱迪斯·刘易斯·赫尔曼（Judith Lewis Herman）",
+    "skills": [
+      "cangjie-m189-disempowerment-disconnection-map",
+      "cangjie-m189-empowerment-author-check",
+      "cangjie-m189-fragmented-memory-narrative",
+      "cangjie-m189-safety-first-sequencing",
+      "cangjie-m189-three-stage-recovery-compass",
+      "cangjie-m189-trauma-evidence-boundary-audit",
+      "cangjie-m189-vicarious-trauma-support-check"
+    ]
+  },
+  "m190": {
+    "book": "《思考，快与慢》 丹尼尔·卡尼曼",
+    "skills": [
+      "cangjie-m190-claim-repro-audit",
+      "cangjie-m190-fourfold-frame-switch",
+      "cangjie-m190-heuristic-bias-scan",
+      "cangjie-m190-intuition-credibility-test",
+      "cangjie-m190-outside-view-preflight",
+      "cangjie-m190-substitution-question-card",
+      "cangjie-m190-two-selves-ledger"
+    ]
+  },
+  "m191": {
+    "book": "《情商：为什么情商比智商更重要》 丹尼尔·戈尔曼",
+    "skills": [
+      "cangjie-m191-delay-gratification-ladder",
+      "cangjie-m191-dual-channel-empathy",
+      "cangjie-m191-emotion-naming-checkin",
+      "cangjie-m191-eq-claim-audit",
+      "cangjie-m191-explanatory-style-rewrite",
+      "cangjie-m191-hijack-pause-alert",
+      "cangjie-m191-relearning-rehearsal-loop"
+    ]
+  },
+  "m192": {
+    "book": "《道德的起源：一种进化论解释》 丹尼斯·L·克雷布斯",
+    "skills": [
+      "cangjie-m192-five-step-evolution-audit",
+      "cangjie-m192-function-over-content-definition",
+      "cangjie-m192-function-to-duty-boundary-audit",
+      "cangjie-m192-motive-audit-of-moral-talk",
+      "cangjie-m192-provisional-reason-dominance",
+      "cangjie-m192-selfish-gene-splitter",
+      "cangjie-m192-situation-function-stage-reframe"
+    ]
+  },
+  "m193": {
+    "book": "《认知心理学》 乌尔里克·奈瑟",
+    "skills": [
+      "cangjie-m193-chunk-anchor-recoding",
+      "cangjie-m193-ecological-validity-audit",
+      "cangjie-m193-perceptual-cycle-loop",
+      "cangjie-m193-preattentive-conflict-hook",
+      "cangjie-m193-reconstructive-memory-freeze",
+      "cangjie-m193-schema-entry-diagnosis",
+      "cangjie-m193-six-verbs-process-audit"
+    ]
+  },
+  "m194": {
+    "book": "《共情的力量》 亚瑟·乔拉米卡利、凯瑟琳·柯茜",
+    "skills": [
+      "cangjie-m194-dark-side-three-questions",
+      "cangjie-m194-empathy-stop-and-switch",
+      "cangjie-m194-position-switch-check",
+      "cangjie-m194-slow-down-four-beats",
+      "cangjie-m194-two-half-empathy-check",
+      "cangjie-m194-uniqueness-framing",
+      "cangjie-m194-virtue-micro-action-rotation"
+    ]
+  },
+  "m195": {
+    "book": "《个人构念心理学》 乔治·凯利",
+    "skills": [
+      "cangjie-m195-bipolar-construct-audit",
+      "cangjie-m195-cpc-decision-audit",
+      "cangjie-m195-dashboard-emotion-readout",
+      "cangjie-m195-elaborative-choice-fork",
+      "cangjie-m195-fixed-role-experiment",
+      "cangjie-m195-repertory-grid-interview",
+      "cangjie-m195-research-assistant-stance"
+    ]
+  },
+  "m196": {
+    "book": "《正义之心》 乔纳森·海特",
+    "skills": [
+      "cangjie-m196-description-defense-separation",
+      "cangjie-m196-five-step-divide-dialogue",
+      "cangjie-m196-hive-switch-double-edge",
+      "cangjie-m196-intuition-first-reasoning-audit",
+      "cangjie-m196-moral-blindspot-four-questions",
+      "cangjie-m196-six-receptor-tuning-map",
+      "cangjie-m196-symmetry-evidence-audit"
+    ]
+  },
+  "m197": {
+    "book": "《抑郁症的认知疗法》 艾伦·T. 贝克（Aaron T. Beck）等",
+    "skills": [
+      "cangjie-m197-adversity-first-triage",
+      "cangjie-m197-behavioral-experiment-design",
+      "cangjie-m197-collaborative-session-six-steps",
+      "cangjie-m197-distortion-checklist-audit",
+      "cangjie-m197-downward-arrow-core-belief",
+      "cangjie-m197-fact-interpretation-split",
+      "cangjie-m197-negative-triad-location"
+    ]
+  },
+  "m198": {
+    "book": "《认知疗法与情绪障碍》 亚伦·贝克",
+    "skills": [
+      "cangjie-m198-behavioral-experiment-design",
+      "cangjie-m198-cognitive-specificity-triage",
+      "cangjie-m198-collaborative-empiricism",
+      "cangjie-m198-distortion-reference-audit",
+      "cangjie-m198-injustice-vs-distortion-redline",
+      "cangjie-m198-judgment-fact-layering",
+      "cangjie-m198-mediation-lens"
+    ]
+  },
+  "m199": {
+    "book": "《人性能达的境界》 亚伯拉罕·哈罗德·马斯洛",
+    "skills": [
+      "cangjie-m199-deficiency-growth-aftertaste",
+      "cangjie-m199-healthy-sample-inference-audit",
+      "cangjie-m199-jonah-complex-scan",
+      "cangjie-m199-metapathology-value-naming",
+      "cangjie-m199-plateau-experience-anchor",
+      "cangjie-m199-safety-precondition-check",
+      "cangjie-m199-synergy-incentive-audit"
+    ]
+  },
+  "m200": {
+    "book": "《动机与人格》 亚伯拉罕·哈罗德·马斯洛",
+    "skills": [
+      "cangjie-m200-d-b-motivation-split",
+      "cangjie-m200-eupsychia-floor-check",
+      "cangjie-m200-healthy-specimen-lens",
+      "cangjie-m200-jonah-complex-selfcheck",
+      "cangjie-m200-need-hierarchy-audit",
+      "cangjie-m200-peak-experience-conditions",
+      "cangjie-m200-pyramid-four-critiques"
+    ]
+  },
+  "m201": {
+    "book": "《社会认同论：人类群体与社会范畴》 亨利·泰弗尔",
+    "skills": [
+      "cangjie-m201-categorization-accentuation-audit",
+      "cangjie-m201-claim-evidence-strength-audit",
+      "cangjie-m201-comparison-dimension-remap",
+      "cangjie-m201-five-step-intergroup-analysis",
+      "cangjie-m201-minimal-group-subtraction-design",
+      "cangjie-m201-permeability-legitimacy-strategy-map",
+      "cangjie-m201-superordinate-category-rebound-check"
+    ]
+  },
+  "m202": {
+    "book": "《科学与人类行为》 伯勒斯·弗雷德里克·斯金纳",
+    "skills": [
+      "cangjie-m202-abc-consequence-audit",
+      "cangjie-m202-countercontrol-exit-right",
+      "cangjie-m202-extinction-discipline",
+      "cangjie-m202-private-event-reframing",
+      "cangjie-m202-reinforcer-audit",
+      "cangjie-m202-shaping-successive-approximation",
+      "cangjie-m202-variable-ratio-alert"
+    ]
+  },
+  "m203": {
+    "book": "《积极心理学入门》（中译本《打开积极心理学之门》） 克里斯托弗·彼得森",
+    "skills": [
+      "cangjie-m203-effect-size-discount",
+      "cangjie-m203-enabling-institution-check",
+      "cangjie-m203-explanatory-style-rewrite",
+      "cangjie-m203-flow-band-design",
+      "cangjie-m203-pleasure-engagement-meaning",
+      "cangjie-m203-signature-strengths-use",
+      "cangjie-m203-three-layer-placement"
+    ]
+  },
+  "m204": {
+    "book": "《当预言失败时》 利昂·费斯廷格、亨利·里肯、斯坦利·沙赫特",
+    "skills": [
+      "cangjie-m204-conditional-claim-crucial-case",
+      "cangjie-m204-five-condition-disconfirmation-check",
+      "cangjie-m204-five-step-disconfirmation-audit",
+      "cangjie-m204-observation-explanation-layering",
+      "cangjie-m204-precommit-falsification-exit",
+      "cangjie-m204-reinterpretation-proselytizing-loop",
+      "cangjie-m204-social-support-switch"
+    ]
+  },
+  "m205": {
+    "book": "《认知失调理论》 利昂·费斯廷格",
+    "skills": [
+      "cangjie-m205-consequence-inference-audit",
+      "cangjie-m205-dissonance-magnitude-estimate",
+      "cangjie-m205-five-step-dissonance-workup",
+      "cangjie-m205-post-decision-spreading-guard",
+      "cangjie-m205-reduction-path-triage",
+      "cangjie-m205-selective-exposure-balance",
+      "cangjie-m205-triple-lock-unlock"
+    ]
+  },
+  "m206": {
+    "book": "《进化心理学》 勒达·科斯米德斯（科斯米德斯—托比纲领，非巴斯教材）",
+    "skills": [
+      "cangjie-m206-content-swap-test",
+      "cangjie-m206-culture-generation-lens",
+      "cangjie-m206-falsifiability-guard",
+      "cangjie-m206-mismatch-reformat",
+      "cangjie-m206-social-contract-audit",
+      "cangjie-m206-task-analysis-five-steps",
+      "cangjie-m206-three-level-dispute-map"
+    ]
+  },
+  "m207": {
+    "book": "《当事人中心治疗》 卡尔·兰塞姆·罗杰斯",
+    "skills": [
+      "cangjie-m207-incongruence-crack-map",
+      "cangjie-m207-internal-reference-check",
+      "cangjie-m207-locus-of-evaluation-return",
+      "cangjie-m207-reflection-calibration",
+      "cangjie-m207-relationship-sufficiency-boundary",
+      "cangjie-m207-threat-lowering-five-steps",
+      "cangjie-m207-verbatim-coding-audit"
+    ]
+  },
+  "m208": {
+    "book": "《自由学习》 卡尔·兰塞姆·罗杰斯",
+    "skills": [
+      "cangjie-m208-facilitator-stance-shift",
+      "cangjie-m208-five-step-learning-design",
+      "cangjie-m208-freedom-premise-stress-test",
+      "cangjie-m208-safety-before-challenge",
+      "cangjie-m208-self-assessment-rubric",
+      "cangjie-m208-teachability-paradox-audit",
+      "cangjie-m208-three-conditions-transfer"
+    ]
+  }
+}

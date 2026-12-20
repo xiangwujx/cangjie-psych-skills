@@ -1,0 +1,132 @@
+# 仓颉 · 心理学 Skill 库（部分交付）
+
+> 99 本心理学名著，每本蒸馏 7 个可迁移的实用 Skill，目标 693 个。
+> 本次已完成 **23 本 / 161 个 Skill**；剩余 76 本未蒸馏，清单见文末。
+> 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
+
+## 规模
+
+- 已完成书籍：23 本（编号 m186–m208，其中 m191 已补齐）
+- 已完成 Skill：161 个（每本 7 个）
+- 蒸馏日期：2026-12-20
+- 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
+
+## 使用方式
+
+将 `skills/` 下的目录整体复制到 `~/.workbuddy/skills/`，即可被 WorkBuddy 加载。每个 SKILL.md 的 description 含中英文触发词与「语言信号」，匹配场景时自动激活。
+
+## 已完成书目索引
+
+| 编号 | 书名 / 作者 | 7 个 Skill |
+|---|---|---|
+| m186 | 《超越自由与尊严》 B.F.斯金纳 | m186-abc-functional-analysis, m186-claim-evidence-layering, m186-countercontrol-preflight, m186-credit-dignity-check, m186-freedom-exit-cost-map, m186-punishment-redesign, m186-small-step-design-test |
+| m187 | 《游戏与现实》 D.W.温尼科特 | m187-compliance-cost-screen, m187-good-enough-failure-calibration, m187-middle-zone-liveness-check, m187-object-survival-trust-test, m187-paradox-holding-check, m187-play-criterion-check, m187-transitional-bridge-guard |
+| m188 | 《实验心理学史》 E.G.波林 | m188-dual-origin-convergence-map, m188-eight-question-field-template, m188-framework-evidence-audit, m188-presentism-misreading-check, m188-sq3r-five-layer-recall, m188-thought-history-five-step, m188-zeitgeist-greatperson-attribution |
+| m189 | 《创伤与复原》 朱迪斯·刘易斯·赫尔曼（Judith Lewis Herman） | m189-disempowerment-disconnection-map, m189-empowerment-author-check, m189-fragmented-memory-narrative, m189-safety-first-sequencing, m189-three-stage-recovery-compass, m189-trauma-evidence-boundary-audit, m189-vicarious-trauma-support-check |
+| m190 | 《思考，快与慢》 丹尼尔·卡尼曼 | m190-claim-repro-audit, m190-fourfold-frame-switch, m190-heuristic-bias-scan, m190-intuition-credibility-test, m190-outside-view-preflight, m190-substitution-question-card, m190-two-selves-ledger |
+| m191 | 《情商：为什么情商比智商更重要》 丹尼尔·戈尔曼 | m191-delay-gratification-ladder, m191-dual-channel-empathy, m191-emotion-naming-checkin, m191-eq-claim-audit, m191-explanatory-style-rewrite, m191-hijack-pause-alert, m191-relearning-rehearsal-loop |
+| m192 | 《道德的起源：一种进化论解释》 丹尼斯·L·克雷布斯 | m192-five-step-evolution-audit, m192-function-over-content-definition, m192-function-to-duty-boundary-audit, m192-motive-audit-of-moral-talk, m192-provisional-reason-dominance, m192-selfish-gene-splitter, m192-situation-function-stage-reframe |
+| m193 | 《认知心理学》 乌尔里克·奈瑟 | m193-chunk-anchor-recoding, m193-ecological-validity-audit, m193-perceptual-cycle-loop, m193-preattentive-conflict-hook, m193-reconstructive-memory-freeze, m193-schema-entry-diagnosis, m193-six-verbs-process-audit |
+| m194 | 《共情的力量》 亚瑟·乔拉米卡利、凯瑟琳·柯茜 | m194-dark-side-three-questions, m194-empathy-stop-and-switch, m194-position-switch-check, m194-slow-down-four-beats, m194-two-half-empathy-check, m194-uniqueness-framing, m194-virtue-micro-action-rotation |
+| m195 | 《个人构念心理学》 乔治·凯利 | m195-bipolar-construct-audit, m195-cpc-decision-audit, m195-dashboard-emotion-readout, m195-elaborative-choice-fork, m195-fixed-role-experiment, m195-repertory-grid-interview, m195-research-assistant-stance |
+| m196 | 《正义之心》 乔纳森·海特 | m196-description-defense-separation, m196-five-step-divide-dialogue, m196-hive-switch-double-edge, m196-intuition-first-reasoning-audit, m196-moral-blindspot-four-questions, m196-six-receptor-tuning-map, m196-symmetry-evidence-audit |
+| m197 | 《抑郁症的认知疗法》 艾伦·T. 贝克（Aaron T. Beck）等 | m197-adversity-first-triage, m197-behavioral-experiment-design, m197-collaborative-session-six-steps, m197-distortion-checklist-audit, m197-downward-arrow-core-belief, m197-fact-interpretation-split, m197-negative-triad-location |
+| m198 | 《认知疗法与情绪障碍》 亚伦·贝克 | m198-behavioral-experiment-design, m198-cognitive-specificity-triage, m198-collaborative-empiricism, m198-distortion-reference-audit, m198-injustice-vs-distortion-redline, m198-judgment-fact-layering, m198-mediation-lens |
+| m199 | 《人性能达的境界》 亚伯拉罕·哈罗德·马斯洛 | m199-deficiency-growth-aftertaste, m199-healthy-sample-inference-audit, m199-jonah-complex-scan, m199-metapathology-value-naming, m199-plateau-experience-anchor, m199-safety-precondition-check, m199-synergy-incentive-audit |
+| m200 | 《动机与人格》 亚伯拉罕·哈罗德·马斯洛 | m200-d-b-motivation-split, m200-eupsychia-floor-check, m200-healthy-specimen-lens, m200-jonah-complex-selfcheck, m200-need-hierarchy-audit, m200-peak-experience-conditions, m200-pyramid-four-critiques |
+| m201 | 《社会认同论：人类群体与社会范畴》 亨利·泰弗尔 | m201-categorization-accentuation-audit, m201-claim-evidence-strength-audit, m201-comparison-dimension-remap, m201-five-step-intergroup-analysis, m201-minimal-group-subtraction-design, m201-permeability-legitimacy-strategy-map, m201-superordinate-category-rebound-check |
+| m202 | 《科学与人类行为》 伯勒斯·弗雷德里克·斯金纳 | m202-abc-consequence-audit, m202-countercontrol-exit-right, m202-extinction-discipline, m202-private-event-reframing, m202-reinforcer-audit, m202-shaping-successive-approximation, m202-variable-ratio-alert |
+| m203 | 《积极心理学入门》（中译本《打开积极心理学之门》） 克里斯托弗·彼得森 | m203-effect-size-discount, m203-enabling-institution-check, m203-explanatory-style-rewrite, m203-flow-band-design, m203-pleasure-engagement-meaning, m203-signature-strengths-use, m203-three-layer-placement |
+| m204 | 《当预言失败时》 利昂·费斯廷格、亨利·里肯、斯坦利·沙赫特 | m204-conditional-claim-crucial-case, m204-five-condition-disconfirmation-check, m204-five-step-disconfirmation-audit, m204-observation-explanation-layering, m204-precommit-falsification-exit, m204-reinterpretation-proselytizing-loop, m204-social-support-switch |
+| m205 | 《认知失调理论》 利昂·费斯廷格 | m205-consequence-inference-audit, m205-dissonance-magnitude-estimate, m205-five-step-dissonance-workup, m205-post-decision-spreading-guard, m205-reduction-path-triage, m205-selective-exposure-balance, m205-triple-lock-unlock |
+| m206 | 《进化心理学》 勒达·科斯米德斯（科斯米德斯—托比纲领，非巴斯教材） | m206-content-swap-test, m206-culture-generation-lens, m206-falsifiability-guard, m206-mismatch-reformat, m206-social-contract-audit, m206-task-analysis-five-steps, m206-three-level-dispute-map |
+| m207 | 《当事人中心治疗》 卡尔·兰塞姆·罗杰斯 | m207-incongruence-crack-map, m207-internal-reference-check, m207-locus-of-evaluation-return, m207-reflection-calibration, m207-relationship-sufficiency-boundary, m207-threat-lowering-five-steps, m207-verbatim-coding-audit |
+| m208 | 《自由学习》 卡尔·兰塞姆·罗杰斯 | m208-facilitator-stance-shift, m208-five-step-learning-design, m208-freedom-premise-stress-test, m208-safety-before-challenge, m208-self-assessment-rubric, m208-teachability-paradox-audit, m208-three-conditions-transfer |
+
+## 待续书目（76 本，尚未蒸馏）
+
+| 编号 | 文件 |
+|---|---|
+| m209 | 卡尔·古斯塔夫·荣格《原型与集体无意识》SY.md |
+| m210 | 卡尔·古斯塔夫·荣格《心理类型》Y.md |
+| m211 | 卡尔·古斯塔夫·荣格《红书》.md |
+| m212 | 卡尔·古斯塔夫·荣格《荣格自传》.md |
+| m213 | 卡罗尔·德韦克《终身成长》.md |
+| m214 | 史蒂芬·平克《心智探奇》LY.md |
+| m215 | 周岭《认知觉醒》LY.md |
+| m216 | 哈罗德·卡普兰《异常心理学》.md |
+| m217 | 埃克哈特·托利《当下的力量》.md |
+| m218 | 埃里希·弗洛姆《逃避自由》.md |
+| m219 | 威廉·冯特《生理心理学原理》Y.md |
+| m220 | 威廉·詹姆斯《心理学原理》@.md |
+| m221 | 安东尼奥·达马西奥《意识的起源》LY.md |
+| m222 | 安东尼奥·达马西奥《笛卡尔的错误》.md |
+| m223 | 安娜·弗洛伊德《自我与防御机制》LY.md |
+| m224 | 安迪·克拉克《预测算法》.md |
+| m225 | 岸见一郎、古贺史健《被讨厌的勇气》.md |
+| m226 | 希思兄弟《行为设计学：打造峰值体验》.md |
+| m227 | 库尔特·勒温《拓扑心理学》LY.md |
+| m228 | 弗朗茨·布伦塔诺《从经验的观点看心理学》Y.md |
+| m229 | 戈登·奥尔波特《偏见的本质》LY.md |
+| m230 | 戴维·A.苏泽《人脑如何学数学》.md |
+| m231 | 戴维·巴斯《进化心理学：心理的新科学》Y.md |
+| m232 | 戴维·迈尔斯《社会心理学》.md |
+| m233 | 所罗门·阿希《社会心理学》LY.md |
+| m234 | 托马斯·哈代·黎黑《心理学史》SY.md |
+| m235 | 斯坦利·米尔格拉姆《服从权威》LY.md |
+| m236 | 斯坦尼斯拉斯·迪昂《脑与数学》.md |
+| m237 | 斯坦尼斯拉斯·迪昂《脑与阅读》.md |
+| m238 | 斯科特·巴里·考夫曼《自我超越》.md |
+| m239 | 普雷马克&伍德拉夫《黑猩猩有心理理论吗？》Y.md |
+| m240 | 梅兰妮·克莱因《儿童精神分析》LY.md |
+| m241 | 汉斯·艾森克《人格的维度》LY.md |
+| m242 | 泰特洛克、加德纳《超预测》.md |
+| m243 | 津巴多、约翰逊、麦卡恩《津巴多普通心理学》LY.md |
+| m244 | 洪兰《不要焦虑，脑科学育儿法》.md |
+| m245 | 海因茨·科胡特《自体的分析》LY.md |
+| m246 | 王甦、汪安圣《认知心理学》@.md |
+| m247 | 班杜拉&沃尔特斯《社会学习与人格发展》.md |
+| m248 | 理查德·尼斯贝特《思维的疆域》.md |
+| m249 | 理查德·格里格&津巴多《心理学与生活》.md |
+| m250 | 瓦雷拉、汤普森、罗施《具身心智》.md |
+| m251 | 米哈里·契克森米哈赖《心流：最优体验心理学》LY.md |
+| m252 | 约翰·安德森《认知心理学及其启示》.md |
+| m253 | 约翰·布罗德斯·华生《行为主义》Y.md |
+| m254 | 约翰·鲍尔比《依恋》.md |
+| m255 | 维克多·弗兰克尔《追寻意义的人》LY.md |
+| m256 | 罗伯特·B·西奥迪尼《影响力》.md |
+| m257 | 罗兰·米勒《亲密关系》LY.md |
+| m258 | 罗洛·梅《存在心理学》LY.md |
+| m259 | 舒尔茨夫妇《现代心理学史》J.md |
+| m260 | 艾略特·阿伦森《社会性动物》.md |
+| m261 | 苏珊·凯里《概念的起源》Y.md |
+| m262 | 菲利普·泰特洛克《专家的政治判断》.md |
+| m263 | 菲利普·津巴多《路西法效应》LY.md |
+| m264 | 菲利普·约翰逊-莱尔德《心智模型》LY.md |
+| m265 | 西格蒙德·弗洛伊德《日常生活的精神病理学》LY.md |
+| m266 | 西格蒙德·弗洛伊德《梦的解析》LY.md |
+| m267 | 西格蒙德·弗洛伊德《精神分析引论》LY.md |
+| m268 | 西格蒙德·弗洛伊德《自我与本我》LY.md |
+| m269 | 西格蒙德·弗洛伊德《论怪怖》Y.md |
+| m270 | 让·皮亚杰《儿童智力的起源》.md |
+| m271 | 阿尔伯特·班杜拉《自我效能：控制的实施》LY.md |
+| m272 | 阿尔伯特·艾利斯《理性情绪行为疗法》LY.md |
+| m273 | 阿尔弗雷德·阿德勒《灵魂与情感》.md |
+| m274 | 阿尔弗雷德·阿德勒《理解人性》LY.md |
+| m275 | 阿尔弗雷德·阿德勒《自卑与超越》LY.md |
+| m276 | 雅克·拉康《文集》LY.md |
+| m277 | 雷蒙德·卡特尔《人格的科学与行为》LY.md |
+| m278 | 马丁·塞利格曼《习得性无助》LY.md |
+| m279 | 马丁·塞利格曼《真实的幸福》.md |
+| m280 | 马丁·塞利格曼《认识自己，接纳自己》.md |
+| m281 | 马修·利伯曼《社交大脑》LY.md |
+| m282 | 马克·H.约翰逊《发展认知神经科学》.md |
+| m283 | 马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md |
+| m284 | 马图拉纳、瓦雷拉《自创生与认知：生命的实现》.md |
+
+## 续跑说明
+
+1. 阅读 `GEN_SPEC.md`（心理学批次生成规范）与 `validate.py`（校验脚本）。
+2. 按 `manifest.json` 中尚未完成的编号段，逐本派发蒸馏任务。
+3. 每本 7 个 skill 写入 `~/.workbuddy/skills/cangjie-<编号>-<slug>/SKILL.md`。
+4. 运行 `python validate.py` 校验，再运行 `python gen_readme.py` 重建索引。
