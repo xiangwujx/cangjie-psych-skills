@@ -310,5 +310,17 @@
       "cangjie-m211-three-layer-reading",
       "cangjie-m211-two-spirits-check"
     ]
+  },
+  "m212": {
+    "book": "《荣格自传》 卡尔·古斯塔夫·荣格",
+    "skills": [
+      "cangjie-m212-authorship-ghost-audit",
+      "cangjie-m212-averages-guard",
+      "cangjie-m212-fable-truth-switch",
+      "cangjie-m212-image-then-explain",
+      "cangjie-m212-rhizome-filter",
+      "cangjie-m212-symbol-leap-audit",
+      "cangjie-m212-third-thing-search"
+    ]
   }
 }
