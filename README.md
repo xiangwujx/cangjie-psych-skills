@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个可迁移的实用 Skill，目标 693 个。
-> 本次已完成 **23 本 / 161 个 Skill**；剩余 76 本未蒸馏，清单见文末。
+> 本次已完成 **24 本 / 168 个 Skill**；剩余 75 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：23 本（编号 m186–m208，其中 m191 已补齐）
-- 已完成 Skill：161 个（每本 7 个）
-- 蒸馏日期：2026-12-20
+- 已完成书籍：24 本（编号 m186–m209，其中 m191 已补齐）
+- 已完成 Skill：168 个（每本 7 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -42,12 +42,12 @@
 | m206 | 《进化心理学》 勒达·科斯米德斯（科斯米德斯—托比纲领，非巴斯教材） | m206-content-swap-test, m206-culture-generation-lens, m206-falsifiability-guard, m206-mismatch-reformat, m206-social-contract-audit, m206-task-analysis-five-steps, m206-three-level-dispute-map |
 | m207 | 《当事人中心治疗》 卡尔·兰塞姆·罗杰斯 | m207-incongruence-crack-map, m207-internal-reference-check, m207-locus-of-evaluation-return, m207-reflection-calibration, m207-relationship-sufficiency-boundary, m207-threat-lowering-five-steps, m207-verbatim-coding-audit |
 | m208 | 《自由学习》 卡尔·兰塞姆·罗杰斯 | m208-facilitator-stance-shift, m208-five-step-learning-design, m208-freedom-premise-stress-test, m208-safety-before-challenge, m208-self-assessment-rubric, m208-teachability-paradox-audit, m208-three-conditions-transfer |
+| m209 | 《原型与集体无意识》 卡尔·古斯塔夫·荣格 | m209-archetype-claim-audit, m209-archetype-image-split, m209-collective-personal-triage, m209-five-step-archetype-analysis, m209-individuation-check, m209-projection-withdraw, m209-symbol-hosting |
 
-## 待续书目（76 本，尚未蒸馏）
+## 待续书目（75 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m209 | 卡尔·古斯塔夫·荣格《原型与集体无意识》SY.md |
 | m210 | 卡尔·古斯塔夫·荣格《心理类型》Y.md |
 | m211 | 卡尔·古斯塔夫·荣格《红书》.md |
 | m212 | 卡尔·古斯塔夫·荣格《荣格自传》.md |

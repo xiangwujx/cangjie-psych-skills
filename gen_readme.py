@@ -9,19 +9,23 @@ cat = json.load(open(os.path.join(BASE, "catalog.json"), encoding="utf-8"))
 manifest = json.load(open(os.path.join(BASE, "manifest.json"), encoding="utf-8"))
 done = sorted(cat, key=lambda x: int(x[1:]))
 todo = [x for x in manifest if x["model"] not in cat]
+n_books = len(done)
+n_skills = sum(len(cat[m]["skills"]) for m in done)
+n_todo = len(todo)
+lo, hi = done[0], done[-1]
 
 lines = [
     "# 仓颉 · 心理学 Skill 库（部分交付）",
     "",
     "> 99 本心理学名著，每本蒸馏 7 个可迁移的实用 Skill，目标 693 个。",
-    "> 本次已完成 **23 本 / 161 个 Skill**；剩余 76 本未蒸馏，清单见文末。",
+    "> 本次已完成 **%d 本 / %d 个 Skill**；剩余 %d 本未蒸馏，清单见文末。" % (n_books, n_skills, n_todo),
     "> 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。",
     "",
     "## 规模",
     "",
-    "- 已完成书籍：23 本（编号 m186–m208，其中 m191 已补齐）",
-    "- 已完成 Skill：161 个（每本 7 个）",
-    "- 蒸馏日期：2026-12-20",
+    "- 已完成书籍：%d 本（编号 %s–%s）" % (n_books, lo, hi),
+    "- 已完成 Skill：%d 个（每本 7 个）" % n_skills,
+    "- 蒸馏日期：以各 SKILL.md 末尾「审计信息 · 蒸馏时间」为准",
     "- 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息",
     "",
     "## 使用方式",
@@ -38,7 +42,7 @@ for m in done:
     sl = ", ".join(s.replace("cangjie-", "") for s in cat[m]["skills"])
     lines.append("| %s | %s | %s |" % (m, book, sl))
 
-lines += ["", "## 待续书目（76 本，尚未蒸馏）", "", "| 编号 | 文件 |", "|---|---|"]
+lines += ["", "## 待续书目（%d 本，尚未蒸馏）" % n_todo, "", "| 编号 | 文件 |", "|---|---|"]
 for x in todo:
     lines.append("| %s | %s |" % (x["model"], x["file"].replace("|", "/")))
 

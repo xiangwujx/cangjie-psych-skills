@@ -274,5 +274,17 @@
       "cangjie-m208-teachability-paradox-audit",
       "cangjie-m208-three-conditions-transfer"
     ]
+  },
+  "m209": {
+    "book": "《原型与集体无意识》 卡尔·古斯塔夫·荣格",
+    "skills": [
+      "cangjie-m209-archetype-claim-audit",
+      "cangjie-m209-archetype-image-split",
+      "cangjie-m209-collective-personal-triage",
+      "cangjie-m209-five-step-archetype-analysis",
+      "cangjie-m209-individuation-check",
+      "cangjie-m209-projection-withdraw",
+      "cangjie-m209-symbol-hosting"
+    ]
   }
 }

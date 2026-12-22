@@ -47,7 +47,7 @@ for entry in manifest:
             for r in refs:
                 if not r.startswith("cangjie-" + p + "-"):
                     problems.append((p, d, "cross-group ref " + r))
-        if "2026-12-20" not in t: problems.append((p, d, "date"))
+        if not re.search(r"蒸馏时间\**：\s*20\d{2}-\d{2}-\d{2}", t): problems.append((p, d, "date"))
     if dirs and len(dirs) != 7: problems.append((p, "-", "count %d" % len(dirs)))
 
 book_count = len(catalog)
