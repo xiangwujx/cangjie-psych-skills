@@ -298,5 +298,17 @@
       "cangjie-m210-inferior-function-alert",
       "cangjie-m210-type-label-audit"
     ]
+  },
+  "m211": {
+    "book": "《红书》 卡尔·古斯塔夫·荣格",
+    "skills": [
+      "cangjie-m211-abraxas-binary-check",
+      "cangjie-m211-descent-risk-screen",
+      "cangjie-m211-hero-murder-check",
+      "cangjie-m211-image-dialogue-protocol",
+      "cangjie-m211-private-to-public-audit",
+      "cangjie-m211-three-layer-reading",
+      "cangjie-m211-two-spirits-check"
+    ]
   }
 }
