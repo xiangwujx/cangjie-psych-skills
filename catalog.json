@@ -286,5 +286,17 @@
       "cangjie-m209-projection-withdraw",
       "cangjie-m209-symbol-hosting"
     ]
+  },
+  "m210": {
+    "book": "《心理类型》 卡尔·古斯塔夫·荣格",
+    "skills": [
+      "cangjie-m210-attitude-function-split",
+      "cangjie-m210-compensation-dialogue",
+      "cangjie-m210-conscious-one-sidedness",
+      "cangjie-m210-dominant-function-diagnose",
+      "cangjie-m210-fact-or-type-dispute",
+      "cangjie-m210-inferior-function-alert",
+      "cangjie-m210-type-label-audit"
+    ]
   }
 }
