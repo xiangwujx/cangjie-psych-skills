@@ -1426,5 +1426,34 @@
       "cangjie-m276-try-rewrite-and-withdraw",
       "cangjie-m276-who-am-i-speaking-to"
     ]
+  },
+  "m277": {
+    "book": "《人格的科学与行为》 雷蒙德·卡特尔",
+    "skills": [
+      "cangjie-m277-book-title-disambiguation",
+      "cangjie-m277-dimension-not-type",
+      "cangjie-m277-dynamic-lattice-motivation",
+      "cangjie-m277-erg-sentiment-subsidiation",
+      "cangjie-m277-exception-listing",
+      "cangjie-m277-factor-count-three-questions",
+      "cangjie-m277-five-step-structural-inference",
+      "cangjie-m277-heritability-individual-misuse",
+      "cangjie-m277-hierarchy-collapse",
+      "cangjie-m277-method-as-worldview-cost",
+      "cangjie-m277-naming-is-not-explanation",
+      "cangjie-m277-procedure-neutrality-illusion",
+      "cangjie-m277-report-reader-checklist",
+      "cangjie-m277-required-cycle-check",
+      "cangjie-m277-sample-generality-caveat",
+      "cangjie-m277-single-instrument-insufficient",
+      "cangjie-m277-sixteen-factor-quick-map",
+      "cangjie-m277-sixteen-vs-five-difference",
+      "cangjie-m277-source-vs-surface-trait",
+      "cangjie-m277-state-vs-trait-separation",
+      "cangjie-m277-straw-man-opponent-check",
+      "cangjie-m277-three-data-crossing",
+      "cangjie-m277-three-stage-reading-template",
+      "cangjie-m277-value-vs-method-separation"
+    ]
   }
 }
