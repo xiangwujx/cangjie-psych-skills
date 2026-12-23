@@ -1008,5 +1008,22 @@
       "cangjie-m258-two-anxieties-test",
       "cangjie-m258-understanding-before-explanation"
     ]
+  },
+  "m259": {
+    "book": "《现代心理学史》 杜安·P·舒尔茨、悉妮·埃伦·舒尔茨",
+    "skills": [
+      "cangjie-m259-applied-demand-drives-basic",
+      "cangjie-m259-archive-shadow-critique",
+      "cangjie-m259-dual-source-history-attribution",
+      "cangjie-m259-eurocentric-blindspot-patch",
+      "cangjie-m259-external-shock-not-single-experiment",
+      "cangjie-m259-multi-paradigm-lens-switch",
+      "cangjie-m259-old-theory-question-vs-conclusion",
+      "cangjie-m259-school-label-is-construct",
+      "cangjie-m259-school-lifecycle-five-step",
+      "cangjie-m259-textbook-vs-source-tiering",
+      "cangjie-m259-whig-history-detector",
+      "cangjie-m259-zeitgeist-not-mystic-force"
+    ]
   }
 }

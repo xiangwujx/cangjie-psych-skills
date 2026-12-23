@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **73 本 / 645 个 Skill**；剩余 26 本未蒸馏，清单见文末。
+> 本次已完成 **74 本 / 657 个 Skill**；剩余 25 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：73 本（编号 m186–m258，其中 m191 已补齐）
-- 已完成 Skill：645 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m258 追加）
+- 已完成书籍：74 本（编号 m186–m259，其中 m191 已补齐）
+- 已完成 Skill：657 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m259 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -92,12 +92,12 @@
 | m256 | 《影响力》 罗伯特·B·西奥迪尼 | m256-authority-credential-vs-power, m256-cognitive-pause-cooling-window, m256-counterfactual-strip-away, m256-digital-manipulation-upgrade, m256-door-in-the-face-audit, m256-ethical-influence-transparency-test, m256-expert-answerable-to-whom, m256-foot-in-the-door-commitment-ladder, m256-influence-immunity-not-island, m256-leading-the-record-break-silence, m256-liking-five-sources-decompose, m256-long-termism-refuse-urgency, m256-pluralistic-ignorance-break, m256-principle-over-consistency, m256-recripocity-gift-vs-debt, m256-scarcity-true-vs-fake, m256-trigger-scan-six-clues, m256-unity-in-group-boundary |
 | m257 | 《亲密关系》 罗兰·米勒 | m257-advice-vs-evidence-grading, m257-clalt-not-spare-tire, m257-commitment-four-pillars, m257-demand-withdraw-loop-break, m257-event-time-recalibration, m257-five-question-intake-safety-first, m257-four-destructive-three-repair, m257-high-context-technique-translation, m257-idealization-dose-and-attribution, m257-safety-gate-before-repair, m257-sample-labels-three-tags, m257-satisfaction-stability-two-scales, m257-sex-difference-distribution-overlap, m257-six-element-intimacy-profile, m257-structure-before-technique, m257-three-ring-low-heat-communication |
 | m258 | 《存在心理学》（存在：精神病学和心理学的新方向） 罗洛·梅 等编 | m258-anti-psychologizing-structure-check, m258-borrowed-foundation-audit, m258-edition-disambiguation-1958-1995, m258-empty-profundity-test, m258-existential-guilt-three-forms, m258-ontology-precondition-check, m258-single-case-to-general-audit, m258-structure-description-five-steps, m258-symptom-as-world-design, m258-three-worlds-split-diagnosis, m258-two-anxieties-test, m258-understanding-before-explanation |
+| m259 | 《现代心理学史》 杜安·P·舒尔茨、悉妮·埃伦·舒尔茨 | m259-applied-demand-drives-basic, m259-archive-shadow-critique, m259-dual-source-history-attribution, m259-eurocentric-blindspot-patch, m259-external-shock-not-single-experiment, m259-multi-paradigm-lens-switch, m259-old-theory-question-vs-conclusion, m259-school-label-is-construct, m259-school-lifecycle-five-step, m259-textbook-vs-source-tiering, m259-whig-history-detector, m259-zeitgeist-not-mystic-force |
 
-## 待续书目（26 本，尚未蒸馏）
+## 待续书目（25 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m259 | 舒尔茨夫妇《现代心理学史》J.md |
 | m260 | 艾略特·阿伦森《社会性动物》.md |
 | m261 | 苏珊·凯里《概念的起源》Y.md |
 | m262 | 菲利普·泰特洛克《专家的政治判断》.md |
