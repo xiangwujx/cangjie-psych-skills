@@ -334,5 +334,17 @@
       "cangjie-m213-false-growth-check",
       "cangjie-m213-praise-rewrite"
     ]
+  },
+  "m214": {
+    "book": "《心智探奇》 史蒂芬·平克",
+    "skills": [
+      "cangjie-m214-compatible-vs-supporting",
+      "cangjie-m214-culture-explanation-limit",
+      "cangjie-m214-mismatch-diagnose",
+      "cangjie-m214-module-or-learning",
+      "cangjie-m214-reverse-engineering-5step",
+      "cangjie-m214-spandrel-check",
+      "cangjie-m214-two-level-explain"
+    ]
   }
 }
