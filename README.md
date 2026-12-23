@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **82 本 / 780 个 Skill**；剩余 17 本未蒸馏，清单见文末。
+> 本次已完成 **83 本 / 797 个 Skill**；剩余 16 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：82 本（编号 m186–m267，其中 m191 已补齐）
-- 已完成 Skill：780 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m267 追加）
+- 已完成书籍：83 本（编号 m186–m268，其中 m191 已补齐）
+- 已完成 Skill：797 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m268 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -101,12 +101,12 @@
 | m265 | 《日常生活的精神病理学》 西格蒙德·弗洛伊德 | m265-action-object-choice-reading, m265-evidence-tier-in-book-notes, m265-exit-protocol-private-benign-deniable, m265-explanatory-right-without-contract, m265-from-cases-to-universal-downgrade, m265-mechanism-first-exclusion-gate, m265-misremember-truth-belief-criterion, m265-omen-to-inner-worry-restore, m265-parallel-interpretation-confidence-tag, m265-resistance-unmeasurable-circularity-guard, m265-screen-era-slip-form-extension, m265-screen-memory-three-layer-read, m265-slip-of-tongue-three-gate-filter, m265-substitute-name-chain-tracing, m265-taboo-table-localize-culture, m265-three-times-baseline-rule, m265-two-intention-compromise-four-questions, m265-version-anchor-before-citation |
 | m266 | 《梦的解析》 西格蒙德·弗洛伊德 | m266-censorship-constraint-strength, m266-chapter-strength-audit, m266-childhood-structure-not-fact, m266-concretization-relation-word-loss, m266-condensation-density-check, m266-displacement-misplaced-focus, m266-dont-skip-irrelevant-detail, m266-dreamer-owns-interpretation, m266-element-wise-horizontal-association, m266-falsifiable-hypothesis-with-counterevidence, m266-four-mechanisms-of-dream-work, m266-manifest-vs-latent-two-layer-text, m266-mechanism-vs-symbol-two-questions, m266-navel-incomplete-interpretation, m266-secondary-revision-too-smooth, m266-six-step-text-decoding, m266-symbol-as-backup-not-dictionary, m266-three-conditions-of-interpretation |
 | m267 | 《精神分析引论》 西格蒙德·弗洛伊德 | m267-authority-to-interpret-check, m267-beatable-or-dogma-test, m267-body-fact-first-meaning-second, m267-conditions-failure-substitutes, m267-confidence-grade-before-interpretation, m267-fixation-regression-two-station, m267-four-forms-one-test-resistance, m267-four-reading-checks, m267-four-way-dream-work-dismantle, m267-reverse-analogy-test, m267-sample-scope-label, m267-six-step-reduction-with-exclusion, m267-teacher-lawyer-narrator-voices, m267-three-step-entry-ladder, m267-transference-two-faces, m267-two-column-manifest-latent-note, m267-word-one-sense-declaration |
+| m268 | 《自我与本我》 西格蒙德·弗洛伊德 | m268-anxiety-as-signal-not-result, m268-character-as-sediment, m268-four-frameworks-strength-audit, m268-fusion-dissociation-energy-ratio, m268-ideal-superego-conscience-diff, m268-identification-vs-object-choice, m268-internalized-authority-over-strict, m268-metaphor-model-not-anatomy, m268-not-psychologize-structural-injustice, m268-placement-argument-not-proof, m268-shame-guilt-compensation-reading, m268-six-step-inner-conflict-analysis, m268-stuck-point-reverse-inference, m268-term-archaeology-borrowed-or-redefined, m268-three-anxieties-locate, m268-three-voices-desire-coordinate-judge, m268-triple-dependence-autonomy-audit |
 
-## 待续书目（17 本，尚未蒸馏）
+## 待续书目（16 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m268 | 西格蒙德·弗洛伊德《自我与本我》LY.md |
 | m269 | 西格蒙德·弗洛伊德《论怪怖》Y.md |
 | m270 | 让·皮亚杰《儿童智力的起源》.md |
 | m271 | 阿尔伯特·班杜拉《自我效能：控制的实施》LY.md |
