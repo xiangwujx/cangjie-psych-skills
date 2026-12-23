@@ -478,5 +478,17 @@
       "cangjie-m225-task-separation-audit",
       "cangjie-m225-teleology-reframe"
     ]
+  },
+  "m226": {
+    "book": "《行为设计学：打造峰值体验》 希思兄弟",
+    "skills": [
+      "cangjie-m226-low-point-first-repair",
+      "cangjie-m226-moment-selection-scan",
+      "cangjie-m226-peak-end-audit",
+      "cangjie-m226-responsive-listening-respond",
+      "cangjie-m226-script-break-discipline",
+      "cangjie-m226-specific-recognition",
+      "cangjie-m226-stumble-insight-design"
+    ]
   }
 }
