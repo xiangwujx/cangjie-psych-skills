@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **89 本 / 919 个 Skill**；剩余 10 本未蒸馏，清单见文末。
+> 本次已完成 **90 本 / 944 个 Skill**；剩余 9 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：89 本（编号 m186–m274，其中 m191 已补齐）
-- 已完成 Skill：919 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m274 追加）
+- 已完成书籍：90 本（编号 m186–m275，其中 m191 已补齐）
+- 已完成 Skill：944 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m275 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -108,12 +108,12 @@
 | m272 | 《理性情绪行为疗法》 阿尔伯特·艾利斯 | m272-a-must-be-camera-fact, m272-abcde-write-correctly, m272-anger-suppression-or-action, m272-awfulizing-three-questions, m272-claim-strength-audit, m272-collective-b-dispute, m272-e-must-be-weaker, m272-efficacy-evidence-reading, m272-find-the-must-sentence, m272-four-pairs-emotion-grading, m272-half-learned-rebt-risk, m272-low-frustration-tolerance-training, m272-rational-emotive-imagery-five-step, m272-rational-word-audit, m272-rebt-vs-ct-division, m272-resistance-style-adaptation, m272-separate-behavior-from-global-rating, m272-social-obligation-vs-self-imposed-must, m272-three-channels-cbt, m272-three-disputations, m272-three-kinds-of-musts |
 | m273 | 《灵魂与情感》 阿尔弗雷德·阿德勒 | m273-common-vs-private-meaning, m273-cooperation-not-unilateral-yielding, m273-cooperation-three-conditions, m273-early-recall-interview-five-questions, m273-edition-provenance-audit, m273-emotion-as-purpose-probe, m273-emotion-tool-but-real, m273-five-step-adler-reading, m273-gender-role-1920s-bias, m273-inferiority-three-directions, m273-meaning-is-assigned-not-found, m273-memory-as-index-not-evidence, m273-mind-body-one-process, m273-organ-compensation-direction, m273-personality-shaping-goal-switch, m273-same-spot-explosion-pattern, m273-structure-vs-cultivation-blindspot, m273-teleology-falsifiability-guard |
 | m274 | 《理解人性》 阿尔弗雷德·阿德勒 | m274-adulthood-revision-capacity, m274-attack-nonattack-same-source, m274-behavior-record-before-judgment, m274-birth-order-as-tendency, m274-concept-pair-disambiguation, m274-cross-situation-consistency-check, m274-daily-observation-evidence-classes, m274-family-constellation-audit, m274-five-step-understanding-protocol, m274-formative-history-outline, m274-inferiority-vs-inferiority-complex, m274-lifestyle-three-sentences, m274-margin-three-symbols, m274-masculine-protest-critical-use, m274-social-feeling-not-sociability, m274-sq3r-adler-cycle, m274-structure-blindspot-check, m274-superiority-striving-vs-domination, m274-symptom-as-solution, m274-trait-vocabulary-quick-map, m274-two-axis-personality-map, m274-two-competing-hypotheses, m274-typology-as-tool-not-label |
+| m275 | 《自卑与超越》 阿尔弗雷德·阿德勒 | m275-argument-flaw-checklist, m275-argument-strength-five-column, m275-chicken-soup-filter, m275-circular-explanation-audit, m275-counterexample-hunt, m275-crime-shortcut-caution, m275-encouragement-vs-praise, m275-five-step-case-formulation, m275-impostor-overwork-loop, m275-label-compensation-cycle, m275-lifestyle-evidence-filter, m275-marriage-equal-community, m275-misread-behavior-as-trait, m275-private-logic-belief-sentences, m275-protection-device-cost-table, m275-protection-device-function-first, m275-same-title-different-book-check, m275-school-evaluation-freeze, m275-six-stage-questioning, m275-social-interest-behavioral-evidence, m275-social-interest-two-dimensions, m275-structure-vs-motivation-check, m275-style-label-collapse, m275-teleology-causal-parallel, m275-three-life-tasks-diagnostic |
 
-## 待续书目（10 本，尚未蒸馏）
+## 待续书目（9 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m275 | 阿尔弗雷德·阿德勒《自卑与超越》LY.md |
 | m276 | 雅克·拉康《文集》LY.md |
 | m277 | 雷蒙德·卡特尔《人格的科学与行为》LY.md |
 | m278 | 马丁·塞利格曼《习得性无助》LY.md |

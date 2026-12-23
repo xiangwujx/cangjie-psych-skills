@@ -1362,5 +1362,35 @@
       "cangjie-m274-two-competing-hypotheses",
       "cangjie-m274-typology-as-tool-not-label"
     ]
+  },
+  "m275": {
+    "book": "《自卑与超越》 阿尔弗雷德·阿德勒",
+    "skills": [
+      "cangjie-m275-argument-flaw-checklist",
+      "cangjie-m275-argument-strength-five-column",
+      "cangjie-m275-chicken-soup-filter",
+      "cangjie-m275-circular-explanation-audit",
+      "cangjie-m275-counterexample-hunt",
+      "cangjie-m275-crime-shortcut-caution",
+      "cangjie-m275-encouragement-vs-praise",
+      "cangjie-m275-five-step-case-formulation",
+      "cangjie-m275-impostor-overwork-loop",
+      "cangjie-m275-label-compensation-cycle",
+      "cangjie-m275-lifestyle-evidence-filter",
+      "cangjie-m275-marriage-equal-community",
+      "cangjie-m275-misread-behavior-as-trait",
+      "cangjie-m275-private-logic-belief-sentences",
+      "cangjie-m275-protection-device-cost-table",
+      "cangjie-m275-protection-device-function-first",
+      "cangjie-m275-same-title-different-book-check",
+      "cangjie-m275-school-evaluation-freeze",
+      "cangjie-m275-six-stage-questioning",
+      "cangjie-m275-social-interest-behavioral-evidence",
+      "cangjie-m275-social-interest-two-dimensions",
+      "cangjie-m275-structure-vs-motivation-check",
+      "cangjie-m275-style-label-collapse",
+      "cangjie-m275-teleology-causal-parallel",
+      "cangjie-m275-three-life-tasks-diagnostic"
+    ]
   }
 }
