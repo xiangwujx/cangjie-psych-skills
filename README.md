@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **70 本 / 599 个 Skill**；剩余 29 本未蒸馏，清单见文末。
+> 本次已完成 **71 本 / 617 个 Skill**；剩余 28 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：70 本（编号 m186–m255，其中 m191 已补齐）
-- 已完成 Skill：599 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m255 追加）
+- 已完成书籍：71 本（编号 m186–m256，其中 m191 已补齐）
+- 已完成 Skill：617 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m256 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -89,12 +89,12 @@
 | m253 | 《行为主义》 约翰·布罗德斯·华生 | m253-behavior-four-class-sort, m253-citation-version-and-ethics, m253-conditional-emotion-pairing-check, m253-correction-lineage-read, m253-declaration-style-audit, m253-five-step-behavior-engineering, m253-frequency-recency-consolidation, m253-generalization-transfer-design, m253-observable-target-rewrite, m253-reduction-skip-chain, m253-sr-link-diagnosis, m253-universal-claim-bet-vs-evidence, m253-verbal-report-downgrade |
 | m254 | 《依恋》 约翰·鲍尔比 | m254-approach-as-goal-not-means, m254-cross-species-extrapolation-check, m254-deprivation-vs-privation, m254-description-vs-norm-guard, m254-function-vs-intent-guard, m254-internal-working-model-audit, m254-monotropy-to-hierarchy, m254-response-stability-over-frequency, m254-safe-base-exploration-loop, m254-separation-arrangement-protocol, m254-separation-three-phases-read, m254-signal-not-weakness |
 | m255 | 《追寻意义的人》 维克多·弗兰克尔 | m255-attitudinal-value-prerequisite, m255-citation-version-title-disambiguation, m255-dereflection-overmonitoring, m255-existential-vacuum-diagnosis, m255-extreme-case-to-normal-structure-gap, m255-is-ought-from-meaning, m255-meaning-not-performance-metric, m255-paradoxical-intention-bounded, m255-self-transcendence-over-self-actualization, m255-seven-question-meaning-intake, m255-structural-before-psychological, m255-testimony-not-data, m255-three-sources-of-meaning-locate, m255-tragic-optimism-not-positive-energy |
+| m256 | 《影响力》 罗伯特·B·西奥迪尼 | m256-authority-credential-vs-power, m256-cognitive-pause-cooling-window, m256-counterfactual-strip-away, m256-digital-manipulation-upgrade, m256-door-in-the-face-audit, m256-ethical-influence-transparency-test, m256-expert-answerable-to-whom, m256-foot-in-the-door-commitment-ladder, m256-influence-immunity-not-island, m256-leading-the-record-break-silence, m256-liking-five-sources-decompose, m256-long-termism-refuse-urgency, m256-pluralistic-ignorance-break, m256-principle-over-consistency, m256-recripocity-gift-vs-debt, m256-scarcity-true-vs-fake, m256-trigger-scan-six-clues, m256-unity-in-group-boundary |
 
-## 待续书目（29 本，尚未蒸馏）
+## 待续书目（28 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m256 | 罗伯特·B·西奥迪尼《影响力》.md |
 | m257 | 罗兰·米勒《亲密关系》LY.md |
 | m258 | 罗洛·梅《存在心理学》LY.md |
 | m259 | 舒尔茨夫妇《现代心理学史》J.md |
