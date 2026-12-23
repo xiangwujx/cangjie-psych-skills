@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **92 本 / 997 个 Skill**；剩余 7 本未蒸馏，清单见文末。
+> 本次已完成 **93 本 / 1023 个 Skill**；剩余 6 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：92 本（编号 m186–m277，其中 m191 已补齐）
-- 已完成 Skill：997 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m277 追加）
+- 已完成书籍：93 本（编号 m186–m278，其中 m191 已补齐）
+- 已完成 Skill：1023 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m278 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -111,12 +111,12 @@
 | m275 | 《自卑与超越》 阿尔弗雷德·阿德勒 | m275-argument-flaw-checklist, m275-argument-strength-five-column, m275-chicken-soup-filter, m275-circular-explanation-audit, m275-counterexample-hunt, m275-crime-shortcut-caution, m275-encouragement-vs-praise, m275-five-step-case-formulation, m275-impostor-overwork-loop, m275-label-compensation-cycle, m275-lifestyle-evidence-filter, m275-marriage-equal-community, m275-misread-behavior-as-trait, m275-private-logic-belief-sentences, m275-protection-device-cost-table, m275-protection-device-function-first, m275-same-title-different-book-check, m275-school-evaluation-freeze, m275-six-stage-questioning, m275-social-interest-behavioral-evidence, m275-social-interest-two-dimensions, m275-structure-vs-motivation-check, m275-style-label-collapse, m275-teleology-causal-parallel, m275-three-life-tasks-diagnostic |
 | m276 | 《文集》 雅克·拉康 | m276-big-other-model, m276-demand-for-guarantee, m276-demands-vs-limits, m276-desire-production-critique, m276-dont-play-the-one-who-knows, m276-elastic-session-ethics, m276-ethics-redline-checklist, m276-find-repetition-and-break, m276-five-step-speech-locating, m276-foreclosure-caution, m276-form-self-consistency-fallacy, m276-literature-demo-the-purloined-letter, m276-mirror-stage-misrecognition, m276-no-retroactive-terms, m276-obscurity-as-authority, m276-phallus-feminist-critique, m276-reading-route-three-passes, m276-real-as-limit, m276-record-verbatim-not-summarize, m276-selected-edition-discipline, m276-self-recording-thirty-day-review, m276-signifier-chain-listening, m276-six-principles-takeaway, m276-structure-not-degree, m276-third-party-de-escalation, m276-three-question-onsite-template, m276-three-registers-locating, m276-try-rewrite-and-withdraw, m276-who-am-i-speaking-to |
 | m277 | 《人格的科学与行为》 雷蒙德·卡特尔 | m277-book-title-disambiguation, m277-dimension-not-type, m277-dynamic-lattice-motivation, m277-erg-sentiment-subsidiation, m277-exception-listing, m277-factor-count-three-questions, m277-five-step-structural-inference, m277-heritability-individual-misuse, m277-hierarchy-collapse, m277-method-as-worldview-cost, m277-naming-is-not-explanation, m277-procedure-neutrality-illusion, m277-report-reader-checklist, m277-required-cycle-check, m277-sample-generality-caveat, m277-single-instrument-insufficient, m277-sixteen-factor-quick-map, m277-sixteen-vs-five-difference, m277-source-vs-surface-trait, m277-state-vs-trait-separation, m277-straw-man-opponent-check, m277-three-data-crossing, m277-three-stage-reading-template, m277-value-vs-method-separation |
+| m278 | 《习得性无助》 马丁·塞利格曼 | m278-alternative-explanation-checklist, m278-animal-ethics-cost, m278-attribution-three-dimensions, m278-causal-vs-correlational, m278-controllability-not-pain, m278-cross-species-replication, m278-culture-and-control, m278-depression-is-not-helplessness, m278-development-scaffold, m278-expectation-mediator, m278-five-proposition-audit, m278-five-step-causal-research, m278-forced-exposure-therapy, m278-generalization-boundary, m278-helplessness-in-organization, m278-immunization-effect, m278-learned-optimism-flip, m278-mortality-signal, m278-no-moral-labeling, m278-paired-control-design, m278-predictability-vs-controllability, m278-reversibility-causal-test, m278-structural-uncontrollability, m278-threefold-damage, m278-two-books-disambiguation, m278-worry-vs-control-audit |
 
-## 待续书目（7 本，尚未蒸馏）
+## 待续书目（6 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m278 | 马丁·塞利格曼《习得性无助》LY.md |
 | m279 | 马丁·塞利格曼《真实的幸福》.md |
 | m280 | 马丁·塞利格曼《认识自己，接纳自己》.md |
 | m281 | 马修·利伯曼《社交大脑》LY.md |

@@ -1455,5 +1455,36 @@
       "cangjie-m277-three-stage-reading-template",
       "cangjie-m277-value-vs-method-separation"
     ]
+  },
+  "m278": {
+    "book": "《习得性无助》 马丁·塞利格曼",
+    "skills": [
+      "cangjie-m278-alternative-explanation-checklist",
+      "cangjie-m278-animal-ethics-cost",
+      "cangjie-m278-attribution-three-dimensions",
+      "cangjie-m278-causal-vs-correlational",
+      "cangjie-m278-controllability-not-pain",
+      "cangjie-m278-cross-species-replication",
+      "cangjie-m278-culture-and-control",
+      "cangjie-m278-depression-is-not-helplessness",
+      "cangjie-m278-development-scaffold",
+      "cangjie-m278-expectation-mediator",
+      "cangjie-m278-five-proposition-audit",
+      "cangjie-m278-five-step-causal-research",
+      "cangjie-m278-forced-exposure-therapy",
+      "cangjie-m278-generalization-boundary",
+      "cangjie-m278-helplessness-in-organization",
+      "cangjie-m278-immunization-effect",
+      "cangjie-m278-learned-optimism-flip",
+      "cangjie-m278-mortality-signal",
+      "cangjie-m278-no-moral-labeling",
+      "cangjie-m278-paired-control-design",
+      "cangjie-m278-predictability-vs-controllability",
+      "cangjie-m278-reversibility-causal-test",
+      "cangjie-m278-structural-uncontrollability",
+      "cangjie-m278-threefold-damage",
+      "cangjie-m278-two-books-disambiguation",
+      "cangjie-m278-worry-vs-control-audit"
+    ]
   }
 }
