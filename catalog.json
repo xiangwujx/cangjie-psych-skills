@@ -466,5 +466,17 @@
       "cangjie-m224-precision-weighting-map",
       "cangjie-m224-prediction-correction-loop"
     ]
+  },
+  "m225": {
+    "book": "《被讨厌的勇气》 岸见一郎、古贺史健",
+    "skills": [
+      "cangjie-m225-approval-detox",
+      "cangjie-m225-contribution-account",
+      "cangjie-m225-horizontal-relationship-language",
+      "cangjie-m225-inferiority-vs-complex-triage",
+      "cangjie-m225-point-continuity-dance",
+      "cangjie-m225-task-separation-audit",
+      "cangjie-m225-teleology-reframe"
+    ]
   }
 }
