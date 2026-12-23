@@ -970,5 +970,26 @@
       "cangjie-m256-trigger-scan-six-clues",
       "cangjie-m256-unity-in-group-boundary"
     ]
+  },
+  "m257": {
+    "book": "《亲密关系》 罗兰·米勒",
+    "skills": [
+      "cangjie-m257-advice-vs-evidence-grading",
+      "cangjie-m257-clalt-not-spare-tire",
+      "cangjie-m257-commitment-four-pillars",
+      "cangjie-m257-demand-withdraw-loop-break",
+      "cangjie-m257-event-time-recalibration",
+      "cangjie-m257-five-question-intake-safety-first",
+      "cangjie-m257-four-destructive-three-repair",
+      "cangjie-m257-high-context-technique-translation",
+      "cangjie-m257-idealization-dose-and-attribution",
+      "cangjie-m257-safety-gate-before-repair",
+      "cangjie-m257-sample-labels-three-tags",
+      "cangjie-m257-satisfaction-stability-two-scales",
+      "cangjie-m257-sex-difference-distribution-overlap",
+      "cangjie-m257-six-element-intimacy-profile",
+      "cangjie-m257-structure-before-technique",
+      "cangjie-m257-three-ring-low-heat-communication"
+    ]
   }
 }
