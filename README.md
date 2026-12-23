@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **80 本 / 745 个 Skill**；剩余 19 本未蒸馏，清单见文末。
+> 本次已完成 **81 本 / 763 个 Skill**；剩余 18 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：80 本（编号 m186–m265，其中 m191 已补齐）
-- 已完成 Skill：745 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m265 追加）
+- 已完成书籍：81 本（编号 m186–m266，其中 m191 已补齐）
+- 已完成 Skill：763 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m266 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -99,12 +99,12 @@
 | m263 | 《路西法效应》 菲利普·津巴多 | m263-deindividuation-dehumanization-dual-channel, m263-gradual-boundary-crossing-timeline, m263-heroic-imagination-script-rehearsal, m263-institutional-evil-five-step-diagnosis, m263-narrative-record-explanation-claim-split, m263-platform-anonymity-assault-structure, m263-production-vs-rehearsal-evidence-split, m263-role-installation-symbol-checklist, m263-same-situation-non-evildoer-counterexample, m263-system-not-background-accomplice, m263-systems-excuse-guard-layered-liability, m263-three-layer-attribution-disposition-situation-system, m263-visibility-supervision-exit-three-restore |
 | m264 | 《心智模型》 菲利普·约翰逊-莱尔德 | m264-build-scan-counterexample-loop, m264-concept-chain-representation-to-norm, m264-evidence-tier-marking-protocol, m264-expert-chunking-model-limit, m264-five-step-model-explanation, m264-image-effect-and-model-order, m264-meaning-as-modeling-procedure, m264-model-count-difficulty, m264-model-count-posthoc-guard, m264-norm-vs-process-separation, m264-norman-vs-johnsonlaird-term-disambiguation, m264-oversimplify-guard-layered-model, m264-rule-vs-model-coexist-reading, m264-single-model-bias-correction, m264-structural-isomorphism-not-resemblance, m264-two-readings-against-critics, m264-understanding-check-new-situation |
 | m265 | 《日常生活的精神病理学》 西格蒙德·弗洛伊德 | m265-action-object-choice-reading, m265-evidence-tier-in-book-notes, m265-exit-protocol-private-benign-deniable, m265-explanatory-right-without-contract, m265-from-cases-to-universal-downgrade, m265-mechanism-first-exclusion-gate, m265-misremember-truth-belief-criterion, m265-omen-to-inner-worry-restore, m265-parallel-interpretation-confidence-tag, m265-resistance-unmeasurable-circularity-guard, m265-screen-era-slip-form-extension, m265-screen-memory-three-layer-read, m265-slip-of-tongue-three-gate-filter, m265-substitute-name-chain-tracing, m265-taboo-table-localize-culture, m265-three-times-baseline-rule, m265-two-intention-compromise-four-questions, m265-version-anchor-before-citation |
+| m266 | 《梦的解析》 西格蒙德·弗洛伊德 | m266-censorship-constraint-strength, m266-chapter-strength-audit, m266-childhood-structure-not-fact, m266-concretization-relation-word-loss, m266-condensation-density-check, m266-displacement-misplaced-focus, m266-dont-skip-irrelevant-detail, m266-dreamer-owns-interpretation, m266-element-wise-horizontal-association, m266-falsifiable-hypothesis-with-counterevidence, m266-four-mechanisms-of-dream-work, m266-manifest-vs-latent-two-layer-text, m266-mechanism-vs-symbol-two-questions, m266-navel-incomplete-interpretation, m266-secondary-revision-too-smooth, m266-six-step-text-decoding, m266-symbol-as-backup-not-dictionary, m266-three-conditions-of-interpretation |
 
-## 待续书目（19 本，尚未蒸馏）
+## 待续书目（18 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m266 | 西格蒙德·弗洛伊德《梦的解析》LY.md |
 | m267 | 西格蒙德·弗洛伊德《精神分析引论》LY.md |
 | m268 | 西格蒙德·弗洛伊德《自我与本我》LY.md |
 | m269 | 西格蒙德·弗洛伊德《论怪怖》Y.md |

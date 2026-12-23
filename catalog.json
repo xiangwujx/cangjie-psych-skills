@@ -1143,5 +1143,28 @@
       "cangjie-m265-two-intention-compromise-four-questions",
       "cangjie-m265-version-anchor-before-citation"
     ]
+  },
+  "m266": {
+    "book": "《梦的解析》 西格蒙德·弗洛伊德",
+    "skills": [
+      "cangjie-m266-censorship-constraint-strength",
+      "cangjie-m266-chapter-strength-audit",
+      "cangjie-m266-childhood-structure-not-fact",
+      "cangjie-m266-concretization-relation-word-loss",
+      "cangjie-m266-condensation-density-check",
+      "cangjie-m266-displacement-misplaced-focus",
+      "cangjie-m266-dont-skip-irrelevant-detail",
+      "cangjie-m266-dreamer-owns-interpretation",
+      "cangjie-m266-element-wise-horizontal-association",
+      "cangjie-m266-falsifiable-hypothesis-with-counterevidence",
+      "cangjie-m266-four-mechanisms-of-dream-work",
+      "cangjie-m266-manifest-vs-latent-two-layer-text",
+      "cangjie-m266-mechanism-vs-symbol-two-questions",
+      "cangjie-m266-navel-incomplete-interpretation",
+      "cangjie-m266-secondary-revision-too-smooth",
+      "cangjie-m266-six-step-text-decoding",
+      "cangjie-m266-symbol-as-backup-not-dictionary",
+      "cangjie-m266-three-conditions-of-interpretation"
+    ]
   }
 }
