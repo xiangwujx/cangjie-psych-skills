@@ -1627,5 +1627,36 @@
       "cangjie-m283-three-misreadings",
       "cangjie-m283-trigger-not-instruct"
     ]
+  },
+  "m284": {
+    "book": "《自创生与认知：生命的实现》 马图拉纳、瓦雷拉",
+    "skills": [
+      "cangjie-m284-ai-observers-1980",
+      "cangjie-m284-autopoiesis-three-clauses",
+      "cangjie-m284-autopoiesis-vs-allopoiesis",
+      "cangjie-m284-beer-and-luhmann-overreach",
+      "cangjie-m284-cognitive-domain-two-sides",
+      "cangjie-m284-coupling-higher-order",
+      "cangjie-m284-criteria-and-scope-disputes",
+      "cangjie-m284-definition-replaces-paradigm",
+      "cangjie-m284-explanation-as-reconstruction",
+      "cangjie-m284-five-step-1980-loop",
+      "cangjie-m284-four-consequences",
+      "cangjie-m284-history-cannot-explain",
+      "cangjie-m284-identity-through-turnover",
+      "cangjie-m284-individual-precedes-species",
+      "cangjie-m284-is-ought-individual",
+      "cangjie-m284-language-as-orientation",
+      "cangjie-m284-living-is-cognition",
+      "cangjie-m284-neural-closure-no-encoding",
+      "cangjie-m284-not-the-tree-of-knowledge",
+      "cangjie-m284-observer-is-product",
+      "cangjie-m284-perturbation-compensation",
+      "cangjie-m284-purposeless-not-directionless",
+      "cangjie-m284-recursive-description-self",
+      "cangjie-m284-reproduction-copy-triad",
+      "cangjie-m284-three-misreadings-1980",
+      "cangjie-m284-what-dies-is-the-network"
+    ]
   }
 }

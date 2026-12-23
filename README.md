@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **98 本 / 1139 个 Skill**；剩余 1 本未蒸馏，清单见文末。
+> 本次已完成 **99 本 / 1165 个 Skill**；剩余 0 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：98 本（编号 m186–m283，其中 m191 已补齐）
-- 已完成 Skill：1139 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m283 追加）
+- 已完成书籍：99 本（编号 m186–m284，其中 m191 已补齐）
+- 已完成 Skill：1165 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m284 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -117,12 +117,12 @@
 | m281 | 《社交大脑》 马修·利伯曼 | m281-brain-to-policy-gap, m281-connection-before-insight, m281-cooperation-reward, m281-digital-connection-shift, m281-fairness-gate, m281-five-step-diagnosis, m281-learn-by-teaching, m281-local-context-rewrite, m281-mentalizing-vs-empathy, m281-mirror-neuron-downgrade, m281-no-gregarious-command, m281-position-not-headcount, m281-praise-vs-contribution, m281-recursive-mentalizing, m281-reverse-inference-audit, m281-shared-region-not-same-experience, m281-social-brain-default, m281-social-pain-is-real-pain, m281-social-reward-vs-money, m281-social-self-control, m281-three-drives-triage, m281-weird-sample-boundary |
 | m282 | 《发展认知神经科学》 马克·H.约翰逊 | m282-adult-vs-infant-plasticity, m282-conspec-conlern-relay, m282-cross-level-transfer, m282-disorder-as-interrupted-specialization, m282-education-target-interaction, m282-emergent-modularity, m282-erp-component-caution, m282-evidence-level-discipline, m282-five-step-johnson-loop, m282-innate-constraint-not-blueprint, m282-interactive-specialization, m282-karmiloff-crack, m282-method-question-pairing, m282-neuroconstructivism-multi-level, m282-new-evidence-catchup, m282-plastic-reallocation, m282-premise-audit-brain-development, m282-pruning-window, m282-sensitive-period-three-layer-gap, m282-textbook-edition-awareness, m282-three-views-triage, m282-top-heavy-debate |
 | m283 | 《知识之树》 马图拉纳、瓦雷拉 | m283-adaptivity-patch, m283-ai-autonomy-ruler, m283-autopoiesis-judge, m283-autopoiesis-overreach, m283-certainty-suspension, m283-communication-no-transmission, m283-education-as-perturbation, m283-experience-gap, m283-five-step-maturana-loop, m283-generative-explanation, m283-knowing-is-effective-action, m283-knowledge-compels-ethics, m283-languaging-recursive, m283-love-normative-gap, m283-mind-not-in-brain, m283-natural-drift, m283-observer-logical-accounting, m283-operational-closure, m283-organization-vs-structure, m283-razor-edge, m283-representation-pressure-test, m283-structural-coupling, m283-three-misreadings, m283-trigger-not-instruct |
+| m284 | 《自创生与认知：生命的实现》 马图拉纳、瓦雷拉 | m284-ai-observers-1980, m284-autopoiesis-three-clauses, m284-autopoiesis-vs-allopoiesis, m284-beer-and-luhmann-overreach, m284-cognitive-domain-two-sides, m284-coupling-higher-order, m284-criteria-and-scope-disputes, m284-definition-replaces-paradigm, m284-explanation-as-reconstruction, m284-five-step-1980-loop, m284-four-consequences, m284-history-cannot-explain, m284-identity-through-turnover, m284-individual-precedes-species, m284-is-ought-individual, m284-language-as-orientation, m284-living-is-cognition, m284-neural-closure-no-encoding, m284-not-the-tree-of-knowledge, m284-observer-is-product, m284-perturbation-compensation, m284-purposeless-not-directionless, m284-recursive-description-self, m284-reproduction-copy-triad, m284-three-misreadings-1980, m284-what-dies-is-the-network |
 
-## 待续书目（1 本，尚未蒸馏）
+## 待续书目（0 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m284 | 马图拉纳、瓦雷拉《自创生与认知：生命的实现》.md |
 
 ## 续跑说明
 
