@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个可迁移的实用 Skill，目标 693 个。
-> 本次已完成 **42 本 / 294 个 Skill**；剩余 57 本未蒸馏，清单见文末。
+> 本次已完成 **43 本 / 301 个 Skill**；剩余 56 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：42 本（编号 m186–m227，其中 m191 已补齐）
-- 已完成 Skill：294 个（每本 7 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m227 追加）
+- 已完成书籍：43 本（编号 m186–m228，其中 m191 已补齐）
+- 已完成 Skill：301 个（每本 7 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m228 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -61,12 +61,12 @@
 | m225 | 《被讨厌的勇气》 岸见一郎、古贺史健 | m225-approval-detox, m225-contribution-account, m225-horizontal-relationship-language, m225-inferiority-vs-complex-triage, m225-point-continuity-dance, m225-task-separation-audit, m225-teleology-reframe |
 | m226 | 《行为设计学：打造峰值体验》 希思兄弟 | m226-low-point-first-repair, m226-moment-selection-scan, m226-peak-end-audit, m226-responsive-listening-respond, m226-script-break-discipline, m226-specific-recognition, m226-stumble-insight-design |
 | m227 | 《拓扑心理学》 库尔特·勒温 | m227-boundary-thickness-audit, m227-life-space-mapping, m227-minimal-change-point, m227-path-not-distance, m227-present-causality-translate, m227-quasi-fact-triage, m227-tension-inference-guard |
+| m228 | 《从经验的观点看心理学》 弗朗茨·布伦塔诺 | m228-accompanying-awareness, m228-content-vs-act-split, m228-describe-before-explain, m228-intent-audit, m228-judgment-acknowledge-reject, m228-tri-class-intervention, m228-unity-not-atoms |
 
-## 待续书目（57 本，尚未蒸馏）
+## 待续书目（56 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m228 | 弗朗茨·布伦塔诺《从经验的观点看心理学》Y.md |
 | m229 | 戈登·奥尔波特《偏见的本质》LY.md |
 | m230 | 戴维·A.苏泽《人脑如何学数学》.md |
 | m231 | 戴维·巴斯《进化心理学：心理的新科学》Y.md |

@@ -502,5 +502,17 @@
       "cangjie-m227-quasi-fact-triage",
       "cangjie-m227-tension-inference-guard"
     ]
+  },
+  "m228": {
+    "book": "《从经验的观点看心理学》 弗朗茨·布伦塔诺",
+    "skills": [
+      "cangjie-m228-accompanying-awareness",
+      "cangjie-m228-content-vs-act-split",
+      "cangjie-m228-describe-before-explain",
+      "cangjie-m228-intent-audit",
+      "cangjie-m228-judgment-acknowledge-reject",
+      "cangjie-m228-tri-class-intervention",
+      "cangjie-m228-unity-not-atoms"
+    ]
   }
 }
