@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **49 本 / 354 个 Skill**；剩余 50 本未蒸馏，清单见文末。
+> 本次已完成 **50 本 / 364 个 Skill**；剩余 49 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：49 本（编号 m186–m234，其中 m191 已补齐）
-- 已完成 Skill：354 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m234 追加）
+- 已完成书籍：50 本（编号 m186–m235，其中 m191 已补齐）
+- 已完成 Skill：364 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m235 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -68,12 +68,12 @@
 | m232 | 《社会心理学》 戴维·G.迈尔斯 | m232-bias-checklist-selfcheck, m232-bystander-five-step, m232-cognitive-dissonance-lever, m232-conflict-to-cooperation, m232-conformity-dual-motive, m232-group-polarization-guard, m232-prejudice-three-source, m232-situation-first-attribution, m232-two-path-persuasion |
 | m233 | 《社会心理学》 所罗门·E.阿希 | m233-central-trait-recheck, m233-group-not-sum, m233-lab-to-life-guard, m233-meeting-dissent-design, m233-minority-influence-route, m233-naming-is-not-explaining, m233-prestige-effect-check, m233-social-field-reading, m233-verifiability-consistency-ally |
 | m234 | 《心理学史》 托马斯·哈代·黎黑 | m234-anachronism-check, m234-attribution-matrix, m234-civilization-frame-outline, m234-concept-drift-trace, m234-context-dossier, m234-falsifiable-history-claim, m234-historiography-four-questions, m234-long-past-short-history, m234-mythical-revolution-test, m234-teleology-backdraft-guard |
+| m235 | 《服从权威》 斯坦利·米尔格拉姆 | m235-agentic-state-audit, m235-behavior-not-belief-guard, m235-distance-restore, m235-exit-channel-design, m235-just-following-orders-check, m235-obedience-three-dimensions, m235-one-factor-variant-design, m235-peer-dissent-lever, m235-slippery-slope-breakpoint, m235-structure-explain-not-excuse |
 
-## 待续书目（50 本，尚未蒸馏）
+## 待续书目（49 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m235 | 斯坦利·米尔格拉姆《服从权威》LY.md |
 | m236 | 斯坦尼斯拉斯·迪昂《脑与数学》.md |
 | m237 | 斯坦尼斯拉斯·迪昂《脑与阅读》.md |
 | m238 | 斯科特·巴里·考夫曼《自我超越》.md |

@@ -597,5 +597,20 @@
       "cangjie-m234-mythical-revolution-test",
       "cangjie-m234-teleology-backdraft-guard"
     ]
+  },
+  "m235": {
+    "book": "《服从权威》 斯坦利·米尔格拉姆",
+    "skills": [
+      "cangjie-m235-agentic-state-audit",
+      "cangjie-m235-behavior-not-belief-guard",
+      "cangjie-m235-distance-restore",
+      "cangjie-m235-exit-channel-design",
+      "cangjie-m235-just-following-orders-check",
+      "cangjie-m235-obedience-three-dimensions",
+      "cangjie-m235-one-factor-variant-design",
+      "cangjie-m235-peer-dissent-lever",
+      "cangjie-m235-slippery-slope-breakpoint",
+      "cangjie-m235-structure-explain-not-excuse"
+    ]
   }
 }
