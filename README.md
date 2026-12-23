@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **58 本 / 451 个 Skill**；剩余 41 本未蒸馏，清单见文末。
+> 本次已完成 **59 本 / 462 个 Skill**；剩余 40 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：58 本（编号 m186–m243，其中 m191 已补齐）
-- 已完成 Skill：451 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m243 追加）
+- 已完成书籍：59 本（编号 m186–m244，其中 m191 已补齐）
+- 已完成 Skill：462 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m244 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -77,12 +77,12 @@
 | m241 | 《人格的维度》 汉斯·艾森克 | m241-correlation-mechanism-gap, m241-dimension-over-type, m241-discover-then-verify, m241-extensional-intensional-split, m241-factor-label-circularity-guard, m241-four-layer-structure, m241-measurement-power-ethics, m241-patient-to-population-guard, m241-score-is-not-diagnosis, m241-shallow-and-wide-coverage |
 | m242 | 《超预测》 菲利普·泰特洛克 & 丹·加德纳 | m242-brier-two-sided-score, m242-diversity-not-headcount, m242-dragonfly-micro-update, m242-extreme-only-when-calibrated, m242-failed-to-settle-fallback, m242-fermi-decomposition, m242-hedgehog-fox-style-check, m242-independent-then-aggregate, m242-outside-view-base-rate, m242-randomized-evidence-gate, m242-score-treadmill-guard, m242-selection-effect-audit, m242-settle-able-proposition-card |
 | m243 | 《津巴多普通心理学》 菲利普·津巴多 & 罗伯特·约翰逊 & 薇薇安·麦卡恩 | m243-counter-example-pressure-test, m243-design-then-claim-strength, m243-device-restore-skeleton, m243-institution-not-character-bias, m243-layer-locate-then-stitch, m243-learning-three-layer-diagnosis, m243-memory-retrieval-reconstruction, m243-perception-inference-diagnosis, m243-six-perspective-toolbox, m243-stress-chain-diagnosis, m243-textbook-version-continuation, m243-tone-down-textbook-claim |
+| m244 | 《不要焦虑，脑科学育儿法》 洪兰 | m244-anxiety-interception-before-purchase, m244-connection-compounding, m244-demystify-three-questions, m244-early-not-destiny, m244-emotion-first-then-reason, m244-maturation-vs-experience-axis, m244-peer-over-toy, m244-play-as-core-subject, m244-sibling-love-allocation, m244-specific-affirmation-not-empty-praise, m244-structural-limit-and-screening |
 
-## 待续书目（41 本，尚未蒸馏）
+## 待续书目（40 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m244 | 洪兰《不要焦虑，脑科学育儿法》.md |
 | m245 | 海因茨·科胡特《自体的分析》LY.md |
 | m246 | 王甦、汪安圣《认知心理学》@.md |
 | m247 | 班杜拉&沃尔特斯《社会学习与人格发展》.md |
