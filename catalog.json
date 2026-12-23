@@ -789,5 +789,22 @@
       "cangjie-m246-structure-before-parts",
       "cangjie-m246-subtraction-logic-measurement"
     ]
+  },
+  "m247": {
+    "book": "《社会学习与人格发展》 班杜拉、沃尔特斯",
+    "skills": [
+      "cangjie-m247-demonstration-then-practice",
+      "cangjie-m247-era-firewall-bandura",
+      "cangjie-m247-external-standard-to-self-regulation",
+      "cangjie-m247-learning-vs-performance-gates",
+      "cangjie-m247-media-violence-inference-discipline",
+      "cangjie-m247-model-selection-and-interpretation",
+      "cangjie-m247-observation-over-trial",
+      "cangjie-m247-repair-as-observable-model",
+      "cangjie-m247-rewrite-trait-into-process",
+      "cangjie-m247-same-mechanism-adaptation-maladaptation",
+      "cangjie-m247-stable-not-fixed-ecology",
+      "cangjie-m247-triple-consequence-audit"
+    ]
   }
 }
