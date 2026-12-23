@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **90 本 / 944 个 Skill**；剩余 9 本未蒸馏，清单见文末。
+> 本次已完成 **91 本 / 973 个 Skill**；剩余 8 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：90 本（编号 m186–m275，其中 m191 已补齐）
-- 已完成 Skill：944 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m275 追加）
+- 已完成书籍：91 本（编号 m186–m276，其中 m191 已补齐）
+- 已完成 Skill：973 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m276 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -109,12 +109,12 @@
 | m273 | 《灵魂与情感》 阿尔弗雷德·阿德勒 | m273-common-vs-private-meaning, m273-cooperation-not-unilateral-yielding, m273-cooperation-three-conditions, m273-early-recall-interview-five-questions, m273-edition-provenance-audit, m273-emotion-as-purpose-probe, m273-emotion-tool-but-real, m273-five-step-adler-reading, m273-gender-role-1920s-bias, m273-inferiority-three-directions, m273-meaning-is-assigned-not-found, m273-memory-as-index-not-evidence, m273-mind-body-one-process, m273-organ-compensation-direction, m273-personality-shaping-goal-switch, m273-same-spot-explosion-pattern, m273-structure-vs-cultivation-blindspot, m273-teleology-falsifiability-guard |
 | m274 | 《理解人性》 阿尔弗雷德·阿德勒 | m274-adulthood-revision-capacity, m274-attack-nonattack-same-source, m274-behavior-record-before-judgment, m274-birth-order-as-tendency, m274-concept-pair-disambiguation, m274-cross-situation-consistency-check, m274-daily-observation-evidence-classes, m274-family-constellation-audit, m274-five-step-understanding-protocol, m274-formative-history-outline, m274-inferiority-vs-inferiority-complex, m274-lifestyle-three-sentences, m274-margin-three-symbols, m274-masculine-protest-critical-use, m274-social-feeling-not-sociability, m274-sq3r-adler-cycle, m274-structure-blindspot-check, m274-superiority-striving-vs-domination, m274-symptom-as-solution, m274-trait-vocabulary-quick-map, m274-two-axis-personality-map, m274-two-competing-hypotheses, m274-typology-as-tool-not-label |
 | m275 | 《自卑与超越》 阿尔弗雷德·阿德勒 | m275-argument-flaw-checklist, m275-argument-strength-five-column, m275-chicken-soup-filter, m275-circular-explanation-audit, m275-counterexample-hunt, m275-crime-shortcut-caution, m275-encouragement-vs-praise, m275-five-step-case-formulation, m275-impostor-overwork-loop, m275-label-compensation-cycle, m275-lifestyle-evidence-filter, m275-marriage-equal-community, m275-misread-behavior-as-trait, m275-private-logic-belief-sentences, m275-protection-device-cost-table, m275-protection-device-function-first, m275-same-title-different-book-check, m275-school-evaluation-freeze, m275-six-stage-questioning, m275-social-interest-behavioral-evidence, m275-social-interest-two-dimensions, m275-structure-vs-motivation-check, m275-style-label-collapse, m275-teleology-causal-parallel, m275-three-life-tasks-diagnostic |
+| m276 | 《文集》 雅克·拉康 | m276-big-other-model, m276-demand-for-guarantee, m276-demands-vs-limits, m276-desire-production-critique, m276-dont-play-the-one-who-knows, m276-elastic-session-ethics, m276-ethics-redline-checklist, m276-find-repetition-and-break, m276-five-step-speech-locating, m276-foreclosure-caution, m276-form-self-consistency-fallacy, m276-literature-demo-the-purloined-letter, m276-mirror-stage-misrecognition, m276-no-retroactive-terms, m276-obscurity-as-authority, m276-phallus-feminist-critique, m276-reading-route-three-passes, m276-real-as-limit, m276-record-verbatim-not-summarize, m276-selected-edition-discipline, m276-self-recording-thirty-day-review, m276-signifier-chain-listening, m276-six-principles-takeaway, m276-structure-not-degree, m276-third-party-de-escalation, m276-three-question-onsite-template, m276-three-registers-locating, m276-try-rewrite-and-withdraw, m276-who-am-i-speaking-to |
 
-## 待续书目（9 本，尚未蒸馏）
+## 待续书目（8 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m276 | 雅克·拉康《文集》LY.md |
 | m277 | 雷蒙德·卡特尔《人格的科学与行为》LY.md |
 | m278 | 马丁·塞利格曼《习得性无助》LY.md |
 | m279 | 马丁·塞利格曼《真实的幸福》.md |
