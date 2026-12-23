@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **64 本 / 525 个 Skill**；剩余 35 本未蒸馏，清单见文末。
+> 本次已完成 **65 本 / 536 个 Skill**；剩余 34 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：64 本（编号 m186–m249，其中 m191 已补齐）
-- 已完成 Skill：525 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m249 追加）
+- 已完成书籍：65 本（编号 m186–m250，其中 m191 已补齐）
+- 已完成 Skill：536 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m250 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -83,12 +83,12 @@
 | m247 | 《社会学习与人格发展》 班杜拉、沃尔特斯 | m247-demonstration-then-practice, m247-era-firewall-bandura, m247-external-standard-to-self-regulation, m247-learning-vs-performance-gates, m247-media-violence-inference-discipline, m247-model-selection-and-interpretation, m247-observation-over-trial, m247-repair-as-observable-model, m247-rewrite-trait-into-process, m247-same-mechanism-adaptation-maladaptation, m247-stable-not-fixed-ecology, m247-triple-consequence-audit |
 | m248 | 《思维的疆域》 理查德·尼斯贝特 | m248-attention-field-vs-object, m248-attribution-two-column, m248-causal-chain-speculation-audit, m248-classification-two-axes, m248-contradiction-three-checks, m248-group-average-not-individual, m248-homeostatic-loop-diagnosis, m248-label-vs-distribution, m248-neutral-task-cross-cultural, m248-read-silence-as-relation, m248-reasoning-content-believability, m248-style-both-have-blindspots |
 | m249 | 《心理学与生活》 理查德·格里格 & 菲利普·津巴多 | m249-application-column-evidence-check, m249-concept-definition-measure-boundary, m249-consensus-tone-skepticism, m249-context-over-trait-check, m249-correlation-not-causation-flag, m249-evidence-chain-five-links, m249-five-step-evidence-review-graded, m249-life-anchor-reverse-check, m249-multi-level-attribution-weights, m249-recitation-grid-five-cells, m249-separate-evidence-induction-rhetoric, m249-significance-vs-effect-size, m249-terminology-inflation-guard, m249-validity-tradeoff-internal-ecological, m249-weird-sample-external-validity |
+| m250 | 《具身心智》 瓦雷拉、汤普森、罗施 | m250-coercion-vs-coupling-switch, m250-coupling-diagnosis-sensitive-zones, m250-dual-description-mechanism-experience, m250-emergent-self-decompose-rebuild, m250-enaction-vs-construction, m250-existence-conditions-suspend-given, m250-groundless-calibratable-judgment, m250-interview-is-not-first-person, m250-meaning-made-not-delivered, m250-natural-drift-path-dependence, m250-parallel-rail-is-not-proof |
 
-## 待续书目（35 本，尚未蒸馏）
+## 待续书目（34 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m250 | 瓦雷拉、汤普森、罗施《具身心智》.md |
 | m251 | 米哈里·契克森米哈赖《心流：最优体验心理学》LY.md |
 | m252 | 约翰·安德森《认知心理学及其启示》.md |
 | m253 | 约翰·布罗德斯·华生《行为主义》Y.md |

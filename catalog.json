@@ -843,5 +843,21 @@
       "cangjie-m249-validity-tradeoff-internal-ecological",
       "cangjie-m249-weird-sample-external-validity"
     ]
+  },
+  "m250": {
+    "book": "《具身心智》 瓦雷拉、汤普森、罗施",
+    "skills": [
+      "cangjie-m250-coercion-vs-coupling-switch",
+      "cangjie-m250-coupling-diagnosis-sensitive-zones",
+      "cangjie-m250-dual-description-mechanism-experience",
+      "cangjie-m250-emergent-self-decompose-rebuild",
+      "cangjie-m250-enaction-vs-construction",
+      "cangjie-m250-existence-conditions-suspend-given",
+      "cangjie-m250-groundless-calibratable-judgment",
+      "cangjie-m250-interview-is-not-first-person",
+      "cangjie-m250-meaning-made-not-delivered",
+      "cangjie-m250-natural-drift-path-dependence",
+      "cangjie-m250-parallel-rail-is-not-proof"
+    ]
   }
 }
