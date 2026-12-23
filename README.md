@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **88 本 / 896 个 Skill**；剩余 11 本未蒸馏，清单见文末。
+> 本次已完成 **89 本 / 919 个 Skill**；剩余 10 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：88 本（编号 m186–m273，其中 m191 已补齐）
-- 已完成 Skill：896 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m273 追加）
+- 已完成书籍：89 本（编号 m186–m274，其中 m191 已补齐）
+- 已完成 Skill：919 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m274 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -107,12 +107,12 @@
 | m271 | 《自我效能：控制的实施》 阿尔伯特·班杜拉 | m271-arousal-reinterpretation, m271-attribution-to-strategy, m271-believable-success-threshold, m271-causal-direction-check, m271-claim-strength-audit, m271-collective-efficacy-not-sum, m271-domain-specific-measurement, m271-efficacy-not-confidence, m271-efficacy-vs-outcome-expectation, m271-five-channel-performance-diagnosis, m271-four-sources-diagnosis, m271-guided-mastery-scaffold, m271-mastery-first-intervention, m271-overconfidence-slack-diagnosis, m271-proxy-control-audit, m271-self-regulation-loop, m271-similar-model-matching, m271-six-step-efficacy-intervention, m271-skill-vs-belief-gate, m271-structural-blindness-check, m271-term-clarity-audit, m271-three-dimensional-efficacy-profile, m271-three-misreadings-guard, m271-transfer-condition-check |
 | m272 | 《理性情绪行为疗法》 阿尔伯特·艾利斯 | m272-a-must-be-camera-fact, m272-abcde-write-correctly, m272-anger-suppression-or-action, m272-awfulizing-three-questions, m272-claim-strength-audit, m272-collective-b-dispute, m272-e-must-be-weaker, m272-efficacy-evidence-reading, m272-find-the-must-sentence, m272-four-pairs-emotion-grading, m272-half-learned-rebt-risk, m272-low-frustration-tolerance-training, m272-rational-emotive-imagery-five-step, m272-rational-word-audit, m272-rebt-vs-ct-division, m272-resistance-style-adaptation, m272-separate-behavior-from-global-rating, m272-social-obligation-vs-self-imposed-must, m272-three-channels-cbt, m272-three-disputations, m272-three-kinds-of-musts |
 | m273 | 《灵魂与情感》 阿尔弗雷德·阿德勒 | m273-common-vs-private-meaning, m273-cooperation-not-unilateral-yielding, m273-cooperation-three-conditions, m273-early-recall-interview-five-questions, m273-edition-provenance-audit, m273-emotion-as-purpose-probe, m273-emotion-tool-but-real, m273-five-step-adler-reading, m273-gender-role-1920s-bias, m273-inferiority-three-directions, m273-meaning-is-assigned-not-found, m273-memory-as-index-not-evidence, m273-mind-body-one-process, m273-organ-compensation-direction, m273-personality-shaping-goal-switch, m273-same-spot-explosion-pattern, m273-structure-vs-cultivation-blindspot, m273-teleology-falsifiability-guard |
+| m274 | 《理解人性》 阿尔弗雷德·阿德勒 | m274-adulthood-revision-capacity, m274-attack-nonattack-same-source, m274-behavior-record-before-judgment, m274-birth-order-as-tendency, m274-concept-pair-disambiguation, m274-cross-situation-consistency-check, m274-daily-observation-evidence-classes, m274-family-constellation-audit, m274-five-step-understanding-protocol, m274-formative-history-outline, m274-inferiority-vs-inferiority-complex, m274-lifestyle-three-sentences, m274-margin-three-symbols, m274-masculine-protest-critical-use, m274-social-feeling-not-sociability, m274-sq3r-adler-cycle, m274-structure-blindspot-check, m274-superiority-striving-vs-domination, m274-symptom-as-solution, m274-trait-vocabulary-quick-map, m274-two-axis-personality-map, m274-two-competing-hypotheses, m274-typology-as-tool-not-label |
 
-## 待续书目（11 本，尚未蒸馏）
+## 待续书目（10 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m274 | 阿尔弗雷德·阿德勒《理解人性》LY.md |
 | m275 | 阿尔弗雷德·阿德勒《自卑与超越》LY.md |
 | m276 | 雅克·拉康《文集》LY.md |
 | m277 | 雷蒙德·卡特尔《人格的科学与行为》LY.md |
