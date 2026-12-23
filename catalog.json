@@ -628,5 +628,21 @@
       "cangjie-m236-subitizing-counting-triage",
       "cangjie-m236-two-component-split"
     ]
+  },
+  "m237": {
+    "book": "《脑与阅读》 斯坦尼斯拉斯·迪昂",
+    "skills": [
+      "cangjie-m237-brain-to-classroom-bridge",
+      "cangjie-m237-decode-meaning-loop",
+      "cangjie-m237-decoding-vs-comprehension-split",
+      "cangjie-m237-evidence-layer-tagging",
+      "cangjie-m237-intervention-three-layer-test",
+      "cangjie-m237-letter-name-trap",
+      "cangjie-m237-literacy-reshapes-mind",
+      "cangjie-m237-mirror-generalization-guard",
+      "cangjie-m237-necessary-not-sufficient-node",
+      "cangjie-m237-recycling-not-blank-slate",
+      "cangjie-m237-script-specific-mapping"
+    ]
   }
 }
