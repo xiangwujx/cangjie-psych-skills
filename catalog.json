@@ -394,5 +394,17 @@
       "cangjie-m218-solitude-capacity",
       "cangjie-m218-structure-character-mutual"
     ]
+  },
+  "m219": {
+    "book": "《生理心理学原理》 威廉·冯特",
+    "skills": [
+      "cangjie-m219-affect-three-axis",
+      "cangjie-m219-direct-experience-audit",
+      "cangjie-m219-element-analyze-synthesis-awe",
+      "cangjie-m219-known-limits-list",
+      "cangjie-m219-measurement-three-questions",
+      "cangjie-m219-parallel-handling",
+      "cangjie-m219-procedure-before-introspection"
+    ]
   }
 }
