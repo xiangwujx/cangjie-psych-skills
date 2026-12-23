@@ -72,6 +72,7 @@ related_skills: [cangjie-m275-crime-shortcut-caution, cangjie-m275-three-life-ta
 - 与 `cangjie-m275-crime-shortcut-caution` 的区别：那张专谈越轨与司法边界。
 - 与 `cangjie-m275-three-life-tasks-diagnostic` 的区别：那张给任务坐标。
 - 与 `cangjie-m275-social-interest-behavioral-evidence` 的区别：那张看合作证据。
+- 另注：同作者的另两本书里也有同源方法，但那两张分别落在「解释的盲区审计」与「自我与教养场景的分流」，本张落在「个案与帮扶方案的前提设定」，动词不同。
 
 ---
 

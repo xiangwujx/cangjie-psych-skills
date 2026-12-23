@@ -1,7 +1,7 @@
 ---
 name: cangjie-m217-surrender-three-step
 description: |
-  当面对一件已经发生、改不了的事（政策已下、人已走、话已出口），而力气全花在「它不该这样」上时使用：按「承认事实—分辨可控—行动或放下」三步走，并强制补上书中缺失的判别标准——可改变的不公不许被「接受」。语言信号：「我实在接受不了」「凭什么是我」「这事本来不该这样」「算了，就这样吧」（其实是认命）。适用于不可逆损失后的应对、政策变动、他人性格、机构决定、以及判断自己或他人是「臣服」还是「认命」。英文触发：surrender vs resignation / accept-act-change / serenity to accept what cannot be changed。
+  当面对一件已经发生、改不了的事（政策已下、人已走、话已出口），而力气全花在「它不该这样」上时使用：按「承认事实—分辨可控—行动或放下」三步走，并强制补上书中缺失的判别标准——可改变的不公不许被「接受」。语言信号：「我实在接受不了」「凭什么是我」「这事本来不该这样」「算了，就这样吧」（其实是认命）。适用于不可逆损失后的应对、政策变动、他人性格、机构决定、以及判断自己或他人是「臣服」还是「认命」。英文触发：surrender vs resignation / accept-act-change / serenity to accept what cannot be changed；不适用于可改变的不公（那需要行动而非接纳），也不适用于把「接受」当作放弃维权。
 source_book: 《当下的力量》 埃克哈特·托利
 source_chapter: 3.2 论点六；4.1 模型五（分析者重建）；7.3 罗纳德·珀泽；7.4 误读二
 tags: [acceptance, action, stoicism, resignation, decision]

@@ -72,6 +72,7 @@ related_skills: [cangjie-m273-meaning-is-assigned-not-found, cangjie-m273-cooper
 - 与 `cangjie-m273-meaning-is-assigned-not-found` 的区别：那张给意义坐标，本 skill 给结构前提。
 - 与 `cangjie-m273-cooperation-not-unilateral-yielding` 的区别：那张看关系权力。
 - 与 `cangjie-m273-edition-provenance-audit` 的区别：那张查文本出处。
+- 另注：同作者的另两本书里也有同源方法，但那两张分别落在「解释的盲区审计」与「个案前提设定」，本张落在「自我与教养场景的分流」，动词不同。
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 name: cangjie-m208-safety-before-challenge
 description: |
-  当团队/课堂/家庭里没人敢犯错、没人提问题、发言要先自我审查，或你想在引入高难度挑战前先拆除威胁时使用。语言信号：「说了会被笑话」「大家都不说话」「先设个无错区」。英文触发：psychological safety / threat removal before teaching / no-blame zone / safety is not comfort。
+  当团队/课堂/家庭里没人敢犯错、没人提问题、发言要先自我审查，或你想在引入高难度挑战前先拆除威胁时使用。语言信号：「说了会被笑话」「大家都不说话」「先设个无错区」。英文触发：psychological safety / threat removal before teaching / no-blame zone / safety is not comfort；不适用于把心理安全等同于免除标准、免除后果。
 source_book: 《自由学习》 卡尔·兰塞姆·罗杰斯
 source_chapter: 「8. 认知迁移体系」·模型4 心理安全、〔应用〕实操方法论④安全设计；「6. 核心观点与金句」·核心论点5；「2. 总纲与学术坐标」·核心立论⑥；「4. 关键核心概念」·自由学习篇、心理安全行
 tags: [psychological-safety, threat-removal, no-blame-zone, challenge-balance, learning-freedom]

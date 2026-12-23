@@ -1,7 +1,7 @@
 ---
 name: cangjie-m208-self-assessment-rubric
 description: |
-  当你要为一个学习项目、课程、带教周期或自学计划设计「由学习者自己评价」的机制（自评量规、反思日记），或有人只靠分数/评级才能判断自己学得如何时使用。语言信号：「没有考试我就不知道自己学得怎样」「自评量规怎么定」。英文触发：self-assessment / self-evaluation rubric / reflective journal / external accountability gap。
+  当你要为一个学习项目、课程、带教周期或自学计划设计「由学习者自己评价」的机制（自评量规、反思日记），或有人只靠分数/评级才能判断自己学得如何时使用。语言信号：「没有考试我就不知道自己学得怎样」「自评量规怎么定」。英文触发：self-assessment / self-evaluation rubric / reflective journal / external accountability gap；不适用于执照考核、资格认证等需要外部权威判定的评定。
 source_book: 《自由学习》 卡尔·兰塞姆·罗杰斯
 source_chapter: 「8. 认知迁移体系」·模型3 自我评估、〔应用〕实操方法论③自评工具；「3. 全书思维框架与论证结构审计」·F4 评估框架；「2. 总纲与学术坐标」·核心立论⑦；「4. 关键核心概念」·评估篇、自我评估行
 tags: [self-assessment, rubric-design, reflective-journal, evaluation-ownership, accountability-gap]

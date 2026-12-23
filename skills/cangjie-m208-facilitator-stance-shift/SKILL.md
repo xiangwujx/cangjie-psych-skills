@@ -1,7 +1,7 @@
 ---
 name: cangjie-m208-facilitator-stance-shift
 description: |
-  当你身为教师、培训师、带教者或管理者，习惯性想「直接给答案」，需把站位从「教/塑造」切到「促/保障关系质量」时使用：以提问与倾听优先于讲授，主动设置情境、提供资源与选择，但不放弃学科权威。语言信号：「我忍不住就把答案说了」「放手会不会变成放任」。英文触发：facilitator vs teacher / question before telling / provide resources, don't control / retreat is not exit。
+  当你身为教师、培训师、带教者或管理者，习惯性想「直接给答案」，需把站位从「教/塑造」切到「促/保障关系质量」时使用：以提问与倾听优先于讲授，主动设置情境、提供资源与选择，但不放弃学科权威。语言信号：「我忍不住就把答案说了」「放手会不会变成放任」。英文触发：facilitator vs teacher / question before telling / provide resources, don't control / retreat is not exit；不适用于必须直接传授的安全规程、法规红线与高风险操作训练。
 source_book: 《自由学习》 卡尔·兰塞姆·罗杰斯
 source_chapter: 「8. 认知迁移体系」·模型5 促进者自觉、对读二·与加涅《教学设计原理》（已解析篇目）；「6. 核心观点与金句」·核心论点4、金句核验④；「2. 总纲与学术坐标」·核心立论⑤；「3. 全书思维框架与论证结构审计」·F3 角色框架
 tags: [facilitator, stance-shift, questioning, resource-provision, pck-tension]

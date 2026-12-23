@@ -1,7 +1,7 @@
 ---
 name: cangjie-m190-outside-view-preflight
 description: |
-  当你或团队要写立项方案、排工期、做预算、预测成功率，或有人说「这次不一样」「按计划肯定能成」时使用。语言信号：「这个是特例」「我们团队执行力强」「最顺利的情况下……」「时间来得及」。适用于项目立项、创业计划、工程预算、职业规划。英文触发：outside view / planning fallacy / premortem / reference class / external review。
+  当你或团队要写立项方案、排工期、做预算、预测成功率，或有人说「这次不一样」「按计划肯定能成」时使用。语言信号：「这个是特例」「我们团队执行力强」「最顺利的情况下……」「时间来得及」。适用于项目立项、创业计划、工程预算、职业规划。英文触发：outside view / planning fallacy / premortem / reference class / external review；不适用于真正无参考类可依的全新领域（硬套相似项目会压掉必要试错），也不适用于把基线数据当作否决创意的工具。
 source_book: 《思考，快与慢》 丹尼尔·卡尼曼
 source_chapter: 第三节 认知迁移建构·M2 外置三件、M4 事前验尸；三、两个迁移场景·场景二；第二节 总纲与学术坐标·A5 自信之谜
 tags: [outside-view, premortem, planning-fallacy, debiasing, project-management]

@@ -1,7 +1,7 @@
 ---
 name: cangjie-m194-virtue-micro-action-rotation
 description: |
-  当你觉得「道理都懂，就是做不到」，想把修养落成每周可做的一件小事，或在宽恕、自我宽恕上卡住时使用。语言信号：「我读了很多书，还是老样子」「我一急就说重话」「我知道该原谅，可我做不到」「我怎么都改不了，是不是我人不行」。适用于个人修养、助人者自我照顾、家庭或团队的每周小练习；不替代治疗（抑郁、成瘾、创伤须专业帮助），也不做成绩效 KPI。英文触发：virtue micro-action / weekly practice / self-forgiveness / eight virtues.
+  当你觉得「道理都懂，就是做不到」，想把修养落成每周可做的一件小事，或在宽恕、自我宽恕上卡住时使用。语言信号：「我读了很多书，还是老样子」「我一急就说重话」「我知道该原谅，可我做不到」「我怎么都改不了，是不是我人不行」。适用于个人修养、助人者自我照顾、家庭或团队的每周小练习；不替代治疗（抑郁、成瘾、创伤须专业帮助），也不做成绩效 KPI。英文触发：virtue micro-action / weekly practice / self-forgiveness / eight virtues.；不适用于把每周小练习改造成绩效考核指标。
 source_book: 《共情的力量》 亚瑟·乔拉米卡利、凯瑟琳·柯茜
 source_chapter: 第二部分 第八至十五章（诚实、谦逊、接纳、宽容、感恩、信念、希望、宽恕）各章「践行」节；第十五章「宽恕的五个阶段」节；第三节·模型 M6「德目微行动」
 tags: [virtues, micro-action, self-cultivation, forgiveness, habit]

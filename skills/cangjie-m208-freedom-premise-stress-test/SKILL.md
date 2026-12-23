@@ -1,7 +1,7 @@
 ---
 name: cangjie-m208-freedom-premise-stress-test
 description: |
-  当有人（或你自己）拿「以学生为中心」「自主学习」「开放课堂」「赋能」作为口号要落地，或在采纳罗杰斯式方案前审计其前提与代价时使用：执行奥苏贝尔测试（学科结构在哪？），逐条过四人具名对手与六条前提审计，追问「谁为这份自由付费」。英文触发：Ausubel test / premise audit / named critics / freedom is not free / Follow Through。
+  当有人（或你自己）拿「以学生为中心」「自主学习」「开放课堂」「赋能」作为口号要落地，或在采纳罗杰斯式方案前审计其前提与代价时使用：执行奥苏贝尔测试（学科结构在哪？），逐条过四人具名对手与六条前提审计，追问「谁为这份自由付费」。英文触发：Ausubel test / premise audit / named critics / freedom is not free / Follow Through；不适用于把「审前提」当作否定一切人本实践的挡箭牌。
 source_book: 《自由学习》 卡尔·兰塞姆·罗杰斯
 source_chapter: 「7. 理性批判反思」·前提审计、〔批判〕具名对手（四人）、时代边界（出版时尚未见）、适用短板、学术争议谱系、【纠偏】常见误读三则；「8. 认知迁移体系」·〔应用〕实操方法论⑤批判使用；「3. 全书思维框架与论证结构审计」·〔模型〕论证结构审计；「2. 总纲与学术坐标」·核心立论⑨
 tags: [premise-audit, ausubel-test, named-critics, class-premise, open-education]

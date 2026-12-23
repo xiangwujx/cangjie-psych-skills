@@ -1,7 +1,7 @@
 ---
 name: cangjie-m208-five-step-learning-design
 description: |
-  当你要从零设计一节课、一次培训、一个工作坊或一段自学项目，需要一条可排期的人本教学设计流程时使用：创设心理安全→呈现真实问题→提供资源与选择→促进自我发现→自我评估与反思。语言信号：「帮我设计一门课」「课程大纲怎么排」「怎么把讲授改成自选路径」。英文触发：humanistic instructional design / five-step learning design / real-problem hook / self-chosen path。
+  当你要从零设计一节课、一次培训、一个工作坊或一段自学项目，需要一条可排期的人本教学设计流程时使用：创设心理安全→呈现真实问题→提供资源与选择→促进自我发现→自我评估与反思。语言信号：「帮我设计一门课」「课程大纲怎么排」「怎么把讲授改成自选路径」。英文触发：humanistic instructional design / five-step learning design / real-problem hook / self-chosen path；不适用于以统一考试为唯一目标的短期冲刺，也不适用于连基本安全都无法保障的环境。
 source_book: 《自由学习》 卡尔·兰塞姆·罗杰斯
 source_chapter: 「5. 问题与操作化」·〔模型〕本书专属五步可复用流程（人本教学设计程序）；「3. 全书思维框架与论证结构审计」·全书思维模型与递进式闭环逻辑链条、F1–F6 框架；「8. 认知迁移体系」·模型1–模型5、〔应用〕实操方法论
 tags: [instructional-design, five-step-loop, real-problem, self-chosen-path, self-discovery]
