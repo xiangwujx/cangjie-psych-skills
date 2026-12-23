@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **85 本 / 833 个 Skill**；剩余 14 本未蒸馏，清单见文末。
+> 本次已完成 **86 本 / 857 个 Skill**；剩余 13 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：85 本（编号 m186–m270，其中 m191 已补齐）
-- 已完成 Skill：833 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m270 追加）
+- 已完成书籍：86 本（编号 m186–m271，其中 m191 已补齐）
+- 已完成 Skill：857 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m271 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -104,12 +104,12 @@
 | m268 | 《自我与本我》 西格蒙德·弗洛伊德 | m268-anxiety-as-signal-not-result, m268-character-as-sediment, m268-four-frameworks-strength-audit, m268-fusion-dissociation-energy-ratio, m268-ideal-superego-conscience-diff, m268-identification-vs-object-choice, m268-internalized-authority-over-strict, m268-metaphor-model-not-anatomy, m268-not-psychologize-structural-injustice, m268-placement-argument-not-proof, m268-shame-guilt-compensation-reading, m268-six-step-inner-conflict-analysis, m268-stuck-point-reverse-inference, m268-term-archaeology-borrowed-or-redefined, m268-three-anxieties-locate, m268-three-voices-desire-coordinate-judge, m268-triple-dependence-autonomy-audit |
 | m269 | 《论怪怖》 西格蒙德·弗洛伊德 | m269-cultural-limit-of-universalism, m269-daily-uncanny-archaeology, m269-definition-vs-mechanism-upstream, m269-double-source-not-single, m269-familiarity-test-first-step, m269-five-step-uncanny-protocol, m269-four-opponents-position-drill, m269-intellectual-uncertainty-revival, m269-interpretive-circle-symbol-audit, m269-involuntary-repetition-alert, m269-literary-privilege-media-migration, m269-modern-doll-ai-uncanny-valley, m269-oiia-empty-object-love, m269-repressed-return-diagnosis, m269-schreck-uncanny-abject-shame-grid, m269-semantic-self-negation-scan, m269-surmounted-belief-audit, m269-uncanny-vs-horror-vs-abject |
 | m270 | 《儿童智力的起源》 让·皮亚杰 | m270-assimilation-accommodation-three-beat, m270-capability-vs-performance, m270-ego-centrism-three-senses, m270-failure-locates-structure, m270-five-step-empirical-classic-reading, m270-internalization-from-doing-to-thinking, m270-lonely-constructivist-critique, m270-naturalistic-micro-experiment-method, m270-object-permanence-means-end-coin, m270-optimal-gap-inverted-u, m270-repeat-then-vary, m270-schema-as-action-format, m270-seven-element-gap-model, m270-six-step-observation-to-conclusion, m270-stage-is-structure-not-calendar, m270-three-controversy-sorting, m270-three-level-circular-reaction, m270-violation-of-expectation-check |
+| m271 | 《自我效能：控制的实施》 阿尔伯特·班杜拉 | m271-arousal-reinterpretation, m271-attribution-to-strategy, m271-believable-success-threshold, m271-causal-direction-check, m271-claim-strength-audit, m271-collective-efficacy-not-sum, m271-domain-specific-measurement, m271-efficacy-not-confidence, m271-efficacy-vs-outcome-expectation, m271-five-channel-performance-diagnosis, m271-four-sources-diagnosis, m271-guided-mastery-scaffold, m271-mastery-first-intervention, m271-overconfidence-slack-diagnosis, m271-proxy-control-audit, m271-self-regulation-loop, m271-similar-model-matching, m271-six-step-efficacy-intervention, m271-skill-vs-belief-gate, m271-structural-blindness-check, m271-term-clarity-audit, m271-three-dimensional-efficacy-profile, m271-three-misreadings-guard, m271-transfer-condition-check |
 
-## 待续书目（14 本，尚未蒸馏）
+## 待续书目（13 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m271 | 阿尔伯特·班杜拉《自我效能：控制的实施》LY.md |
 | m272 | 阿尔伯特·艾利斯《理性情绪行为疗法》LY.md |
 | m273 | 阿尔弗雷德·阿德勒《灵魂与情感》.md |
 | m274 | 阿尔弗雷德·阿德勒《理解人性》LY.md |

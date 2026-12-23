@@ -1256,5 +1256,34 @@
       "cangjie-m270-three-level-circular-reaction",
       "cangjie-m270-violation-of-expectation-check"
     ]
+  },
+  "m271": {
+    "book": "《自我效能：控制的实施》 阿尔伯特·班杜拉",
+    "skills": [
+      "cangjie-m271-arousal-reinterpretation",
+      "cangjie-m271-attribution-to-strategy",
+      "cangjie-m271-believable-success-threshold",
+      "cangjie-m271-causal-direction-check",
+      "cangjie-m271-claim-strength-audit",
+      "cangjie-m271-collective-efficacy-not-sum",
+      "cangjie-m271-domain-specific-measurement",
+      "cangjie-m271-efficacy-not-confidence",
+      "cangjie-m271-efficacy-vs-outcome-expectation",
+      "cangjie-m271-five-channel-performance-diagnosis",
+      "cangjie-m271-four-sources-diagnosis",
+      "cangjie-m271-guided-mastery-scaffold",
+      "cangjie-m271-mastery-first-intervention",
+      "cangjie-m271-overconfidence-slack-diagnosis",
+      "cangjie-m271-proxy-control-audit",
+      "cangjie-m271-self-regulation-loop",
+      "cangjie-m271-similar-model-matching",
+      "cangjie-m271-six-step-efficacy-intervention",
+      "cangjie-m271-skill-vs-belief-gate",
+      "cangjie-m271-structural-blindness-check",
+      "cangjie-m271-term-clarity-audit",
+      "cangjie-m271-three-dimensional-efficacy-profile",
+      "cangjie-m271-three-misreadings-guard",
+      "cangjie-m271-transfer-condition-check"
+    ]
   }
 }
