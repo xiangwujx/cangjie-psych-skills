@@ -526,5 +526,19 @@
       "cangjie-m229-stereotype-self-confirmation",
       "cangjie-m229-victim-blame-guard"
     ]
+  },
+  "m230": {
+    "book": "《人脑如何学数学》 戴维·A.苏泽",
+    "skills": [
+      "cangjie-m230-age-stage-math-fit",
+      "cangjie-m230-concrete-scaffold-fade",
+      "cangjie-m230-math-anxiety-loop-break",
+      "cangjie-m230-math-difficulty-triage",
+      "cangjie-m230-neuro-inference-guard",
+      "cangjie-m230-number-sense-bridge",
+      "cangjie-m230-primacy-recency-lesson-shape",
+      "cangjie-m230-sleep-spaced-consolidation",
+      "cangjie-m230-working-memory-load-control"
+    ]
   }
 }
