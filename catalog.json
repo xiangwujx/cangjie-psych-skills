@@ -540,5 +540,19 @@
       "cangjie-m230-sleep-spaced-consolidation",
       "cangjie-m230-working-memory-load-control"
     ]
+  },
+  "m231": {
+    "book": "《进化心理学：心理的新科学》 戴维·M.巴斯",
+    "skills": [
+      "cangjie-m231-error-management-asymmetry",
+      "cangjie-m231-is-ought-guard",
+      "cangjie-m231-mechanism-input-design",
+      "cangjie-m231-mismatch-checklist",
+      "cangjie-m231-parental-investment-conflict",
+      "cangjie-m231-prediction-not-story",
+      "cangjie-m231-reverse-engineering-ask",
+      "cangjie-m231-strategy-calibration-read",
+      "cangjie-m231-tri-product-sort"
+    ]
   }
 }
