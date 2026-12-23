@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个可迁移的实用 Skill，目标 693 个。
-> 本次已完成 **36 本 / 252 个 Skill**；剩余 63 本未蒸馏，清单见文末。
+> 本次已完成 **37 本 / 259 个 Skill**；剩余 62 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：36 本（编号 m186–m221，其中 m191 已补齐）
-- 已完成 Skill：252 个（每本 7 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m221 追加）
+- 已完成书籍：37 本（编号 m186–m222，其中 m191 已补齐）
+- 已完成 Skill：259 个（每本 7 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m222 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -55,12 +55,12 @@
 | m219 | 《生理心理学原理》 威廉·冯特 | m219-affect-three-axis, m219-direct-experience-audit, m219-element-analyze-synthesis-awe, m219-known-limits-list, m219-measurement-three-questions, m219-parallel-handling, m219-procedure-before-introspection |
 | m220 | 《心理学原理》 威廉·詹姆斯 | m220-body-first-emotion, m220-experience-epoche, m220-fringe-attention, m220-habit-flywheel, m220-pragmatic-difference-test, m220-psychologist-fallacy, m220-self-audit-me |
 | m221 | 《意识的起源》 安东尼奥·达马西奥 | m221-brain-body-loop, m221-feeling-as-value-signal, m221-lesion-inference, m221-mechanism-vs-narrative, m221-mind-vs-consciousness, m221-three-layer-self-diagnosis, m221-two-component-check |
+| m222 | 《笛卡尔的错误》 安东尼奥·达马西奥 | m222-as-if-rehearsal, m222-case-depth, m222-decision-hygiene-5step, m222-emotion-feeling-stratify, m222-homeostasis-baseline, m222-somatic-marker-audit, m222-timing-sensitivity-check |
 
-## 待续书目（63 本，尚未蒸馏）
+## 待续书目（62 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m222 | 安东尼奥·达马西奥《笛卡尔的错误》.md |
 | m223 | 安娜·弗洛伊德《自我与防御机制》LY.md |
 | m224 | 安迪·克拉克《预测算法》.md |
 | m225 | 岸见一郎、古贺史健《被讨厌的勇气》.md |

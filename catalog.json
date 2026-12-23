@@ -430,5 +430,17 @@
       "cangjie-m221-three-layer-self-diagnosis",
       "cangjie-m221-two-component-check"
     ]
+  },
+  "m222": {
+    "book": "《笛卡尔的错误》 安东尼奥·达马西奥",
+    "skills": [
+      "cangjie-m222-as-if-rehearsal",
+      "cangjie-m222-case-depth",
+      "cangjie-m222-decision-hygiene-5step",
+      "cangjie-m222-emotion-feeling-stratify",
+      "cangjie-m222-homeostasis-baseline",
+      "cangjie-m222-somatic-marker-audit",
+      "cangjie-m222-timing-sensitivity-check"
+    ]
   }
 }
