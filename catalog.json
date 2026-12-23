@@ -876,5 +876,22 @@
       "cangjie-m251-three-voice-separation",
       "cangjie-m251-work-leisure-inversion"
     ]
+  },
+  "m252": {
+    "book": "《认知心理学及其启示》 约翰·安德森",
+    "skills": [
+      "cangjie-m252-architecture-content-split",
+      "cangjie-m252-fan-effect-activation-dilution",
+      "cangjie-m252-fit-vs-predict-parameter-audit",
+      "cangjie-m252-five-step-cognitive-diagnosis",
+      "cangjie-m252-lab-task-ecological-transfer",
+      "cangjie-m252-load-three-sources",
+      "cangjie-m252-model-is-hypothesis-not-organ",
+      "cangjie-m252-phenomenon-mechanism-implication-separation",
+      "cangjie-m252-power-law-expectation",
+      "cangjie-m252-rational-analysis-circularity",
+      "cangjie-m252-statement-to-compile-sequence",
+      "cangjie-m252-three-constraint-evidence"
+    ]
   }
 }
