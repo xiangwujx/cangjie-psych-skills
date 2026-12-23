@@ -823,5 +823,25 @@
       "cangjie-m248-reasoning-content-believability",
       "cangjie-m248-style-both-have-blindspots"
     ]
+  },
+  "m249": {
+    "book": "《心理学与生活》 理查德·格里格 & 菲利普·津巴多",
+    "skills": [
+      "cangjie-m249-application-column-evidence-check",
+      "cangjie-m249-concept-definition-measure-boundary",
+      "cangjie-m249-consensus-tone-skepticism",
+      "cangjie-m249-context-over-trait-check",
+      "cangjie-m249-correlation-not-causation-flag",
+      "cangjie-m249-evidence-chain-five-links",
+      "cangjie-m249-five-step-evidence-review-graded",
+      "cangjie-m249-life-anchor-reverse-check",
+      "cangjie-m249-multi-level-attribution-weights",
+      "cangjie-m249-recitation-grid-five-cells",
+      "cangjie-m249-separate-evidence-induction-rhetoric",
+      "cangjie-m249-significance-vs-effect-size",
+      "cangjie-m249-terminology-inflation-guard",
+      "cangjie-m249-validity-tradeoff-internal-ecological",
+      "cangjie-m249-weird-sample-external-validity"
+    ]
   }
 }
