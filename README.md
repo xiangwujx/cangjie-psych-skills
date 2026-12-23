@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **75 本 / 671 个 Skill**；剩余 24 本未蒸馏，清单见文末。
+> 本次已完成 **76 本 / 684 个 Skill**；剩余 23 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：75 本（编号 m186–m260，其中 m191 已补齐）
-- 已完成 Skill：671 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m260 追加）
+- 已完成书籍：76 本（编号 m186–m261，其中 m191 已补齐）
+- 已完成 Skill：684 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m261 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -94,12 +94,12 @@
 | m258 | 《存在心理学》（存在：精神病学和心理学的新方向） 罗洛·梅 等编 | m258-anti-psychologizing-structure-check, m258-borrowed-foundation-audit, m258-edition-disambiguation-1958-1995, m258-empty-profundity-test, m258-existential-guilt-three-forms, m258-ontology-precondition-check, m258-single-case-to-general-audit, m258-structure-description-five-steps, m258-symptom-as-world-design, m258-three-worlds-split-diagnosis, m258-two-anxieties-test, m258-understanding-before-explanation |
 | m259 | 《现代心理学史》 杜安·P·舒尔茨、悉妮·埃伦·舒尔茨 | m259-applied-demand-drives-basic, m259-archive-shadow-critique, m259-dual-source-history-attribution, m259-eurocentric-blindspot-patch, m259-external-shock-not-single-experiment, m259-multi-paradigm-lens-switch, m259-old-theory-question-vs-conclusion, m259-school-label-is-construct, m259-school-lifecycle-five-step, m259-textbook-vs-source-tiering, m259-whig-history-detector, m259-zeitgeist-not-mystic-force |
 | m260 | 《社会性动物》 艾略特·阿伦森 | m260-attribution-three-biases-calibration, m260-deindividuation-digital-variant, m260-dissonance-decision-audit, m260-effort-cruelty-commitment-justification, m260-experiment-mindset-change-situation, m260-first-law-situation-before-person, m260-gain-loss-effect-and-manipulation-vaccine, m260-heuristic-three-types-check, m260-insufficient-justification-vs-overjustification, m260-jigsaw-interdependence-not-just-contact, m260-persuasion-three-factor-dissect, m260-situation-ten-step-protocol, m260-stereotype-threat-and-labeling, m260-three-mechanism-influence-sort |
+| m261 | 《概念的起源》 苏珊·凯里 | m261-bootstrapping-four-stage, m261-commentary-evidence-tiering, m261-core-cognition-not-knowledge, m261-discontinuity-vs-accumulation-test, m261-expression-gap-locate, m261-fodor-objection-and-reply, m261-meaningless-drill-legitimacy, m261-new-system-acceptance-test, m261-object-file-vs-ans-two-systems, m261-quine-debt-and-term-audit, m261-six-property-core-cognition-check, m261-three-layer-representation-sort, m261-three-tier-diagnosis-say-do-know |
 
-## 待续书目（24 本，尚未蒸馏）
+## 待续书目（23 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m261 | 苏珊·凯里《概念的起源》Y.md |
 | m262 | 菲利普·泰特洛克《专家的政治判断》.md |
 | m263 | 菲利普·津巴多《路西法效应》LY.md |
 | m264 | 菲利普·约翰逊-莱尔德《心智模型》LY.md |
