@@ -382,5 +382,17 @@
       "cangjie-m217-spiritual-bypass-check",
       "cangjie-m217-surrender-three-step"
     ]
+  },
+  "m218": {
+    "book": "《逃避自由》 埃里希·弗洛姆",
+    "skills": [
+      "cangjie-m218-cross-not-return",
+      "cangjie-m218-escape-mechanism-triage",
+      "cangjie-m218-freedom-ledger",
+      "cangjie-m218-pseudo-self-audit",
+      "cangjie-m218-rational-authority-check",
+      "cangjie-m218-solitude-capacity",
+      "cangjie-m218-structure-character-mutual"
+    ]
   }
 }
