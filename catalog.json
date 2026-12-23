@@ -1598,5 +1598,34 @@
       "cangjie-m282-three-views-triage",
       "cangjie-m282-top-heavy-debate"
     ]
+  },
+  "m283": {
+    "book": "《知识之树》 马图拉纳、瓦雷拉",
+    "skills": [
+      "cangjie-m283-adaptivity-patch",
+      "cangjie-m283-ai-autonomy-ruler",
+      "cangjie-m283-autopoiesis-judge",
+      "cangjie-m283-autopoiesis-overreach",
+      "cangjie-m283-certainty-suspension",
+      "cangjie-m283-communication-no-transmission",
+      "cangjie-m283-education-as-perturbation",
+      "cangjie-m283-experience-gap",
+      "cangjie-m283-five-step-maturana-loop",
+      "cangjie-m283-generative-explanation",
+      "cangjie-m283-knowing-is-effective-action",
+      "cangjie-m283-knowledge-compels-ethics",
+      "cangjie-m283-languaging-recursive",
+      "cangjie-m283-love-normative-gap",
+      "cangjie-m283-mind-not-in-brain",
+      "cangjie-m283-natural-drift",
+      "cangjie-m283-observer-logical-accounting",
+      "cangjie-m283-operational-closure",
+      "cangjie-m283-organization-vs-structure",
+      "cangjie-m283-razor-edge",
+      "cangjie-m283-representation-pressure-test",
+      "cangjie-m283-structural-coupling",
+      "cangjie-m283-three-misreadings",
+      "cangjie-m283-trigger-not-instruct"
+    ]
   }
 }

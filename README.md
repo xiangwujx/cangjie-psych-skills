@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **97 本 / 1115 个 Skill**；剩余 2 本未蒸馏，清单见文末。
+> 本次已完成 **98 本 / 1139 个 Skill**；剩余 1 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：97 本（编号 m186–m282，其中 m191 已补齐）
-- 已完成 Skill：1115 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m282 追加）
+- 已完成书籍：98 本（编号 m186–m283，其中 m191 已补齐）
+- 已完成 Skill：1139 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m283 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -116,12 +116,12 @@
 | m280 | 《认识自己，接纳自己》 马丁·塞利格曼 | m280-accept-as-reallocation, m280-accept-needs-safety, m280-analogies-that-fail, m280-app-questions, m280-average-is-not-individual, m280-change-needs-resources, m280-deep-vs-surface-layer, m280-difficulty-is-not-impossibility, m280-dose-mechanism-matching, m280-era-shelf-life, m280-evidence-scoring, m280-five-step-change-decision, m280-introversion-scenario, m280-neurodiversity-caution, m280-ninety-five-percent-myth, m280-no-toxic-positivity, m280-normalization-question, m280-personality-stability-revised, m280-quote-with-inference-labels, m280-relapse-is-normal, m280-sexual-orientation-ethical-line, m280-three-misreadings, m280-three-way-changeability, m280-weight-set-point-updated |
 | m281 | 《社交大脑》 马修·利伯曼 | m281-brain-to-policy-gap, m281-connection-before-insight, m281-cooperation-reward, m281-digital-connection-shift, m281-fairness-gate, m281-five-step-diagnosis, m281-learn-by-teaching, m281-local-context-rewrite, m281-mentalizing-vs-empathy, m281-mirror-neuron-downgrade, m281-no-gregarious-command, m281-position-not-headcount, m281-praise-vs-contribution, m281-recursive-mentalizing, m281-reverse-inference-audit, m281-shared-region-not-same-experience, m281-social-brain-default, m281-social-pain-is-real-pain, m281-social-reward-vs-money, m281-social-self-control, m281-three-drives-triage, m281-weird-sample-boundary |
 | m282 | 《发展认知神经科学》 马克·H.约翰逊 | m282-adult-vs-infant-plasticity, m282-conspec-conlern-relay, m282-cross-level-transfer, m282-disorder-as-interrupted-specialization, m282-education-target-interaction, m282-emergent-modularity, m282-erp-component-caution, m282-evidence-level-discipline, m282-five-step-johnson-loop, m282-innate-constraint-not-blueprint, m282-interactive-specialization, m282-karmiloff-crack, m282-method-question-pairing, m282-neuroconstructivism-multi-level, m282-new-evidence-catchup, m282-plastic-reallocation, m282-premise-audit-brain-development, m282-pruning-window, m282-sensitive-period-three-layer-gap, m282-textbook-edition-awareness, m282-three-views-triage, m282-top-heavy-debate |
+| m283 | 《知识之树》 马图拉纳、瓦雷拉 | m283-adaptivity-patch, m283-ai-autonomy-ruler, m283-autopoiesis-judge, m283-autopoiesis-overreach, m283-certainty-suspension, m283-communication-no-transmission, m283-education-as-perturbation, m283-experience-gap, m283-five-step-maturana-loop, m283-generative-explanation, m283-knowing-is-effective-action, m283-knowledge-compels-ethics, m283-languaging-recursive, m283-love-normative-gap, m283-mind-not-in-brain, m283-natural-drift, m283-observer-logical-accounting, m283-operational-closure, m283-organization-vs-structure, m283-razor-edge, m283-representation-pressure-test, m283-structural-coupling, m283-three-misreadings, m283-trigger-not-instruct |
 
-## 待续书目（2 本，尚未蒸馏）
+## 待续书目（1 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m283 | 马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md |
 | m284 | 马图拉纳、瓦雷拉《自创生与认知：生命的实现》.md |
 
 ## 续跑说明
