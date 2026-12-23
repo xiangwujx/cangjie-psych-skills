@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个可迁移的实用 Skill，目标 693 个。
-> 本次已完成 **27 本 / 189 个 Skill**；剩余 72 本未蒸馏，清单见文末。
+> 本次已完成 **28 本 / 196 个 Skill**；剩余 71 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：27 本（编号 m186–m212，其中 m191 已补齐）
-- 已完成 Skill：189 个（每本 7 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m212 追加）
+- 已完成书籍：28 本（编号 m186–m213，其中 m191 已补齐）
+- 已完成 Skill：196 个（每本 7 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m213 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -46,12 +46,12 @@
 | m210 | 《心理类型》 卡尔·古斯塔夫·荣格 | m210-attitude-function-split, m210-compensation-dialogue, m210-conscious-one-sidedness, m210-dominant-function-diagnose, m210-fact-or-type-dispute, m210-inferior-function-alert, m210-type-label-audit |
 | m211 | 《红书》 卡尔·古斯塔夫·荣格 | m211-abraxas-binary-check, m211-descent-risk-screen, m211-hero-murder-check, m211-image-dialogue-protocol, m211-private-to-public-audit, m211-three-layer-reading, m211-two-spirits-check |
 | m212 | 《荣格自传》 卡尔·古斯塔夫·荣格 | m212-authorship-ghost-audit, m212-averages-guard, m212-fable-truth-switch, m212-image-then-explain, m212-rhizome-filter, m212-symbol-leap-audit, m212-third-thing-search |
+| m213 | 《终身成长》 卡罗尔·德韦克 | m213-context-affordance-audit, m213-domain-trigger-map, m213-effect-claim-ladder, m213-effort-strategy-feedback, m213-failure-diagnosis-split, m213-false-growth-check, m213-praise-rewrite |
 
-## 待续书目（72 本，尚未蒸馏）
+## 待续书目（71 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m213 | 卡罗尔·德韦克《终身成长》.md |
 | m214 | 史蒂芬·平克《心智探奇》LY.md |
 | m215 | 周岭《认知觉醒》LY.md |
 | m216 | 哈罗德·卡普兰《异常心理学》.md |

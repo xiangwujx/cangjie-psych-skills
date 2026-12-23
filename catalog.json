@@ -322,5 +322,17 @@
       "cangjie-m212-symbol-leap-audit",
       "cangjie-m212-third-thing-search"
     ]
+  },
+  "m213": {
+    "book": "《终身成长》 卡罗尔·德韦克",
+    "skills": [
+      "cangjie-m213-context-affordance-audit",
+      "cangjie-m213-domain-trigger-map",
+      "cangjie-m213-effect-claim-ladder",
+      "cangjie-m213-effort-strategy-feedback",
+      "cangjie-m213-failure-diagnosis-split",
+      "cangjie-m213-false-growth-check",
+      "cangjie-m213-praise-rewrite"
+    ]
   }
 }
