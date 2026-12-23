@@ -722,5 +722,22 @@
       "cangjie-m242-selection-effect-audit",
       "cangjie-m242-settle-able-proposition-card"
     ]
+  },
+  "m243": {
+    "book": "《津巴多普通心理学》 菲利普·津巴多 & 罗伯特·约翰逊 & 薇薇安·麦卡恩",
+    "skills": [
+      "cangjie-m243-counter-example-pressure-test",
+      "cangjie-m243-design-then-claim-strength",
+      "cangjie-m243-device-restore-skeleton",
+      "cangjie-m243-institution-not-character-bias",
+      "cangjie-m243-layer-locate-then-stitch",
+      "cangjie-m243-learning-three-layer-diagnosis",
+      "cangjie-m243-memory-retrieval-reconstruction",
+      "cangjie-m243-perception-inference-diagnosis",
+      "cangjie-m243-six-perspective-toolbox",
+      "cangjie-m243-stress-chain-diagnosis",
+      "cangjie-m243-textbook-version-continuation",
+      "cangjie-m243-tone-down-textbook-claim"
+    ]
   }
 }
