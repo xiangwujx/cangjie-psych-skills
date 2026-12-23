@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **54 本 / 406 个 Skill**；剩余 45 本未蒸馏，清单见文末。
+> 本次已完成 **55 本 / 416 个 Skill**；剩余 44 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：54 本（编号 m186–m239，其中 m191 已补齐）
-- 已完成 Skill：406 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m239 追加）
+- 已完成书籍：55 本（编号 m186–m240，其中 m191 已补齐）
+- 已完成 Skill：416 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m240 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -73,12 +73,12 @@
 | m237 | 《脑与阅读》 斯坦尼斯拉斯·迪昂 | m237-brain-to-classroom-bridge, m237-decode-meaning-loop, m237-decoding-vs-comprehension-split, m237-evidence-layer-tagging, m237-intervention-three-layer-test, m237-letter-name-trap, m237-literacy-reshapes-mind, m237-mirror-generalization-guard, m237-necessary-not-sufficient-node, m237-recycling-not-blank-slate, m237-script-specific-mapping |
 | m238 | 《自我超越》 斯科特·巴里·考夫曼 | m238-byproduct-relocation, m238-concept-attribution-audit, m238-emergence-discipline, m238-healthy-vs-unhealthy-transcendence, m238-hull-leak-inspection, m238-integration-over-attainment, m238-love-vs-belonging-cut, m238-metaphor-as-stance, m238-pyramid-provenance-check, m238-regression-normalization, m238-sail-three-check |
 | m239 | 《黑猩猩有心理理论吗？》 普雷马克、伍德拉夫 | m239-adversarial-forum-submit, m239-assumption-audit, m239-beyond-reality-match, m239-deception-two-dimension, m239-false-belief-gate, m239-low-cost-rival-check, m239-mind-reading-definition-test, m239-one-word-one-field, m239-single-case-boundary |
+| m240 | 《儿童精神分析》 梅兰妮·克莱因 | m240-analysis-not-education-role-split, m240-backward-inference-guard, m240-harsh-inner-judge-trace, m240-interpretation-validity-guard, m240-low-intensity-interpretation, m240-play-setting-discipline, m240-repeat-pattern-three-times, m240-split-all-good-all-bad, m240-symbol-channel-check, m240-terminology-time-slice |
 
-## 待续书目（45 本，尚未蒸馏）
+## 待续书目（44 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m240 | 梅兰妮·克莱因《儿童精神分析》LY.md |
 | m241 | 汉斯·艾森克《人格的维度》LY.md |
 | m242 | 泰特洛克、加德纳《超预测》.md |
 | m243 | 津巴多、约翰逊、麦卡恩《津巴多普通心理学》LY.md |

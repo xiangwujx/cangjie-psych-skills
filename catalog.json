@@ -674,5 +674,20 @@
       "cangjie-m239-one-word-one-field",
       "cangjie-m239-single-case-boundary"
     ]
+  },
+  "m240": {
+    "book": "《儿童精神分析》 梅兰妮·克莱因",
+    "skills": [
+      "cangjie-m240-analysis-not-education-role-split",
+      "cangjie-m240-backward-inference-guard",
+      "cangjie-m240-harsh-inner-judge-trace",
+      "cangjie-m240-interpretation-validity-guard",
+      "cangjie-m240-low-intensity-interpretation",
+      "cangjie-m240-play-setting-discipline",
+      "cangjie-m240-repeat-pattern-three-times",
+      "cangjie-m240-split-all-good-all-bad",
+      "cangjie-m240-symbol-channel-check",
+      "cangjie-m240-terminology-time-slice"
+    ]
   }
 }
