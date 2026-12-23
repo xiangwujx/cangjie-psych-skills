@@ -1486,5 +1486,34 @@
       "cangjie-m278-two-books-disambiguation",
       "cangjie-m278-worry-vs-control-audit"
     ]
+  },
+  "m279": {
+    "book": "《真实的幸福》 马丁·塞利格曼",
+    "skills": [
+      "cangjie-m279-abcde-refutation",
+      "cangjie-m279-baseline-is-not-fate",
+      "cangjie-m279-calling-vs-job-vs-career",
+      "cangjie-m279-culture-fit-virtues",
+      "cangjie-m279-defensive-pessimism-carve-out",
+      "cangjie-m279-ehrenreich-critique",
+      "cangjie-m279-five-step-happiness-program",
+      "cangjie-m279-focusing-illusion-measurement",
+      "cangjie-m279-gratification-vs-pleasure",
+      "cangjie-m279-happiness-formula",
+      "cangjie-m279-hedonic-adaptation-test",
+      "cangjie-m279-marriage-as-strongest-predictor",
+      "cangjie-m279-meaning-needs-community",
+      "cangjie-m279-no-shame-shaming",
+      "cangjie-m279-overuse-becomes-weakness",
+      "cangjie-m279-perma-revision",
+      "cangjie-m279-pleasure-budget-for-burnout",
+      "cangjie-m279-positivity-is-not-success-literature",
+      "cangjie-m279-publication-bias-effect-size",
+      "cangjie-m279-signature-strength-daily-use",
+      "cangjie-m279-three-good-things",
+      "cangjie-m279-three-lives-ladder",
+      "cangjie-m279-three-p-attribution-check",
+      "cangjie-m279-via-strength-identification"
+    ]
   }
 }
