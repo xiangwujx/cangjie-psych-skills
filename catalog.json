@@ -893,5 +893,23 @@
       "cangjie-m252-statement-to-compile-sequence",
       "cangjie-m252-three-constraint-evidence"
     ]
+  },
+  "m253": {
+    "book": "《行为主义》 约翰·布罗德斯·华生",
+    "skills": [
+      "cangjie-m253-behavior-four-class-sort",
+      "cangjie-m253-citation-version-and-ethics",
+      "cangjie-m253-conditional-emotion-pairing-check",
+      "cangjie-m253-correction-lineage-read",
+      "cangjie-m253-declaration-style-audit",
+      "cangjie-m253-five-step-behavior-engineering",
+      "cangjie-m253-frequency-recency-consolidation",
+      "cangjie-m253-generalization-transfer-design",
+      "cangjie-m253-observable-target-rewrite",
+      "cangjie-m253-reduction-skip-chain",
+      "cangjie-m253-sr-link-diagnosis",
+      "cangjie-m253-universal-claim-bet-vs-evidence",
+      "cangjie-m253-verbal-report-downgrade"
+    ]
   }
 }
