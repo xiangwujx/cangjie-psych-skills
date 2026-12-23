@@ -1515,5 +1515,34 @@
       "cangjie-m279-three-p-attribution-check",
       "cangjie-m279-via-strength-identification"
     ]
+  },
+  "m280": {
+    "book": "《认识自己，接纳自己》 马丁·塞利格曼",
+    "skills": [
+      "cangjie-m280-accept-as-reallocation",
+      "cangjie-m280-accept-needs-safety",
+      "cangjie-m280-analogies-that-fail",
+      "cangjie-m280-app-questions",
+      "cangjie-m280-average-is-not-individual",
+      "cangjie-m280-change-needs-resources",
+      "cangjie-m280-deep-vs-surface-layer",
+      "cangjie-m280-difficulty-is-not-impossibility",
+      "cangjie-m280-dose-mechanism-matching",
+      "cangjie-m280-era-shelf-life",
+      "cangjie-m280-evidence-scoring",
+      "cangjie-m280-five-step-change-decision",
+      "cangjie-m280-introversion-scenario",
+      "cangjie-m280-neurodiversity-caution",
+      "cangjie-m280-ninety-five-percent-myth",
+      "cangjie-m280-no-toxic-positivity",
+      "cangjie-m280-normalization-question",
+      "cangjie-m280-personality-stability-revised",
+      "cangjie-m280-quote-with-inference-labels",
+      "cangjie-m280-relapse-is-normal",
+      "cangjie-m280-sexual-orientation-ethical-line",
+      "cangjie-m280-three-misreadings",
+      "cangjie-m280-three-way-changeability",
+      "cangjie-m280-weight-set-point-updated"
+    ]
   }
 }

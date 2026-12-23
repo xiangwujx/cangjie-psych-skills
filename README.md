@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **94 本 / 1047 个 Skill**；剩余 5 本未蒸馏，清单见文末。
+> 本次已完成 **95 本 / 1071 个 Skill**；剩余 4 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：94 本（编号 m186–m279，其中 m191 已补齐）
-- 已完成 Skill：1047 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m279 追加）
+- 已完成书籍：95 本（编号 m186–m280，其中 m191 已补齐）
+- 已完成 Skill：1071 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m280 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -113,12 +113,12 @@
 | m277 | 《人格的科学与行为》 雷蒙德·卡特尔 | m277-book-title-disambiguation, m277-dimension-not-type, m277-dynamic-lattice-motivation, m277-erg-sentiment-subsidiation, m277-exception-listing, m277-factor-count-three-questions, m277-five-step-structural-inference, m277-heritability-individual-misuse, m277-hierarchy-collapse, m277-method-as-worldview-cost, m277-naming-is-not-explanation, m277-procedure-neutrality-illusion, m277-report-reader-checklist, m277-required-cycle-check, m277-sample-generality-caveat, m277-single-instrument-insufficient, m277-sixteen-factor-quick-map, m277-sixteen-vs-five-difference, m277-source-vs-surface-trait, m277-state-vs-trait-separation, m277-straw-man-opponent-check, m277-three-data-crossing, m277-three-stage-reading-template, m277-value-vs-method-separation |
 | m278 | 《习得性无助》 马丁·塞利格曼 | m278-alternative-explanation-checklist, m278-animal-ethics-cost, m278-attribution-three-dimensions, m278-causal-vs-correlational, m278-controllability-not-pain, m278-cross-species-replication, m278-culture-and-control, m278-depression-is-not-helplessness, m278-development-scaffold, m278-expectation-mediator, m278-five-proposition-audit, m278-five-step-causal-research, m278-forced-exposure-therapy, m278-generalization-boundary, m278-helplessness-in-organization, m278-immunization-effect, m278-learned-optimism-flip, m278-mortality-signal, m278-no-moral-labeling, m278-paired-control-design, m278-predictability-vs-controllability, m278-reversibility-causal-test, m278-structural-uncontrollability, m278-threefold-damage, m278-two-books-disambiguation, m278-worry-vs-control-audit |
 | m279 | 《真实的幸福》 马丁·塞利格曼 | m279-abcde-refutation, m279-baseline-is-not-fate, m279-calling-vs-job-vs-career, m279-culture-fit-virtues, m279-defensive-pessimism-carve-out, m279-ehrenreich-critique, m279-five-step-happiness-program, m279-focusing-illusion-measurement, m279-gratification-vs-pleasure, m279-happiness-formula, m279-hedonic-adaptation-test, m279-marriage-as-strongest-predictor, m279-meaning-needs-community, m279-no-shame-shaming, m279-overuse-becomes-weakness, m279-perma-revision, m279-pleasure-budget-for-burnout, m279-positivity-is-not-success-literature, m279-publication-bias-effect-size, m279-signature-strength-daily-use, m279-three-good-things, m279-three-lives-ladder, m279-three-p-attribution-check, m279-via-strength-identification |
+| m280 | 《认识自己，接纳自己》 马丁·塞利格曼 | m280-accept-as-reallocation, m280-accept-needs-safety, m280-analogies-that-fail, m280-app-questions, m280-average-is-not-individual, m280-change-needs-resources, m280-deep-vs-surface-layer, m280-difficulty-is-not-impossibility, m280-dose-mechanism-matching, m280-era-shelf-life, m280-evidence-scoring, m280-five-step-change-decision, m280-introversion-scenario, m280-neurodiversity-caution, m280-ninety-five-percent-myth, m280-no-toxic-positivity, m280-normalization-question, m280-personality-stability-revised, m280-quote-with-inference-labels, m280-relapse-is-normal, m280-sexual-orientation-ethical-line, m280-three-misreadings, m280-three-way-changeability, m280-weight-set-point-updated |
 
-## 待续书目（5 本，尚未蒸馏）
+## 待续书目（4 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m280 | 马丁·塞利格曼《认识自己，接纳自己》.md |
 | m281 | 马修·利伯曼《社交大脑》LY.md |
 | m282 | 马克·H.约翰逊《发展认知神经科学》.md |
 | m283 | 马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md |
