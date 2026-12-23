@@ -1062,5 +1062,23 @@
       "cangjie-m261-three-layer-representation-sort",
       "cangjie-m261-three-tier-diagnosis-say-do-know"
     ]
+  },
+  "m262": {
+    "book": "《专家的政治判断》 菲利普·泰特洛克",
+    "skills": [
+      "cangjie-m262-accountability-ledger-card",
+      "cangjie-m262-calibration-vs-resolution-two-axes",
+      "cangjie-m262-closure-date-probability-rewrite",
+      "cangjie-m262-confidence-not-evidence",
+      "cangjie-m262-correlation-to-institution-jump-audit",
+      "cangjie-m262-error-attribution-audit",
+      "cangjie-m262-expert-screening-three-questions",
+      "cangjie-m262-fame-selection-not-ability",
+      "cangjie-m262-five-step-judgment-evaluation",
+      "cangjie-m262-hedgehog-fox-style-diagnosis",
+      "cangjie-m262-misreading-guard-tetlock",
+      "cangjie-m262-result-vs-reasoning-error-sort",
+      "cangjie-m262-skill-score-against-base-rate"
+    ]
   }
 }
