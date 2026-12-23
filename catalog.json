@@ -346,5 +346,17 @@
       "cangjie-m214-spandrel-check",
       "cangjie-m214-two-level-explain"
     ]
+  },
+  "m215": {
+    "book": "《认知觉醒》 周岭",
+    "skills": [
+      "cangjie-m215-attribution-scope-audit",
+      "cangjie-m215-change-quantity-funnel",
+      "cangjie-m215-concept-root-trace",
+      "cangjie-m215-edge-calibration",
+      "cangjie-m215-evidence-density-count",
+      "cangjie-m215-form-self-reflection",
+      "cangjie-m215-three-voice-tagging"
+    ]
   }
 }

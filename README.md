@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个可迁移的实用 Skill，目标 693 个。
-> 本次已完成 **29 本 / 203 个 Skill**；剩余 70 本未蒸馏，清单见文末。
+> 本次已完成 **30 本 / 210 个 Skill**；剩余 69 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：29 本（编号 m186–m214，其中 m191 已补齐）
-- 已完成 Skill：203 个（每本 7 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m214 追加）
+- 已完成书籍：30 本（编号 m186–m215，其中 m191 已补齐）
+- 已完成 Skill：210 个（每本 7 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m215 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -48,12 +48,12 @@
 | m212 | 《荣格自传》 卡尔·古斯塔夫·荣格 | m212-authorship-ghost-audit, m212-averages-guard, m212-fable-truth-switch, m212-image-then-explain, m212-rhizome-filter, m212-symbol-leap-audit, m212-third-thing-search |
 | m213 | 《终身成长》 卡罗尔·德韦克 | m213-context-affordance-audit, m213-domain-trigger-map, m213-effect-claim-ladder, m213-effort-strategy-feedback, m213-failure-diagnosis-split, m213-false-growth-check, m213-praise-rewrite |
 | m214 | 《心智探奇》 史蒂芬·平克 | m214-compatible-vs-supporting, m214-culture-explanation-limit, m214-mismatch-diagnose, m214-module-or-learning, m214-reverse-engineering-5step, m214-spandrel-check, m214-two-level-explain |
+| m215 | 《认知觉醒》 周岭 | m215-attribution-scope-audit, m215-change-quantity-funnel, m215-concept-root-trace, m215-edge-calibration, m215-evidence-density-count, m215-form-self-reflection, m215-three-voice-tagging |
 
-## 待续书目（70 本，尚未蒸馏）
+## 待续书目（69 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m215 | 周岭《认知觉醒》LY.md |
 | m216 | 哈罗德·卡普兰《异常心理学》.md |
 | m217 | 埃克哈特·托利《当下的力量》.md |
 | m218 | 埃里希·弗洛姆《逃避自由》.md |
