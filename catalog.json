@@ -418,5 +418,17 @@
       "cangjie-m220-psychologist-fallacy",
       "cangjie-m220-self-audit-me"
     ]
+  },
+  "m221": {
+    "book": "《意识的起源》 安东尼奥·达马西奥",
+    "skills": [
+      "cangjie-m221-brain-body-loop",
+      "cangjie-m221-feeling-as-value-signal",
+      "cangjie-m221-lesion-inference",
+      "cangjie-m221-mechanism-vs-narrative",
+      "cangjie-m221-mind-vs-consciousness",
+      "cangjie-m221-three-layer-self-diagnosis",
+      "cangjie-m221-two-component-check"
+    ]
   }
 }
