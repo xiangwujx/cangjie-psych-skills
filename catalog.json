@@ -689,5 +689,20 @@
       "cangjie-m240-symbol-channel-check",
       "cangjie-m240-terminology-time-slice"
     ]
+  },
+  "m241": {
+    "book": "《人格的维度》 汉斯·艾森克",
+    "skills": [
+      "cangjie-m241-correlation-mechanism-gap",
+      "cangjie-m241-dimension-over-type",
+      "cangjie-m241-discover-then-verify",
+      "cangjie-m241-extensional-intensional-split",
+      "cangjie-m241-factor-label-circularity-guard",
+      "cangjie-m241-four-layer-structure",
+      "cangjie-m241-measurement-power-ethics",
+      "cangjie-m241-patient-to-population-guard",
+      "cangjie-m241-score-is-not-diagnosis",
+      "cangjie-m241-shallow-and-wide-coverage"
+    ]
   }
 }
