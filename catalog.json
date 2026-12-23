@@ -370,5 +370,17 @@
       "cangjie-m216-three-criteria-screen",
       "cangjie-m216-three-leg-attribution"
     ]
+  },
+  "m217": {
+    "book": "《当下的力量》 埃克哈特·托利",
+    "skills": [
+      "cangjie-m217-body-anchor",
+      "cangjie-m217-clock-vs-psychological-time",
+      "cangjie-m217-command-vs-claim-sort",
+      "cangjie-m217-observer-position",
+      "cangjie-m217-pain-body-not-feed",
+      "cangjie-m217-spiritual-bypass-check",
+      "cangjie-m217-surrender-three-step"
+    ]
   }
 }

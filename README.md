@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个可迁移的实用 Skill，目标 693 个。
-> 本次已完成 **31 本 / 217 个 Skill**；剩余 68 本未蒸馏，清单见文末。
+> 本次已完成 **32 本 / 224 个 Skill**；剩余 67 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：31 本（编号 m186–m216，其中 m191 已补齐）
-- 已完成 Skill：217 个（每本 7 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m216 追加）
+- 已完成书籍：32 本（编号 m186–m217，其中 m191 已补齐）
+- 已完成 Skill：224 个（每本 7 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m217 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -50,12 +50,12 @@
 | m214 | 《心智探奇》 史蒂芬·平克 | m214-compatible-vs-supporting, m214-culture-explanation-limit, m214-mismatch-diagnose, m214-module-or-learning, m214-reverse-engineering-5step, m214-spandrel-check, m214-two-level-explain |
 | m215 | 《认知觉醒》 周岭 | m215-attribution-scope-audit, m215-change-quantity-funnel, m215-concept-root-trace, m215-edge-calibration, m215-evidence-density-count, m215-form-self-reflection, m215-three-voice-tagging |
 | m216 | 《异常心理学》 哈罗德·卡普兰、本杰明·萨多克 | m216-diathesis-stress-ledger, m216-evidence-tier-select, m216-map-not-territory, m216-organic-ruleout-first, m216-redflag-referral, m216-three-criteria-screen, m216-three-leg-attribution |
+| m217 | 《当下的力量》 埃克哈特·托利 | m217-body-anchor, m217-clock-vs-psychological-time, m217-command-vs-claim-sort, m217-observer-position, m217-pain-body-not-feed, m217-spiritual-bypass-check, m217-surrender-three-step |
 
-## 待续书目（68 本，尚未蒸馏）
+## 待续书目（67 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m217 | 埃克哈特·托利《当下的力量》.md |
 | m218 | 埃里希·弗洛姆《逃避自由》.md |
 | m219 | 威廉·冯特《生理心理学原理》Y.md |
 | m220 | 威廉·詹姆斯《心理学原理》@.md |
