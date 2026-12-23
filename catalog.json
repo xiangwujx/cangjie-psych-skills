@@ -1080,5 +1080,23 @@
       "cangjie-m262-result-vs-reasoning-error-sort",
       "cangjie-m262-skill-score-against-base-rate"
     ]
+  },
+  "m263": {
+    "book": "《路西法效应》 菲利普·津巴多",
+    "skills": [
+      "cangjie-m263-deindividuation-dehumanization-dual-channel",
+      "cangjie-m263-gradual-boundary-crossing-timeline",
+      "cangjie-m263-heroic-imagination-script-rehearsal",
+      "cangjie-m263-institutional-evil-five-step-diagnosis",
+      "cangjie-m263-narrative-record-explanation-claim-split",
+      "cangjie-m263-platform-anonymity-assault-structure",
+      "cangjie-m263-production-vs-rehearsal-evidence-split",
+      "cangjie-m263-role-installation-symbol-checklist",
+      "cangjie-m263-same-situation-non-evildoer-counterexample",
+      "cangjie-m263-system-not-background-accomplice",
+      "cangjie-m263-systems-excuse-guard-layered-liability",
+      "cangjie-m263-three-layer-attribution-disposition-situation-system",
+      "cangjie-m263-visibility-supervision-exit-three-restore"
+    ]
   }
 }
