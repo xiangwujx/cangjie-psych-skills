@@ -582,5 +582,20 @@
       "cangjie-m233-social-field-reading",
       "cangjie-m233-verifiability-consistency-ally"
     ]
+  },
+  "m234": {
+    "book": "《心理学史》 托马斯·哈代·黎黑",
+    "skills": [
+      "cangjie-m234-anachronism-check",
+      "cangjie-m234-attribution-matrix",
+      "cangjie-m234-civilization-frame-outline",
+      "cangjie-m234-concept-drift-trace",
+      "cangjie-m234-context-dossier",
+      "cangjie-m234-falsifiable-history-claim",
+      "cangjie-m234-historiography-four-questions",
+      "cangjie-m234-long-past-short-history",
+      "cangjie-m234-mythical-revolution-test",
+      "cangjie-m234-teleology-backdraft-guard"
+    ]
   }
 }
