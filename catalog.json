@@ -454,5 +454,17 @@
       "cangjie-m223-ego-restriction-diagnose",
       "cangjie-m223-identify-with-aggressor-triage"
     ]
+  },
+  "m224": {
+    "book": "《预测算法》 安迪·克拉克",
+    "skills": [
+      "cangjie-m224-active-inference-two-roads",
+      "cangjie-m224-dark-room-test",
+      "cangjie-m224-expectation-gap-communication",
+      "cangjie-m224-extended-prediction-design",
+      "cangjie-m224-falsifiability-guard",
+      "cangjie-m224-precision-weighting-map",
+      "cangjie-m224-prediction-correction-loop"
+    ]
   }
 }

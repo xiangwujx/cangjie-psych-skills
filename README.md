@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个可迁移的实用 Skill，目标 693 个。
-> 本次已完成 **38 本 / 266 个 Skill**；剩余 61 本未蒸馏，清单见文末。
+> 本次已完成 **39 本 / 273 个 Skill**；剩余 60 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：38 本（编号 m186–m223，其中 m191 已补齐）
-- 已完成 Skill：266 个（每本 7 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m223 追加）
+- 已完成书籍：39 本（编号 m186–m224，其中 m191 已补齐）
+- 已完成 Skill：273 个（每本 7 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m224 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -57,12 +57,12 @@
 | m221 | 《意识的起源》 安东尼奥·达马西奥 | m221-brain-body-loop, m221-feeling-as-value-signal, m221-lesion-inference, m221-mechanism-vs-narrative, m221-mind-vs-consciousness, m221-three-layer-self-diagnosis, m221-two-component-check |
 | m222 | 《笛卡尔的错误》 安东尼奥·达马西奥 | m222-as-if-rehearsal, m222-case-depth, m222-decision-hygiene-5step, m222-emotion-feeling-stratify, m222-homeostasis-baseline, m222-somatic-marker-audit, m222-timing-sensitivity-check |
 | m223 | 《自我与防御机制》 安娜·弗洛伊德 | m223-adolescent-defense-transition, m223-altruistic-surrender-audit, m223-anxiety-defense-match, m223-defense-maturity-spectrum, m223-defense-observation-5step, m223-ego-restriction-diagnose, m223-identify-with-aggressor-triage |
+| m224 | 《预测算法》 安迪·克拉克 | m224-active-inference-two-roads, m224-dark-room-test, m224-expectation-gap-communication, m224-extended-prediction-design, m224-falsifiability-guard, m224-precision-weighting-map, m224-prediction-correction-loop |
 
-## 待续书目（61 本，尚未蒸馏）
+## 待续书目（60 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m224 | 安迪·克拉克《预测算法》.md |
 | m225 | 岸见一郎、古贺史健《被讨厌的勇气》.md |
 | m226 | 希思兄弟《行为设计学：打造峰值体验》.md |
 | m227 | 库尔特·勒温《拓扑心理学》LY.md |
