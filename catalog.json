@@ -704,5 +704,23 @@
       "cangjie-m241-score-is-not-diagnosis",
       "cangjie-m241-shallow-and-wide-coverage"
     ]
+  },
+  "m242": {
+    "book": "《超预测》 菲利普·泰特洛克 & 丹·加德纳",
+    "skills": [
+      "cangjie-m242-brier-two-sided-score",
+      "cangjie-m242-diversity-not-headcount",
+      "cangjie-m242-dragonfly-micro-update",
+      "cangjie-m242-extreme-only-when-calibrated",
+      "cangjie-m242-failed-to-settle-fallback",
+      "cangjie-m242-fermi-decomposition",
+      "cangjie-m242-hedgehog-fox-style-check",
+      "cangjie-m242-independent-then-aggregate",
+      "cangjie-m242-outside-view-base-rate",
+      "cangjie-m242-randomized-evidence-gate",
+      "cangjie-m242-score-treadmill-guard",
+      "cangjie-m242-selection-effect-audit",
+      "cangjie-m242-settle-able-proposition-card"
+    ]
   }
 }

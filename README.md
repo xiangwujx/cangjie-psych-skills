@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **56 本 / 426 个 Skill**；剩余 43 本未蒸馏，清单见文末。
+> 本次已完成 **57 本 / 439 个 Skill**；剩余 42 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：56 本（编号 m186–m241，其中 m191 已补齐）
-- 已完成 Skill：426 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m241 追加）
+- 已完成书籍：57 本（编号 m186–m242，其中 m191 已补齐）
+- 已完成 Skill：439 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m242 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -75,12 +75,12 @@
 | m239 | 《黑猩猩有心理理论吗？》 普雷马克、伍德拉夫 | m239-adversarial-forum-submit, m239-assumption-audit, m239-beyond-reality-match, m239-deception-two-dimension, m239-false-belief-gate, m239-low-cost-rival-check, m239-mind-reading-definition-test, m239-one-word-one-field, m239-single-case-boundary |
 | m240 | 《儿童精神分析》 梅兰妮·克莱因 | m240-analysis-not-education-role-split, m240-backward-inference-guard, m240-harsh-inner-judge-trace, m240-interpretation-validity-guard, m240-low-intensity-interpretation, m240-play-setting-discipline, m240-repeat-pattern-three-times, m240-split-all-good-all-bad, m240-symbol-channel-check, m240-terminology-time-slice |
 | m241 | 《人格的维度》 汉斯·艾森克 | m241-correlation-mechanism-gap, m241-dimension-over-type, m241-discover-then-verify, m241-extensional-intensional-split, m241-factor-label-circularity-guard, m241-four-layer-structure, m241-measurement-power-ethics, m241-patient-to-population-guard, m241-score-is-not-diagnosis, m241-shallow-and-wide-coverage |
+| m242 | 《超预测》 菲利普·泰特洛克 & 丹·加德纳 | m242-brier-two-sided-score, m242-diversity-not-headcount, m242-dragonfly-micro-update, m242-extreme-only-when-calibrated, m242-failed-to-settle-fallback, m242-fermi-decomposition, m242-hedgehog-fox-style-check, m242-independent-then-aggregate, m242-outside-view-base-rate, m242-randomized-evidence-gate, m242-score-treadmill-guard, m242-selection-effect-audit, m242-settle-able-proposition-card |
 
-## 待续书目（43 本，尚未蒸馏）
+## 待续书目（42 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m242 | 泰特洛克、加德纳《超预测》.md |
 | m243 | 津巴多、约翰逊、麦卡恩《津巴多普通心理学》LY.md |
 | m244 | 洪兰《不要焦虑，脑科学育儿法》.md |
 | m245 | 海因茨·科胡特《自体的分析》LY.md |
