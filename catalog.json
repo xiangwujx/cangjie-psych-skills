@@ -660,5 +660,19 @@
       "cangjie-m238-regression-normalization",
       "cangjie-m238-sail-three-check"
     ]
+  },
+  "m239": {
+    "book": "《黑猩猩有心理理论吗？》 普雷马克、伍德拉夫",
+    "skills": [
+      "cangjie-m239-adversarial-forum-submit",
+      "cangjie-m239-assumption-audit",
+      "cangjie-m239-beyond-reality-match",
+      "cangjie-m239-deception-two-dimension",
+      "cangjie-m239-false-belief-gate",
+      "cangjie-m239-low-cost-rival-check",
+      "cangjie-m239-mind-reading-definition-test",
+      "cangjie-m239-one-word-one-field",
+      "cangjie-m239-single-case-boundary"
+    ]
   }
 }
