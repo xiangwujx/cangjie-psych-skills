@@ -490,5 +490,17 @@
       "cangjie-m226-specific-recognition",
       "cangjie-m226-stumble-insight-design"
     ]
+  },
+  "m227": {
+    "book": "《拓扑心理学》 库尔特·勒温",
+    "skills": [
+      "cangjie-m227-boundary-thickness-audit",
+      "cangjie-m227-life-space-mapping",
+      "cangjie-m227-minimal-change-point",
+      "cangjie-m227-path-not-distance",
+      "cangjie-m227-present-causality-translate",
+      "cangjie-m227-quasi-fact-triage",
+      "cangjie-m227-tension-inference-guard"
+    ]
   }
 }
