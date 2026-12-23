@@ -806,5 +806,22 @@
       "cangjie-m247-stable-not-fixed-ecology",
       "cangjie-m247-triple-consequence-audit"
     ]
+  },
+  "m248": {
+    "book": "《思维的疆域》 理查德·尼斯贝特",
+    "skills": [
+      "cangjie-m248-attention-field-vs-object",
+      "cangjie-m248-attribution-two-column",
+      "cangjie-m248-causal-chain-speculation-audit",
+      "cangjie-m248-classification-two-axes",
+      "cangjie-m248-contradiction-three-checks",
+      "cangjie-m248-group-average-not-individual",
+      "cangjie-m248-homeostatic-loop-diagnosis",
+      "cangjie-m248-label-vs-distribution",
+      "cangjie-m248-neutral-task-cross-cultural",
+      "cangjie-m248-read-silence-as-relation",
+      "cangjie-m248-reasoning-content-believability",
+      "cangjie-m248-style-both-have-blindspots"
+    ]
   }
 }
