@@ -1544,5 +1544,32 @@
       "cangjie-m280-three-way-changeability",
       "cangjie-m280-weight-set-point-updated"
     ]
+  },
+  "m281": {
+    "book": "《社交大脑》 马修·利伯曼",
+    "skills": [
+      "cangjie-m281-brain-to-policy-gap",
+      "cangjie-m281-connection-before-insight",
+      "cangjie-m281-cooperation-reward",
+      "cangjie-m281-digital-connection-shift",
+      "cangjie-m281-fairness-gate",
+      "cangjie-m281-five-step-diagnosis",
+      "cangjie-m281-learn-by-teaching",
+      "cangjie-m281-local-context-rewrite",
+      "cangjie-m281-mentalizing-vs-empathy",
+      "cangjie-m281-mirror-neuron-downgrade",
+      "cangjie-m281-no-gregarious-command",
+      "cangjie-m281-position-not-headcount",
+      "cangjie-m281-praise-vs-contribution",
+      "cangjie-m281-recursive-mentalizing",
+      "cangjie-m281-reverse-inference-audit",
+      "cangjie-m281-shared-region-not-same-experience",
+      "cangjie-m281-social-brain-default",
+      "cangjie-m281-social-pain-is-real-pain",
+      "cangjie-m281-social-reward-vs-money",
+      "cangjie-m281-social-self-control",
+      "cangjie-m281-three-drives-triage",
+      "cangjie-m281-weird-sample-boundary"
+    ]
   }
 }
