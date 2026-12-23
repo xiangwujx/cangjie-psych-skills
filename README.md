@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **60 本 / 473 个 Skill**；剩余 39 本未蒸馏，清单见文末。
+> 本次已完成 **61 本 / 486 个 Skill**；剩余 38 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：60 本（编号 m186–m245，其中 m191 已补齐）
-- 已完成 Skill：473 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m245 追加）
+- 已完成书籍：61 本（编号 m186–m246，其中 m191 已补齐）
+- 已完成 Skill：486 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m246 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -79,12 +79,12 @@
 | m243 | 《津巴多普通心理学》 菲利普·津巴多 & 罗伯特·约翰逊 & 薇薇安·麦卡恩 | m243-counter-example-pressure-test, m243-design-then-claim-strength, m243-device-restore-skeleton, m243-institution-not-character-bias, m243-layer-locate-then-stitch, m243-learning-three-layer-diagnosis, m243-memory-retrieval-reconstruction, m243-perception-inference-diagnosis, m243-six-perspective-toolbox, m243-stress-chain-diagnosis, m243-textbook-version-continuation, m243-tone-down-textbook-claim |
 | m244 | 《不要焦虑，脑科学育儿法》 洪兰 | m244-anxiety-interception-before-purchase, m244-connection-compounding, m244-demystify-three-questions, m244-early-not-destiny, m244-emotion-first-then-reason, m244-maturation-vs-experience-axis, m244-peer-over-toy, m244-play-as-core-subject, m244-sibling-love-allocation, m244-specific-affirmation-not-empty-praise, m244-structural-limit-and-screening |
 | m245 | 《自体的分析》 海因茨·科胡特 | m245-defect-vs-conflict-diagnosis, m245-dont-psychologize-real-injustice, m245-empathy-as-data-with-check, m245-function-gap-five-step, m245-mature-narcissism-spectrum, m245-mirroring-accurate-not-flattering, m245-narcissistic-rage-as-integrity-threat, m245-no-premature-interpretation, m245-optimal-frustration-dosing, m245-selfobject-is-function-not-person, m245-two-transference-types-reading |
+| m246 | 《认知心理学》 王甦、汪安圣 | m246-capacity-first-design, m246-chunk-expertise-path, m246-deep-encoding-not-repetition, m246-defixation-and-wason-moment, m246-dual-coding-visual-plus-verbal, m246-lab-to-field-last-mile, m246-model-competition-check, m246-problem-representation-first, m246-prototype-marginal-example, m246-retrieval-clue-fairness, m246-semantic-distance-curriculum, m246-structure-before-parts, m246-subtraction-logic-measurement |
 
-## 待续书目（39 本，尚未蒸馏）
+## 待续书目（38 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m246 | 王甦、汪安圣《认知心理学》@.md |
 | m247 | 班杜拉&沃尔特斯《社会学习与人格发展》.md |
 | m248 | 理查德·尼斯贝特《思维的疆域》.md |
 | m249 | 理查德·格里格&津巴多《心理学与生活》.md |

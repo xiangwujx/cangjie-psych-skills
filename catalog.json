@@ -771,5 +771,23 @@
       "cangjie-m245-selfobject-is-function-not-person",
       "cangjie-m245-two-transference-types-reading"
     ]
+  },
+  "m246": {
+    "book": "《认知心理学》 王甦、汪安圣",
+    "skills": [
+      "cangjie-m246-capacity-first-design",
+      "cangjie-m246-chunk-expertise-path",
+      "cangjie-m246-deep-encoding-not-repetition",
+      "cangjie-m246-defixation-and-wason-moment",
+      "cangjie-m246-dual-coding-visual-plus-verbal",
+      "cangjie-m246-lab-to-field-last-mile",
+      "cangjie-m246-model-competition-check",
+      "cangjie-m246-problem-representation-first",
+      "cangjie-m246-prototype-marginal-example",
+      "cangjie-m246-retrieval-clue-fairness",
+      "cangjie-m246-semantic-distance-curriculum",
+      "cangjie-m246-structure-before-parts",
+      "cangjie-m246-subtraction-logic-measurement"
+    ]
   }
 }
