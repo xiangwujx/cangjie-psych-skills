@@ -568,5 +568,19 @@
       "cangjie-m232-situation-first-attribution",
       "cangjie-m232-two-path-persuasion"
     ]
+  },
+  "m233": {
+    "book": "《社会心理学》 所罗门·E.阿希",
+    "skills": [
+      "cangjie-m233-central-trait-recheck",
+      "cangjie-m233-group-not-sum",
+      "cangjie-m233-lab-to-life-guard",
+      "cangjie-m233-meeting-dissent-design",
+      "cangjie-m233-minority-influence-route",
+      "cangjie-m233-naming-is-not-explaining",
+      "cangjie-m233-prestige-effect-check",
+      "cangjie-m233-social-field-reading",
+      "cangjie-m233-verifiability-consistency-ally"
+    ]
   }
 }

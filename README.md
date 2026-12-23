@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **47 本 / 335 个 Skill**；剩余 52 本未蒸馏，清单见文末。
+> 本次已完成 **48 本 / 344 个 Skill**；剩余 51 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：47 本（编号 m186–m232，其中 m191 已补齐）
-- 已完成 Skill：335 个（每本 7 个起，m226 起多为 7–9 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m232 追加）
+- 已完成书籍：48 本（编号 m186–m233，其中 m191 已补齐）
+- 已完成 Skill：344 个（每本 7 个起，m226 起多为 7–9 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m233 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -66,12 +66,12 @@
 | m230 | 《人脑如何学数学》 戴维·A.苏泽 | m230-age-stage-math-fit, m230-concrete-scaffold-fade, m230-math-anxiety-loop-break, m230-math-difficulty-triage, m230-neuro-inference-guard, m230-number-sense-bridge, m230-primacy-recency-lesson-shape, m230-sleep-spaced-consolidation, m230-working-memory-load-control |
 | m231 | 《进化心理学：心理的新科学》 戴维·M.巴斯 | m231-error-management-asymmetry, m231-is-ought-guard, m231-mechanism-input-design, m231-mismatch-checklist, m231-parental-investment-conflict, m231-prediction-not-story, m231-reverse-engineering-ask, m231-strategy-calibration-read, m231-tri-product-sort |
 | m232 | 《社会心理学》 戴维·G.迈尔斯 | m232-bias-checklist-selfcheck, m232-bystander-five-step, m232-cognitive-dissonance-lever, m232-conflict-to-cooperation, m232-conformity-dual-motive, m232-group-polarization-guard, m232-prejudice-three-source, m232-situation-first-attribution, m232-two-path-persuasion |
+| m233 | 《社会心理学》 所罗门·E.阿希 | m233-central-trait-recheck, m233-group-not-sum, m233-lab-to-life-guard, m233-meeting-dissent-design, m233-minority-influence-route, m233-naming-is-not-explaining, m233-prestige-effect-check, m233-social-field-reading, m233-verifiability-consistency-ally |
 
-## 待续书目（52 本，尚未蒸馏）
+## 待续书目（51 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m233 | 所罗门·阿希《社会心理学》LY.md |
 | m234 | 托马斯·哈代·黎黑《心理学史》SY.md |
 | m235 | 斯坦利·米尔格拉姆《服从权威》LY.md |
 | m236 | 斯坦尼斯拉斯·迪昂《脑与数学》.md |
