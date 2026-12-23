@@ -911,5 +911,22 @@
       "cangjie-m253-universal-claim-bet-vs-evidence",
       "cangjie-m253-verbal-report-downgrade"
     ]
+  },
+  "m254": {
+    "book": "《依恋》 约翰·鲍尔比",
+    "skills": [
+      "cangjie-m254-approach-as-goal-not-means",
+      "cangjie-m254-cross-species-extrapolation-check",
+      "cangjie-m254-deprivation-vs-privation",
+      "cangjie-m254-description-vs-norm-guard",
+      "cangjie-m254-function-vs-intent-guard",
+      "cangjie-m254-internal-working-model-audit",
+      "cangjie-m254-monotropy-to-hierarchy",
+      "cangjie-m254-response-stability-over-frequency",
+      "cangjie-m254-safe-base-exploration-loop",
+      "cangjie-m254-separation-arrangement-protocol",
+      "cangjie-m254-separation-three-phases-read",
+      "cangjie-m254-signal-not-weakness"
+    ]
   }
 }
