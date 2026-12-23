@@ -1120,5 +1120,28 @@
       "cangjie-m264-two-readings-against-critics",
       "cangjie-m264-understanding-check-new-situation"
     ]
+  },
+  "m265": {
+    "book": "《日常生活的精神病理学》 西格蒙德·弗洛伊德",
+    "skills": [
+      "cangjie-m265-action-object-choice-reading",
+      "cangjie-m265-evidence-tier-in-book-notes",
+      "cangjie-m265-exit-protocol-private-benign-deniable",
+      "cangjie-m265-explanatory-right-without-contract",
+      "cangjie-m265-from-cases-to-universal-downgrade",
+      "cangjie-m265-mechanism-first-exclusion-gate",
+      "cangjie-m265-misremember-truth-belief-criterion",
+      "cangjie-m265-omen-to-inner-worry-restore",
+      "cangjie-m265-parallel-interpretation-confidence-tag",
+      "cangjie-m265-resistance-unmeasurable-circularity-guard",
+      "cangjie-m265-screen-era-slip-form-extension",
+      "cangjie-m265-screen-memory-three-layer-read",
+      "cangjie-m265-slip-of-tongue-three-gate-filter",
+      "cangjie-m265-substitute-name-chain-tracing",
+      "cangjie-m265-taboo-table-localize-culture",
+      "cangjie-m265-three-times-baseline-rule",
+      "cangjie-m265-two-intention-compromise-four-questions",
+      "cangjie-m265-version-anchor-before-citation"
+    ]
   }
 }
