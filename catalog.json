@@ -928,5 +928,24 @@
       "cangjie-m254-separation-three-phases-read",
       "cangjie-m254-signal-not-weakness"
     ]
+  },
+  "m255": {
+    "book": "《追寻意义的人》 维克多·弗兰克尔",
+    "skills": [
+      "cangjie-m255-attitudinal-value-prerequisite",
+      "cangjie-m255-citation-version-title-disambiguation",
+      "cangjie-m255-dereflection-overmonitoring",
+      "cangjie-m255-existential-vacuum-diagnosis",
+      "cangjie-m255-extreme-case-to-normal-structure-gap",
+      "cangjie-m255-is-ought-from-meaning",
+      "cangjie-m255-meaning-not-performance-metric",
+      "cangjie-m255-paradoxical-intention-bounded",
+      "cangjie-m255-self-transcendence-over-self-actualization",
+      "cangjie-m255-seven-question-meaning-intake",
+      "cangjie-m255-structural-before-psychological",
+      "cangjie-m255-testimony-not-data",
+      "cangjie-m255-three-sources-of-meaning-locate",
+      "cangjie-m255-tragic-optimism-not-positive-energy"
+    ]
   }
 }
