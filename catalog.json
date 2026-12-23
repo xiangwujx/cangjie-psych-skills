@@ -406,5 +406,17 @@
       "cangjie-m219-parallel-handling",
       "cangjie-m219-procedure-before-introspection"
     ]
+  },
+  "m220": {
+    "book": "《心理学原理》 威廉·詹姆斯",
+    "skills": [
+      "cangjie-m220-body-first-emotion",
+      "cangjie-m220-experience-epoche",
+      "cangjie-m220-fringe-attention",
+      "cangjie-m220-habit-flywheel",
+      "cangjie-m220-pragmatic-difference-test",
+      "cangjie-m220-psychologist-fallacy",
+      "cangjie-m220-self-audit-me"
+    ]
   }
 }
