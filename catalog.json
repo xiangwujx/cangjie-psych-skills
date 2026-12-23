@@ -644,5 +644,21 @@
       "cangjie-m237-recycling-not-blank-slate",
       "cangjie-m237-script-specific-mapping"
     ]
+  },
+  "m238": {
+    "book": "《自我超越》 斯科特·巴里·考夫曼",
+    "skills": [
+      "cangjie-m238-byproduct-relocation",
+      "cangjie-m238-concept-attribution-audit",
+      "cangjie-m238-emergence-discipline",
+      "cangjie-m238-healthy-vs-unhealthy-transcendence",
+      "cangjie-m238-hull-leak-inspection",
+      "cangjie-m238-integration-over-attainment",
+      "cangjie-m238-love-vs-belonging-cut",
+      "cangjie-m238-metaphor-as-stance",
+      "cangjie-m238-pyramid-provenance-check",
+      "cangjie-m238-regression-normalization",
+      "cangjie-m238-sail-three-check"
+    ]
   }
 }

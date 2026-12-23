@@ -1,14 +1,14 @@
 # 仓颉 · 心理学 Skill 库（部分交付）
 
 > 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **52 本 / 386 个 Skill**；剩余 47 本未蒸馏，清单见文末。
+> 本次已完成 **53 本 / 397 个 Skill**；剩余 46 本未蒸馏，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
 
 ## 规模
 
-- 已完成书籍：52 本（编号 m186–m237，其中 m191 已补齐）
-- 已完成 Skill：386 个（每本 7 个起，多数 7–10 个）
-- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m237 追加）
+- 已完成书籍：53 本（编号 m186–m238，其中 m191 已补齐）
+- 已完成 Skill：397 个（每本 7 个起，多数 7–10 个）
+- 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m238 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
 ## 使用方式
@@ -71,12 +71,12 @@
 | m235 | 《服从权威》 斯坦利·米尔格拉姆 | m235-agentic-state-audit, m235-behavior-not-belief-guard, m235-distance-restore, m235-exit-channel-design, m235-just-following-orders-check, m235-obedience-three-dimensions, m235-one-factor-variant-design, m235-peer-dissent-lever, m235-slippery-slope-breakpoint, m235-structure-explain-not-excuse |
 | m236 | 《脑与数学》 斯坦尼斯拉斯·迪昂 | m236-brain-constraint-culture, m236-double-dissociation-evidence, m236-dyscalculia-triage, m236-estimation-thermometer, m236-evidence-four-routes-converge, m236-fact-to-prescription-guard, m236-intuition-before-symbol-order, m236-number-sense-foundation, m236-passion-to-talent-pathway, m236-subitizing-counting-triage, m236-two-component-split |
 | m237 | 《脑与阅读》 斯坦尼斯拉斯·迪昂 | m237-brain-to-classroom-bridge, m237-decode-meaning-loop, m237-decoding-vs-comprehension-split, m237-evidence-layer-tagging, m237-intervention-three-layer-test, m237-letter-name-trap, m237-literacy-reshapes-mind, m237-mirror-generalization-guard, m237-necessary-not-sufficient-node, m237-recycling-not-blank-slate, m237-script-specific-mapping |
+| m238 | 《自我超越》 斯科特·巴里·考夫曼 | m238-byproduct-relocation, m238-concept-attribution-audit, m238-emergence-discipline, m238-healthy-vs-unhealthy-transcendence, m238-hull-leak-inspection, m238-integration-over-attainment, m238-love-vs-belonging-cut, m238-metaphor-as-stance, m238-pyramid-provenance-check, m238-regression-normalization, m238-sail-three-check |
 
-## 待续书目（47 本，尚未蒸馏）
+## 待续书目（46 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m238 | 斯科特·巴里·考夫曼《自我超越》.md |
 | m239 | 普雷马克&伍德拉夫《黑猩猩有心理理论吗？》Y.md |
 | m240 | 梅兰妮·克莱因《儿童精神分析》LY.md |
 | m241 | 汉斯·艾森克《人格的维度》LY.md |
