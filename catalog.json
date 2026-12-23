@@ -1098,5 +1098,27 @@
       "cangjie-m263-three-layer-attribution-disposition-situation-system",
       "cangjie-m263-visibility-supervision-exit-three-restore"
     ]
+  },
+  "m264": {
+    "book": "《心智模型》 菲利普·约翰逊-莱尔德",
+    "skills": [
+      "cangjie-m264-build-scan-counterexample-loop",
+      "cangjie-m264-concept-chain-representation-to-norm",
+      "cangjie-m264-evidence-tier-marking-protocol",
+      "cangjie-m264-expert-chunking-model-limit",
+      "cangjie-m264-five-step-model-explanation",
+      "cangjie-m264-image-effect-and-model-order",
+      "cangjie-m264-meaning-as-modeling-procedure",
+      "cangjie-m264-model-count-difficulty",
+      "cangjie-m264-model-count-posthoc-guard",
+      "cangjie-m264-norm-vs-process-separation",
+      "cangjie-m264-norman-vs-johnsonlaird-term-disambiguation",
+      "cangjie-m264-oversimplify-guard-layered-model",
+      "cangjie-m264-rule-vs-model-coexist-reading",
+      "cangjie-m264-single-model-bias-correction",
+      "cangjie-m264-structural-isomorphism-not-resemblance",
+      "cangjie-m264-two-readings-against-critics",
+      "cangjie-m264-understanding-check-new-situation"
+    ]
   }
 }
