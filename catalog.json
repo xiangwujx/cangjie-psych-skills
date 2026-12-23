@@ -1233,5 +1233,28 @@
       "cangjie-m269-surmounted-belief-audit",
       "cangjie-m269-uncanny-vs-horror-vs-abject"
     ]
+  },
+  "m270": {
+    "book": "《儿童智力的起源》 让·皮亚杰",
+    "skills": [
+      "cangjie-m270-assimilation-accommodation-three-beat",
+      "cangjie-m270-capability-vs-performance",
+      "cangjie-m270-ego-centrism-three-senses",
+      "cangjie-m270-failure-locates-structure",
+      "cangjie-m270-five-step-empirical-classic-reading",
+      "cangjie-m270-internalization-from-doing-to-thinking",
+      "cangjie-m270-lonely-constructivist-critique",
+      "cangjie-m270-naturalistic-micro-experiment-method",
+      "cangjie-m270-object-permanence-means-end-coin",
+      "cangjie-m270-optimal-gap-inverted-u",
+      "cangjie-m270-repeat-then-vary",
+      "cangjie-m270-schema-as-action-format",
+      "cangjie-m270-seven-element-gap-model",
+      "cangjie-m270-six-step-observation-to-conclusion",
+      "cangjie-m270-stage-is-structure-not-calendar",
+      "cangjie-m270-three-controversy-sorting",
+      "cangjie-m270-three-level-circular-reaction",
+      "cangjie-m270-violation-of-expectation-check"
+    ]
   }
 }
