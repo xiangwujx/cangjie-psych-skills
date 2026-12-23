@@ -554,5 +554,19 @@
       "cangjie-m231-strategy-calibration-read",
       "cangjie-m231-tri-product-sort"
     ]
+  },
+  "m232": {
+    "book": "《社会心理学》 戴维·G.迈尔斯",
+    "skills": [
+      "cangjie-m232-bias-checklist-selfcheck",
+      "cangjie-m232-bystander-five-step",
+      "cangjie-m232-cognitive-dissonance-lever",
+      "cangjie-m232-conflict-to-cooperation",
+      "cangjie-m232-conformity-dual-motive",
+      "cangjie-m232-group-polarization-guard",
+      "cangjie-m232-prejudice-three-source",
+      "cangjie-m232-situation-first-attribution",
+      "cangjie-m232-two-path-persuasion"
+    ]
   }
 }
