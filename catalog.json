@@ -442,5 +442,17 @@
       "cangjie-m222-somatic-marker-audit",
       "cangjie-m222-timing-sensitivity-check"
     ]
+  },
+  "m223": {
+    "book": "《自我与防御机制》 安娜·弗洛伊德",
+    "skills": [
+      "cangjie-m223-adolescent-defense-transition",
+      "cangjie-m223-altruistic-surrender-audit",
+      "cangjie-m223-anxiety-defense-match",
+      "cangjie-m223-defense-maturity-spectrum",
+      "cangjie-m223-defense-observation-5step",
+      "cangjie-m223-ego-restriction-diagnose",
+      "cangjie-m223-identify-with-aggressor-triage"
+    ]
   }
 }
