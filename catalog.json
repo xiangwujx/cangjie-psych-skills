@@ -358,5 +358,17 @@
       "cangjie-m215-form-self-reflection",
       "cangjie-m215-three-voice-tagging"
     ]
+  },
+  "m216": {
+    "book": "《异常心理学》 哈罗德·卡普兰、本杰明·萨多克",
+    "skills": [
+      "cangjie-m216-diathesis-stress-ledger",
+      "cangjie-m216-evidence-tier-select",
+      "cangjie-m216-map-not-territory",
+      "cangjie-m216-organic-ruleout-first",
+      "cangjie-m216-redflag-referral",
+      "cangjie-m216-three-criteria-screen",
+      "cangjie-m216-three-leg-attribution"
+    ]
   }
 }
