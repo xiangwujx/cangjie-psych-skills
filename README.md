@@ -1,8 +1,11 @@
-# 仓颉 · 心理学 Skill 库（部分交付）
+# 仓颉 Skill 库 · 心理学
 
-> 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳），目标 693 个以上。
-> 本次已完成 **99 本 / 1166 个 Skill**；剩余 0 本未蒸馏，清单见文末。
+> 99 本心理学名著，每本蒸馏 7 个以上可迁移的实用 Skill（7 个起，多者更佳）。
+> 本库已全部完成：**99 本 / 1166 个 Skill**，清单见文末。
 > 遵循仓颉 RIA++ 蒸馏范式（原文 Reading → 骨架 Interpretation → 书中应用 Application 1 → 触发场景 Application 2 → 执行 Execution → 边界 Boundary），与数学库（m01–m57）、教育学库（m58–m185）同构。
+
+- 方法论框架：见 `FRAMEWORK.md`（能力分层与工作线）
+- 全库索引：见 `SKILL-INDEX.md`（按册索引＋按主题词索引，由 `tools/mkindex2.py` 从 `catalog.json` 生成）
 
 ## 规模
 
