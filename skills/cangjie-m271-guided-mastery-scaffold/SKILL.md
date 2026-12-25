@@ -26,7 +26,7 @@ related_skills: [cangjie-m271-mastery-first-intervention, cangjie-m271-believabl
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**分级、示范、最小协助、逐步撤。**
+一句口诀：**分级、示范、最小协助、逐步撤。** 此四级协助梯度为本卡的操作化，不应表述为Bandura原著规定的固定四阶段。
 
 | 级 | 协助 |
 |---|---|
@@ -41,9 +41,9 @@ related_skills: [cangjie-m271-mastery-first-intervention, cangjie-m271-believabl
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 解析稿中的迁移示例（非Bandura原著案例）
 
-### 案例：新教师从小组到全班（第 3 节六场景 A）
+### 迁移示例：新教师从小组到全班（解析稿教学场景）
 - **问题**：大班课堂不敢放手。
 - **方法论的使用**：分级＋示范＋脚本＋撤除。
 - **结论**：从小组起步再扩到大班。
