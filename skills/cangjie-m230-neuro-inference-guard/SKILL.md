@@ -5,7 +5,6 @@ description: |
 source_book: 《人脑如何学数学》 戴维·A.苏泽
 source_chapter: 第 5 节（框架与论证审计）；第 7 章（理论局限、具名反方）
 tags: [evidence-audit, neuroscience, education, critical-thinking, marketing]
-related_skills: [cangjie-m230-working-memory-load-control, cangjie-m230-math-difficulty-triage, cangjie-m230-age-stage-math-fit]
 ---
 
 # 神经—教育推论防线：脑事实走不到教案
@@ -81,7 +80,6 @@ related_skills: [cangjie-m230-working-memory-load-control, cangjie-m230-math-dif
 
 - 与 `cangjie-m230-working-memory-load-control` 的区别：那张用容量模型做事，本 skill 审这条模型的推论边界。
 - 与 `cangjie-m230-math-difficulty-triage` 的区别：那张分诊个体原因，本 skill 审查群体性主张。
-- 与 `cangjie-m230-age-stage-math-fit` 的区别：那张用阶段做事，本 skill 审「阶段」证据强度。
 
 ---
 
@@ -136,7 +134,6 @@ related_skills: [cangjie-m230-working-memory-load-control, cangjie-m230-math-dif
 
 - contrasts-with: `cangjie-m230-working-memory-load-control`（用模型 vs 审模型）
 - composes-with: `cangjie-m230-math-difficulty-triage`（个体归因也需证据）
-- composes-with: `cangjie-m230-age-stage-math-fit`（阶段主张的证据强度）
 
 ## 审计信息
 
