@@ -5,7 +5,6 @@ description: |
 source_book: 《人脑如何学数学》 戴维·A.苏泽
 source_chapter: 第 2 章（计算学习）；第 4–6 章（分学段教学）；第 7 节纠偏 3
 tags: [scaffolding, math, curriculum, progression, teaching]
-related_skills: [cangjie-m230-number-sense-bridge, cangjie-m230-age-stage-math-fit, cangjie-m230-working-memory-load-control]
 ---
 
 # 脚手架撤除：桥是过的，不是住的
@@ -78,7 +77,6 @@ related_skills: [cangjie-m230-number-sense-bridge, cangjie-m230-age-stage-math-f
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m230-number-sense-bridge` 的区别：那张搭桥，本 skill 撤桥。
-- 与 `cangjie-m230-age-stage-math-fit` 的区别：那张按发育阶段定强度，本 skill 按个体表征定撤除。
 - 与 `cangjie-m230-working-memory-load-control` 的区别：那张减瞬时负荷，本 skill 换长期表征。
 
 ---
@@ -133,7 +131,6 @@ related_skills: [cangjie-m230-number-sense-bridge, cangjie-m230-age-stage-math-f
 ## 相关 skills
 
 - composes-with: `cangjie-m230-number-sense-bridge`（先搭后撤）
-- composes-with: `cangjie-m230-age-stage-math-fit`（年级强度基线）
 - composes-with: `cangjie-m230-working-memory-load-control`（撤除期的负载控制）
 
 ## 审计信息
