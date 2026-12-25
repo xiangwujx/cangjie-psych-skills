@@ -3,7 +3,7 @@ name: cangjie-m270-stage-is-structure-not-calendar
 description: |
   看到"几岁该会什么"的表格就想给孩子（或自己）判落后时使用：阶段即结构顺序，不是日历——后一阶段不是"做得更多"，而是"做得不一样"；顺序大体稳定，出现时间个体差异很大。四步：确认比较的是"结构差别"还是"数量多少"；查是否有过渡期（相邻阶段重叠）；把"年龄"换成"判据"（用什么行为表明他会了）；若仍疑落后，再走专业评估而不是自查表。适用于家长焦虑、幼儿园与小学衔接、成长记录、招聘中的"成熟度"判断。不适用于发育筛查的临床替代，也不能因为"阶段不是日历"就忽视真实的发展迟缓信号。语言信号：「别人家孩子都会了」「我们是不是落后了」「这表上说他该会了」。英文触发：stages are structures, not ages。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 1 节表 1 提示；第 6 节谬误四；第 7 节误读一
+source_chapter: Piaget (1952), Stage IV pp.210–212, Stage V pp.263–266, Stage VI p.331 and conclusion p.383; old section labels refer to the distillation manuscript, not original-book chapters.
 tags: [development, parenting, assessment, critique, education]
 related_skills: [cangjie-m270-capability-vs-performance, cangjie-m270-three-level-circular-reaction, cangjie-m270-object-permanence-means-end-coin]
 ---
@@ -26,7 +26,7 @@ related_skills: [cangjie-m270-capability-vs-performance, cangjie-m270-three-leve
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**问"他怎么做的变了没"，别问"他到岁数了没"。**
+一句口诀：**先看行为组织方式，再结合年龄信息；年龄不能替代行为证据。**
 
 | 比较 | 合法 | 非法 |
 |---|---|---|
@@ -84,8 +84,8 @@ related_skills: [cangjie-m270-capability-vs-performance, cangjie-m270-three-leve
    - 完成标准：是／否。
 4. **换表述**：把"几岁该会"改成"若会 X 则已达"。
    - 完成标准：一句。
-5. **看趋势**：三个月内有无推进。
-   - 完成标准：一次记录。
+5. **设定观察窗口**：根据研究问题、任务频率和可观察变化确定窗口，不预设三个月为通用标准。
+   - 完成标准：说明窗口选择理由及记录频率。
 6. **定分流**：观察／专业评估。
    - 判停条件：真实迟缓信号（退行、全面落后）→ 立即专业评估；用阶段表互相攀比 → 停。
 
@@ -100,12 +100,12 @@ related_skills: [cangjie-m270-capability-vs-performance, cangjie-m270-three-leve
 - 把"大约"当"无所谓"。
 - 用阶段解释一切差异。
 
-### 作者在书中警告的失败模式
+### 本Skill识别的误用风险
 
-- **阶段实体化：把结构差异读成阶梯台阶，忽略阶段重叠与个体差异**（第 6 节谬误四）。
-- **样本外推：皮亚杰自己的三个孩子（同一家庭）被用来支撑"人类普遍阶段"**（第 6 节谬误三）。
-- **以无能推定无知**（第 6 节谬误一）。
-- **跨文化研究关于阶段顺序和年龄差异的概括**（第 7 节局限二）：当前卡片未列出具体研究与样本，补齐独立来源前不得作为已核验的经验结论。
+- 把阶段当作彼此隔绝的硬台阶，忽略原著所说的新旧行为模式叠加。
+- 把月龄当作硬门槛，忽略任务与个体差异。
+- 仅凭不能完成某个动作就推断儿童没有相应知识。
+- 未列研究、样本和评分版本，就概括跨文化阶段顺序和年龄差异。
 
 ### 作者的盲点 / 时代局限
 
