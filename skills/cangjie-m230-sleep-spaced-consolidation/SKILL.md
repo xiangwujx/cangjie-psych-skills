@@ -5,7 +5,6 @@ description: |
 source_book: 《人脑如何学数学》 戴维·A.苏泽
 source_chapter: 第 3 章（学习的基本要素：记忆巩固）；第 10 节复习要点
 tags: [sleep, spacing, memory, study-plan, parents]
-related_skills: [cangjie-m230-working-memory-load-control, cangjie-m230-primacy-recency-lesson-shape, cangjie-m230-age-stage-math-fit]
 ---
 
 # 睡眠与间隔：让大脑替你收工
@@ -75,7 +74,6 @@ related_skills: [cangjie-m230-working-memory-load-control, cangjie-m230-primacy-
 
 - 与 `cangjie-m230-working-memory-load-control` 的区别：那张管单次负载，本 skill 管跨天分布。
 - 与 `cangjie-m230-primacy-recency-lesson-shape` 的区别：那张排单元内位置，本 skill 排跨单元间隔。
-- 与 `cangjie-m230-age-stage-math-fit` 的区别：那张定阶段目标，本 skill 定巩固节奏。
 
 ---
 
@@ -130,7 +128,6 @@ related_skills: [cangjie-m230-working-memory-load-control, cangjie-m230-primacy-
 
 - composes-with: `cangjie-m230-working-memory-load-control`（单次量与跨天量）
 - composes-with: `cangjie-m230-primacy-recency-lesson-shape`（单元内 + 跨单元）
-- composes-with: `cangjie-m230-age-stage-math-fit`（各阶段作息基线）
 
 ## 审计信息
 
