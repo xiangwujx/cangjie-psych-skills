@@ -10,7 +10,7 @@ related_skills: [cangjie-m270-violation-of-expectation-check, cangjie-m270-capab
 
 # "东西还在"和"绕一步拿"，是同一件事
 
-## R — 原文 (Reading)
+## R — 来源摘录（解析稿整理，非皮亚杰逐字原文）
 
 > **论点**：**手段与目的的分化，是智力出现的关键标志（强：判据清晰）**。（第 3 节表 2 第 5 条）
 >
