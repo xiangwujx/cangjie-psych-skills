@@ -493,7 +493,8 @@
   },
   "m227": {
     "book": "《拓扑心理学》 库尔特·勒温",
-    "skills": [      "cangjie-m227-boundary-thickness-audit",
+    "skills": [
+      "cangjie-m227-boundary-thickness-audit",
       "cangjie-m227-life-space-mapping",
       "cangjie-m227-minimal-change-point",
       "cangjie-m227-multi-space-overlap",
@@ -530,7 +531,6 @@
   "m230": {
     "book": "《人脑如何学数学》 戴维·A.苏泽",
     "skills": [
-      "cangjie-m230-age-stage-math-fit",
       "cangjie-m230-concrete-scaffold-fade",
       "cangjie-m230-math-anxiety-loop-break",
       "cangjie-m230-math-difficulty-triage",
