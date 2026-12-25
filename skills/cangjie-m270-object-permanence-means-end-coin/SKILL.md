@@ -3,7 +3,7 @@ name: cangjie-m270-object-permanence-means-end-coin
 description: |
   分析婴幼儿对象构成与手段—目的协调时使用。两者在皮亚杰第四阶段的次级图式协调中具有密切联系，但属于相关而不同的构成过程，不能视为同一能力或严格的先决关系。观察时分别记录对象持续存在预期、寻找行为、障碍移除和手段选择；产品设计、项目管理和成人自我检查只能作类比迁移，不作发展诊断。不适用于成人能力评估的单一指标，也不能把一次成功当稳定能力。语言信号：「他明明知道在那儿就是不拿」「不会绕，直接放弃」。英文触发：object permanence, means-end differentiation。
 source_book: Piaget, J. (1952). The Origins of Intelligence in Children, trans. Margaret Cook; and Piaget, J. (1954). The Construction of Reality in the Child. These are separate but related works.
-source_chapter: Origins, Stage IV pp.210–212 and Stage V pp.263–266; broader object-permanence theory requires the separate 1954 work. The old chapter labels below refer to the distillation manuscript, not original book chapters.
+source_chapter: Origins (1952), Stage IV pp.210–212 and Stage V pp.263–266; Construction of Reality (1954), ch.1, object-concept stages IV–VI, pp.44, 66, 79 (chapter spans pp.3–86). The two books use related stage labels but analyze different domains and criteria; do not transfer the criteria one-to-one. The old section labels below refer to the distillation manuscript, not original book chapters.
 tags: [cognition, development, design, assessment, method]
 related_skills: [cangjie-m270-violation-of-expectation-check, cangjie-m270-capability-vs-performance, cangjie-m270-stage-is-structure-not-calendar]
 ---
@@ -14,9 +14,9 @@ related_skills: [cangjie-m270-violation-of-expectation-check, cangjie-m270-capab
 
 > **论点**：**手段与目的的分化，是智力出现的关键标志（强：判据清晰）**。（第 3 节表 2 第 5 条）
 >
-> **关系**：原著第四阶段讨论次级图式协调、手段—目的分化及对象关系的构成。二者存在共同发展联系，但本Skill不把它们等同为同一能力。（分析稿概括，非原著逐字引文）
+> **关系**：1952年《儿童智力的起源》第四阶段讨论次级图式协调、手段—目的分化及新情境中的工具性动作；1954年《儿童现实的构成》第一章另行分析客体概念的形成。两书都使用阶段编号，但研究对象和判据不同。手段—目的协调与客体概念的发展有关联，不等于同一能力，也不能据此建立严格的先决关系。（分析稿概括，非原著逐字引文）
 >
-> **阶段线索**：第四阶段出现次级图式协调与手段—目的组织；第五阶段进一步通过主动实验探索新手段；第六阶段出现心理组合。以上为对原著阶段结构的概括，不能简化成一次动作的诊断标准。
+> **阶段线索**：1952年原著第四阶段强调次级图式协调与手段—目的组织，第五阶段强调主动实验探索新手段，第六阶段强调心理组合。1954年原著第一章对客体概念另作分期：第四阶段能主动寻找消失物体，但尚不能跟随可见的连续位移（印刷页44）；第五阶段能跟随可见的连续位移（印刷页66）；第六阶段能表征不可见位移（印刷页79）。这些是两个不同研究对象下的阶段判据，不能简化成一次动作的诊断标准。
 >
 > **概念**：**客体永久性：物体不在感知中仍被认为存在（不是"记得放在哪"）；手段—目的分化：动作可被当作达成他事的方法（不是"会用手"）**。（第 3 节表 3）
 
@@ -30,8 +30,10 @@ related_skills: [cangjie-m270-violation-of-expectation-check, cangjie-m270-capab
 
 | 测 | 现象 |
 |---|---|
-| 永久性 | 藏起来会找 |
-| 手段分化 | 会移障碍 |
+| 客体概念—阶段IV（1954） | 会寻找屏幕后消失的物体；连续可见位移后仍可能回到第一次找到的位置 |
+| 客体概念—阶段V（1954） | 能按最后一次可见位移寻找物体 |
+| 客体概念—阶段VI（1954） | 能表征未被直接看见的位移 |
+| 手段—目的协调（1952，阶段IV） | 会移除障碍、协调动作以达到目标 |
 | 换手段 | 拉绳、垫高 |
 
 两条纪律：
@@ -78,8 +80,8 @@ related_skills: [cangjie-m270-violation-of-expectation-check, cangjie-m270-capab
 
 1. **界定任务**：明确要观察对象持续存在预期、障碍移除，还是手段—目的协调。
    - 完成标准：一次观察聚焦一个主要构念。
-2. **记录遮挡条件**：儿童是否看见物体被遮挡，遮挡位置与方式是什么。
-   - 完成标准：记录刺激和情境。
+2. **记录遮挡与位移条件**：儿童是否看见物体被遮挡、是否看见物体从一个位置移动到另一个位置、是否涉及不可见位移。
+   - 完成标准：区分直接遮挡、可见连续位移与不可见位移。
 3. **记录对象搜索**：是否寻找、寻找路径、是否出现位置错误。
    - 完成标准：逐次记录，不只记成功/失败。
 4. **记录手段—目的动作**：是否协调动作、移除障碍或改变策略。
@@ -128,6 +130,6 @@ related_skills: [cangjie-m270-violation-of-expectation-check, cangjie-m270-capab
 
 ## 审计信息
 - **三重验证**：V1（Piaget 1952第四阶段印刷页210—212、第五阶段印刷页263—266；对象持续存在的完整理论另查1954年《The Construction of Reality in the Child》）／V2（产品、项目和成人场景属于O类类比）／V3（对象持续存在预期与手段—目的协调须分别记录，不能合并为同一能力）。
-- **证据边界说明**：本解析未逐字通读原版，锚点采用"章—阶段"
+- **证据边界说明**：1952年《儿童智力的起源》第四阶段印刷页210—212、第五阶段263—266；1954年《儿童现实的构成》第一章目录与客体概念阶段IV—VI印刷页44、66、79已核。两书阶段编号相关但不等同；本Skill是观察清单，不是标准化诊断协议。
 - **来源文件**：让·皮亚杰《儿童智力的起源》.md（解析稿）
 - **蒸馏时间**：2026-12-23
