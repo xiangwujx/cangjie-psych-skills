@@ -2,8 +2,8 @@
 name: cangjie-m274-social-interest-practice
 description: |
   当需要判断一个行动是否真正考虑他人和共同生活，而不是只看表面热情、合群或口头善意时使用。语言信号：「这算不算社会兴趣」「他很会交际但会合作吗」「行动有没有顾及他人」。适用于团队合作、教育、关系决策和自我检视；不适用于用单一行为给人作道德定性。英文触发：social interest in action.
-source_book: 《理解人性》 阿尔弗雷德·阿德勒
-source_chapter: 第一编第二章 Social Aspects of the Psychic Life；第二编第一章 General Considerations
+source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_chapter: II. Kapitel. Soziale Beschaffenheit des Seelenlebens — 4. Gemeinschaftsgefühl; Die Lehre vom Charakter — I. Kapitel. Allgemeines — 2. Die Bedeutung des Gemeinschaftsgefühls für die Charakterentwicklung
 tags: [adlerian, social-interest, cooperation, ethics, behavior]
 related_skills: [cangjie-m274-social-context-reading, cangjie-m274-goal-directed-behavior-inference, cangjie-m274-character-as-adaptation]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-goal-directed
 
 ## R — 原文 (Reading)
 > 阿德勒把社会兴趣与个体对共同生活的联系、对他人的关切和合作能力联系起来，并将其视为理解性格的重要维度。【转述·推断】
-— 原著锚点：第一编第二章；第二编第一章，英文译本页119–120；德文原文未核读。
+— 原著锚点：II. Kapitel. Soziale Beschaffenheit des Seelenlebens — 4. Gemeinschaftsgefühl; Die Lehre vom Charakter — I. Kapitel. Allgemeines — 2. Die Bedeutung des Gemeinschaftsgefühls für die Charakterentwicklung；依据1929年第三版德文全文（初版1927），章节锚点按德文原版。
 
 ## I — 方法论骨架 (Interpretation)
 社会兴趣（social feeling，德文术语常译Gemeinschaftsgefühl）在本书中指向共同生活的联结感和面向他人的取向。它不能简化为外向、朋友数量、社交技巧或服从权威。一个人可以善于交际，却在关键行动中只计算自己的收益；也可以不擅长社交，却能承担合作责任。
@@ -90,5 +90,5 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-goal-directed
 
 ## 审计信息
 - **三重验证**：V1 ✓（第一编第二章；第二编第一章页119–120；第二编第五章页190–191）／V2 ✓（团队合作、教育、关系和自我检视）／V3 ✓（社交频率与共同体取向必须分开，行动证据优先于姿态）
-- **来源文件**：Alfred Adler, Understanding Human Nature, trans. W. Beran Wolfe, Greenberg, 1927。
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
 - **蒸馏时间**：2026-12-28
