@@ -45,7 +45,7 @@ catalog.json登记24张Skill，按目录顺序：
 
 ## 三、2026-12-29续接进度
 
-已重蒸馏23/24张：
+已重蒸馏24/24张：
 1. adaptivity-patch：依据Di Paolo（2005）全文重建自创生、稳健性和适应性的区别，明确适应性为后续外部理论，不归入1984年原著。
 2. ai-autonomy-ruler：修正“依赖外部资源即否定自创生”的逻辑错误；区分任务自主、结构耦合、自创生组织和道德地位，并要求明确系统边界。
 3. autopoiesis-judge：依据西班牙语第II章正文重建细胞代谢网络、组分整合、边界参与和统一体实现四项关系条件；补入第III章“繁殖非生命组织定义条件”的限定。
@@ -69,6 +69,7 @@ catalog.json登记24张Skill，按目录顺序：
 21. representation-pressure-test：明确原著批评的是外部世界被原样复制的简单表征模型，不等于否认神经内部状态；厘清Fodor与Pylyshyn（1988）批评对象是连接主义，并非《知识之树》。
 22. structural-coupling：依据第IV、V、VIII章区分有机体—环境耦合与有机体间社会耦合，明确结构相容、互动历史和非对称性；修正适应概念外推边界。
 23. three-misreadings：依据西班牙语第I、V、VI、VIII、IX、X章核对三类常见误读的限定；明确误读清单为蒸馏者整理，保留对原著的真实批评。
+24. trigger-not-instruct：依据第VI章“Dominios conductuales”核对扰动与指令的区别，补入系统结构决定可触发变化、环境不指令内部变化的原文逻辑，并纳入逻辑记账边界。
 
 ## 四、方法论与跨库调用
 
@@ -95,3 +96,22 @@ catalog.json登记24张Skill，按目录顺序：
 - 一张Skill若是蒸馏者自建流程，必须明确标注，不伪装成作者原法。
 - 对原著完整文本不可得的章节，使用现有西班牙语文本与英译辅助核对，并明确版本范围。
 - 完成24张后再做全书闭合检查和索引一致性检查。
+
+
+## 七、全书重蒸馏完成记录（2026-12-29）
+
+- 24/24张Skill均已重新蒸馏并写回GitHub。
+- 本轮直接使用完整西班牙语2003年Lumen／Editorial Universitaria版本核对原词与正文；版权页标注©1984。1984年首版完整扫描仍未取得，因此不声称逐字核验首版。
+- 重点纠正章节锚点和术语归属：
+  - 第X章“El árbol del conocimiento”，章内标题“Conocer y conocedor”；“El conocimiento del conocimiento obliga”属于该章，不是第IX章之后的附录。
+  - “Filo de la navaja”是第VI章“Contabilidad lógica”中的论述短语，不是独立的西班牙语章节标题。
+  - “Conocer es acción efectiva”在第I章提出；气压计测塔高案例位于第VII章。
+  - “Al pie del árbol”明确是Rolf Behncke的序言，不可把序言扩展性评论归给Maturana与Varela正文。
+  - 第VIII章的社会现象／第三阶单位与严格分子自创生需区分；第IX章区分一般沟通、语言域和反思性语言。
+  - 第V章自然漂变反对目的论和环境指令性隐喻；不能简单说成否认所有现代自然选择机制。
+- 关键概念已按西班牙语原词核对：autopoiesis、organización、estructura、acoplamiento estructural、perturbación、determinación estructural、clausura operacional、deriva natural、dominio lingüístico、contabilidad lógica。
+- 蒸馏者自建流程、跨学科应用、外部后续理论和批判性审查均已标明来源，不伪装成作者原法。
+- 已纠正AI自主性卡中“依赖外部物质／能源即可否定自创生”的逻辑错误；生物体也依赖环境资源，判定关键是生产网络与边界是否由系统组织共同实现。
+- 已纠正教育、伦理、AI、社会系统等应用卡的跨域外推边界。
+- 跨库调用：尝试检索科学／哲学仓颉Skill仓库未成功，本轮不声称调用未能访问的Skill；相关方法论审查已在本书Skill中明确写出。
+- 下一步：执行24张结构、关联和元数据闭合检查；核对catalog、索引和README总数；通过后进入M284。
