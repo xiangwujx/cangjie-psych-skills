@@ -10,7 +10,7 @@ related_skills: [cangjie-m277-research-method-choice, cangjie-m277-behavior-situ
 
 # 人格测量的学校与社会应用：用途和伦理审查
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
 
 第一章指出预测与控制能力会带来法律责任、政治操纵、心理专业边界和广告影响等伦理问题；第十一、十二章目录涉及学校心理服务、职业指导、选拔及社会政治生活。
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m277-research-method-choice, cangjie-m277-behavior-situ
 
 应用需双重审查：测量预测是否可靠；使用目的是否正当、透明、可申诉，是否造成不成比例伤害。预测准确不自动赋予干预权。
 
-## A1 — 原著中的问题与应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
 
 原著第一章直接讨论人格预测和控制能力带来的道德问题，并在末两章讨论学校与社会应用。
 
-## A2 — 触发场景 (Future Trigger)
+## A2 — 触发场景 (Future Trigger) ★
 
 - 人格测量用于学校分流、招聘、临床管理或广告影响，却只关注预测准确率。
 - 出现人格标签、单次行为定性、测验分数直接决策或遗传决定论时，先检查本卡适用范围。
@@ -41,13 +41,13 @@ related_skills: [cangjie-m277-research-method-choice, cangjie-m277-behavior-situ
 
 **完成标准：** 形成区分事实、假设、证据、边界与决策用途的记录；关键证据缺失时降低结论强度。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 原著对科学与价值判断的区分本身也需批判性审查；当代应用应遵循现行伦理、法律和人权标准。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m277-research-method-choice
 - composes-with: cangjie-m277-behavior-situation-personality-equation
