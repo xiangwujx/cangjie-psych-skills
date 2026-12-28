@@ -12,7 +12,7 @@ related_skills: [cangjie-m283-languaging-recursive, cangjie-m283-trigger-not-ins
 
 ## R — 原文 (Reading)
 
-> 【自译】"there is no 'transmitted information' in communication. Communication takes place each time there is behavioral coordination in a realm of structural coupling." 在沟通中不存在"被传递的信息"。每当结构耦合的领域中发生行为协调，沟通就发生了。（第 8 章〈SOCIAL PHENOMENA AND COMMUNICATION〉）
+> 【据英译本转译；非西班牙语原文】"there is no 'transmitted information' in communication. Communication takes place each time there is behavioral coordination in a realm of structural coupling." 在沟通中不存在"被传递的信息"。每当结构耦合的领域中发生行为协调，沟通就发生了。（第 8 章〈SOCIAL PHENOMENA AND COMMUNICATION〉）
 >
 > 对"管道隐喻"的批判：把沟通想成"打包—传输—拆包"，会掩盖真正的失败点——结构耦合不成立。
 >
@@ -125,7 +125,7 @@ related_skills: [cangjie-m283-languaging-recursive, cangjie-m283-trigger-not-ins
 - composes-with: `cangjie-m283-structural-coupling`（长期贴合）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 8 章金句 7 逐字核验；管道隐喻批判；论点 6 限制；7.5 误读二；6.1 框架 E；7.2 时代边界）／V2 ✓（可外推至跨部门、家校、医患、客户、提示词）／V3 ✓（"改诊断＋列域差＋停解释＋造共同活动＋按协调验收"，与"说得很清楚"相比给机制）
+- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（第 8 章金句 7 英译本文字核验；西班牙语原文未核；管道隐喻批判；论点 6 限制；7.5 误读二；6.1 框架 E；7.2 时代边界）／V2 ✓（可外推至跨部门、家校、医患、客户、提示词）／V3 ✓（"改诊断＋列域差＋停解释＋造共同活动＋按协调验收"，与"说得很清楚"相比给机制）
 - **证据边界说明**：中译为解析稿自译；"四步"为解析者据第 8 章与 7.5 整理
 - **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
 - **蒸馏时间**：2026-12-23
