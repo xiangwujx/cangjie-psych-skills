@@ -2,8 +2,8 @@
 name: cangjie-m277-objective-test-method-effect
 description: |
   把客观测验分数直接解释为人格本身，忽略任务内容和仪器影响。 使用本技能：客观人格测验：检查任务与工具带来的方法效应。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。
-source_book: The Scientific Analysis of Personality — Raymond B. Cattell (1965)
-source_chapter: 第5章 pp.103–131；第6章 pp.132–143
+source_book: "The Scientific Analysis of Personality — Raymond B. Cattell (1965; English; 12 chapters; Penguin 1965 record: 395 p.; accessible Routledge/Transaction reprint sample: page anchors preserved, index to p.397)"
+source_chapter: Chapter 5 — The Techniques of Objective Personality Measurement (pp.103–131); Chapter 6 — Finer Issues in Personality Measurement: States, Instruments, Roles (pp.132–143)
 tags: [psychology, cattell, personality, measurement, methodology]
 related_skills: [cangjie-m277-dynamic-motivation-measurement, cangjie-m277-clinical-assessment-boundary, cangjie-m277-personality-integration-context]
 ---
