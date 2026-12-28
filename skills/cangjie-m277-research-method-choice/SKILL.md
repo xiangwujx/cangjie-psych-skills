@@ -2,8 +2,8 @@
 name: cangjie-m277-research-method-choice
 description: |
   研究人格时需要在实验室控制和自然情境整体观察之间选择。 使用本技能：研究设计：单变量实验与多变量研究。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。
-source_book: The Scientific Analysis of Personality — Raymond B. Cattell (1965)
-source_chapter: 第1章 pp.18–24
+source_book: "The Scientific Analysis of Personality — Raymond B. Cattell (1965; English; 12 chapters; Penguin 1965 record: 395 p.; accessible Routledge/Transaction reprint sample: page anchors preserved, index to p.397)"
+source_chapter: Chapter 1 — By What Methods Can Personality be Studied? (relevant section pp.18–24)
 tags: [psychology, cattell, personality, measurement, methodology]
 related_skills: [cangjie-m277-behavior-situation-personality-equation, cangjie-m277-trait-state-role-context, cangjie-m277-trait-taxonomy]
 ---
