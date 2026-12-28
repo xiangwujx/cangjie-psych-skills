@@ -1,9 +1,9 @@
 ---
 name: cangjie-m279-experienced-vs-remembered-happiness
 description: |
-  当你用一次回忆或一个显著事件判断整段生活是否幸福，或把生活满意度问卷当作完整体验测量时使用。语言信号：「“我记得那段时间很幸福”」「“一个因素决定了我对生活的评价”」「“住在某地一定更幸福”」。适用于幸福测量与研究设计，不把单一指标当作完整幸福。 不替代临床诊断或独立伦理判断。英文触发：experienced vs remembered happiness.
+  当你用一次回忆或一个显著事件判断整段生活是否幸福，或把生活满意度问卷当作完整体验测量时使用。语言信号：「“我记得那段时间很幸福”」「“一个因素决定了我对生活的评价”」「“住在某地一定更幸福”」。适用于幸福测量与研究设计，不把单一指标当作完整幸福；不替代临床诊断或独立伦理判断。英文触发：experienced vs remembered happiness.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
-source_chapter: Chapter 1: Positive Feeling and Positive Character；Chapter 4: Can You Make Yourself Lastingly Happier?
+source_chapter: Chapter 1: Positive Feeling and Positive Character
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
 related_skills: [cangjie-m279-descriptive-normative-ethics-boundary]
 ---
@@ -31,14 +31,10 @@ related_skills: [cangjie-m279-descriptive-normative-ethics-boundary]
 
 ### 案例 1：疼痛医疗程序的回忆（2002年原著材料）
 - **问题**：原著引用患者对医疗过程的即时和回顾性评价，说明记忆评价与过程中的逐时体验可能不同。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例 2：加州生活满意度判断（2002年原著材料）
 - **问题**：原著引用Schkade与Kahneman研究，说明人们判断某地是否幸福时可能过度聚焦气候等显著因素，而忽略日常生活其他维度。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例使用纪律
@@ -55,7 +51,7 @@ related_skills: [cangjie-m279-descriptive-normative-ethics-boundary]
 - “我记得那段时间很幸福”
 - “一个因素决定了我对生活的评价”
 - “住在某地一定更幸福”
-- 英文触发：experienced vs remembered happiness；authentic happiness；positive psychology。
+- 英文触发：experienced vs remembered happiness。
 
 ### 与相邻 skill 的区分
 
