@@ -69,7 +69,12 @@ catalog.json登记26张Skill：
 25. cangjie-m284-three-misreadings-1980
 26. cangjie-m284-what-dies-is-the-network
 
-## 三、原文核验资源与证据范围
+## 三、2026-12-29续接进度
+
+已重蒸馏1/26张：
+1. ai-observers-1980：纠正原著章节来源，定位到Maturana 1970年单著《Biology of Cognition》Section III.A与VI；区分1980年合著论文中的自创生机器理论，避免把Maturana单著主张归给Varela，也避免对所有未来人工系统作绝对排除。
+
+## 四、原文核验资源与证据范围
 
 - 已取得1980年D. Reidel英文汇编的可检索完整扫描文本，可核对两篇主文、Maturana导言、Stafford Beer序言、附录和目录。
 - 已取得Maturana 1970年BCL 9.0《Biology of Cognition》原始英文文本的可检索版本，并可与1980年重印本第5—58页对照。
@@ -77,13 +82,13 @@ catalog.json登记26张Skill：
 - 1980年汇编版权页、出版社目录和大学图书馆书目记录交叉确认版次、作者、出版信息和页数。
 - 对任何正文主张，必须标明属于1970年Maturana单著、1971/72年Maturana—Varela合著论文、Maturana导言、Stafford Beer序言、编辑前言或蒸馏者综合。
 
-## 四、初始审计发现
+## 五、初始审计发现
 
 - 旧版Skill中出现的“5.3五步流程”“6.4”“6.5”“Biology of Cognition第VIII节”等编号，不能直接对应1980年原著正式目录。原著《Biology of Cognition》只有I—VII七个部分；合著论文《Autopoiesis: The Organization of the Living》只有I—V五章及神经系统附录。必须逐卡回溯这些编号是否来自蒸馏者解析稿，若是则改标为蒸馏者编号，不得写成原著章节。
 - “Biology of Cognition”是Maturana单著，且写作时尚未提出autopoiesis术语；将该文的“circular organization”直接改写成作者当时已经使用“autopoiesis”属时间倒置。
 - Maturana导言明言观点由他个人负责；Stafford Beer序言和编辑前言也必须与作者正文分开。
 
-## 五、重蒸馏重点
+## 六、重蒸馏重点
 
 1. 检查是否将1970年《Biology of Cognition》中的“circular organization”倒写成当时已经使用“autopoiesis”一词。
 2. 严格区分Maturana单著论文与Maturana—Varela合著论文的理论贡献。
@@ -96,7 +101,7 @@ catalog.json登记26张Skill：
 9. 检查“生物学解释”“描述与因果”“科学解释标准”等概念的文本来源。
 10. 检查26张Skill之间的触发边界、重复、引用闭合和元数据一致性。
 
-## 六、执行纪律
+## 七、执行纪律
 
 - 以1980年英文汇编和1970年英文原始报告为主线；西班牙语版本辅助对照。
 - 不把1980年汇编当作单一作者、单一时间完成的专著。
