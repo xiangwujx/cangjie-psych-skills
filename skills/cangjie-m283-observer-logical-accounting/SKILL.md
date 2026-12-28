@@ -2,8 +2,8 @@
 name: cangjie-m283-observer-logical-accounting
 description: |
   当两份"事实陈述"互相否定、无法裁决谁对，而你又不愿滑向"各说各话"时使用：观察者逻辑记账——一切所说皆为某人所言；每说一句，都要记下：谁在说、在什么域中说、依什么区分说、为回答什么问题说。四步：给这句话记账（说话人/域/区分/提问）；把对立的另一句也记账；比较两边是否在回答同一个问题；若不同，就重设问题而不是辩论事实。适用于部门争执、专家意见冲突、跨文化误解、评审会上的对立结论、把"客观"从"无立场"改写为"可被他人重复"。不适用于拿"都是主观"当挡箭牌。语言信号：「事实摆在这里」。英文触发：logical accounting.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 1 章；第 6 章〈ON THE RAZOR'S EDGE〉；第 10 章〈KNOWING AND THE KNOWER〉
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapters I: Conocer el conocer and VI: Dominios conductuales; the English revised edition's concluding material is a separate cross-reference, not Spanish Chapter 10.
 tags: [psychology, maturana, epistemology, conflict, framing]
 related_skills: [cangjie-m283-certainty-suspension, cangjie-m283-razor-edge, cangjie-m283-three-misreadings]
 ---
