@@ -2,8 +2,8 @@
 name: cangjie-m273-meaning-is-assigned-not-found
 description: |
   有人反复问"人活着到底为了什么"、或长期空转却说不出哪里不对时使用：意义由解释而来——生活的意义不是被发现的，而是人对自己与他人、与世界关系所作的解释；这解释一旦成形，态度、目标与评价标准随之确定。四步：问他"你和他人、和世界是什么关系"（不直接问目标）；把答案写成一句"意义假设句"；查这句里有没有他人；按此解释反推他现在的目标与评价标准。适用于职业选择、阶段空转、团队价值共识、以及"我努力了却没劲"的自我盘点。不适用于把结构性困境（失业、疾病、贫困）解释成"意义缺失"。语言信号：「我到底图什么」「没意思」「不知道为了什么」。英文触发：meaning is ascribed。
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第一编"生活的意义"；模型一；核心命题一
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第一编：自卑与超越—（一）生活的意义；候选原作：What Life Should Mean to You, Chapter I — The Meaning of Life；The Science of Living, Chapter I — The Science of Living and Chapter X — Social Feeling, Common Sense and the Inferiority Complex（主题对应，未逐段确认）
 tags: [psychology, adlerian, meaning, coaching, method]
 related_skills: [cangjie-m273-common-vs-private-meaning, cangjie-m273-personality-shaping-goal-switch, cangjie-m273-structure-vs-cultivation-blindspot]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-common-vs-private-meaning, cangjie-m273-personalit
 # 意义不是找到的，是你解释出来的
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **核心命题一**：**生活的意义不是被发现的，而是被赋予的。人对自己、他人与世界的关系作出解释，据此形成"私人意义"或"共同意义"；前者以自我为中心，后者把他人纳入目标**〔锚点：第一编"生活的意义"〕。
 >
@@ -40,6 +42,8 @@ related_skills: [cangjie-m273-common-vs-private-meaning, cangjie-m273-personalit
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：汇报前焦虑的职员（第 2.3 节迁移演示一〔假设案例〕）
 - **问题**：每逢汇报剧烈焦虑。
