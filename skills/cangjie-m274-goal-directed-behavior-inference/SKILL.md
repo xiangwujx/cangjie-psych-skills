@@ -2,7 +2,7 @@
 name: cangjie-m274-goal-directed-behavior-inference
 description: |
   当一个人的行为看似矛盾、动机不明，或需要理解情绪与行动背后的方向时使用。语言信号：「他为什么偏偏这样做」「这行为想达到什么结果」「明明不愿意却反复做」。适用于自我反思、关系理解、教育观察与个案初步概念化；不适用于仅凭单一动作推断隐秘动机或替代临床评估。英文触发：goal-directed behavior analysis.
-source_book: 《理解人性》 阿尔弗雷德·阿德勒
+source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
 source_chapter: 第一编第一章 The Soul — Teleology in the Psychic Life
 tags: [adlerian, teleology, behavior, formulation, evidence]
 related_skills: [cangjie-m274-whole-pattern-synthesis, cangjie-m274-observation-to-hypothesis, cangjie-m274-social-context-reading]
@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-whole-pattern-synthesis, cangjie-m274-observation-
 
 ## R — 原文 (Reading)
 > 阿德勒主张，理解心理活动时，应考察行为朝向的目标；同一行为可能有多种意义，必须结合其他表现比较判断。【转述·推断】
-— 原著锚点：第一编第一章“Teleology in the Psychic Life”，英文译本页20–21；德文原文未核读。
+— 原著锚点：I. Kapitel. Die Seele des Menschen — 3. Zielstrebigkeit im Seelenleben；依据1929年第三版德文全文（初版1927），章节锚点按德文原版。
 
 ## I — 方法论骨架 (Interpretation)
 阿德勒把心理活动理解为朝向目标的动态过程。目标可以是行动者未明确意识到的方向性，不等于当事人有意识制定的计划。行为、情绪、记忆和表达可被视为行动组织的一部分，但单一表现存在多义性。
@@ -90,5 +90,5 @@ related_skills: [cangjie-m274-whole-pattern-synthesis, cangjie-m274-observation-
 
 ## 审计信息
 - **三重验证**：V1 ✓（第一编第一章“Teleology in the Psychic Life”，页20–21）／V2 ✓（自我观察、教育观察、关系理解）／V3 ✓（单一行为不能唯一确定目标，必须用竞争假设检验）
-- **来源文件**：Alfred Adler, Understanding Human Nature, trans. W. Beran Wolfe, Greenberg, 1927；德文原文未核读。
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
 - **蒸馏时间**：2026-12-28
