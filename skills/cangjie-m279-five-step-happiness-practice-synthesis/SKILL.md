@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: 蒸馏者整合流程：综合Chapter 4–14；非Seligman原文程序
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-three-pillars-of-positive-psychology, cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m279-happiness-formula-set-range-adaptation]
+related_skills: [cangjie-m279-three-pillars-of-positive-psychology, cangjie-m279-happiness-formula-set-range-adaptation]
 ---
 
 # 五步幸福实践整合：从测量、优势到意义的后设流程
@@ -106,7 +106,8 @@ related_skills: [cangjie-m279-three-pillars-of-positive-psychology, cangjie-m279
 
 - composes-with: `cangjie-m279-three-pillars-of-positive-psychology`
 - composes-with: `cangjie-m279-happiness-formula-set-range-adaptation`
-- composes-with: `cangjie-m279-happiness-formula-set-range-adaptation`
+
+
 
 ## 审计信息
 
