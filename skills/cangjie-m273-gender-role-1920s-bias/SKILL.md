@@ -2,8 +2,8 @@
 name: cangjie-m273-gender-role-1920s-bias
 description: |
   读到"女性天然适合照料""男人就该主导"这类论断、或要用老书讲现代家庭分工时使用：年代偏见识别与改造——本书成于1920年代，性别角色、婚姻分工、犯罪与性少数的断言带当时偏见；女性主义批评指出其以男性为常态，把女性处境下的策略读成对男性的羡慕。四步：标出文本中的角色断言；问"这是描述还是规定"；用当代证据检验（谁在承担、谁被限制）；把"天然分工"改写为"分工如何被制度与资源塑成"。适用于讲老经典、家教观念、婚姻分工协商、以及避免把偏见当心理学。语言信号：「女人本来就……」「男人不适合带孩子」。英文触发：gendered assumptions in classic texts.；不适用于据此否定原书全部洞见，也不适用于给当代个体贴性别气质标签。
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第 2.2 节限度四；第 2.7 节时代边界与性别论述之争
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第二编：战胜自卑—（三）爱情、婚姻；第三编：超越自卑从孩子抓起—（一）家庭对孩子的影响、（二）孩子在学校的教育；候选原作：What Life Should Mean to You, Chapters VI–VIII and XII；Menschenkenntnis, Allgemeiner Teil, VII. Kapitel；The Science of Living, Chapters VIII and XI（女性主义批评为外部后设视角）
 tags: [psychology, critique, gender, culture, critical-thinking]
 related_skills: [cangjie-m273-edition-provenance-audit, cangjie-m273-structure-vs-cultivation-blindspot, cangjie-m273-cooperation-not-unilateral-yielding]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-edition-provenance-audit, cangjie-m273-structure-v
 # 老书里的"天性"，多半是当年的分工
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **限度**：**性别与婚姻论述带1920年代印记，对女性角色的描述须批判阅读**。（第 2.2 节）
 >
@@ -40,6 +42,8 @@ related_skills: [cangjie-m273-edition-provenance-audit, cangjie-m273-structure-v
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：婚姻合作模型中的分工（第 2.3 节模型六）
 - **问题**：合作概念是否夹带角色预设。
