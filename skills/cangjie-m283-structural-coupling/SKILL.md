@@ -2,21 +2,23 @@
 name: cangjie-m283-structural-coupling
 description: |
   当你需要解释两个或多个系统如何在反复互动中形成结构上的协调，并区分互动历史、单次扰动与外部控制时使用。语言信号：「我们为什么磨合出默契」「长期互动如何改变双方」「环境如何与生命体共同变化」。适用于生物学、组织协作、教育、亲密关系和人机交互的理论分析；跨领域应用须说明系统单位和证据。英文触发：structural coupling; interaction history; congruence.
-source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (Editorial Universitaria / OEA, 1984); English auxiliary translation: *The Tree of Knowledge* (Shambhala, 1987; revised 1992).
-source_chapter: Spanish Chapters IV: La vida de los metacelulares and V: La deriva natural de los seres vivos; social interaction application also relates to Chapter VIII.
+source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (1984); Spanish text checked against Lumen / Editorial Universitaria 2003 edition, ©1984.
+source_chapter: Spanish Chapter IV: La vida de los metacelulares; Chapter V: La deriva natural de los seres vivos; Chapter VIII: Los fenómenos sociales.
 tags: [structural-coupling, interaction-history, adaptation, systems-theory]
 related_skills: [cangjie-m283-trigger-not-instruct, cangjie-m283-natural-drift, cangjie-m283-communication-no-transmission, cangjie-m283-education-as-perturbation]
 ---
 
-# 结构耦合：反复互动如何形成协调关系
+# 结构耦合：反复互动如何形成结构协调与相容关系
 
 ## R — 原著依据 (Reading)
 
-Maturana与Varela在西班牙语第IV—V章讨论生命体与环境之间的结构耦合，并在第VIII章讨论社会现象。结构耦合强调：系统在反复互动中彼此触发变化，各自的变化由其自身结构决定；随着互动历史积累，系统之间可能形成持续的结构协调（congruence）。
+Maturana与Varela在西班牙语第IV章讨论有机体与环境的结构耦合，第V章将其用于解释自然漂变，第VIII章讨论生命体之间的社会耦合。
 
-“结构耦合”不等于双方变得相同，也不意味着一方完全塑造另一方。耦合关系可能是不对称的；只要相关系统的组织得以维持，互动历史就可能继续。若耦合条件不再被维持，系统可能发生解体或关系中断。
+结构耦合指系统在持续互动中发生由自身结构决定的变化，并在互动历史中形成结构上的相容（congruencia）。外部环境或其他系统的变化会触发扰动，但不会像指令一样指定系统内部变化的具体形式。系统与环境可以在各自独立的结构变化中维持相容；若互动变得破坏性并导致自创生中断，生命单位便会失去其组织。
 
-作者对“适应”的用法与常见的可比较适应度概念不同：其重点是生命体与环境之间的耦合关系得以维持。跨学科应用时，必须标明是在使用作者的理论定义，还是现代生物学或组织研究中的其他定义。
+第VIII章进一步讨论多个有机体的反复互动：参与者通过相互触发行为变化，形成社会耦合和行为协调。此类耦合并不要求双方结构相同，也不意味着互动完全对称。
+
+作者对“适应”的用法与常见的可比较适应度概念不同：其重点是生命单位与环境之间的结构相容得以维持。跨学科应用时，必须标明是在使用作者的理论定义，还是现代生物学或组织研究中的其他定义。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -25,7 +27,12 @@ Maturana与Varela在西班牙语第IV—V章讨论生命体与环境之间的结
 1. **系统单位**：明确互动的双方或多方及其边界。
 2. **扰动事件**：记录各方如何触发彼此变化。
 3. **结构变化**：分别说明每个系统依据自身结构发生了什么变化。
-4. **协调历史**：追踪反复互动如何形成可持续的协调关系。
+4. **协调历史**：追踪反复互动如何形成可持续的结构相容或行为协调。
+
+### 两种常见耦合场景
+
+- **有机体—环境耦合**：环境变化和有机体结构变化在互动历史中保持相容；环境不必像另一有机体那样具有对称的互动行为。
+- **有机体—有机体社会耦合**：参与者通过反复相互触发变化，形成行为协调和社会关系。
 
 ### 可迁移原则
 
@@ -33,14 +40,22 @@ Maturana与Varela在西班牙语第IV—V章讨论生命体与环境之间的结
 - 协调不等于相同，也不等于共识。
 - 耦合需要历史，单次互动不足以证明稳定耦合。
 - 耦合关系的维持不自动等于健康、公平或值得保留。
+- 跨到组织或技术领域时，必须证明相应系统确有可识别的结构变化，不能只用“互相影响”代替耦合机制。
 
 ## A1 — 原著中的理论场景 (Past Application)
 
-### 案例：生命体与环境的结构协调（西班牙语Chapter IV、V）
+### 案例：生命体与环境的结构协调（Chapter IV、V）
 
 - **问题**：生命体如何在与环境的持续互动中维持其组织？
-- **原著依据**：第IV—V章将生命体的结构变化、环境互动和自然漂变联系起来。
+- **原著依据**：第IV—V章将生命体的结构变化、环境互动和自然漂变联系起来；环境扰动触发变化，但变化由有机体自身结构决定。
 - **方法论意义**：解释适应时，追踪生命体与环境的互动历史，不把环境当作直接设计生命体的工程师。
+- **边界**：环境不必与有机体具有相同结构或同等行动能力，结构相容也不等于双方完全一致。
+
+### 案例：社会耦合与行为协调（Chapter VIII）
+
+- **问题**：多个有机体如何在反复互动中形成社会关系？
+- **原著依据**：第VIII章讨论生命体之间的反复互动、社会耦合和行为协调。
+- **方法论意义**：需要观察参与者各自的变化及其协调历史，而不是只看一方对另一方的控制。
 - **边界**：本卡不把团队、亲子或供应链的“磨合”说成生物学意义上的自创生；这些是类比应用。
 
 ## A2 — 触发场景 (Future Trigger) ★
@@ -49,6 +64,7 @@ Maturana与Varela在西班牙语第IV—V章讨论生命体与环境之间的结
 2. 解释为什么一方的改变不能直接指定另一方的变化。
 3. 研究人机协作或跨文化沟通的互动历史。
 4. 判断稳定的协调关系是否同时存在不对称和伤害。
+5. 分析有机体与环境如何在各自变化中维持结构相容。
 
 语言信号：
 - 「我们为什么磨合出默契」
@@ -58,10 +74,10 @@ Maturana与Varela在西班牙语第IV—V章讨论生命体与环境之间的结
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-trigger-not-instruct`：扰动卡解释单次互动不直接指令内部变化；本卡追踪反复互动形成的历史关系。
-- 与 `cangjie-m283-natural-drift`：自然漂变卡讨论演化尺度的历史变化；本卡分析系统之间的耦合关系。
-- 与 `cangjie-m283-communication-no-transmission`：沟通卡讨论行为协调；本卡提供更一般的结构互动框架。
-- 与 `cangjie-m283-education-as-perturbation`：教育应用卡把结构耦合用于教学互动。
+- cangjie-m283-trigger-not-instruct：扰动卡解释单次互动不直接指令内部变化；本卡追踪反复互动形成的历史关系。
+- cangjie-m283-natural-drift：自然漂变卡讨论演化尺度的历史变化；本卡分析系统之间的耦合关系。
+- cangjie-m283-communication-no-transmission：沟通卡讨论行为协调；本卡提供更一般的结构互动框架。
+- cangjie-m283-education-as-perturbation：教育应用卡把结构耦合用于教学互动。
 
 ## E — 可执行步骤 (Execution)
 
@@ -80,9 +96,9 @@ Maturana与Varela在西班牙语第IV—V章讨论生命体与环境之间的结
    - 完成标准：至少有一项可观察变化，不只写“互相影响”。
    - 判停条件：只有一方变化资料时，不推断双方都发生了结构变化。
 
-4. **识别协调关系**
-   - 说明哪些行为、接口或响应模式逐渐变得协调。
-   - 完成标准：至少列出两个具体协调指标。
+4. **识别结构相容与行为协调**
+   - 说明哪些行为、接口或响应模式逐渐变得协调，以及是否存在不对称。
+   - 完成标准：至少列出两个具体协调指标，并指出各方如何参与。
    - 判停条件：把表面一致、服从或沉默直接等同于协调时，重新评估。
 
 5. **评估耦合的性质与维持条件**
@@ -90,7 +106,7 @@ Maturana与Varela在西班牙语第IV—V章讨论生命体与环境之间的结
    - 完成标准：说明耦合如何维持、谁承担成本、何时可能解体。
    - 判停条件：用“耦合稳定”替控制、暴力或不公平辩护时，停止该应用。
 
-**整卡完成标准**：明确互动系统、历史、双方变化、协调指标和维持条件。
+**最终交付物**：一份结构耦合分析表，包含系统单位、互动历史、双方变化、结构相容／行为协调指标和维持条件。
 
 ## B — 边界 (Boundary) ★
 
@@ -100,6 +116,7 @@ Maturana与Varela在西班牙语第IV—V章讨论生命体与环境之间的结
 - 将耦合等同于感情深度、共识或道德正当性。
 - 把作者的生物学定义不加说明地套到组织或技术系统。
 - 用“适应是耦合维持”否认关系改善和环境改变的必要。
+- 将有机体—环境耦合误写成两个系统必然对称地改变。
 
 ### 本卡应防止的失败模式
 
@@ -107,23 +124,25 @@ Maturana与Varela在西班牙语第IV—V章讨论生命体与环境之间的结
 - 把单次互动当作长期耦合。
 - 把一方迁就当作双方协调。
 - 把关系稳定误判为健康或公平。
+- 将“互相影响”直接写成有证据的结构变化。
 
 ### 容易混淆的邻近方法论
 
 - **结构耦合与社会交换**：耦合不要求双方收益相等或最优。
 - **耦合与依赖**：持续互动不自动意味着相互支持。
 - **适应与适应度**：作者的适应概念不能直接等同于现代种群遗传学指标。
+- **有机体—环境耦合与社会耦合**：前者不要求环境像另一有机体一样行动，后者强调参与者之间的反复行为协调。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m283-trigger-not-instruct`
-- composes-with: `cangjie-m283-natural-drift`
-- related-to: `cangjie-m283-communication-no-transmission`
-- applied-in: `cangjie-m283-education-as-perturbation`
+- composes-with: cangjie-m283-trigger-not-instruct
+- composes-with: cangjie-m283-natural-drift
+- related-to: cangjie-m283-communication-no-transmission
+- applied-in: cangjie-m283-education-as-perturbation
 
 ## 审计信息
 
-- **原著依据**：西班牙语Chapter IV、V、VIII；英译本辅助对照。
+- **原著依据**：西班牙语第IV章“ La vida de los metacelulares”、第V章“ La deriva natural de los seres vivos”及第VIII章“Los fenómenos sociales”；已用完整西班牙语2003年版核对正文。
 - **方法归属**：四要素分析和五步流程为蒸馏者操作化；“贴合／迁就／停滞”不作为作者原词。
-- **证据边界**：1984年西班牙语全文未取得；跨领域应用属于类比，需另查相应领域实证。
+- **证据边界**：完整核对本为Lumen／Editorial Universitaria 2003年版，版权页标注©1984；未取得1984年首版扫描。跨领域应用属于类比，需另查相应领域实证。
 - **修订时间**：2026-12-29
