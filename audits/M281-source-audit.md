@@ -60,7 +60,7 @@
 
 - 英文原版开篇与目录：https://www.socialpsychology.org/download/14585/Socialopeningpages.pdf
 - 原版书目信息：Crown Publishers, 2013, ISBN 978-0-307-88909-6。
-- Woo, C.-W. et al. (2014). Distinct brain systems support the discrimination of social from physical pain. *Nature Communications*, 5, 5380. https://doi.org/10.1038/ncomms6380
+- Woo, C.-W. et al. (2014). Separate neural representations for physical pain and social rejection. *Nature Communications*, 5, 5380. https://doi.org/10.1038/ncomms6380
 - Poldrack, R. A. (2006). Can cognitive processes be inferred from neuroimaging data? *Trends in Cognitive Sciences*, 10(2), 59–63. https://doi.org/10.1016/j.tics.2005.12.004
 - Hickok, G. (2014). *The Myth of Mirror Neurons: The Real Neuroscience of Communication and Cognition*. W. W. Norton.
 - Henrich, J., Heine, S. J., & Norenzayan, A. (2010). The weirdest people in the world? *Behavioral and Brain Sciences*, 33(2–3), 61–83. https://doi.org/10.1017/S0140525X0999152X
