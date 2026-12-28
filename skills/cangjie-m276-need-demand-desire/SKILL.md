@@ -2,8 +2,8 @@
 name: cangjie-m276-need-demand-desire
 description: |
   一项要求被满足后仍不断出现新的保证、承诺或确认，双方把所有问题都当成可直接满足的需求。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: 《文集 Écrits》 雅克·拉康（1966）
-source_chapter: 《主体的颠覆与弗洛伊德无意识中的欲望辩证法》（1960）；《治疗的方向及其权力原则》（1958）
+source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_chapter: Subversion du sujet et dialectique du désir dans l'inconscient freudien (1960)；La direction de la cure et les principes de son pouvoir (1958)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-subject-desire-graph, cangjie-m276-unconscious-signifier-structure]
 ---
