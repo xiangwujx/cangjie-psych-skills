@@ -3,7 +3,7 @@ name: cangjie-m271-mastery-first-intervention
 description: |
   要真正改变一个人（或自己）的信念时使用：掌握经验优先——最有效的不是鼓励而是"让他真的做成一次"，且成功要满足三条：可完成（分级到他能做到）、可见证（差别当场看得见）、可归因于策略（"我用了这个方法"而非"我运气好"）。四步：把任务降到他现有水平之上一点点；提供最小协助让他完成；当场指出"你做了什么导致成功"；撤掉协助让他再做一次升一级。适用于带新人、家教、康复训练、戒烟减重、技能学习。不适用于技能完全缺失（先训练）、也无法替代物质与制度支持。语言信号：「怎么鼓励都没用」「他就是不上手」「再来一次又不行了」。英文触发：mastery experience, guided mastery。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 3 节表 2；第 4 节操作四；第 5 节最强部分
+source_chapter: Chapter 3: Sources of Self-Efficacy（Enactive Mastery Experience）；Chapter 8: Clinical Functioning（guided mastery applications）
 tags: [psychology, intervention, teaching, management, method]
 related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-believable-success-threshold, cangjie-m271-guided-mastery-scaffold]
 ---
