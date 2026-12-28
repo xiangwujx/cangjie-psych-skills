@@ -2,7 +2,7 @@
 name: cangjie-m282-premise-audit-brain-development
 description: |
   要使用"发展认知神经科学"的结论做决策前使用：前提审计五问——①是否默认脑区激活变化能透射功能特化；②是否默认损伤双分离能裁决先天与经验；③是否默认组织学时程对心理窗口有指示力；④是否默认三阵营穷尽了理论空间；⑤是否默认读者/你已补上被压缩的证据等级。五条都是本书隐含的默认，若不成立，结论就要打折。四步：逐条问"这里默认了什么"；给每条打"成立/存疑/不成立"；只保留经得起审计的部分；把打折后的结论写进决策。适用于引用脑科学做方案、评估课程与产品、写报告、评审提案。不适用于把审计变成拖延。语言信号：「这个结论能直接用吗」。英文触发：premise audit.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 7.2 节
 tags: [psychology, johnson, premises, critique, decision]
 related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-cross-level-transfer, cangjie-m282-neuroconstructivism-multi-level]
