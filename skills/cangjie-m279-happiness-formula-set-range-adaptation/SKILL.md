@@ -31,14 +31,10 @@ related_skills: [cangjie-m279-past-satisfaction-gratitude-forgiveness, cangjie-m
 
 ### 案例 1：幸福设定范围（2002年原著材料）
 - **问题**：第四章讨论遗传倾向和长期幸福水平的相对稳定性，同时强调设定范围不是完全不可改变的单点。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例 2：可改变的自主活动（2002年原著材料）
 - **问题**：作者把过去的感恩与宽恕、未来的乐观解释风格、当下的愉悦与投入，以及优势使用纳入V，而不是只建议改变外部条件。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例使用纪律
@@ -61,7 +57,7 @@ related_skills: [cangjie-m279-past-satisfaction-gratitude-forgiveness, cangjie-m
 - “幸福有固定的50%基因”
 - “环境只能影响8%”
 - “我天生不幸福，改不了”
-- 英文触发：happiness formula set range adaptation；authentic happiness；positive psychology。
+- 英文触发：happiness formula set range adaptation。
 
 - 「结婚一定让人更幸福」
 - 「幸福者更容易结婚吗」
