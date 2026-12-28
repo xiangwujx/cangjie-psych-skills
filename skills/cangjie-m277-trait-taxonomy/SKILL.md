@@ -2,8 +2,8 @@
 name: cangjie-m277-trait-taxonomy
 description: |
   人格描述混合能力、情绪风格和兴趣动机，或把个体独有内容当作人人可比维度。 使用本技能：特质分类：能力、气质、动力与共同／独特特质。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。
-source_book: The Scientific Analysis of Personality — Raymond B. Cattell (1965)
-source_chapter: 第2章 pp.28–29；第3章
+source_book: "The Scientific Analysis of Personality — Raymond B. Cattell (1965; English; 12 chapters; Penguin 1965 record: 395 p.; accessible Routledge/Transaction reprint sample: page anchors preserved, index to p.397)"
+source_chapter: Chapter 2 — The Formation of Personality by Environment and Heredity (pp.28–29); Chapter 3 — Personality Structure: The Larger Dimensions (pp.53–76)
 tags: [psychology, cattell, personality, measurement, methodology]
 related_skills: [cangjie-m277-heritability-environment-boundary, cangjie-m277-personality-learning-mechanisms, cangjie-m277-factor-analysis-inference]
 ---
