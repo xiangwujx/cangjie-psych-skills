@@ -89,6 +89,6 @@ related_skills: [cangjie-m274-whole-pattern-synthesis, cangjie-m274-observation-
 - composes-with: cangjie-m274-social-context-reading
 
 ## 审计信息
-- **三重验证**：V1 ✓（第一编第一章“Teleology in the Psychic Life”，页20–21）／V2 ✓（自我观察、教育观察、关系理解）／V3 ✓（单一行为不能唯一确定目标，必须用竞争假设检验）
-- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
+- **三重验证**：V1 ✓（I. Kapitel. Die Seele des Menschen — 3. Zielstrebigkeit im Seelenleben；德文第三版1929，初版1927）／V2 ✓（自我观察、教育观察、关系理解）／V3 ✓（单一行为不能唯一确定目标，必须用竞争假设检验）
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
