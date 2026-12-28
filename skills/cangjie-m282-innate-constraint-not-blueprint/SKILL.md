@@ -2,7 +2,7 @@
 name: cangjie-m282-innate-constraint-not-blueprint
 description: |
   有人把"交互式特异化"读成"什么都是后天教的、先天无关"，或反过来把先天当剧本时使用：交互≠白板——交互式特异化预设了先天机制约束（引导机制、修剪的时间表、注意偏好），只是拒绝"先天决定功能定位"；正确的表述是"蓝图只画骨架，经验写满细节，交互决定分野"。四步：分清"约束"与"定位"（前者是初始偏向与时间表，后者是成品分工）；找出可观察的初始约束；找出交互如何把约束变成分工；拒绝两种极端表述。适用于教育理念辩论、教养方式争论、政策话语、天赋与努力的通俗表达。不适用于用"约束"为不投入找理由。语言信号：「都是后天教的」。英文触发：constraint is not blueprint.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 10 章；第 7.5 节误读一
 tags: [psychology, johnson, innateness, constraint, debate]
 related_skills: [cangjie-m282-interactive-specialization, cangjie-m282-three-views-triage, cangjie-m282-top-heavy-debate]
