@@ -1,7 +1,7 @@
 ---
 name: cangjie-m271-three-misreadings-guard
 description: |
-  听到"自我效能"就想到"自信、正能量、多表扬、想就能成"时使用：三种误读防火墙——①自负≠自信（效能是任务级能力信念，不是自我评价高低）②提高效能不是多表扬（说服是最弱一源，且与经验冲突会反噬）③相信不等于做到（技能与条件缺失时提信心只制造盲目自信）。四步：识别对方踩的是哪一条；给出对应的纠正句；换成可核查的问法（任务级？有事例？条件具备吗）；再决定是否干预。适用于培训开场纠偏、读书会导读、家长与老师观念纠正、以及自我检视。不适用于已经理解区分只求操作细节的场合。语言信号：「要有自信」「多鼓励就好了」「相信自己就能做到」。英文触发：common misreadings of self-efficacy。
+  听到“自我效能就是自信”“多表扬就能提高效能”“相信就一定能做到”时使用：常见误读检查。分别核对任务级能力信念、四类效能信息来源，以及实际技能和环境条件。言语劝说可以提供支持，但不能替代可信的掌握经验；其作用取决于信息可信度与情境。适用于培训导读、教学沟通、读书会和理论纠偏。不适用于把纠偏变成对他人的标签。语言信号：「多鼓励就好了」「相信自己就能做到」。英文触发：self-efficacy misconceptions.
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
 source_chapter: Chapter 2: The Nature and Structure of Self-Efficacy；Chapter 3: Sources of Self-Efficacy；Chapter 4: Mediating Processes
 tags: [psychology, concept, teaching, communication, critical-thinking]
