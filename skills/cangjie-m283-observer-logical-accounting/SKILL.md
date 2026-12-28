@@ -1,131 +1,130 @@
 ---
 name: cangjie-m283-observer-logical-accounting
 description: |
-  当两份"事实陈述"互相否定、无法裁决谁对，而你又不愿滑向"各说各话"时使用：观察者逻辑记账——一切所说皆为某人所言；每说一句，都要记下：谁在说、在什么域中说、依什么区分说、为回答什么问题说。四步：给这句话记账（说话人/域/区分/提问）；把对立的另一句也记账；比较两边是否在回答同一个问题；若不同，就重设问题而不是辩论事实。适用于部门争执、专家意见冲突、跨文化误解、评审会上的对立结论、把"客观"从"无立场"改写为"可被他人重复"。不适用于拿"都是主观"当挡箭牌。语言信号：「事实摆在这里」。英文触发：logical accounting.
-source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
-source_chapter: Spanish Chapters I: Conocer el conocer and VI: Dominios conductuales; the English revised edition's concluding material is a separate cross-reference, not Spanish Chapter 10.
-tags: [psychology, maturana, epistemology, conflict, framing]
-related_skills: [cangjie-m283-certainty-suspension, cangjie-m283-razor-edge, cangjie-m283-three-misreadings]
+  当你需要审查一个知识主张是否把观察者、观察条件和使用的区分隐藏起来时使用。语言信号：「是谁在这样描述」「观察者的立场影响了什么」「事实描述中有哪些未说明的区分」。适用于科学研究、哲学论证、政策分析和跨文化沟通；不把观察者参与误解为事实完全主观。英文触发：observer inclusion; distinctions; observer-dependent description.
+source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (Editorial Universitaria / OEA, 1984); English auxiliary translation: *The Tree of Knowledge* (Shambhala, 1987; revised 1992). Later Maturana's “objectivity in parentheses” is supplementary, not automatically attributed to the 1984 book.
+source_chapter: Spanish Chapter I: Conocer el conocer; related discussion in Chapters VI and IX. Later terminology “objectivity in parentheses” requires separate source attribution.
+tags: [observer, epistemology, distinctions, objectivity, scientific-description]
+related_skills: [cangjie-m283-generative-explanation, cangjie-m283-certainty-suspension, cangjie-m283-languaging-recursive, cangjie-m283-love-normative-gap]
 ---
 
-# 每句话都要记一笔账
+# 观察者纳入：把描述者与其区分写进解释
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 【据英译本转译；非西班牙语原文】"Everything said is said by someone. Every reflection brings forth a world." 一切所说，皆为某人之言。每一次反思都带来一个世界。（第 1 章〈A CRYING SHAME〉）
->
-> **逻辑记账**：每说一句，都问"这句话是谁说的、在什么域中说的、其操作依何区分"。发现两个说法互相矛盾时，不裁判哪方为真，而是追问它们是否属于不同域。（第 5.1 节；第 6 章）
->
-> 观察者是通过区分把某物作为统一体从背景中分离、并能描述其操作与历史的生命统一体；科学是观察者在共同语言域中所做的可重复操作。（第 3.3 概念表）
+Maturana与Varela在西班牙语第I章讨论认识者与观察者。英译本中的关键表述是“everything said is said by an observer”：任何描述都由某个观察者在特定区分和语言域中作出。
 
-— 第 1、6、10 章
+这不等于事实完全主观，也不意味着观察者可以任意决定结果。观察者的生物结构、经验、语言和观察条件会影响其能够作出的区分；同时，描述仍然受到对象、互动结果和共同体检验的约束。
 
----
+需要注意，“objectivity in parentheses（括号中的客观性）”是Maturana在其他后续文本中进一步发展的术语，不能在未核对的情况下写成1984年《知识之树》的原著章节标题或原句。
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**先说清是谁在说，再谈对不对。**
+### 观察者逻辑记账的五项内容
 
-| 记账项 | 问什么 |
-|---|---|
-| 谁 | 哪个位置、哪种训练 |
-| 什么域 | 哪种处境、哪种尺度 |
-| 依何区分 | 他拿什么划出了这个对象 |
-| 答什么问题 | 他其实在回答哪一问 |
+1. **观察者是谁**：个人、研究团队、机构或共同体。
+2. **观察条件是什么**：时间、工具、任务、环境和资料来源。
+3. **使用了哪些区分**：分类、变量、边界和评价标准。
+4. **描述属于哪个域**：生物学、心理学、社会学、伦理或制度描述。
+5. **如何接受检验**：他人能否复核观察过程和推论。
 
-两条纪律：
-- **不裁判真假，先判是否同域**。很多"矛盾"是两问两答。
-- **客观＝可重复，不是无立场**。这是作者给"客观"的重写。
+### 可迁移原则
 
----
+- 不隐藏描述者的位置。
+- 不把观察者的区分冒充为对象天然自带的分类。
+- 观察者参与不等于事实任意。
+- 跨领域论证必须说明从一个描述域转到另一个描述域的理由。
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著中的理论线索 (Past Application)
 
-### 案例：剃刀边缘的两个域（第 6 章）
-- **问题**："知识是表征"与"知识是主观构造"互相否定，怎么破。
-- **方法论的使用**：把"系统内部动力学"与"系统—环境互动史"分置两域描述。
-- **结论**：两句都对，只是在不同的域里说。
-- **结果**：把假两难改写成"在哪个域描述"的问题。
+### 案例：观察者与认识活动（西班牙语Chapter I）
 
----
+- **问题**：科学描述能否完全排除观察者？
+- **原著依据**：第I章把认识活动与观察者的区分联系起来，要求反思认识者如何参与描述。
+- **方法论意义**：研究者应说明观察条件、概念区分和推论方式。
+- **边界**：这不是说观察结果没有客观约束，也不是说所有观点同样正确。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
-### 用户会在什么情境下需要此 skill？
+1. 审查论文中的变量、分类和测量标准。
+2. 讨论科学事实是否独立于观察者。
+3. 分析政策或制度文件如何定义“问题”。
+4. 处理跨文化、跨学科争论中的概念差异。
 
-1. 部门争执：两边都拿数据，结论相反。
-2. 专家意见冲突：临床 vs 统计、工程 vs 运营。
-3. 跨文化误解：同一句话在两套传统里意思不同。
-4. 评审会：一句"不符合标准"与一句"这是创新"。
-5. 想给"客观"一个可操作的定义。
-
-### 语言信号（出现这些就应激活）
-
-- 「事实摆在这里」「数据不会说谎」
-- 「他根本不客观」
-- 英文：let's be objective
+语言信号：
+- 「是谁在这样描述」
+- 「观察者的立场影响了什么」
+- 「事实描述中有哪些未说明的区分」
+- 英文：observer inclusion; distinctions; observer-dependent description.
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-certainty-suspension` 的区别：那张先松开确信；这张给记账的完整格式。
-- 与 `cangjie-m283-razor-edge` 的区别：那张给出两极之间的位置；这张给记账工具。
-- 与 `cangjie-m283-three-misreadings` 的区别：那张纠三种读法。
-
----
+- 与 `cangjie-m283-generative-explanation`：生成性解释卡检查机制和观察检验；本卡先检查观察者如何定义现象。
+- 与 `cangjie-m283-certainty-suspension`：确定性卡用于暂缓过早封闭判断；本卡要求具体列出观察者和区分。
+- 与 `cangjie-m283-languaging-recursive`：语言卡讨论共享语言域如何形成；本卡讨论观察者如何使用语言作出描述。
 
 ## E — 可执行步骤 (Execution)
 
-1. **抄原句**：把 A 方那句"事实"逐字写下。
-   - 完成标准：一句原话。
-2. **记账 A**：谁／什么域／依何区分／答什么问题。
-   - 完成标准：四项齐全。
-3. **记账 B**：同法处理对立那句。
-   - 完成标准：四项齐全。
-4. **比提问**：两句在回答同一个问题吗？
-   - 完成标准：是/否＋理由。
-5. **处置**：同域→比证据；不同域→重设问题或并列陈述。
-   - 完成标准：一句结论，说明走哪条路。
-6. **复查**：是否把记账变成"都是主观"。
-   - 判停条件：出现"反正各有各的道理"就收工 → 停，回到第 5 步；若无法指出任何可重复操作 → 补证。
+1. **标明观察者**
+   - 写明谁收集资料、作出区分和形成结论。
+   - 完成标准：观察者位置与角色清楚。
+   - 判停条件：把机构、算法或研究团队的判断写成无主体的“事实”时，补充责任主体。
 
----
+2. **记录观察条件**
+   - 记录工具、样本、时间、情境和资料来源。
+   - 完成标准：关键观察条件可复核。
+   - 判停条件：观察条件缺失且可能影响结果时，不作强结论。
+
+3. **列出使用的区分**
+   - 记录变量定义、分类规则、边界和评价标准。
+   - 完成标准：每项关键区分都有操作定义。
+   - 判停条件：分类标准未说明时，不把分类结果当作自然事实。
+
+4. **检查描述域转换**
+   - 判断论证是否从生物学描述跳到心理、社会或伦理结论。
+   - 完成标准：跨域转换有明确桥梁和证据。
+   - 判停条件：从事实描述直接推出规范义务时，要求补足价值前提。
+
+5. **进行共同体复核**
+   - 让其他观察者检查资料、区分和推论是否可复现或可讨论。
+   - 完成标准：存在独立复核或明确的争议记录。
+   - 判停条件：结论只依赖单一观察者不可复核的直觉时，降低证据等级。
+
+**整卡完成标准**：观察者、条件、区分、描述域和复核方式均有明确记录。
 
 ## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 
-- 用它取消事实核查（有些分歧就是一方错了）。
-- 用它为权力上位者的说法加权（记账不等于中立）。
-- 把它读成相对主义（作者明确否认）。
-- 在需要快速处置的现场做完整记账。
+- 用观察者参与否认外部事实和证据约束。
+- 把“所有描述都由观察者作出”解释为“所有描述都同样正确”。
+- 未核对后续文献就把“括号中的客观性”写成1984年原著术语。
+- 以观察者反思替代数据质量和研究设计审查。
 
-### 作者在书中警告的失败模式
+### 本卡应防止的失败模式
 
-- **"不能读成'各说各话'；也不意味着'世界不存在'；它要求说明'同一传统中的一致性'如何可能"**（第 3.3 概念表"观察者—区分"边界栏）。
-- **"承认循环是方法，并不能同时使循环成为证据"**（7.1 第五条）——作者以"可重复、一致、生成性"作答，但这一超越个别观察者的标准未获独立说明。
-- **"共同语言域中的一致"如何区别于"约定主义"，仍需更强的科学客观性理论**（4.6 采纳栏）。
-
-### 作者的盲点 / 时代局限
-
-- 未讨论科学共同体中的权力、经费与发表机制如何影响"可重复"。
-- 未给记账的可操作模板（本卡的四项为解析者整理）。
+- 隐藏观察者位置。
+- 把分类和区分伪装成自然给定。
+- 将描述域之间的跳跃当作无需说明。
+- 将观察者依赖误读为主观任意。
 
 ### 容易混淆的邻近方法论
 
-- 与「图尔敏论证模型」互补：那给论证结构，本 skill 给说话人位置。
-- 与「视角主义」相近但不同：本书不放弃"可重复"这一硬标准。
-- 与「二阶控制论」同源：冯·福斯特把观察者写进系统描述，本书承之。
-
----
+- **观察者参与与主观主义**：前者要求说明描述条件，后者是更强的本体论主张。
+- **客观性与无观察者视角**：可复核性不要求假定完全无视角的观察者。
+- **区分与虚构**：区分由观察者作出，不代表其没有经验约束。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m283-certainty-suspension`（先松手）
-- composes-with: `cangjie-m283-razor-edge`（两域之间）
-- composes-with: `cangjie-m283-three-misreadings`（读法纠偏）
+- composes-with: `cangjie-m283-generative-explanation`
+- composes-with: `cangjie-m283-certainty-suspension`
+- related-to: `cangjie-m283-languaging-recursive`
+- audited-by: `cangjie-m283-love-normative-gap`
 
 ## 审计信息
-- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（第 1 章金句 3 英译本文字核验；西班牙语原文未核；5.1 逻辑记账整段；第 6 章剃刀边缘；3.3 观察者条；7.1 第五条；4.6 采纳栏）／V2 ✓（可外推至部门争执、专家冲突、跨文化、评审、客观性定义）／V3 ✓（"抄原句＋记账 A＋记账 B＋比提问＋处置"，与"事实摆在这里"相比给格式）
-- **证据边界说明**：中译为解析稿自译；四项记账栏为解析者据 5.1 整理
-- **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **原著依据**：西班牙语Chapter I；英译本辅助对照。
+- **外部术语边界**：“objectivity in parentheses”须回到Maturana后续著作单独核验。
+- **方法归属**：五项观察者记账和五步流程为蒸馏者操作化。
+- **证据边界**：1984年西班牙语全文未取得；引文按英译本辅助核对，西班牙语原句待核。
+- **修订时间**：2026-12-29
