@@ -1,7 +1,7 @@
 ---
 name: cangjie-m272-rebt-vs-ct-division
 description: |
-  要在几种认知疗法之间选一个、或解释"它们有什么不一样"时使用：REBT 与 CT 的分工——两者几乎同时成形，是 CBT 的两条源头：REBT 主打"评价性信念"（必须、应该），CT 主打"推断性信念"（表层自动思维、预测、归因）。四步：判断问题属于哪一层（"我要求世界必须公平"还是"我推断他讨厌我"）；按层选技术；两层都有则先处理评价层再处理推断层；记录两类信念各自的触发场景。适用于选疗法、写比较文章、督导讨论、以及自查"我该改要求还是改推断"。不适用于把两者对立成门派之争。语言信号：「认知疗法都差不多吧」「REBT 和 CBT 什么关系」。英文触发：evaluative vs inferential beliefs。
+  需要比较REBT与认知疗法（CT）时使用：理论焦点比较。可比较REBT对绝对化要求、评价性信念和情绪后果的强调，与CT对自动思维、认知偏差和图式的分析；两者在实际治疗中有交叉，不是互斥分工。适用于理论比较、治疗方案讨论和论文写作。不适用于用单一问题类型决定唯一疗法。语言信号：「REBT和CT有什么区别」「它们是不是一回事」。英文触发：REBT and cognitive therapy comparison.
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 3: Theory; Chapter 5: Evaluation; Beck’s theoretical comparisons/criticisms are external sources and the division is not exclusive
 tags: [psychology, cbt, theory, comparison, method]
@@ -65,20 +65,18 @@ related_skills: [cangjie-m272-three-disputations, cangjie-m272-find-the-must-sen
 
 ## E — 可执行步骤 (Execution)
 
-1. **写两句**：要求句与推断句。
-   - 完成标准：各一句。
-2. **分层**：属哪一层。
-   - 完成标准：标注。
-3. **选工具**：驳斥／证据检验。
-   - 完成标准：各配一项。
-4. **排顺序**：先评价后推断。
-   - 完成标准：一个顺序。
-5. **记录触发**：哪类场景出哪层。
-   - 完成标准：一张表。
-6. **复评**：单层处理是否复发。
-   - 判停条件：障碍特异症状明显 → 需专门模型；把两派对立 → 停。
-
----
+1. **界定问题**：写清个案或理论讨论的具体目标。
+   - 完成标准：一个问题。
+2. **记录解释性认知**：包括自动思维、预测和归因。
+   - 完成标准：一条具体认知。
+3. **记录评价性信念**：包括要求、灾难化和整体贬低。
+   - 完成标准：一条具体信念。
+4. **比较理论工具**：分别说明REBT与CT可能采用的分析和技术。
+   - 完成标准：不把两者设为互斥。
+5. **按个案选择**：结合证据、目标、偏好和治疗者能力。
+   - 完成标准：说明选择理由。
+6. **复核结果**：检查认知、情绪和行为变化。
+   - 判停条件：需要专门诊断或创伤模型 → 补充相应评估，不用流派标签替代。
 
 ## B — 边界 (Boundary) ★
 
