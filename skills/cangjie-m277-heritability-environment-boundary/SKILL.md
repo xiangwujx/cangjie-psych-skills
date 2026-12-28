@@ -3,7 +3,7 @@ name: cangjie-m277-heritability-environment-boundary
 description: |
   把遗传率解释成某个人有多少比例由基因决定，或据此推断个体命运时使用：遗传与环境推断边界。区分群体方差、家庭内外差异、遗传—环境相关和个体发展可能性；MAVA只作为历史方法模型，并列同期方法学批评。适用于研究结果解读。不适用于用遗传率作个体预测或政策正当化。语言信号：「遗传率能说明个人吗」「环境能改变多少」。英文触发：heritability, MAVA.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
-source_chapter: Chapter 2 — The Formation of Personality by Environment and Heredity (pp.32–51)
+source_chapter: Chapter 2 — The Formation of Personality by Environment and Heredity (pp.32–51); external method source: Cattell (1960), “The Multiple Abstract Variance Analysis Equations and Solutions”; contemporaneous critique: Loehlin (1965), “Some Methodological Problems in Cattell’s Multiple Abstract Variance Analysis”
 tags: [psychology, cattell, personality, measurement, methodology]
 related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-factor-analysis-inference, cangjie-m277-psychometric-source-triangulation]
 ---
@@ -102,6 +102,10 @@ related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-fact
 - composes-with: `cangjie-m277-factor-analysis-inference`
 
 ## 审计信息
+- **版本校正**：本卡对应 *The Scientific Analysis of Personality*（1965），不是1957年 *Personality and Motivation: Structure and Measurement*。
+- **页码依据**：章名与页码锚点依据1965年作品目录及可得重印样章；Penguin 1965书目记录395页，Routledge/Transaction重印样章页码延伸至397，引用时注明具体版本。
+- **正文范围**：样章不是全书；R/A1已区分正文片段已核、目录级锚点和蒸馏者构造步骤，不宣称完整逐页核读。
+
 
 - **三重验证**：V1 ✓（Chapter 2 目录与页码锚点；MAVA方法细节另据Cattell 1960外部论文）／V2 ✓（遗传率被误用于推断单一个体时，启动群体方差与个体命运的区分）／V3 ✓（Loehlin 1965同期批评用于限制模型确定性）。
 - **来源文件**：Cattell 1965本书第二章；Cattell 1960 MAVA论文；Loehlin 1965方法批评论文；M277原有卡片仅作审计线索。
