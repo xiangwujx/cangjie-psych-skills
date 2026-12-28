@@ -2,8 +2,8 @@
 name: cangjie-m273-organ-compensation-direction
 description: |
   某人因某个"短板"（身高、口吃、家境、学历、疾病、外貌）而走极端时使用：器官缺陷与补偿方向——缺陷会启动补偿，但补偿不是自动变好：方向由生活计划决定，可走向能力（练本事）、支配（压别人），也可走向退缩（不做以免失败）。四步：找出他的短板；问他为这个短板做过什么；按三向归类；只在"能力型"那条路上加资源，对"支配型""退缩型"先改目标。适用于自卑与过度补偿、完美主义、职场较劲、家长逼孩子补短板、以及自我盘点。不适用于把缺陷当借口，也不能用"你只是自卑"否定真实劣势。语言信号：「我这辈子就输在这上面」「我一定要证明给他们看」。英文触发：organ inferiority compensation。
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第一编"心灵与肉体"、"自卑感与优越感"；模型二、模型三
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第一编：自卑与超越—（二）心灵与肉体、（三）自卑感与优越感；候选原作：Menschenkenntnis, Allgemeiner Teil, V. Kapitel — Minderwertigkeitsgefühl und Geltungsstreben；The Science of Living, Chapters II–III；What Life Should Mean to You, Chapter III（主题对应，未逐段确认）
 tags: [psychology, adlerian, motivation, coaching, diagnosis]
 related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-mind-body-one-process, cangjie-m273-personality-shaping-goal-switch]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-mind-bo
 # 短板会逼你补偿，但方向不一定对
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **核心命题二**：**器官的缺陷会引发补偿，而补偿的方向由生活计划决定**〔锚点：第一编"心灵与肉体"〕。
 >
@@ -41,6 +43,8 @@ related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-mind-bo
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：汇报焦虑的职员（第 2.3 节迁移演示一）
 - **问题**：以"必须完美"补偿不足感。
