@@ -90,5 +90,5 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-observation-t
 
 ## 审计信息
 - **三重验证**：V1 ✓（第一编第八章页107–114）／V2 ✓（家庭关系理解、教养反思、成人自我回顾）／V3 ✓（同一排行存在不同发展路径，家庭事实与主观解释必须区分）
-- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
