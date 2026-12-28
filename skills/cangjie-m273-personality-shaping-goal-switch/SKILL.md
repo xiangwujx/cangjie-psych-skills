@@ -12,6 +12,8 @@ related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-meaning
 
 ## R — 原著理论与操作化边界
 
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；source_chapter所列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
+
 选编本第二编“塑造个性”与阿德勒关于生活风格、目标和人格统一性的讨论相对应。候选原作包括 *Menschenkenntnis* 第六章“Die Vorbereitung auf das Leben”、*The Science of Living* 第四章“The Style of Life”，以及 *What Life Should Mean to You* 第一章“The Meaning of Life”。具体段落尚未逐一比对。
 
 阿德勒的“生活风格”涉及个体对自身、他人和世界的整体解释，以及相应目标和行为模式；它不能简化为一个可以随时更换的单一目标，也不能把人格改变说成只要换一句目标陈述即可。本卡的“从证明自己转向完成任务”是实践性重构练习，不是阿德勒原著规定的改变公式。
@@ -33,6 +35,8 @@ related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-meaning
 ---
 
 ## A1 — 迁移示例（自建目标重构，非原著案例）
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 示例：工作中反复与同事争胜
 - **观察**：记录争执出现的任务、关系和实际后果。
