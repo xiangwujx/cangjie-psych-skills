@@ -91,6 +91,6 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-obs
 - composes-with: cangjie-m274-early-memory-context
 
 ## 审计信息
-- **三重验证**：V1 ✓（引言，英文译本页11–14）／V2 ✓（长期行为理解、个案概念化、自我反思）／V3 ✓（整体模式必须同时容纳连续性与变化证据，不能由单点倒推人格）
-- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
+- **三重验证**：V1 ✓（Einleitung; I. Kapitel. Die Seele des Menschen；德文第三版1929，初版1927）／V2 ✓（长期行为理解、个案概念化、自我反思）／V3 ✓（整体模式必须同时容纳连续性与变化证据，不能由单点倒推人格）
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
