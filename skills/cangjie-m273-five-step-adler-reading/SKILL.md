@@ -2,8 +2,8 @@
 name: cangjie-m273-five-step-adler-reading
 description: |
   要真正把一本通俗心理学"读懂并用上"时使用：《灵魂与情感》专属五步解析流程——①辨版本与出处（篇目溯源表）②抓意义设定（意义假设句）③读情感的功能（情感功能表）④用记忆与生活史验证（一致性证据）⑤迁移到关系任务（干预与反证清单）。每一步都有产出物与质量检查点。五步：溯源→抓意义→读功能→验生活史→迁关系。适用于读书会带读、教学备课、自助分析、以及把书里的话变成可执行方案。不适用于只求金句或情节的阅读，也不能跳过第一步直接引用。语言信号：「这本书怎么读才有用」「读完就忘」。英文触发：structured reading protocol.
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第 2.4 节五步解析流程
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 全书五编：本卡为蒸馏者自建的选编本阅读流程，无单一阿德勒原著章节
 tags: [psychology, reading, method, teaching, planning]
 related_skills: [cangjie-m273-edition-provenance-audit, cangjie-m273-emotion-as-purpose-probe, cangjie-m273-teleology-falsifiability-guard]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-edition-provenance-audit, cangjie-m273-emotion-as-
 # 五步读法：每步都要出一件东西
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **第一步，辨版本与出处**：确认版本，逐篇判断属原书章节、讲演记录还是编译者综述。产出：**篇目溯源表**。检查点：**无出处者一律标注"待核"**。
 >
@@ -45,6 +47,8 @@ related_skills: [cangjie-m273-edition-provenance-audit, cangjie-m273-emotion-as-
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：汇报焦虑者的完整走查（第 2.3 节迁移演示一）
 - **问题**：从读到用怎么落地。
