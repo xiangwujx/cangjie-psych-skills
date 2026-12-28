@@ -3,7 +3,7 @@ name: cangjie-m270-violation-of-expectation-check
 description: |
   要测"知道但做不出"时使用：违背预期范式——不去要求对方做出动作（那个通道可能被运动、注意、记忆卡住），而是给"不可能/应意外"的情境，看他是否"多看一眼"。四步：设计两个版本（合理版与不可能版）；只观察反应（注视时长、表情、指向、停顿）；比较两者差异；差异显著则支持"已有预期"，不显著则不能下结论。适用于婴幼儿研究、宠物认知、产品可用性（用户是否预期某处可点）、以及给自己验"我到底懂不懂"。不适用于需要专业设备的精确实验，也不能把"多看一眼"直接读成"惊讶"（也可能是新奇偏好）。语言信号：「他好像知道」「可是他说不出来」。英文触发：violation of expectation, looking time。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 6 节四后半；第 7 节具名反方鲍尔吉永；第 9 节自检五
+source_chapter: 第四章：第四阶段（后续违背预期研究为1987年以后外部研究，不属于1936年原著）
 tags: [method, assessment, experiment, cognition, fairness]
 related_skills: [cangjie-m270-capability-vs-performance, cangjie-m270-object-permanence-means-end-coin, cangjie-m270-three-controversy-sorting]
 ---
