@@ -3,7 +3,7 @@ name: cangjie-m271-attribution-to-strategy
 description: |
   失败之后要决定"这次失败伤不伤信念"时使用：策略归因——同样的失败，归因为"能力不足"会削弱效能并引发回避；归因为"方法不对、可改"则保留效能并促发再试。四步：把事件写成一句事实；列出至少两个可改的外部/策略原因；判断哪条证据支持哪条；把结论落成"下一步换什么方法"，而非"我是什么人"。适用于复盘、家教、团队复盘、自我对话、育人反馈。不适用于真实能力确认不足的场合（那时要承认并训练），也不能把一切失败都归为"方法问题"（自欺）。语言信号：「我就是这块料不行」「我天生不擅长」「换个方法试试」。英文触发：attribution retraining。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 3 节表 2；第 4 节二操作四；第 5 节四
+source_chapter: Chapter 3: Sources of Self-Efficacy（Enactive Mastery Experience）；Chapter 4: Mediating Processes（Motivational Processes）；Chapter 5: Developmental Analysis of Self-Efficacy（发展应用）
 tags: [psychology, feedback, teaching, management, self-management]
 related_skills: [cangjie-m271-believable-success-threshold, cangjie-m271-mastery-first-intervention, cangjie-m271-three-misreadings-guard]
 ---
