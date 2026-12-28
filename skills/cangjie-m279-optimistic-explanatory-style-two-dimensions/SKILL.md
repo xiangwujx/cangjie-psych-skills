@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-optimistic-explanatory-style-two-dimensions
 description: |
-  当你遇到挫折后把一次失败解释成永久、全面的个人失败，或把乐观简化成无条件相信好事会发生。时使用。语言信号：「“这次失败说明我永远不行”」「“所有事情都会变糟”」「“只要积极想就能成功”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：optimistic explanatory style two dimensions.
+  当你遇到挫折后把一次失败解释成永久、全面的个人失败，或需要用证据检验自动悲观信念。语言信号：「这次失败说明我永远不行」「所有事情都会变糟」「我脑中这个判断是真的吗」「怎么反驳悲观想法」。适用于认知解释、自我调节与行动复盘；不用于否认现实危险或替代专业治疗。英文触发：optimistic explanatory style; ABCDE model; belief disputation.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 6: Optimism about the Future；ABCDE model and disputation
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -56,6 +56,10 @@ related_skills: [cangjie-m279-pleasure-gratification-flow, cangjie-m279-via-six-
 - “所有事情都会变糟”
 - “只要积极想就能成功”
 - 英文触发：optimistic explanatory style two dimensions；authentic happiness；positive psychology。
+
+- 「事情发生了，所以我一定失败」
+- 「怎么反驳悲观想法」
+- 「我脑中这个判断是真的吗」
 
 ### 与相邻 skill 的区分
 
