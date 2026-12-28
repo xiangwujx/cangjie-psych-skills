@@ -1,7 +1,7 @@
 ---
 name: cangjie-m272-three-disputations
 description: |
-  要驳倒一句"必须"却总变成吵架时使用：三种火力驳斥——逻辑驳斥问"从'我希望'能推出'必须'吗"（打推理跳跃）、实证驳斥问"有证据支持这条规则吗、反证是什么"（打事实基础）、功能驳斥问"照它活，我得到什么、失去什么"（打实用后果）。三问缺一就漏。四步：先判这句的毛病在哪（推理/事实/后果）；按病选火力；三问都问一遍再定；对固执的人优先用功能驳斥。适用于自助与咨询作业、说服固执的人、写反驳论证、以及会议中拆"我们必须要……"。不适用于只求赢得辩论，也不能把驳斥变成对人身的否定。语言信号：「我跟他说了他不听」「怎么讲道理都没用」。英文触发：logical empirical functional disputation。
+  质疑一条僵化信念时使用：逻辑、证据与功能三类驳斥。逻辑检查推理是否成立，证据检查事实依据，功能检查信念对目标和行动的影响。三类提问可以按需要组合，不要求每次机械三问，也不能把驳斥变成争赢对方。适用于ABCDE练习、咨询作业和理论论证。不适用于人身攻击或否认真实伤害。语言信号：「我跟他说了他不听」「怎么讲道理都没用」。英文触发：logical empirical functional disputation.
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 3: Theory; Chapter 4: The Therapy Process (disputing irrational beliefs)
 tags: [psychology, cbt, argumentation, communication, method]
@@ -66,20 +66,18 @@ related_skills: [cangjie-m272-find-the-must-sentence, cangjie-m272-abcde-write-c
 
 ## E — 可执行步骤 (Execution)
 
-1. **写靶句**：含"必须"那句。
-   - 完成标准：一句。
-2. **判病位**：跳跃／无据／有害。
-   - 完成标准：一处。
-3. **逻辑问**：从"我希望"推得出吗。
-   - 完成标准：一问一答。
-4. **实证问**：证据与反证。
-   - 完成标准：一问一答。
-5. **功能问**：得到什么失去什么。
-   - 完成标准：一问一答。
-6. **出 E 句**：比 B 弱的新信念。
-   - 判停条件：对方极固执 → 只用功能问；变成人身攻击 → 停。
-
----
+1. **写出待检验信念**：记录当事人真实表达。
+   - 完成标准：一条信念。
+2. **明确疑点**：推理、事实或实际后果中的哪一项最需要检查。
+   - 完成标准：一个重点。
+3. **选择驳斥方式**：逻辑、证据或功能问题，可单独或组合使用。
+   - 完成标准：一项具体提问。
+4. **听取回答**：确认当事人如何理解，而非代替其回答。
+   - 完成标准：一条回应。
+5. **形成替代信念**：更灵活、符合事实且可行动。
+   - 完成标准：一句E。
+6. **检查关系与效果**：是否促进思考和行动。
+   - 判停条件：质疑转成人身攻击或关系破裂 → 暂停技术，先修复沟通。
 
 ## B — 边界 (Boundary) ★
 
