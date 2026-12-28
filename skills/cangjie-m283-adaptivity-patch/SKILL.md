@@ -2,8 +2,8 @@
 name: cangjie-m283-adaptivity-patch
 description: |
   当某人说"只要系统能自我维持，就自然会有认知、有在意、有意义"时使用：适应性补丁——迪保罗指出，仅有自创生只能说明生命的自我维持，不能说明意义生成与能动性；必须补入"适应性"：系统维持自身可存续条件、在其中"在意"其处境的能力；此后生成主义多数文献接受这一批评。四步：区分"还在运转"与"在意自己还在运转"；找出系统对哪些条件敏感（哪里会受伤）；把"价值/意义"的起源落在"可存续条件的维持"上；据此判断能动性的有无与强弱。适用于判断产品/团队/人的"麻木式运转"、AI 能动性争论、动机设计、组织倦怠诊断。不适用于把适应性当万能补丁。语言信号：「它还转着，就说明它没问题」。英文触发：adaptivity vs autopoiesis.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 7.3 节（迪保罗 2005）；4.6 修正栏
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: External supplement: Di Paolo (2005), not a chapter or concept attributed to the 1984 original; related theoretical background: Spanish Chapter II, La organización de lo vivo.
 tags: [psychology, maturana, agency, motivation, critique]
 related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-operational-closure, cangjie-m283-mind-not-in-brain]
 ---
