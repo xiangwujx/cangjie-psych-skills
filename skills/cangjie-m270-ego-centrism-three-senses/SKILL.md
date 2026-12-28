@@ -3,7 +3,7 @@ name: cangjie-m270-ego-centrism-three-senses
 description: |
   有人说"他太自我中心了"时使用：三重含义拆分——①自我与世界未分化（非贬义，认知状态）；②不能采他人视角（视角转换困难）；③不能区分主观与客观（把想法当事实）。三者不等价，混用会得出"婴儿自恋""这人自私"这类过度结论。四步：确认是哪一重；找对应证据（未分化看动作边界、视角看换位表现、主客看事实核对）；避免道德化措辞；给出针对该重的具体帮助。适用于亲子沟通、团队协作摩擦、跨部门冲突、"以自我为中心"的评价、以及自我反省。不适用于道德评价（自私是伦理问题，不是认知概念），也不能用"未分化"替成人开脱。语言信号：「他根本不管别人怎么想」「太自以为是了」「活在自己世界里」。英文触发：egocentrism, perspective taking。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 前言与导论；第一至第六章（“三义拆分”为后设概念辨析，非本书原著分类）
+source_chapter: 无直接原著章节（“自我中心三义”是后设概念辨析，不能归为本书原著分类）
 tags: [cognition, communication, critique, management, development]
 related_skills: [cangjie-m270-stage-is-structure-not-calendar, cangjie-m270-capability-vs-performance, cangjie-m270-internalization-from-doing-to-thinking]
 ---
