@@ -2,8 +2,8 @@
 name: cangjie-m283-autopoiesis-overreach
 description: |
   当有人把"自创生""自我生产""闭环"这类生物学概念搬到公司、城市、社会、平台、AI 系统上，并当作字面结论时使用：越界检查——自创生是分子层面的组织方式；马图拉纳本人晚年反复强调它是误用；社会系统没有由内部过程生产的边界，成员也不是由系统生产的组分；明格斯据此论证社会自创生只能是隐喻。四步：查三条硬条件（组分自产、边界自产、以自我维持为运作目标）；缺几条就降为隐喻；若仍要用，标明它借来的是哪个启发；不要让它承担因果结论。适用于管理学借词、组织理论、平台生态学、系统论热词、咨询话术。不适用于把生物学概念一律拒之门外。语言信号：「公司就是一个自创生系统」。英文触发：autopoiesis overreach.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 7.3 节（马图拉纳 2002；明格斯 1995/2002）；4.5 场景三
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: External debate: Maturana (2002) and Mingers (1995/2002); related original context: Spanish Chapter II, La organización de lo vivo.
 tags: [psychology, maturana, boundary, metaphor, organization]
 related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-organization-vs-structure, cangjie-m283-ai-autonomy-ruler]
 ---
