@@ -1,7 +1,7 @@
 ---
 name: cangjie-m272-efficacy-evidence-reading
 description: |
-  有人拿"研究证明这疗法有效"说服你、或你要给某方法投入预算时使用：疗效证据判读——看四个数、防三个坑。四个数：合并效应（REBT 对结局 d≈0.58，对非理性信念 d≈0.70，组内前后测 d≈0.56/0.61，属中等效应）；三个坑：对照组多为等待名单或常规治疗（非活性对照）、随访期普遍短、多数研究由阵营内主导（阵营偏倚）。四步：找效应量与"对谁比"；查对照类型；查随访长度；查作者阵营。适用于选疗法、采购培训、写方案论证、以及识别"某方法超有效"的宣传。不适用于把中等效应读成"没用"。语言信号：「研究证明有效」「数据说明一切」。英文触发：effect size and control condition。
+  有人拿“研究证明这疗法有效”说服你，或你要给REBT项目投入预算时使用：疗效证据判读。区分组间与组内效应、对照类型、异质性、随访、研究质量和样本范围。David等2018年元分析报告中等平均效应，但研究间异质性较高，不能把合并效应当成任何情境下的保证。适用于选疗法、采购培训和方案论证。不适用于仅凭单一效应量作优劣排名。语言信号：「研究证明有效」「数据说明一切」。英文触发：REBT effect size, control condition, heterogeneity.
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 5: Evaluation; David et al. (2018) meta-analysis is post-2011 external research, not part of the first edition
 tags: [psychology, evidence, method, critical-thinking, management]
@@ -67,20 +67,18 @@ related_skills: [cangjie-m272-claim-strength-audit,  cangjie-m272-rebt-vs-ct-div
 
 ## E — 可执行步骤 (Execution)
 
-1. **找效应量**：d 是多少。
-   - 完成标准：一个数。
-2. **问对谁比**：对照是什么。
-   - 完成标准：一种。
-3. **问跟多久**：随访多长。
-   - 完成标准：一个时距。
-4. **问谁做的**：作者阵营。
-   - 完成标准：一句。
-5. **定措辞**：可说"有效"还是"优于"。
-   - 完成标准：一句结论。
-6. **定投入**：按证据强度决定预算。
-   - 判停条件：把中等效应当无效 → 纠正；只看宣传不看设计 → 停。
-
----
+1. **确认研究身份**：作者、年份、检索范围和纳入标准。
+   - 完成标准：可定位的原始论文。
+2. **区分分析类型**：组间比较、组内前后测或随访分析。
+   - 完成标准：明确所引用的效应量属于哪一类。
+3. **核对效应量与区间**：同时查看d值、置信区间和样本数。
+   - 完成标准：数值及其分析对象清楚。
+4. **检查异质性与调节因素**：不同研究、样本和干预形式是否差异显著。
+   - 完成标准：列出主要异质性指标。
+5. **检查对照和研究质量**：等待名单、常规治疗、积极治疗与随机化设计分开解释。
+   - 完成标准：说明比较强度。
+6. **形成有限结论**：说明哪些人群和条件下有何种证据。
+   - 判停条件：只掌握摘要 → 不做优越性或预算决策的强结论。
 
 ## B — 边界 (Boundary) ★
 
