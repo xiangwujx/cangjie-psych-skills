@@ -2,8 +2,8 @@
 name: cangjie-m273-structure-vs-cultivation-blindspot
 description: |
   有人用"心态问题""修养不够"解释处境困境时使用：结构—修养分流——失业、贫困、疾病、暴力、制度限制不能仅以"意义缺失""你不够努力"解释；把公共问题转为个人修养，是这套心理学最危险的副作用之一。四步：列出困境的四个结构项（经济、制度、关系权力、健康）；逐项判"个人可改吗"；把不可改部分写进方案的前提；只对可改部分做心理工作。适用于基层帮扶、教育公平讨论、职场困境、家庭困境、以及自我苛责。不适用于把一切推给环境（那会取消能动性）。语言信号：「还是你心态不对」「想开点就好了」。英文触发：structure vs personal cultivation.
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第 2.2 节限度；第 2.5 节最脆弱一环；第 2.7 节思维盲区
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 全书五编：本卡为蒸馏者的结构性批判工具；候选讨论背景涉及Menschenkenntnis, Allgemeiner Teil, II. Kapitel — Soziale Beschaffenheit des Seelenlebens及What Life Should Mean to You, Chapter I；并非阿德勒原著独立章节
 tags: [psychology, ethics, policy, diagnosis, critical-thinking]
 related_skills: [cangjie-m273-meaning-is-assigned-not-found, cangjie-m273-cooperation-not-unilateral-yielding, cangjie-m273-edition-provenance-audit]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-meaning-is-assigned-not-found, cangjie-m273-cooper
 # 别把"没饭吃"解释成"想不开"
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **限度**：**对经济、阶级与制度因素几无涉及，易把结构问题转为个人修养问题**。（第 2.2 节）
 >
@@ -42,6 +44,8 @@ related_skills: [cangjie-m273-meaning-is-assigned-not-found, cangjie-m273-cooper
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：把失业说成"意义缺失"（模型一失效条件）
 - **问题**：用心理框架解释就业困境。
