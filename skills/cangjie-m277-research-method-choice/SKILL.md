@@ -10,7 +10,7 @@ related_skills: [cangjie-m277-behavior-situation-personality-equation, cangjie-m
 
 # 研究设计：单变量实验与多变量研究
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
 
 卡特尔区分单变量实验与多变量研究：前者隔离变量，后者同时分析多项测量及自然行为，借助相关和统计分析提取结构。
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m277-behavior-situation-personality-equation, cangjie-m
 
 先判断问题是局部机制还是整体个体差异；两种方法互补，不能以单一方法包办人格研究。
 
-## A1 — 原著中的问题与应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
 
 原著比较 Wundt–Pavlov 实验传统与 Galton–Spearman 多变量传统，并讨论重大生活事件不宜人为操纵。
 
-## A2 — 触发场景 (Future Trigger)
+## A2 — 触发场景 (Future Trigger) ★
 
 - 研究人格时需要在实验室控制和自然情境整体观察之间选择。
 - 出现人格标签、单次行为定性、测验分数直接决策或遗传决定论时，先检查本卡适用范围。
@@ -40,13 +40,13 @@ related_skills: [cangjie-m277-behavior-situation-personality-equation, cangjie-m
 
 **完成标准：** 形成区分事实、假设、证据、边界与决策用途的记录；关键证据缺失时降低结论强度。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 多变量相关不能单独确立因果；单变量实验可能损失生态效度。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m277-behavior-situation-personality-equation
 - composes-with: cangjie-m277-trait-state-role-context
