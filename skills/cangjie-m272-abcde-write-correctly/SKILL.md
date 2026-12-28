@@ -2,8 +2,8 @@
 name: cangjie-m272-abcde-write-correctly
 description: |
   要做情绪记录、写情绪日记、带人做认知练习时使用：ABCDE 五环节正确写法——A 写"摄像机可记录的事实"、B 写含"必须/应该/一定"的那一句、C 分情绪种类与强度、D 用三种驳斥问句而非劝说、E 写比 B 更弱的偏好式信念。四步：把事件剥成事实；挖出那句要求；给情绪命名与打分；驳斥并写出弱化版新信念。适用于情绪日记、咨询作业、家长与孩子对话、管理者处理冲突、以及"道理都懂但一遇事就崩"的自我训练。常见失败是四条：A 写成评价、B 写成情绪、D 写成劝对方、E 写成幻觉。不适用于急性情绪风暴中（先降温再写），也不能把 E 写成新的"必须"。语言信号：「我写了情绪日记但没用」「我一写就更气」。英文触发：ABCDE worksheet。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 第 3 章理论；表 2-1 五环节与三条使用规则
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 3: Theory; Chapter 4: The Therapy Process: Primary Change Mechanisms (application)
 tags: [psychology, cbt, emotion, self-management, method]
 related_skills: [cangjie-m272-a-must-be-camera-fact, cangjie-m272-find-the-must-sentence, cangjie-m272-e-must-be-weaker]
 ---
