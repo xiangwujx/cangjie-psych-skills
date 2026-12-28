@@ -2,8 +2,8 @@
 name: cangjie-m276-criminology-social-structure
 description: |
   解释犯罪时，只用个体病理、动机或社会环境中的单一因素作结论。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: 《文集 Écrits》 雅克·拉康（1966）
-source_chapter: 《精神分析在犯罪学中的理论功能导论》（1950）
+source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_chapter: Introduction théorique aux fonctions de la psychanalyse en criminologie (1950)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-psychoanalytic-institution-training, cangjie-m276-kant-sade-paradox]
 ---
