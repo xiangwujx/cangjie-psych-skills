@@ -2,8 +2,8 @@
 name: cangjie-m276-psychoanalytic-institution-training
 description: |
   专业共同体用资历、术语和权威身份替代能力证据，或把理论忠诚当作专业训练的唯一标准。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: 《文集 Écrits》 雅克·拉康（1966）
-source_chapter: 《1956年精神分析的处境与分析师的训练》（1956）；《精神分析及其教学》（1957）
+source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_chapter: Situation de la psychanalyse et formation du psychanalyste en 1956 (1956)；La psychanalyse et son enseignement (1957)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-psychosis-foreclosure-boundary, cangjie-m276-criminology-social-structure]
 ---
