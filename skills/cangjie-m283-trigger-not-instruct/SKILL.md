@@ -2,8 +2,8 @@
 name: cangjie-m283-trigger-not-instruct
 description: |
   当你发现同一指令对不同人或系统产生不同结果，需要分析外部作用如何与系统自身结构相互作用时使用。语言信号：「我讲得很清楚为什么还是没效果」「同样输入为什么反应不同」「环境能否直接决定系统变化」。适用于教育、管理、产品设计和人机交互分析；不把结构决定论当作推卸责任的万能解释。英文触发：structural determination; perturbation not instruction; system response.
-source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (Editorial Universitaria / OEA, 1984); English auxiliary translation: *The Tree of Knowledge* (Shambhala, 1987; revised 1992).
-source_chapter: Spanish Chapter VI: Dominios conductuales; related conceptual background in Chapters IV and V.
+source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (1984); Spanish text checked against Lumen / Editorial Universitaria 2003 edition, ©1984.
+source_chapter: Spanish Chapter VI: Dominios conductuales; related conceptual background in Chapter IV: La vida de los metacelulares.
 tags: [structural-determination, perturbation, interaction, system-response, methodology]
 related_skills: [cangjie-m283-structural-coupling, cangjie-m283-education-as-perturbation, cangjie-m283-communication-no-transmission, cangjie-m283-five-step-maturana-loop]
 ---
@@ -12,9 +12,15 @@ related_skills: [cangjie-m283-structural-coupling, cangjie-m283-education-as-per
 
 ## R — 原著依据 (Reading)
 
-Maturana与Varela在《知识之树》中讨论结构决定与结构耦合。其核心观点是：环境中的事件可以扰动系统，但系统发生何种结构变化，取决于系统当下的结构和互动历史；外部事件不能像指令代码一样，逐项规定系统内部变化的具体内容。
+Maturana与Varela在西班牙语第VI章“行为域”中明确区分扰动（perturbación）与指令（instrucción）。观察者可以识别环境中的某些变化，并说明这些变化能够触发系统的结构变化；但系统的结构决定它与环境发生何种互动，以及哪些环境配置能够触发哪些结构变化。环境并不指定或指令系统内部变化的具体形式。
 
-这不等于环境无关，也不等于系统无法学习或改变。扰动是变化发生的条件之一，系统结构则约束变化可能采取的形式。长期经验和环境变化也可能参与系统结构的持续改变。
+原文的逻辑不是“外部世界无影响”，而是：
+- 环境变化可以成为扰动；
+- 系统依据自身当下结构发生变化；
+- 结构变化会改变系统后续可能的互动；
+- 长期互动历史可能改变系统结构，并形成新的结构耦合关系。
+
+第VI章“逻辑记账”还要求区分系统内部状态变化与观察者对系统—环境关系的描述。不能把观察者看到的外部行为结果直接当成系统内部的操作内容。
 
 本卡把这一概念转化为互动分析工具。它不应被用来把所有失败都归因于“对方结构如此”，从而免除设计者、教师或管理者的责任。
 
@@ -26,6 +32,13 @@ Maturana与Varela在《知识之树》中讨论结构决定与结构耦合。其
 2. **系统当前结构**：系统已有组织、经验、能力、状态和约束。
 3. **实际变化结果**：系统在特定扰动和结构条件下发生的变化。
 
+### 关键关系
+
+- 扰动是否能够触发变化，取决于系统当下结构。
+- 变化的具体形式由系统自身结构决定，不由扰动内容直接指定。
+- 系统结构不是固定不变；反复互动和结构耦合历史可能改变后续响应范围。
+- 观察者可以描述输入与行为结果的关系，但要区分这种外部描述和系统内部运作。
+
 ### 可迁移原则
 
 - 指令可以提供目标和约束，但不能保证接收者按发送者预想的方式变化。
@@ -35,12 +48,19 @@ Maturana与Varela在《知识之树》中讨论结构决定与结构耦合。其
 
 ## A1 — 原著中的理论线索 (Past Application)
 
-### 案例：结构决定与行为域（西班牙语Chapter VI）
+### 案例：行为与系统—环境关系（Chapter VI）
 
 - **问题**：为什么外部刺激不能直接决定生命体的行为结果？
-- **原著依据**：第VI章讨论行为域，相关章节论述结构决定和扰动的关系。
+- **原著依据**：第VI章指出，观察者描述的行为取决于系统结构与环境互动；环境配置能够触发变化，但不指令系统内部如何变化。
 - **方法论意义**：解释行为时，既要记录外部条件，也要分析系统自身结构和互动历史。
-- **边界**：旧卡提到的蝌蚪眼球旋转和幼体隔离案例，需回到英译本具体段落及对应西班牙语原文核验；本卡不将其作为已逐页核实的原著案例。
+- **边界**：不能把外部观察者描述的“成功行为”直接当成系统内部表征或意图。
+
+### 案例：潜艇驾驶员与外部观察者（Chapter VI）
+
+- **问题**：外部观察者看到潜艇避开暗礁，是否意味着驾驶员内部操作了“暗礁”这一外部表象？
+- **原著类比**：驾驶员依靠仪表读数及其变化操作潜艇；外部观察者描述潜艇与暗礁、海面之间的关系。
+- **方法论意义**：必须区分系统内部操作与观察者对系统—环境关系的描述。
+- **边界**：该类比不是否认环境扰动，而是反对把外部描述直接当成内部指令或表象。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -49,6 +69,7 @@ Maturana与Varela在《知识之树》中讨论结构决定与结构耦合。其
 3. 产品说明清晰，用户仍以不同方式操作。
 4. AI提示词相同，模型在不同上下文中给出不同响应。
 5. 政策落地后，基层实践发生变形。
+6. 同一环境变化对不同生命体或组织产生不同结果。
 
 语言信号：
 - 「我讲得很清楚为什么还是没效果」
@@ -58,9 +79,9 @@ Maturana与Varela在《知识之树》中讨论结构决定与结构耦合。其
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-structural-coupling`：本卡分析单次或局部扰动；结构耦合卡追踪长期互动历史。
-- 与 `cangjie-m283-education-as-perturbation`：教育应用卡将扰动概念用于师生互动设计。
-- 与 `cangjie-m283-communication-no-transmission`：沟通卡讨论消息与行为协调；本卡分析外部输入和系统响应的一般关系。
+- cangjie-m283-structural-coupling：本卡分析扰动与结构变化的一般关系；结构耦合卡追踪长期互动历史。
+- cangjie-m283-education-as-perturbation：教育应用卡将扰动概念用于师生互动设计。
+- cangjie-m283-communication-no-transmission：沟通卡讨论消息与行为协调；本卡分析外部输入和系统响应的一般关系。
 
 ## E — 可执行步骤 (Execution)
 
@@ -89,7 +110,7 @@ Maturana与Varela在《知识之树》中讨论结构决定与结构耦合。其
    - 完成标准：形成可观察的调整方案和复核指标。
    - 判停条件：若“结构决定”被用来解释一切且没有可反驳预测，停止该解释并重新设计研究或干预。
 
-**整卡完成标准**：输入、目标、系统结构、响应差异和调整结果均有可复核记录。
+**最终交付物**：一份扰动—结构—响应分析表，包含外部输入、系统结构、响应结果、替代解释和调整复核指标。
 
 ## B — 边界 (Boundary) ★
 
@@ -99,6 +120,7 @@ Maturana与Varela在《知识之树》中讨论结构决定与结构耦合。其
 - 将“系统按自身结构响应”当作免除责任的理由。
 - 把结构当作不可观察、不可改变、不可反驳的实体。
 - 在即时危险情境中先做理论分析而不采取安全行动。
+- 把指令无效简单归因于接收者，而不检查任务设计、资源和权力条件。
 
 ### 本卡应防止的失败模式
 
@@ -106,23 +128,25 @@ Maturana与Varela在《知识之树》中讨论结构决定与结构耦合。其
 - 将外部扰动写成内部变化的直接指令。
 - 将系统结构理解为永远固定。
 - 把所有失败都归因于接收者，而不检查输入设计和环境条件。
+- 把外部观察者描述当成系统内部运作的直接记录。
 
 ### 容易混淆的邻近方法论
 
 - **扰动与指令**：指令可以设定任务目标，但不能保证内部变化按发送者设想发生。
 - **结构决定与宿命论**：结构约束变化范围，不意味着结构不可改变。
 - **结构解释与责任归属**：解释响应机制不自动免除设计者和管理者的责任。
+- **外部行为描述与内部运作**：观察者看到的结果不等于系统内部以相同方式表示和操作。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m283-structural-coupling`
-- applied-in: `cangjie-m283-education-as-perturbation`
-- related-to: `cangjie-m283-communication-no-transmission`
-- used-in: `cangjie-m283-five-step-maturana-loop`
+- composes-with: cangjie-m283-structural-coupling
+- applied-in: cangjie-m283-education-as-perturbation
+- related-to: cangjie-m283-communication-no-transmission
+- used-in: cangjie-m283-five-step-maturana-loop
 
 ## 审计信息
 
-- **原著依据**：西班牙语Chapter VI；相关概念见Chapter IV、V。
+- **原著依据**：西班牙语第VI章“Dominios conductuales”，相关结构耦合背景见第IV章；已用完整西班牙语2003年版核对正文。
 - **方法归属**：五步分析流程为蒸馏者操作化，不是作者原文程序。
-- **证据边界**：1984年西班牙语完整正文未取得；旧卡具体实验案例与原著位置仍待核验。
+- **证据边界**：完整核对本为Lumen／Editorial Universitaria 2003年西班牙语版，版权页标注©1984；未取得1984年首版扫描。
 - **修订时间**：2026-12-29
