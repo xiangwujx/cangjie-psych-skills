@@ -1,7 +1,7 @@
 ---
 name: cangjie-m272-three-channels-cbt
 description: |
-  只做认知练习、效果不持久时使用：认知—情绪—行为三通道同时开工——只改认知，新信念是"纸上的"；只做行为，旧信念仍在后台。认知通道：三种驳斥、写 ABC 表、读书听录音；情绪通道：理性情绪想象、羞耻攻击、无条件接纳陈述；行为通道：暴露作业、角色扮演、奖罚契约、技能训练、延迟满足。四步：判当前只用了哪一通道；补上缺失的两条；每通道各设一项具体作业；两周后看情绪是否真的变。适用于自助计划、咨询作业设计、教练与培训、戒断与习惯改变。不适用于把三通道做成三份作业压垮人，也不能用行为作业替代信念改写。语言信号：「我学了但没效果」「当时想通了，过后照旧」。英文触发：cognitive emotive behavioral.
+  只做认知练习，或只做行为练习而效果有限时使用：认知—情绪—行为技术盘点。检查是否需要结合信念质疑、情绪/体验练习和现实行为练习；三类技术可按目标选择组合，不要求每次同时使用。适用于自助计划、咨询作业设计、教练与培训。不适用于把三通道做成固定作业量或用行为练习替代信念工作。语言信号：「我学了但没效果」「当时想通了，过后照旧」。英文触发：cognitive emotive behavioral techniques.
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 4: The Therapy Process: Primary Change Mechanisms (cognitive, emotive, behavioral techniques); the three-channel checklist is a practical classification
 tags: [psychology, cbt, method, self-management, planning]
@@ -67,20 +67,18 @@ related_skills: [cangjie-m272-rational-emotive-imagery-five-step, cangjie-m272-t
 
 ## E — 可执行步骤 (Execution)
 
-1. **盘点**：目前只用了哪通道。
-   - 完成标准：一条或"三无"。
-2. **认知作业**：一次完整 ABCDE。
-   - 完成标准：一份。
-3. **情绪作业**：一次想象替换或接纳陈述。
-   - 完成标准：一次记录。
-4. **行为作业**：一次暴露或演练。
-   - 完成标准：一次完成。
-5. **排两周**：每通道频次写明。
-   - 完成标准：一张表。
-6. **复评**：情绪分数与行为是否都变。
-   - 判停条件：作业过多压垮 → 减到每通道一项；只有行为没有信念改写 → 补认知。
-
----
+1. **明确目标**：写清要改变的情绪或行为。
+   - 完成标准：一项具体目标。
+2. **盘点已有方法**：目前用了哪些认知、情绪和行为技术。
+   - 完成标准：实际使用记录。
+3. **识别缺口**：判断是否缺少必要的情绪练习或现实行动。
+   - 完成标准：一个待补环节。
+4. **选择适配技术**：按目标和承受度组合，不强求三类齐全。
+   - 完成标准：一项或多项可执行技术。
+5. **安排复核**：记录情绪、行为和功能变化。
+   - 完成标准：前后对照。
+6. **调整作业量**：确保练习可持续。
+   - 判停条件：作业造成负担或风险 → 减量或停止，不能把三通道当作固定配额。
 
 ## B — 边界 (Boundary) ★
 
