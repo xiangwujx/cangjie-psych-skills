@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-past-satisfaction-gratitude-forgiveness, cangjie-m
 
 【转述·推断】作者用H=S+C+V概括持续幸福的来源：S为个人幸福设定范围，C为生活境况，V为可自主选择的活动。公式用于组织思考，不是可直接预测个人幸福的精确数学方程。
 
-— 原著锚点：Chapter 4 的 H=S+C+V、set range、circumstances 与 voluntary control 讨论。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：Chapter 4 的 H=S+C+V、set range、circumstances 与 voluntary control 讨论。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -53,8 +53,8 @@ related_skills: [cangjie-m279-past-satisfaction-gratitude-forgiveness, cangjie-m
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 需要理解幸福、积极情绪、优势和意义之间的关系。
-2. 需要把理论转成个人、家庭、教育或组织行动，并核对证据边界。
+1. 需要拆解幸福的相对稳定倾向、生活境况和自主活动，避免把公式当作个体预测工具。
+2. 讨论婚姻、财富、健康、居住条件与幸福的关系，需要检验相关、反向因果和第三变量时。
 
 ### 语言信号（出现这些就应激活）
 
@@ -69,28 +69,20 @@ related_skills: [cangjie-m279-past-satisfaction-gratitude-forgiveness, cangjie-m
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：本卡处理“幸福结构与生活境况：区分设定范围、自主活动和因果作用”的具体问题；相邻卡处理相关但不同的幸福机制。
 - 与 `cangjie-m279-past-satisfaction-gratitude-forgiveness` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
 
 1. **写出当前幸福问题和时间跨度。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 2. **分别列出稳定倾向、生活境况和自主活动。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 3. **区分可改变条件与短期不可改变条件。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 4. **选择一项可持续的自主活动进行试行。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 5. **用多时点记录评估变化，不用单次心情下结论。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
-
-**完成标准**：留下可核对的事实、判断或行动记录；关键资料缺失或行动增加伤害时停止强结论。
 
 **完成标准**：形成可复核记录，能区分原著观点、外部证据、蒸馏者流程和实际结果。关键条件缺失时停止作强结论。
 
