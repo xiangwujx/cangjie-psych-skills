@@ -2,8 +2,8 @@
 name: cangjie-m283-generative-explanation
 description: |
   要做一次"不是解释而是能生成"的解释，或要评判一份解释够不够格时使用：生成性解释四条件——a 描述待解释现象；b 提出一个能"生成"该现象的组织假设；c 由假设推出其他未被直接考察的现象并说明其条件；d 观察这些被推出的现象。四条件全过才叫科学解释；只满足 a、b 的是设想，只满足 a、b、c 的是预言，四步全走的才是解释。适用于理论构建、方案论证、诊断假设、调研设计、评估他人"解释"的成色。不适用于把"能说得通"当成"已被证实"。语言信号：「我有一种解释」。英文触发：generative explanation.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 1 章〈EXPLANATION〉；5.1
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapter I: Conocer el conocer, section on scientific explanation (exact Spanish subheading and wording to be checked against the 1984 text).
 tags: [psychology, maturana, method, explanation, theory]
 related_skills: [cangjie-m283-five-step-maturana-loop, cangjie-m283-observer-logical-accounting, cangjie-m283-three-misreadings]
 ---
