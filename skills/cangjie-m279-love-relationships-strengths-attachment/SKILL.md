@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-love-relationships-strengths-attachment
 description: |
-  当你讨论婚姻与幸福，或想改善亲密关系中的沟通、支持和优势欣赏时使用。语言信号：「“关系中如何发挥彼此优势”」「“安全依恋和回避依恋有什么区别”」「“怎样减少关系中的批评和轻蔑”」。适用于关系沟通与互动改善，不用于替代暴力风险评估或伴侣治疗；不替代临床诊断或独立伦理判断。英文触发：love relationships strengths attachment.
+  当你需要改善亲密关系中的沟通、支持、优势欣赏与回应式倾听时使用。语言信号：「“关系中如何发挥彼此优势”」「“安全依恋和回避依恋有什么区别”」「“怎样减少关系中的批评和轻蔑”」。适用于关系沟通与互动改善，不用于替代暴力风险评估或伴侣治疗；不替代临床诊断或独立伦理判断。英文触发：love relationships strengths attachment.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 11: Love
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
