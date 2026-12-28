@@ -2,8 +2,8 @@
 name: cangjie-m277-psychometric-source-triangulation
 description: |
   仅凭一种自陈问卷或单一测验结果作全面人格判断。 使用本技能：人格测量：交叉核对生活记录、问卷与客观测验。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。
-source_book: The Scientific Analysis of Personality — Raymond B. Cattell (1965)
-source_chapter: 第3章 p.60；第5–6章 pp.103–163
+source_book: "The Scientific Analysis of Personality — Raymond B. Cattell (1965; English; 12 chapters; Penguin 1965 record: 395 p.; accessible Routledge/Transaction reprint sample: page anchors preserved, index to p.397)"
+source_chapter: Chapter 3 — Personality Structure: The Larger Dimensions (p.60); Chapter 5 — The Techniques of Objective Personality Measurement (pp.103–131); Chapter 6 — Finer Issues in Personality Measurement: States, Instruments, Roles (pp.132–163)
 tags: [psychology, cattell, personality, measurement, methodology]
 related_skills: [cangjie-m277-test-validity-purpose-fit, cangjie-m277-objective-test-method-effect, cangjie-m277-dynamic-motivation-measurement]
 ---
