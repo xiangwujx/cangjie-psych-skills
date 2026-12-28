@@ -92,7 +92,7 @@ related_skills: [cangjie-m270-failure-locates-structure, cangjie-m270-capability
 - 把推断当因果证明。
 - 在真实风险场景做试验。
 
-### 作者在书中警告的失败模式
+### 本工具的使用边界
 
 - **变量不可控，因果关系只能推断**（第 5 节一 1）。
 - **观察者效应：期待会影响记录与解释**（第 6 节谬误二）。
