@@ -2,8 +2,8 @@
 name: cangjie-m276-purloined-letter-structure
 description: |
   分析叙事或组织事件时，所有人都盯着物件内容，却忽视它在关系网络中的位置与流转。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: 《文集 Écrits》 雅克·拉康（1966）
-source_chapter: 《被窃的信》研讨班（收入《Écrits》）
+source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_chapter: Le séminaire sur «La lettre volée» (séminaire 1955 ; publication 1956)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-phallus-signification-critical, cangjie-m276-psychic-causality-levels]
 ---
