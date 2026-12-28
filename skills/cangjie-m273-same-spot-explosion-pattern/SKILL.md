@@ -1,7 +1,7 @@
 ---
 name: cangjie-m273-same-spot-explosion-pattern
 description: |
-  同一类冲突反复发生——每次都在同一个点上炸、每次都以同样的方式收场——时使用：重复点识别——情绪不是随机爆的，它会在固定场合、固定对象、固定议题上高强度出现，因为这一处承载了某个未被说出的目标（要控制、要被看见、要免除责任）。四步：记录三次同类事件的"场合—对象—议题"；找出三项中恒定不变的那一项；问"这一处若解决了，我会得到什么"；把诉求明说出来，换掉情绪这条通道。适用于伴侣反复争吵、亲子对抗、团队固定摩擦、以及自我复盘"我的雷区"。不适用于把明显的外部侵害说成"你的模式"。语言信号：「又是这件事」「每次都这样收场」。英文触发：recurring conflict pattern.
+  同类冲突反复发生时使用：重复情境模式观察。记录触发条件、参与者、议题、行为和后果，再提出可能的关系或情绪功能假设；不能预设爆发一定为了控制、求助或逃避。适用于伴侣争吵、亲子冲突、团队摩擦和自我复盘。不适用于把外部侵害或创伤反应解释为个人模式。语言信号：「又是这件事」「每次都这样收场」。英文触发：recurring conflict pattern.
 source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
 source_chapter: 第四编：对人生的挑战—（三）性格的行为模式、（四）行动与情感；候选原作：Menschenkenntnis, Die Lehre vom Charakter, V. Kapitel — Die Affekte；The Science of Living, Chapter VI — Attitudes and Movements（主题对应，未逐段确认）
 tags: [psychology, adlerian, conflict, pattern, method]
