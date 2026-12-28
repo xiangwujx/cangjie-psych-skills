@@ -2,7 +2,7 @@
 name: cangjie-m282-disorder-as-interrupted-specialization
 description: |
   面对孩子"某方面明显落后"、且已被贴上"缺陷"标签要做干预方案时使用：把发展障碍理解为特化过程被中断，而不是先天模块损坏——干预目标因此从"补缺"改为"重启分化"，即补上被切断的输入、交互机会与练习密度，并给分化留出时间。四步：描述落后在具体任务上的表现；找可能的中断点（感觉输入、社交互动机会、练习量、情绪安全）；设计能恢复交互密度的活动；用三个月可观察指标复核，而不是只看标签。适用于学习困难、语言迟缓、注意力问题、特殊教育方案、康复训练、家长沟通。不适用于否认器质性损害或替代医学诊断。语言信号：「他就是这方面不行」。英文触发：interrupted specialization.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 10 章；第 2.3、3.1 节
 tags: [psychology, johnson, disorder, intervention, special-education]
 related_skills: [cangjie-m282-emergent-modularity, cangjie-m282-education-target-interaction, cangjie-m282-plastic-reallocation]
