@@ -1,7 +1,7 @@
 ---
 name: cangjie-m273-cooperation-not-unilateral-yielding
 description: |
-  有人被劝"多包容、要合作"、实际却一直在退让时使用：合作≠单方忍让——合作的成立前提是基本权力对称与共同决策；没有对称，"合作"只是服从的礼貌说法。四步：把最近三次"我让了"写成清单；查是谁定的决定（决策权在谁手上）；查退出成本（走开要付什么）；若不是对称关系，先谈条件与边界，再谈合作。适用于婚姻中的隐形服从、职场"配合文化"、家庭照护分工、以及劝人"忍一忍"的场景。不适用于把边界当武器（边界是为了可持续）。语言信号：「我一直在让」「他说了算」「忍忍就过去了」。英文触发：cooperation is not compliance.
+  有人被劝“多包容、要合作”，实际却长期单方承担时使用：合作与服从辨析。记录决策权、责任分配、资源、退出成本和安全条件；权力对称是现代关系分析的检查维度，不是阿德勒原著的正式定义。适用于婚姻、照护、职场协作和家庭分工。不适用于暴力或控制关系中单独谈条件。语言信号：「我一直在让」「他说了算」「忍忍就过去了」。英文触发：cooperation is not compliance.
 source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
 source_chapter: 第二编：战胜自卑—（三）爱情、婚姻；候选原作：What Life Should Mean to You, Chapter XII — Love and Marriage；Menschenkenntnis, Allgemeiner Teil, VII. Kapitel — Das Verhältnis der Geschlechter；The Science of Living, Chapter XI — Love and Marriage（主题对应，未逐段确认）
 tags: [psychology, adlerian, boundary, relationship, ethics]
