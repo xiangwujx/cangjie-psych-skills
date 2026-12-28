@@ -92,5 +92,5 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-who
 
 ## 审计信息
 - **三重验证**：V1 ✓（引言页12–16）／V2 ✓（教育记录、关系复盘、自我观察）／V3 ✓（判断必须可修订，证据不足时明确保留未知）
-- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
