@@ -92,5 +92,5 @@ related_skills: [cangjie-m274-whole-pattern-synthesis, cangjie-m274-observation-
 
 ## 审计信息
 - **三重验证**：V1 ✓（第一编第四章Memory小节页44–49；梦相关章节页57–60）／V2 ✓（自我叙事、访谈和记忆材料整理）／V3 ✓（记忆的意义与历史事实准确性必须分开）
-- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
