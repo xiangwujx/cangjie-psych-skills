@@ -2,8 +2,8 @@
 name: cangjie-m283-certainty-suspension
 description: |
   当你面对高度确信的判断，需要检查观察者的区分、经验条件和解释是否被误当成绝对事实时使用。语言信号：「我为什么这么确定」「有没有可能我看漏了」「如何在不陷入相对主义的情况下保持开放」。适用于科学研究、决策复盘、跨文化讨论和哲学反思；不把暂缓确定性理解为拒绝作出判断。英文触发：suspension of certainty; epistemic humility; observer reflection.
-source_book: Distiller's epistemic practice based on Maturana & Varela, *El árbol del conocimiento* (1984); English auxiliary translation: *The Tree of Knowledge* (1987; revised 1992).
-source_chapter: Related themes: Spanish Chapter I: Conocer el conocer and the closing section after Chapter IX. The “suspend certainty” procedure is a distiller's application, not a named author method.
+source_book: Distiller's epistemic practice based on Maturana & Varela, *El árbol del conocimiento* (1984); Spanish text checked against Lumen / Editorial Universitaria 2003 edition, ©1984.
+source_chapter: Spanish Chapter I: Conocer el conocer; Chapter X: Conocer y conocedor. The five-step “suspension” procedure is a distiller's application, not a named author method.
 tags: [epistemic-humility, certainty, observer, critical-thinking, decision-making]
 related_skills: [cangjie-m283-observer-logical-accounting, cangjie-m283-generative-explanation, cangjie-m283-knowing-is-effective-action, cangjie-m283-three-misreadings]
 ---
@@ -12,40 +12,51 @@ related_skills: [cangjie-m283-observer-logical-accounting, cangjie-m283-generati
 
 ## R — 原著依据与方法归属 (Reading)
 
-Maturana与Varela在《知识之树》中要求认识者反思自身的观察位置、区分方式和认识活动。认识者不能简单把自己的描述当作一个完全独立于观察条件的世界复制。
+Maturana与Varela在西班牙语第I章强调，观察者的行动、经验和区分参与“世界如何被带到手边”；“一切所说都是某人所说”要求认识者说明描述的位置和条件。第X章“Conocer y conocedor”进一步明确提出，对知识的认识要求人们持续警惕确定性的诱惑，并承认自己的确信并不构成真理的证明。
 
-本卡将这种反思转化为“暂缓确定性”的实践工具。**作者没有在原著中提出一个名为‘五步暂缓确定性法’的标准程序。** 暂缓确定性是为了检查判断条件，不是要求人永远保持怀疑或放弃行动。
+作者并未要求放弃判断，也没有主张一切观点都同样正确。第X章的伦理收束要求，在与他人发生冲突时，承认自己的观点来自特定结构耦合和经验域，并寻求一个能容纳双方的更广阔经验域。
+
+本卡把这些思想转化为“暂缓确定性”的实践工具。**五步程序是蒸馏者构造，不是作者在原著中命名的标准方法。**
 
 ## I — 方法论骨架 (Interpretation)
 
 ### 暂缓的对象
 
-- 对观察结果的确信；
-- 对概念分类的确信；
+- 对观察结果的绝对确信；
+- 对概念分类和问题边界的确信；
 - 对因果解释的确信；
-- 对他人意图和经验的确信。
+- 对他人意图、经验和立场的确信；
+- 对自己观察条件具有普遍性或独立性的确信。
 
 ### 不应暂缓的内容
 
-- 已经有充分证据支持的事实；
+- 已有充分证据支持、且经适当共同体检验的事实判断；
 - 迫切安全情境下必须采取的保护行动；
-- 在风险和时限约束下需要作出的可修正决策。
+- 在风险和时限约束下需要作出的阶段性、可修正决策。
 
 ### 可迁移原则
 
 - 确信程度应与证据强度匹配。
 - 观察者参与要求说明条件，不意味着事实不存在。
+- 承认他人的经验域具有其自身有效性，不等于所有事实主张同样正确。
 - 暂缓是为了检验和更新，不是为了无限拖延。
 - 保持开放与承担行动责任可以同时成立。
 
 ## A1 — 原著思想的实践转译 (Past Application)
 
-### 案例：观察者反思与知识边界
+### 案例：知识之知识与警惕确定性（Chapter X）
 
-- **问题**：一个人对某项判断高度确信，是否已经充分检查观察条件和解释前提？
-- **原著依据**：第I章关于认识者和观察者的讨论，为反思确信提供认识论背景。
-- **方法论意义**：先明确自己如何观察、如何区分，再检查判断是否经得起其他观察者和新证据的挑战。
-- **边界**：这是蒸馏者的实践转译，不是原著中作者命名的心理训练方法。
+- **问题**：高度确信是否足以证明自己的判断真实、完整或不可修正？
+- **原著依据**：第X章“Conocer y conocedor”明确要求对确定性的诱惑保持持续警觉，并指出确信本身不是事实为真的证明。
+- **方法论意义**：应检查观察者的经验条件、语言区分和推理过程，并为新证据保留修正空间。
+- **边界**：这是对原著思想的实践转译，不是作者提出的心理训练程序。
+
+### 案例：冲突中的经验域承认（Chapter X）
+
+- **问题**：与他人意见冲突时，是否只能坚持自己的视角，或退到“各有各的真理”？
+- **原著依据**：作者要求承认自己的观点来自特定结构耦合的经验域，并寻求一个双方都能进入的更广阔经验域。
+- **方法论意义**：先区分“理解对方观点从何而来”与“接受对方的所有事实主张”，再寻找可共同检验的经验和行动条件。
+- **边界**：经验域的有效性不意味着事实主张免于证据检验。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -53,6 +64,7 @@ Maturana与Varela在《知识之树》中要求认识者反思自身的观察位
 2. 决策者需要检查强烈直觉是否有证据支持。
 3. 研究者发现自己的理论解释过于顺畅。
 4. 跨文化或跨学科讨论中，双方使用不同的概念区分。
+5. 需要在保持开放的同时作出有责任的行动决定。
 
 语言信号：
 - 「我为什么这么确定」
@@ -62,9 +74,10 @@ Maturana与Varela在《知识之树》中要求认识者反思自身的观察位
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-observer-logical-accounting`：观察者卡列出观察者、条件和区分；本卡将其用于校准确信程度。
-- 与 `cangjie-m283-generative-explanation`：生成性解释卡要求机制和检验；本卡检查解释是否过早封闭。
-- 与 `cangjie-m283-knowing-is-effective-action`：有效行动卡评估知识表现；本卡检查判断的确定性。
+- cangjie-m283-observer-logical-accounting：列出观察者、条件和区分；本卡将其用于校准确信程度。
+- cangjie-m283-generative-explanation：要求机制和检验；本卡检查解释是否过早封闭。
+- cangjie-m283-knowing-is-effective-action：评估知识表现；本卡检查判断的确定性。
+- cangjie-m283-three-misreadings：防止把观察者参与误解为相对主义。
 
 ## E — 可执行步骤 (Execution)
 
@@ -74,26 +87,26 @@ Maturana与Varela在《知识之树》中要求认识者反思自身的观察位
    - 判停条件：只有情绪或身份标签而无具体判断时，先澄清。
 
 2. **说明观察条件**
-   - 记录信息来源、观察者位置、时间和使用的概念区分。
+   - 记录信息来源、观察者位置、时间、任务和使用的概念区分。
    - 完成标准：关键条件可复核。
    - 判停条件：证据来源不明时，不把直觉写成事实。
 
 3. **提出竞争解释**
-   - 至少提出一个可能解释相同现象的替代假设。
-   - 完成标准：替代解释有可检验的差异预测。
+   - 至少提出一个可能解释相同现象的替代假设，并说明它与原判断的差异。
+   - 完成标准：替代解释有可检验的预测。
    - 判停条件：替代解释只是换词重复原判断时，重新提出。
 
 4. **寻找挑战证据**
-   - 检查什么观察结果会降低当前判断的可信度。
+   - 检查什么观察结果会降低当前判断的可信度，并主动寻找不利证据。
    - 完成标准：事先写明至少一项反证条件。
    - 判停条件：没有任何结果能改变判断时，检查是否已形成不可反驳的信念。
 
 5. **更新判断并行动**
-   - 根据证据调整确信程度，作出可修正的行动决定。
-   - 完成标准：记录当前结论、未知部分和复核条件。
+   - 根据证据调整确信程度，作出可修正的行动决定；在与他人冲突时，寻找双方可共同检验的更广阔经验域。
+   - 完成标准：记录当前结论、未知部分、行动责任和复核条件。
    - 判停条件：以“还不确定”为由无限拖延低风险决策时，设定期限并采取可逆行动。
 
-**整卡完成标准**：确信命题、观察条件、替代解释、反证条件和更新后行动均有记录。
+**最终交付物**：一份判断校准记录，包含确信命题、观察条件、替代解释、反证条件、更新结论和行动复核安排。
 
 ## B — 边界 (Boundary) ★
 
@@ -101,32 +114,35 @@ Maturana与Varela在《知识之树》中要求认识者反思自身的观察位
 
 - 用暂缓确定性否认已经充分支持的事实。
 - 在迫切安全风险中以反思代替保护行动。
-- 将所有知识都视为不可判断。
+- 将所有知识都视为不可判断或所有观点都同样正确。
 - 把暂缓确定性当作逃避责任或不作决策的理由。
+- 以“理解他人经验域”为由免除对事实主张的检验。
 
-### 本卡应防止的失败模式
+### 主要失败模式
 
-- 把个人确信当作事实本身。
-- 只寻找支持证据，不寻找反证条件。
-- 把观察者参与误解为主观任意。
-- 以无限怀疑替代可修正的行动。
+- **确信即真理**：把个人确定感当作事实本身。
+- **只找支持证据**：不检查反证条件。
+- **观察者主观化**：把观察者参与误解为事实完全由个人任意决定。
+- **相对主义跳跃**：从不同经验域直接推出所有观点同样正确。
+- **无限怀疑**：以开放为名拒绝作出可修正的行动。
 
 ### 容易混淆的邻近方法论
 
 - **认识谦逊与相对主义**：前者校准证据，后者是更强的知识论立场。
 - **暂缓判断与不作判断**：可以暂缓绝对化，同时作出阶段性决策。
+- **经验有效性与事实正确性**：理解观点如何形成，不等于接受其所有事实内容。
 - **开放性与无责任**：保持开放不取消行动后果和责任。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m283-observer-logical-accounting`
-- composes-with: `cangjie-m283-generative-explanation`
-- related-to: `cangjie-m283-knowing-is-effective-action`
-- clarified-by: `cangjie-m283-three-misreadings`
+- composes-with: cangjie-m283-observer-logical-accounting
+- composes-with: cangjie-m283-generative-explanation
+- related-to: cangjie-m283-knowing-is-effective-action
+- clarified-by: cangjie-m283-three-misreadings
 
 ## 审计信息
 
-- **原著背景**：西班牙语Chapter I及全书结尾的认识论反思。
+- **原著依据**：西班牙语第I章“Conocer el conocer”及第X章“Conocer y conocedor”；已用完整西班牙语2003年版核对正文。
 - **方法归属**：五步暂缓确定性流程为蒸馏者实践工具，不是作者命名模型。
-- **证据边界**：1984年西班牙语全文未取得；本卡不把“暂缓确定性”作为作者逐字术语。
+- **证据边界**：1984年首版扫描未取得；本轮以版权页标注©1984的2003年西班牙语后续版本核对原词和正文。
 - **修订时间**：2026-12-29
