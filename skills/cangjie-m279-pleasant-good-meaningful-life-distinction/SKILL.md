@@ -3,12 +3,12 @@ name: cangjie-m279-pleasant-good-meaningful-life-distinction
 description: |
   当你把愉悦、优势发挥和意义混成一个幸福指标，或将三种生活解释成人人必须依次通过的阶梯。时使用。语言信号：「“幸福是不是只有一种”」「“有意义的生活一定比快乐更高级吗”」「“三种生活是固定发展阶段吗”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：pleasant good meaningful life distinction.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
-source_chapter: Chapter 1；Chapter 13: Reprise；Chapter 14: Meaning and Purpose
+source_chapter: Chapter 13: Reprise；Chapter 14: Meaning and Purpose
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
 related_skills: [cangjie-m279-job-career-calling-work-recrafting, cangjie-m279-love-relationships-strengths-attachment, cangjie-m279-parenting-child-strengths-family-review]
 ---
 
-# 三种生活路径：愉悦生活、良好生活与有意义生活
+# 三种生活路径与意义目的：愉悦、优势投入和超越自我的贡献
 
 ## R — 原文 (Reading)
 
@@ -102,6 +102,12 @@ related_skills: [cangjie-m279-job-career-calling-work-recrafting, cangjie-m279-l
 ### 容易混淆的邻近方法论
 - **积极思考**是态度或口号；积极心理学强调测量、理论和可检验研究。
 - **临床治疗与伦理学**不能由幸福指标替代。
+### 意义与目的补充
+
+有意义生活要求把个人标志性优势投入比自身更大的对象或事业，例如知识、家庭、共同体、公共服务或信念。它与愉悦生活、良好生活可以并存，但不能互相替代。意义感本身也不构成道德正当性的证明：目标、手段、受影响者和实际后果仍须独立审查。
+
+**追加执行判据**：先判断当前追求主要提供愉悦、优势投入还是超越自我的意义；写明所服务的对象及其真实需求；检查优势与目标是否匹配；核对行动对他人的影响；若目标造成可预见伤害，不以使命感为其辩护。
+
 ## 相关 skills
 
 - composes-with: `cangjie-m279-job-career-calling-work-recrafting`
