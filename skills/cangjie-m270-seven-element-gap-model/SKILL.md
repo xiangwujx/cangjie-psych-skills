@@ -3,7 +3,7 @@ name: cangjie-m270-seven-element-gap-model
 description: |
   要把"学不会"变成可设计的流程时使用：同化—失衡—顺应七要素模型——既有图式、新对象、失衡信号、可承受落差、顺应入口、稳定、内化。每一步都有产物，最后能说出"这个人改到哪一步了"。适用于带下属、家教、培训课程设计、教练式对话、自己突破瓶颈。不适用于态度与动机问题（那不是图式问题），也不能当成"万能教学法"（纯信息传递不必走七步）。语言信号：「我想帮他改，但不知从哪下手」「培训怎么设计才有效」「他到底卡在第几步」。英文触发：seven-element learning design。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 全书（七要素模型为蒸馏者自建框架，非皮亚杰原著章节或模型）
+source_chapter: 无直接原著章节（七要素模型为蒸馏者自建框架，非皮亚杰原著模型）
 tags: [learning, teaching, design, management, method]
 related_skills: [cangjie-m270-assimilation-accommodation-three-beat, cangjie-m270-optimal-gap-inverted-u, cangjie-m270-internalization-from-doing-to-thinking]
 ---
