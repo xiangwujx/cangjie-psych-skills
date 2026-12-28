@@ -2,8 +2,8 @@
 name: cangjie-m283-three-misreadings
 description: |
   当有人用"这不是相对主义吗""这不就是说语言没用吗""这不就是否认进化吗"来驳斥生成主义/建构主义观点时使用：三误读纠偏——①"带来世界"≠世界可任意构造（受物种结构、耦合史、共同语言传统三重约束）；②"沟通无信息传递"≠语言无用（意义不被搬运，但协调真实发生）；③"演化是自然漂变"≠否认选择（否认的是"选择像设计师""适应可作程度比较"）。每处都给出误读原因、准确理解与原文依据。适用于读书会、学术辩论、被贴标签时自辩、审核二手转述、写作时防止误引。不适用于用纠偏取消合理批评。语言信号：「你这就是相对主义」。英文触发：common misreadings.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 7.5 节
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Cross-chapter distiller synthesis based on Spanish Chapters I—IX; not a list of three errors authored by Maturana and Varela.
 tags: [psychology, maturana, misreading, debate, clarification]
 related_skills: [cangjie-m283-razor-edge, cangjie-m283-communication-no-transmission, cangjie-m283-natural-drift]
 ---
