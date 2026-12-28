@@ -2,8 +2,8 @@
 name: cangjie-m272-social-obligation-vs-self-imposed-must
 description: |
   有人（或自己）为"应该"痛苦、又怕驳掉"应该"就变成没担当的人时使用：社会义务与自我加码分离——"必须"的强度受集体主义规范影响，某些"应该"来自真实社会义务（赡养、承诺、职业本分），简单驳斥会脱离处境；另一些是自己加的码（必须让所有人都满意）。四步：把"应该"列出来；逐条问"这是谁规定的、不履行会有什么真实后果"；分为义务/加码/混合；只驳加码部分，义务部分改"怎么履行更可持续"。适用于赡养与家庭责任、基层工作、职场本分与过度负责、以及"驳掉应该就自私了"的顾虑。不适用于逃避责任的自我开脱。语言信号：「我不得不」「我应该的」「不做就是我不孝」。英文触发：obligation vs self-imposed demand。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 第 7 节一跨文化批评；表 2-2 对他人行
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 3: Theory (absolute demands and social context); cross-cultural/critical analysis is an external interpretive lens
 tags: [psychology, ethics, family, culture, method]
 related_skills: [cangjie-m272-three-kinds-of-musts, cangjie-m272-rational-word-audit, cangjie-m272-low-frustration-tolerance-training]
 ---
