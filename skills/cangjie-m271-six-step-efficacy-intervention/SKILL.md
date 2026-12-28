@@ -1,14 +1,14 @@
 ---
 name: cangjie-m271-six-step-efficacy-intervention
 description: |
-  要为一个"做不成事"的问题做完整方案而不是零散建议时使用：五步干预流程——①定任务（拆成难度递增的层级，若不可分级则换框架）②测信念（每级 0—100，记强度与广度，禁单总分）③查四源（须有具体事例）④判通道（区分技能缺失与信念缺失）⑤设干预（成功须可信、可复制、可归因，写明失效条件与退出机制）。适用于培训方案设计、康复计划、教学干预、团队改造、个人改变计划。不适用于任务无法分级或时间极紧的应急场景，也不能跳过第②步直接给建议。语言信号：「帮我做个提升方案」「从哪下手」「给点具体措施」。英文触发：intervention design。
+  要为“做不成事”的问题设计完整干预方案时使用：六步效能干预（蒸馏者自建流程）——①定任务并分级；②按任务级测量效能判断；③查四类效能信息来源；④区分技能、信念和环境障碍；⑤设计可信、可复制的掌握经验；⑥复核效果并设退出条件。适用于培训、康复、教学与个人改变计划。不适用于应急处置或无法分级的任务；不能把本流程误称为Bandura原著的固定程序。语言信号：「从哪下手」「帮我做个提升方案」。英文触发：self-efficacy intervention design.
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
 source_chapter: Chapter 2: The Nature and Structure of Self-Efficacy；Chapter 3: Sources of Self-Efficacy；Chapter 4: Mediating Processes；Chapter 8: Clinical Functioning（本卡六步流程为蒸馏者自建）
 tags: [psychology, method, intervention, management, planning]
 related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-mastery-first-intervention]
 ---
 
-# 做方案别跳步：定任务→测→查源→判通道→设干预
+# 六步效能干预：任务—测量—来源—诊断—行动—复核
 
 ## R — 蒸馏者自建的效能干预流程
 
@@ -95,14 +95,14 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-three-dimensi
 - 方案不写失败条件。
 - 对不可分级任务硬套。
 
-### 作者在书中警告的失败模式
+### 本卡需要防止的误读
 
 - **测量简化：总分问卷替代任务级评估，导致高分低能**（第 5 节表 5）。
 - **须区分技能缺失与信念缺失**（第 4 节二）。
 - **成功来得太易，被判断为"不算数"**（第 4 节五）。
 - **结构盲：假设机会与资源可得**（第 5 节表 5）。
 
-### 作者的盲点 / 时代局限
+### 理论边界与后续讨论
 
 - 流程偏个体，群体与制度层面薄弱（第 7 节（一））。
 - 缺成本与可行性的权衡设计。
