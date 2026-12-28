@@ -2,7 +2,7 @@
 name: cangjie-m282-neuroconstructivism-multi-level
 description: |
   面对一个发展问题，被要求"只看基因""只看环境""只看脑"时使用：神经建构主义整合模型——基因、脑、行为三层以渐成机制互相塑造，任何单层还原都会失真；但整合是研究纲领，操作路径仍弱，不能当"什么都考虑"的万能口号。四步：把问题写成三层陈述（基因/体质、脑与神经、行为与环境）；标出层间的作用方向（谁影响谁）；找出目前唯一有证据的那条路径；对其余路径明确写"假设"。适用于跨学科研究设计、教育方案论证、发展咨询、政策解释、家庭教养讨论。不适用于把"三层互塑"当不表态的托词。语言信号：「这是基因决定的」。英文触发：neuroconstructivism.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 11 章；第 3.1 节
 tags: [psychology, johnson, neuroconstructivism, multilevel, theory]
 related_skills: [cangjie-m282-three-views-triage, cangjie-m282-karmiloff-crack, cangjie-m282-premise-audit-brain-development]
