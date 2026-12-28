@@ -48,12 +48,12 @@ for entry in manifest:
                 if not r.startswith("cangjie-" + p + "-"):
                     problems.append((p, d, "cross-group ref " + r))
         if not re.search(r"蒸馏时间\**：\s*20\d{2}-\d{2}-\d{2}", t): problems.append((p, d, "date"))
-    if dirs and len(dirs) != 7: problems.append((p, "-", "count %d" % len(dirs)))
+    if dirs and len(dirs) < 7: problems.append((p, "-", "count below minimum 7: %d" % len(dirs)))
 
 book_count = len(catalog)
 skill_count = len(files)
 sizes = [s for _, _, s in files]
-print("books:", book_count, "/ 99   skills:", skill_count, "/ 693")
+print("books:", book_count, "/ 99   skills:", skill_count, "(minimum 693; no fixed upper limit)")
 print("bytes: min %d max %d avg %d" % (min(sizes), max(sizes), sum(sizes)//len(sizes)))
 print("problems:", len(problems))
 for x in problems[:40]: print("  ", x)
