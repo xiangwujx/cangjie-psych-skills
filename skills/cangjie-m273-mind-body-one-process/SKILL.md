@@ -12,6 +12,8 @@ related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-emotion
 
 ## R — 原著理论与医学边界
 
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；source_chapter所列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
+
 选编本第一编“心灵与肉体”与阿德勒关于身心统一及个体整体性的论述相对应。候选原作包括 *What Life Should Mean to You* Chapter II — “Mind and Body”，以及 *Menschenkenntnis* 第一章“Die Seele des Menschen”。
 
 阿德勒反对把心理与身体看成彼此隔绝的两个系统，但这不等于身体症状都表达某个心理目的。姿态、疲劳、疾病和行为可能受到生理、药物、环境、心理和社会因素共同影响。将身体线索转成心理假设只能作为待检验的解释，必须先尊重医学评估和客观检查。
@@ -34,6 +36,8 @@ related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-emotion
 ---
 
 ## A1 — 迁移示例（观察假设，非原著案例）
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 示例：工作压力期间持续疲劳
 - **医学检查**：先评估睡眠、疾病、药物和其他生理因素。
