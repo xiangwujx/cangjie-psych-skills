@@ -2,8 +2,8 @@
 name: cangjie-m272-find-the-must-sentence
 description: |
   有情绪但说不出"我在想什么"时使用：找"必须句"——非理性信念在语言上有一个硬标记：句子里含"必须、应该、一定要、不能、绝不"。找不到这句，就等于还没找到 B，后面所有驳斥都打在空处。四步：把心里那句话原样说出来；扫描五个硬标记词；找出被省略的主语与对象（谁必须对谁做什么）；把这句话补全成完整句式。适用于情绪上来时的即时自问、咨询作业、与他人争辩前的自查、以及识别他人话里的要求。不适用于情绪源于生理状态或创伤反应的情形（那时先处理状态），也不能把"我希望"误判为"必须"。语言信号：「我就是说不出为什么难受」「我知道不该这样但控制不住」。英文触发：musturbation detection。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 表 2-1 B 行；第 3 章规则二；表 2-2
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 3: Theory; Chapter 4: The Therapy Process: Primary Change Mechanisms; requiring a literal must-word is an operational shortcut, not a verified necessary condition
 tags: [psychology, cbt, emotion, language, method]
 related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-kinds-of-musts, cangjie-m272-three-disputations]
 ---
