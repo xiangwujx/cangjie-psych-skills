@@ -1,7 +1,7 @@
 ---
 name: cangjie-m272-collective-b-dispute
 description: |
-  一个团队反复内耗、掩盖问题、互相甩锅时使用：集体 B 驳斥——REBT 的对象不止个人，凡是"共同持有的绝对化要求"都可以当作一个"集体 B"来处理：如"我们必须零失误，否则我们就是不合格的团队"。四步：说出团队共享的那句"我们必须……"；列出它引发的具体行为（掩盖、加班、甩锅）；三火力驳斥（谁定的规则、有哪家做到、照它活得到什么）；换一句集体偏好版并写进流程。适用于团队文化诊断、质量与安全文化、部门内耗复盘、家校沟通、以及社群动员。不适用于没有共识基础的一盘散沙，也不能用它替代制度与资源投入。语言信号：「我们这儿不能出错」「出事就完了」。英文触发：shared irrational belief。
+  团队反复内耗、掩盖问题或互相甩锅时使用：共享要求与组织规则检查。识别成员是否共同持有“我们必须零失误”等绝对化要求，并区分个人信念、正式制度、绩效指标和管理者口号。将REBT用于群体信念是本卡的后设扩展，不能把团队当作单一心理主体。适用于团队文化与质量安全复盘。不适用于替代制度、资源和流程整改。语言信号：「我们这儿不能出错」「出事就完了」。英文触发：shared irrational demands.
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 3: Theory; Chapter 4: The Therapy Process: Primary Change Mechanisms; applying disputation to shared team beliefs is a later operational extension, not a verified original chapter method
 tags: [psychology, team, culture, management, method]
