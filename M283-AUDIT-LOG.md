@@ -45,7 +45,7 @@ catalog.json登记24张Skill，按目录顺序：
 
 ## 三、2026-12-29续接进度
 
-已重蒸馏7/24张：
+已重蒸馏8/24张：
 1. adaptivity-patch：依据Di Paolo（2005）全文重建自创生、稳健性和适应性的区别，明确适应性为后续外部理论，不归入1984年原著。
 2. ai-autonomy-ruler：修正“依赖外部资源即否定自创生”的逻辑错误；区分任务自主、结构耦合、自创生组织和道德地位，并要求明确系统边界。
 3. autopoiesis-judge：依据西班牙语第II章正文重建细胞代谢网络、组分整合、边界参与和统一体实现四项关系条件；补入第III章“繁殖非生命组织定义条件”的限定。
@@ -53,6 +53,7 @@ catalog.json登记24张Skill，按目录顺序：
 5. certainty-suspension：修正原著章节归属，依据第X章“Conocer y conocedor”重写；区分认识谦逊、相对主义和事实判断，并将五步流程标为蒸馏者实践工具。
 6. communication-no-transmission：依据第VIII章沟通定义与第IX章语言域区分，明确沟通行为协调、语言域递归协调和信息载体的边界。
 7. education-as-perturbation：校正章节锚点至第IV、VI、VIII、IX章；区分教师可设计扰动条件与不能直接指定学习者内部变化，并防止结构决定论被用来卸除教学责任。
+8. experience-gap：补入原著第X章“Conocer y conocedor”作为经验与认识者讨论的背景；区分原著生物学认识论与Varela 1996年神经现象学方法。
 
 ## 四、方法论与跨库调用
 
