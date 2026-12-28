@@ -45,12 +45,13 @@ catalog.json登记24张Skill，按目录顺序：
 
 ## 三、2026-12-29续接进度
 
-已重蒸馏5/24张：
+已重蒸馏6/24张：
 1. adaptivity-patch：依据Di Paolo（2005）全文重建自创生、稳健性和适应性的区别，明确适应性为后续外部理论，不归入1984年原著。
 2. ai-autonomy-ruler：修正“依赖外部资源即否定自创生”的逻辑错误；区分任务自主、结构耦合、自创生组织和道德地位，并要求明确系统边界。
 3. autopoiesis-judge：依据西班牙语第II章正文重建细胞代谢网络、组分整合、边界参与和统一体实现四项关系条件；补入第III章“繁殖非生命组织定义条件”的限定。
 4. autopoiesis-overreach：依据第VIII章第三阶社会单位论述，区分Maturana式社会耦合分析与Luhmann式沟通系统扩展，补充概念迁移的生产对象、边界和层级审查。
 5. certainty-suspension：修正原著章节归属，依据第X章“Conocer y conocedor”重写；区分认识谦逊、相对主义和事实判断，并将五步流程标为蒸馏者实践工具。
+6. communication-no-transmission：依据第VIII章沟通定义与第IX章语言域区分，明确沟通行为协调、语言域递归协调和信息载体的边界。
 
 ## 四、方法论与跨库调用
 
