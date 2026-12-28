@@ -2,8 +2,8 @@
 name: cangjie-m274-early-memory-context
 description: |
   当使用童年记忆解释当前行为，或当事人提出“我小时候发生过这件事，所以我现在才这样”时使用。语言信号：「最早的记忆说明什么」「这段记忆对我意味着什么」「回忆能不能证明人格」。适用于自我叙事整理和专业访谈中的辅助提问；不适用于把记忆当作客观录像、创伤事实鉴定或独立诊断依据。英文触发：early memory contextualization.
-source_book: 《理解人性》 阿尔弗雷德·阿德勒
-source_chapter: 第一编第四章 The World We Live In — Memory
+source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_chapter: IV. Kapitel. Eindrücke der Außenwelt — 2. Elemente der Entwicklung des Weltbildes — b) Erinnerungen
 tags: [adlerian, memory, development, narrative, evidence]
 related_skills: [cangjie-m274-whole-pattern-synthesis, cangjie-m274-observation-to-hypothesis, cangjie-m274-family-constellation-context]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-whole-pattern-synthesis, cangjie-m274-observation-
 
 ## R — 原文 (Reading)
 > 阿德勒将记忆放在个体对世界的理解和适应过程中考察，认为记忆与当前生活方向存在联系。【转述·推断】
-— 原著锚点：第一编第四章“The World We Live In”，Memory小节，英文译本页44–49；德文原文未核读。
+— 原著锚点：IV. Kapitel. Eindrücke der Außenwelt — 2. Elemente der Entwicklung des Weltbildes — b) Erinnerungen；依据1929年第三版德文全文（初版1927），章节锚点按德文原版。
 
 ## I — 方法论骨架 (Interpretation)
 阿德勒把记忆视为心理活动的一部分，关注个体记住什么、如何叙述，以及这些内容与当前生活模式的关系。对早期记忆的解释可以提供探索线索，但不能据此认定事件的客观准确性，也不能由单条记忆推断稳定人格。
@@ -92,5 +92,5 @@ related_skills: [cangjie-m274-whole-pattern-synthesis, cangjie-m274-observation-
 
 ## 审计信息
 - **三重验证**：V1 ✓（第一编第四章Memory小节页44–49；梦相关章节页57–60）／V2 ✓（自我叙事、访谈和记忆材料整理）／V3 ✓（记忆的意义与历史事实准确性必须分开）
-- **来源文件**：Alfred Adler, Understanding Human Nature, trans. W. Beran Wolfe, Greenberg, 1927。
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
 - **蒸馏时间**：2026-12-28
