@@ -3,7 +3,7 @@ name: cangjie-m270-internalization-from-doing-to-thinking
 description: |
   判断"练到什么程度算学成"时使用：内化的判据——从"做着会"到"想着会"：能在不动手时先在心里预演（停顿、凝神、再准确出手），不再靠试错。四步：看有没有"停顿"（出手前的短暂凝神）；看第一次尝试的准确率（是否明显高于乱试）；问"你是怎么想到的"（能否说出理由）；换成新情境再测（能否预演）。三条齐备说明内化出现；只有前一条说明还在试错阶段。适用于技能验收、教学评估、面试"举一反三"环节、以及自我判断"我是不是真会了"。不适用于需要即兴试验的创造性任务，也不能把"说不出理由但能做对"判为未掌握（可能是自动化技能）。语言信号：「他停了一下就做对了」「不用试就知道」「说不出来但就是会」。英文触发：internalization, mental trial。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 3 节一第三段；第 3 节表 3；第 4 节一要素七
+source_chapter: 第六章：第六阶段；结论（“停顿”是观察解释，不是原著的独立指标）
 tags: [cognition, learning, assessment, teaching, method]
 related_skills: [cangjie-m270-repeat-then-vary, cangjie-m270-seven-element-gap-model, cangjie-m270-schema-as-action-format]
 ---
