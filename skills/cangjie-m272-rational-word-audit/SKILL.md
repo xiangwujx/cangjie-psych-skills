@@ -2,8 +2,8 @@
 name: cangjie-m272-rational-word-audit
 description: |
   有人说"要理性一点"、或有人拿"理性"要求别人接受现状时使用：理性三判据审计——书里的"理性"实际混用了三套标准：逻辑一致、符合事实、后果有益；三者在真实情境常冲突（一个逻辑成立、事实为真、却会让你丢工作的判断，算不算理性？）。四步：把"理性/不理性"的表述列出来；给每条标它用的是哪套判据；找出三条判据冲突之处；显式声明本场景采用哪一套并说明代价。适用于争论"该不该忍"、组织决策语言、心理教育与写作、以及识别"让人接受现状"的话术。不适用于需要立刻行动的紧急场合。语言信号：「你要理性一点」「这不理性」「情绪化」。英文触发：three criteria of rationality。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 第 7 节三；第 5 节张力三；Wessler 批评
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 3: Theory; Chapter 5: Evaluation; Wessler’s critique is external commentary, not an Ellis-authored statement
 tags: [psychology, critical-thinking, ethics, language, method]
 related_skills: [cangjie-m272-anger-suppression-or-action, cangjie-m272-half-learned-rebt-risk, cangjie-m272-social-obligation-vs-self-imposed-must]
 ---
