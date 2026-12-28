@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-factor-analysis-inference
 description: |
-  当你从一组形容词或单项测验直接宣布发现了人格维度。 使用本技能：因子分析：从相关结构提出人格维度假设。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“因子结构意味着什么”」「“相关因子能证明人格实体吗”」「“因子分析能说明因果吗”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：factor analysis inference.
+  从一组形容词或单项测验直接宣布发现了人格维度时使用：因子分析推断边界。检查变量、样本、相关结构、提取与旋转方法、因子数和复现性；统计因子不自动等于心理实体或因果机制。适用于人格结构研究和量表开发。不适用于仅凭一次分析给出本体论结论。语言信号：「因子结构意味着什么」「相关因子能证明人格实体吗」。英文触发：factor analysis inference.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 3 — Personality Structure: The Larger Dimensions (pp.53–76); Chapter 4 — Further Traits, and their Integration (pp.77–102)
 tags: [psychology, cattell, personality, measurement, methodology]
