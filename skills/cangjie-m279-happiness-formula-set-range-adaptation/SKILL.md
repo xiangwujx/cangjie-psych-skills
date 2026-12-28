@@ -3,12 +3,12 @@ name: cangjie-m279-happiness-formula-set-range-adaptation
 description: |
   当你引用H=S+C+V，或把遗传基线、生活境况和主动活动的比例当作个人命运计算器。时使用。语言信号：「“幸福有固定的50%基因”」「“环境只能影响8%”」「“我天生不幸福，改不了”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：happiness formula set range adaptation.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
-source_chapter: Chapter 4: Can You Make Yourself Lastingly Happier?
+source_chapter: Chapter 4: Can You Make Yourself Lastingly Happier?；Chapter 11: Love
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-circumstances-association-causality, cangjie-m279-past-satisfaction-gratitude-forgiveness, cangjie-m279-optimistic-explanatory-style-two-dimensions]
+related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m279-past-satisfaction-gratitude-forgiveness, cangjie-m279-optimistic-explanatory-style-two-dimensions]
 ---
 
-# 幸福公式与设定范围：区分遗传倾向、生活条件和自主活动
+# 幸福结构与生活境况：区分设定范围、自主活动和因果作用
 
 ## R — 原文 (Reading)
 
@@ -59,7 +59,7 @@ related_skills: [cangjie-m279-circumstances-association-causality, cangjie-m279-
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-circumstances-association-causality` 的区别：本卡处理“幸福公式与设定范围：区分遗传倾向、生活条件和自主活动”的具体问题；相邻卡处理相关但不同的幸福机制。
+- 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：本卡处理“幸福公式与设定范围：区分遗传倾向、生活条件和自主活动”的具体问题；相邻卡处理相关但不同的幸福机制。
 - 与 `cangjie-m279-past-satisfaction-gratitude-forgiveness` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
@@ -102,9 +102,15 @@ H=S+C+V是概念模型，不能当作临床预测公式。遗传率和方差比�
 ### 容易混淆的邻近方法论
 - **积极思考**是态度或口号；积极心理学强调测量、理论和可检验研究。
 - **临床治疗与伦理学**不能由幸福指标替代。
+### 生活境况的因果识别补充
+
+评估财富、婚姻、健康、居住环境等因素时，至少区分三条路径：①境况对幸福的影响；②原本较幸福的人更容易进入某种境况的选择效应；③第三变量同时影响境况与幸福。第四章以婚姻—幸福相关为例提出反向因果与第三变量解释；第十一章讨论亲密关系价值。相关强度不能直接转成个人处方。
+
+**追加执行判据**：写出目标境况、幸福指标和时间窗口；列出反向因果及至少一个第三变量；优先寻找纵向、实验或自然实验材料；证据不足时只报告相关，不下因果结论。
+
 ## 相关 skills
 
-- composes-with: `cangjie-m279-circumstances-association-causality`
+- composes-with: `cangjie-m279-happiness-formula-set-range-adaptation`
 - composes-with: `cangjie-m279-past-satisfaction-gratitude-forgiveness`
 - composes-with: `cangjie-m279-optimistic-explanatory-style-two-dimensions`
 
