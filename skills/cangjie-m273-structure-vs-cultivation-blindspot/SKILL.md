@@ -1,7 +1,7 @@
 ---
 name: cangjie-m273-structure-vs-cultivation-blindspot
 description: |
-  有人用"心态问题""修养不够"解释处境困境时使用：结构—修养分流——失业、贫困、疾病、暴力、制度限制不能仅以"意义缺失""你不够努力"解释；把公共问题转为个人修养，是这套心理学最危险的副作用之一。四步：列出困境的四个结构项（经济、制度、关系权力、健康）；逐项判"个人可改吗"；把不可改部分写进方案的前提；只对可改部分做心理工作。适用于基层帮扶、教育公平讨论、职场困境、家庭困境、以及自我苛责。不适用于把一切推给环境（那会取消能动性）。语言信号：「还是你心态不对」「想开点就好了」。英文触发：structure vs personal cultivation.
+  有人用“心态问题”“修养不够”解释处境困境时使用：结构条件与个人行动分流。阿德勒重视社会兴趣和社会关系；本卡检查的是现代应用是否把失业、贫困、疾病、暴力或制度限制过度归因于个人意义和修养。适用于教育公平、基层帮扶、职场和家庭困境分析。不适用于把所有问题都推给环境。语言信号：「还是你心态不对」「想开点就好了」。英文触发：structure and agency.
 source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
 source_chapter: 全书五编：本卡为蒸馏者的结构性批判工具；候选讨论背景涉及Menschenkenntnis, Allgemeiner Teil, II. Kapitel — Soziale Beschaffenheit des Seelenlebens及What Life Should Mean to You, Chapter I；并非阿德勒原著独立章节
 tags: [psychology, ethics, policy, diagnosis, critical-thinking]
