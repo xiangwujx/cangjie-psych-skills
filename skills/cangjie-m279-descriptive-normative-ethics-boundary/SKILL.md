@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-five-step-happiness-practice-synthesis]
 
 【转述·推断】本书尝试以经验科学描述积极情绪、优势和意义，但作者也讨论科学中立、自由意志和道德价值问题；幸福状态的描述本身不能推出行动在伦理上正当。
 
-— 原著锚点：Preface 的积极心理学研究边界；Chapter 13 Reprise；Chapter 14 对meaning、neutrality与价值问题的讨论。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：Preface 的积极心理学研究边界；Chapter 13 Reprise；Chapter 14 对meaning、neutrality与价值问题的讨论。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -53,8 +53,8 @@ related_skills: [cangjie-m279-five-step-happiness-practice-synthesis]
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 需要理解幸福、积极情绪、优势和意义之间的关系。
-2. 需要把理论转成个人、家庭、教育或组织行动，并核对证据边界。
+1. 需要核对2002年原著、2005年干预研究与2011年PERMA的时间和来源时。
+2. 需要评估积极心理学证据强度，或判断幸福、意义能否证明某种行动在伦理上正当时。
 
 ### 语言信号（出现这些就应激活）
 
@@ -69,28 +69,19 @@ related_skills: [cangjie-m279-five-step-happiness-practice-synthesis]
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：本卡处理“幸福科学审查：模型年代、证据强度与伦理边界”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-five-step-happiness-practice-synthesis` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
 
 1. **区分描述性问题与规范性问题。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 2. **写明幸福或意义指标测量了什么。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 3. **列出行动影响到的其他人和群体。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 4. **独立检查权利、公平、伤害和责任。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 5. **只在伦理论证充分后讨论行动正当性。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
-
-**完成标准**：留下可核对的事实、判断或行动记录；关键资料缺失或行动增加伤害时停止强结论。
 
 **完成标准**：形成可复核记录，能区分原著观点、外部证据、蒸馏者流程和实际结果。关键条件缺失时停止作强结论。
 
