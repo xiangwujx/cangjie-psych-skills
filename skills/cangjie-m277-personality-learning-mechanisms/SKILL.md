@@ -2,8 +2,8 @@
 name: cangjie-m277-personality-learning-mechanisms
 description: |
   把人格变化笼统归结为遗传、环境或一次奖惩。 使用本技能：人格发展：条件作用、奖赏学习与整合学习。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。
-source_book: The Scientific Analysis of Personality — Raymond B. Cattell (1965)
-source_chapter: 第2章 pp.28–32；第10章 pp.266–286
+source_book: "The Scientific Analysis of Personality — Raymond B. Cattell (1965; English; 12 chapters; Penguin 1965 record: 395 p.; accessible Routledge/Transaction reprint sample: page anchors preserved, index to p.397)"
+source_chapter: Chapter 2 — The Formation of Personality by Environment and Heredity (pp.28–32); Chapter 10 — The Development of Personality (pp.266–286)
 tags: [psychology, cattell, personality, measurement, methodology]
 related_skills: [cangjie-m277-factor-analysis-inference, cangjie-m277-psychometric-source-triangulation, cangjie-m277-test-validity-purpose-fit]
 ---
