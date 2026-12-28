@@ -48,8 +48,9 @@
 - 原版书目：Google Books与Internet Archive目录记录；Knopf，1993/1994。
 - 中译本全文：2010年授权电子版《认识自己，接纳自己》，译者任俊：https://19343580.s21i.faiusr.com/61/ABUIABA9GAAg1LrX7gUo3MvTqQQ.pdf
 - 英文原版扫描记录：https://archive.org/details/whatyoucanchange00seli
-- APA (2026), Resolution on Sexual Orientation Change Efforts and Gender Identity Change Efforts.
-- WHO, ICD-11: Gender incongruence is no longer classified as a mental disorder.
-- CDC, About Adverse Childhood Experiences (ACEs).
+- American Psychological Association (2026), “The Evidence Against ‘Conversion Therapy’: Insights from Psychological Research,” updated 2026-04-01: https://www.apa.org/topics/lgbtq/evidence-against-conversion-therapy
+- APA Council of Representatives (2021), resolutions opposing sexual-orientation and gender-identity change efforts: https://www.apa.org/about/policy/social-issues
+- WHO, “Gender incongruence and transgender health in the ICD”: https://www.who.int/standards/classifications/frequently-asked-questions/gender-incongruence-and-transgender-health-in-the-icd
+- CDC (2026), “About Adverse Childhood Experiences”: https://www.cdc.gov/aces/about/
 - Roberts, B. W., & DelVecchio, W. F. (2000). The rank-order consistency of personality traits from childhood to old age: A quantitative review of longitudinal studies. *Psychological Bulletin*, 126(1), 3–25. https://doi.org/10.1037/0033-2909.126.1.3
 - Stunkard, A. J., & McLaren-Hume, M. (1959), “The Results of Treatment for Obesity,” *Archives of Internal Medicine*, 103, 79–85.
