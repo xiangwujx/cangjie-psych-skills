@@ -5,7 +5,7 @@ description: |
 source_book: 《认识自己，接纳自己》 *What You Can Change and What You Can't* — 马丁·E·P·塞利格曼（Martin E. P. Seligman，1993/1994）
 source_chapter: 中译本第12章《让人欲罢不能的酒精》（英文原版Chapter 13: Alcohol）
 tags: [psychology, changeability, clinical-psychology, evidence, methodology]
-related_skills: [cangjie-m280-childhood-experience-trauma-memory, cangjie-m280-personality-stability-genetic-boundary, cangjie-m280-acceptance-change-safety-resources]
+related_skills: [cangjie-m280-childhood-experience-trauma-memory, cangjie-m280-personality-stability-genetic-boundary, cangjie-m280-changeability-spectrum-triage]
 ---
 
 # 酒精使用与恢复：区分疾病标签、行为选择和治疗证据
@@ -69,7 +69,7 @@ related_skills: [cangjie-m280-childhood-experience-trauma-memory, cangjie-m280-p
 
 - 与 `cangjie-m280-childhood-experience-trauma-memory` 的区别：本卡聚焦“酒精使用与恢复：区分疾病标签、行为选择和治疗证据”所处理的问题，不替代相邻卡的机制或领域判断。
 - 与 `cangjie-m280-personality-stability-genetic-boundary` 的区别：同一案例可串联调用，但必须分别记录原著依据与后设更新。
-- 与 `cangjie-m280-acceptance-change-safety-resources` 的区别：本卡不提供诊断、处方或法律意见。
+- 与 `cangjie-m280-changeability-spectrum-triage` 的区别：本卡不提供诊断、处方或法律意见。
 
 ## E — 可执行步骤 (Execution)
 
@@ -127,7 +127,7 @@ related_skills: [cangjie-m280-childhood-experience-trauma-memory, cangjie-m280-p
 
 - composes-with: `cangjie-m280-childhood-experience-trauma-memory`
 - composes-with: `cangjie-m280-personality-stability-genetic-boundary`
-- composes-with: `cangjie-m280-acceptance-change-safety-resources`
+- composes-with: `cangjie-m280-changeability-spectrum-triage`
 
 ## 审计信息
 
