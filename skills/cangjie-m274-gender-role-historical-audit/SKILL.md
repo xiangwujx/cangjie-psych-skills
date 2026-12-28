@@ -87,5 +87,5 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-observation-t
 
 ## 审计信息
 - **三重验证**：V1 ✓（第一编第七章页87–96）／V2 ✓（经典阅读、家庭与教育讨论）／V3 ✓（作者反对性别压迫不等于其时代性别框架全部有效）
-- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
