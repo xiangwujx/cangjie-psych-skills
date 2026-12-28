@@ -1,0 +1,68 @@
+# M283《知识之树：人类理解的生物学根源》重蒸馏记录
+
+作者：Humberto R. Maturana、Francisco J. Varela  
+西班牙语原著：*El árbol del conocimiento: las bases biológicas del entendimiento humano*  
+目标版本基线：Editorial Universitaria / Organización de Estados Americanos (OEA), 1984，171页。
+
+## 一、原著与版本证据
+
+1. Fundación Francisco Varela的书目页确认该书于1984年以西班牙语出版，出版社为Editorial Universitaria；并列出英文译本 *The Tree of Knowledge*（Shambhala, 1987）。
+2. Google Books书目记录确认1984年西班牙语版由Organización de Estados Americanos出版，171页。
+3. 智利国家数字图书馆保存的同期书评说明，西班牙语原著约171页，由Editorial Universitaria出版，属于OEA项目。
+4. 本轮取得的完整西班牙语扫描文本并非1984年首版，而是第19版、第三次重印（Santiago, Editorial Universitaria, 2009；2011年印刷；172页），版权页标注©1994。该扫描本可用于西班牙语术语与章节核对，但不能冒充1984年首版逐字文本。
+5. 1987年英文译本及1992年修订版可作辅助对照。英译与西班牙语措辞、章节版本差异需分开记录。
+6. 本轮尚未取得1984年首版完整西班牙语正文。对1984首版的具体逐字引文和页码不作无证据断言。
+
+## 二、目录基线
+
+catalog.json登记24张Skill，按目录顺序：
+1. cangjie-m283-adaptivity-patch
+2. cangjie-m283-ai-autonomy-ruler
+3. cangjie-m283-autopoiesis-judge
+4. cangjie-m283-autopoiesis-overreach
+5. cangjie-m283-certainty-suspension
+6. cangjie-m283-communication-no-transmission
+7. cangjie-m283-education-as-perturbation
+8. cangjie-m283-experience-gap
+9. cangjie-m283-five-step-maturana-loop
+10. cangjie-m283-generative-explanation
+11. cangjie-m283-knowing-is-effective-action
+12. cangjie-m283-knowledge-compels-ethics
+13. cangjie-m283-languaging-recursive
+14. cangjie-m283-love-normative-gap
+15. cangjie-m283-mind-not-in-brain
+16. cangjie-m283-natural-drift
+17. cangjie-m283-observer-logical-accounting
+18. cangjie-m283-operational-closure
+19. cangjie-m283-organization-vs-structure
+20. cangjie-m283-razor-edge
+21. cangjie-m283-representation-pressure-test
+22. cangjie-m283-structural-coupling
+23. cangjie-m283-three-misreadings
+24. cangjie-m283-trigger-not-instruct
+
+## 三、方法论与跨库调用
+
+- 以Maturana与Varela的西班牙语原著概念和章节为主线；英译本辅助核对，不把翻译术语自动当作西语原词。
+- 相关方法论优先调用可访问的仓颉Skill。已尝试检索用户关联的科学／哲学Skill仓库，但本轮GitHub已连接资源未返回相应仓库；因此不声称已调用未能访问的跨库Skill。
+- 可使用心理学库已有的证据纪律、跨层推断和来源归属方法，但需标明它们是审计工具，不是Maturana与Varela原著概念。
+
+## 四、重蒸馏与审计重点
+
+1. 严格区分自创生（autopoiesis）、操作闭合（clausura operacional）、结构决定（determinación estructural）、结构耦合（acoplamiento estructural）、自然漂变（deriva natural）、行为协调、语言域与观察者。
+2. 检查是否把生物学概念直接泛化到公司、社会、AI、教育或伦理；明确原著论断与蒸馏者应用推演。
+3. 检查是否把“结构决定”误解为环境无影响，或把扰动（perturbación）误写为外部指令。
+4. 检查“认识即有效行动”“沟通非信息传递”“爱是社会现象的基础”等论点是否被过度简化、去语境化或直接道德化。
+5. 对Maturana个人的理论主张、Varela的后续发展、共同著作的合著论点和蒸馏者综合严格区分。
+6. 核对每张卡的章节锚点、原词、译词、案例来源和方法归属。
+7. 检查24张卡片之间的触发边界、重复、循环和悬空引用。
+8. 检查RIA++结构、执行步骤、判停条件、证据边界与方法归属。
+
+## 五、执行纪律
+
+- 一次处理一本书，完成后再进入下一本。
+- 不以目录主题核验冒充正文逐页核验。
+- 版本差异仅在实质影响概念、章节和论证时处理。
+- 一张Skill若是蒸馏者自建流程，必须明确标注，不伪装成作者原法。
+- 对原著完整文本不可得的章节，使用现有西班牙语文本与英译辅助核对，并明确版本范围。
+- 完成24张后再做全书闭合检查和索引一致性检查。
