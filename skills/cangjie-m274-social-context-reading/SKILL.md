@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-soc
 
 ## R — 原文 (Reading)
 > 阿德勒认为，要理解一个人如何思考，必须考察他与他人的关系；若不同时理解社会关系，就无法充分理解心理活动。【转述·推断】
-— 原著锚点：第一编第二章“Social Aspects of the Psychic Life”，英文译本页24；德文原文已核读。
+— 原著锚点：II. Kapitel. Soziale Beschaffenheit des Seelenlebens；依据1929年第三版德文全文（初版1927），章节锚点按德文原版。
 
 ## I — 方法论骨架 (Interpretation)
 阿德勒强调心理活动与社会关系、制度和共同生活条件相互关联。分析一个人的行为，需要观察其所处关系网络、资源与权力位置、角色期待和共同体规则。
