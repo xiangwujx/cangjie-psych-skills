@@ -1,0 +1,99 @@
+# M284《自创生与认知：生命的实现》重蒸馏记录
+
+作者：Humberto R. Maturana、Francisco J. Varela  
+英文汇编：*Autopoiesis and Cognition: The Realization of the Living*  
+出版：D. Reidel Publishing Company, Dordrecht, 1980；Boston Studies in the Philosophy of Science, Vol. 42；ISBN 90-277-1015-5（精装）、90-277-1016-3（平装）。
+
+## 一、原著结构与文本来源
+
+本书不是一部从头到尾同一时间写成的单体专著，而是两篇重要论文及各自前置材料的汇编。必须逐层区分：
+
+1. **Biology of Cognition**：Humberto R. Maturana单著，原始文本为1970年University of Illinois Biological Computer Laboratory Research Report BCL 9.0，英文写作；收入1980年汇编第5—58页。Maturana在1980年导言中明确说明，写作该文时尚未提出“autopoiesis”一词，主要使用“circular organization”等表达。
+2. **Autopoiesis: The Organization of the Living**：Maturana与Varela合著。共同稿件约于1971—1972年形成，最初在智利以西班牙语书名*De máquinas y seres vivos: una teoría sobre la organización biológica*出版（1972/1973书目年份存在版本记录差异）；1980年汇编收入英文文本第73—141页。1980年文本包含Maturana对两篇论文的导言及Stafford Beer为第二篇所写的序言。
+3. **Maturana导言**：作者本人明确表示其中观点由他个人负责；Varela的观点在其1979年*Principles of Biological Autonomy*中另行表达。不能把导言中的全部主张自动归给两位合著者。
+4. **Stafford Beer序言**：属于外部作者前言，不是Maturana与Varela的原文理论。
+5. **1980年汇编的编辑前言**：由Robert S. Cohen与Marx W. Wartofsky撰写，也不能归入作者正文。
+
+### 1980年英文汇编结构
+
+- Editorial Preface
+- Foreword
+- Introduction (by Professor Maturana)
+- **Biology of Cognition**（pp. 5–58）
+  - I. Introduction
+  - II. The Problem
+  - III. Cognitive Function in General
+  - IV. Cognitive Function in Particular
+  - V. Problems in the Neurophysiology of Cognition
+  - VI. Conclusions
+  - VII. Post Scriptum
+- **Autopoiesis: The Organization of the Living**（pp. 73–141）
+  - Preface (by Sir Stafford Beer)
+  - I. On Machines, Living and Otherwise
+  - II. Dispensability of Teleonomy
+  - III. Embodiments of Autopoiesis
+  - IV. Diversity of Autopoiesis
+  - V. Presence of Autopoiesis
+  - Appendix: The Nervous System
+  - Glossary
+  - Bibliography
+  - Index of Names
+
+## 二、M284目录基线
+
+catalog.json登记26张Skill：
+1. cangjie-m284-ai-observers-1980
+2. cangjie-m284-autopoiesis-three-clauses
+3. cangjie-m284-autopoiesis-vs-allopoiesis
+4. cangjie-m284-beer-and-luhmann-overreach
+5. cangjie-m284-cognitive-domain-two-sides
+6. cangjie-m284-coupling-higher-order
+7. cangjie-m284-criteria-and-scope-disputes
+8. cangjie-m284-definition-replaces-paradigm
+9. cangjie-m284-explanation-as-reconstruction
+10. cangjie-m284-five-step-1980-loop
+11. cangjie-m284-four-consequences
+12. cangjie-m284-history-cannot-explain
+13. cangjie-m284-identity-through-turnover
+14. cangjie-m284-individual-precedes-species
+15. cangjie-m284-is-ought-individual
+16. cangjie-m284-language-as-orientation
+17. cangjie-m284-living-is-cognition
+18. cangjie-m284-neural-closure-no-encoding
+19. cangjie-m284-not-the-tree-of-knowledge
+20. cangjie-m284-observer-is-product
+21. cangjie-m284-perturbation-compensation
+22. cangjie-m284-purposeless-not-directionless
+23. cangjie-m284-recursive-description-self
+24. cangjie-m284-reproduction-copy-triad
+25. cangjie-m284-three-misreadings-1980
+26. cangjie-m284-what-dies-is-the-network
+
+## 三、原文核验资源与证据范围
+
+- 已取得1980年D. Reidel英文汇编的可检索完整扫描文本，可核对两篇主文、Maturana导言、Stafford Beer序言、附录和目录。
+- 已取得Maturana 1970年BCL 9.0《Biology of Cognition》原始英文文本的可检索版本，并可与1980年重印本第5—58页对照。
+- 已取得西班牙语*De máquinas y seres vivos*后续版本扫描，可辅助对照1972/1973年原著的西语术语；后续版本含Maturana与Varela分别撰写的“Veinte años después”序言，必须与早期正文分开。
+- 1980年汇编版权页、出版社目录和大学图书馆书目记录交叉确认版次、作者、出版信息和页数。
+- 对任何正文主张，必须标明属于1970年Maturana单著、1971/72年Maturana—Varela合著论文、Maturana导言、Stafford Beer序言、编辑前言或蒸馏者综合。
+
+## 四、重蒸馏重点
+
+1. 检查是否将1970年《Biology of Cognition》中的“circular organization”倒写成当时已经使用“autopoiesis”一词。
+2. 严格区分Maturana单著论文与Maturana—Varela合著论文的理论贡献。
+3. 检查自创生的三项核心条件、组织与结构、同一性、全opoiesis、自创生与高阶系统等定义是否准确。
+4. 检查是否把“无目的性”误解为无方向、无约束或纯随机。
+5. 区分个体先于物种、繁殖是单位的复杂化、谱系历史网络等论证的章节和概念边界。
+6. 区分神经系统操作闭合、认知域、结构耦合和外部信息编码。
+7. 检查“活着即认知”是否被简化为“所有系统都有意识”。
+8. 检查Maturana导言中的个人论述、Stafford Beer前言和Luhmann后续社会系统理论是否被错误归属。
+9. 检查“生物学解释”“描述与因果”“科学解释标准”等概念的文本来源。
+10. 检查26张Skill之间的触发边界、重复、引用闭合和元数据一致性。
+
+## 五、执行纪律
+
+- 以1980年英文汇编和1970年英文原始报告为主线；西班牙语版本辅助对照。
+- 不把1980年汇编当作单一作者、单一时间完成的专著。
+- 不把Maturana个人导言或Stafford Beer序言冒充合著正文。
+- 外部理论（如Luhmann）必须标注作者和年代。
+- 逐卡重新蒸馏，完成后进行26张结构与关联闭合检查。
