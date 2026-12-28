@@ -10,7 +10,7 @@ related_skills: [cangjie-m277-objective-test-method-effect, cangjie-m277-dynamic
 
 # 测验质量：信度、效度与用途匹配
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
 
 第四章目录专列源特质与特殊目的测验，以及心理测验的信度和效度；第五章讨论客观测验及其实用问题。
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m277-objective-test-method-effect, cangjie-m277-dynamic
 
 信度是必要条件，但不足以证明测验测到了目标构念；效度证据必须对应当前人群和用途。
 
-## A1 — 原著中的问题与应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
 
 原著把源特质测验、特殊目的测验与信度效度作为人格测量的独立议题。
 
-## A2 — 触发场景 (Future Trigger)
+## A2 — 触发场景 (Future Trigger) ★
 
 - 看到量表有标准化分数或内部一致性指标，就认为适合任何人群和决策。
 - 出现人格标签、单次行为定性、测验分数直接决策或遗传决定论时，先检查本卡适用范围。
@@ -41,13 +41,13 @@ related_skills: [cangjie-m277-objective-test-method-effect, cangjie-m277-dynamic
 
 **完成标准：** 形成区分事实、假设、证据、边界与决策用途的记录；关键证据缺失时降低结论强度。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 本卡不提供具体测验的信效度结论；高风险选拔、诊断和教育分流需遵守专业标准与法规。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m277-objective-test-method-effect
 - composes-with: cangjie-m277-dynamic-motivation-measurement
