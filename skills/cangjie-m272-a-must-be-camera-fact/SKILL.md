@@ -1,7 +1,7 @@
 ---
 name: cangjie-m272-a-must-be-camera-fact
 description: |
-  写情绪记录第一行就卡住、或越写越气时使用：A 环剥离评价——触发事件只能写"摄像机可以拍到"的部分，凡是形容词、动机猜测、"他故意"这类内容都属于 B，必须先剥出去。四步：把原句抄下来；逐词问"镜头拍得到吗"；把拍不到的词移到 B 栏并写成一句要求；剩下的事实重写一遍。适用于情绪日记、冲突复盘、投诉与反馈的客观描述、以及向上汇报"去掉情绪"的训练。不适用于记录主观体验本身（那是 C 栏的事），也不能为了"客观"抹掉真实伤害。语言信号：「他侮辱我」「他就是看不起我」「这人故意刁难」。英文触发：observable event vs interpretation。
+  写ABC记录时，事件描述混入评价、动机猜测或推断时使用：A环事件描述澄清。把可观察事件与个人评价分开，同时允许记录内部事件、记忆和身体感受；“摄像机测试”只是辅助提示，不是A环唯一标准。适用于情绪记录、冲突复盘、投诉与反馈描述。不适用于用“客观”抹去真实伤害或权力不对等。语言信号：「他侮辱我」「他就是看不起我」「这人故意刁难」。英文触发：activating event vs interpretation.
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 3: Theory; Chapter 4: The Therapy Process: Primary Change Mechanisms (application); “camera-observable A” is an operational simplification, not verified as an original rule
 tags: [psychology, cbt, communication, emotion, method]
@@ -68,20 +68,18 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-find-the-must-
 
 ## E — 可执行步骤 (Execution)
 
-1. **抄原句**：你当时怎么说的。
-   - 完成标准：一句。
-2. **逐词问镜头**：这个词拍得到吗。
-   - 完成标准：逐词标记。
-3. **移入 B**：把评价改写成一句要求。
-   - 完成标准：一句含"必须"的话。
-4. **重写 A**：只留可观察部分。
-   - 完成标准：一句白描。
-5. **核对**：A 里还有形容词吗。
-   - 完成标准：无。
-6. **进下一环**：写 C 的情绪与分数。
-   - 判停条件：主观体验本身要记录 → 放 C；剥夺真实伤害的事实 → 保留事实不保留评判。
-
----
+1. **抄原句**：记录当时对事件的描述。
+   - 完成标准：一句原始表述。
+2. **拆分成分**：区分外部事件、内部体验、评价和动机推断。
+   - 完成标准：逐项标注。
+3. **保留事件信息**：写清发生了什么、何时、何地、谁参与。
+   - 完成标准：情境可理解。
+4. **单列评价信念**：把“羞辱我”“故意刁难”等解释放入B待检验。
+   - 完成标准：一条待核信念。
+5. **复核遗漏**：检查是否删掉重要伤害或背景。
+   - 完成标准：事实与情境完整。
+6. **进入C**：记录情绪、行为和身体后果。
+   - 判停条件：内部记忆或身体反应是触发因素 → 可保留在A；不把所有主观内容自动移入B。
 
 ## B — 边界 (Boundary) ★
 
