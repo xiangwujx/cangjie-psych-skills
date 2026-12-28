@@ -2,7 +2,7 @@
 name: cangjie-m282-three-views-triage
 description: |
   听到"这个能力是天生定好的""孩子早教要抢在定型前"这类判断，或要评估任何"发育/形成机制"主张时使用：功能性脑发育三观点——成熟观（皮层按基因蓝图定时展开）、技能学习观（皮层如白板，功能靠练习）、交互式特异化（皮层特化由脑区之间与脑—环境交互渐进生成）；任何"功能为何如此发育"的问题，先归入三阵营再检验，否则会概念混战。四步：把主张归阵营；找出该阵营的专属证据语法（损伤双分离／练习曲线／激活模式的年龄变化）；核对给出的是不是这一阵营的证据；再判断干预含义。适用于早教与教育方案、人才测评、发展障碍解释、天赋论争论、岗位能力判断。不适用于用"三选一"简化真实配比。语言信号：「这是天生的」。英文触发：three views of functional brain development.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 10 章；第 3 节三观点框架
 tags: [psychology, johnson, development, theory, framework]
 related_skills: [cangjie-m282-interactive-specialization, cangjie-m282-method-question-pairing, cangjie-m282-innate-constraint-not-blueprint]
