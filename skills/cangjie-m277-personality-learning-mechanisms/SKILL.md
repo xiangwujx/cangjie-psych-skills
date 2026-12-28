@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-personality-learning-mechanisms
 description: |
-  当你把人格变化笼统归结为遗传、环境或一次奖惩。 使用本技能：人格发展：条件作用、奖赏学习与整合学习。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“人格变化是怎么学来的”」「“条件作用还是奖赏学习”」「“成熟和学习如何区分”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：personality learning mechanisms.
+  把人格变化笼统归结为遗传、环境或一次奖惩时使用：人格发展与学习机制分析。区分条件作用、奖赏学习和整合学习，并检查发展时间、环境与个体差异。适用于教育、发展心理学和人格研究。不适用于用单一经历解释全部人格。语言信号：「人格变化是怎么学来的」「一次奖惩能改变人格吗」。英文触发：personality learning mechanisms.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 2 — The Formation of Personality by Environment and Heredity (pp.28–32); Chapter 10 — The Development of Personality (pp.266–286)
 tags: [psychology, cattell, personality, measurement, methodology]
