@@ -73,3 +73,14 @@
 因此，本库原有的 Chapter 9、10、11、12、13、14 锚点与2002年版目录相符；本轮压缩后保留的 Chapter 14: Meaning and Purpose、Chapter 10: Work and Personal Satisfaction 等章节锚点不应误判为后续版本独有。目录与版权页已通过PDF文本层核对，尚未逐页比对扫描图像以排除OCR误差。
 
 核对入口：Simon & Schuster 2002年版书目页、Google Books 2002年版记录、第三方托管的2002年版PDF（版权页及目录）。
+
+原著方法锚点抽查：
+- Chapter 4 明确给出 H = S + C + V，并定义 S、C、V（PDF文本行552–559）。
+- Chapter 4 对婚姻—幸福关系列出因果、反向因果和第三变量解释（行716、723）。
+- Chapter 6 明确给出 ABCDE 五项定义及记录练习（行1394、1461–1473）。
+- Chapter 7 区分 pleasures 与 gratifications，并将投入、吸收、优势和 flow 联系起来（行1516–1518、1689）。
+- Chapter 8 列出六类美德；Chapter 9 说明24项优势、识别标准与个人标志性优势（行1757–1792、1795–1827）。
+- Chapter 13 明确区分 pleasant/good/meaningful life，并说明幸福理论的描述性与伦理评价边界（行4591–4596）；Chapter 14 为 Meaning and Purpose。
+- 序言明确提出积极心理学三支柱（行123–127）。
+
+PDF入口：`https://www.savetovalistebalans.rs/wp-content/uploads/2021/06/Authentic-Happiness-Using-the-New-Positive-Psychology-to-Realize-Your-Potential-for-Lasting-Fulfillment-by-Martin-E.P.-Seligman.pdf`。以上为文本层抽查，不替代扫描页逐页校对。
