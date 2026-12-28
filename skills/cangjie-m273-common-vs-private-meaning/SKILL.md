@@ -3,7 +3,7 @@ name: cangjie-m273-common-vs-private-meaning
 description: |
   讨论“个人判断是否脱离共同现实”时使用：共同常识（common sense）与私人逻辑（private logic）辨析。检查个人假设是否经得起共享事实、他人视角和共同任务的检验；它不等于“自私/利他”道德评分，也不等于“私人意义/共同意义”二分。适用于团队决策、关系冲突和自我反思。不适用于用多数意见压制少数权利。语言信号：「只有我的判断合理」「别人都不懂」。英文触发：common sense vs private logic.
 source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
-source_chapter: 第一编：自卑与超越—（一）生活的意义；候选原作：What Life Should Mean to You, Chapter I — The Meaning of Life；The Science of Living, Chapter I — The Science of Living（主题对应，未逐段确认）
+source_chapter: 第一编：自卑与超越—（一）生活的意义；第五编：生命的科学—（二）个体的目标；候选原作：The Science of Living, Chapter X — Social Feeling, Common Sense and the Inferiority Complex；Menschenkenntnis, Allgemeiner Teil, II. Kapitel — Soziale Beschaffenheit des Seelenlebens；What Life Should Mean to You, Chapter I — The Meaning of Life（主题对应，未逐段确认）
 tags: [psychology, adlerian, values, team, diagnosis]
 related_skills: [cangjie-m273-meaning-is-assigned-not-found, cangjie-m273-cooperation-three-conditions, cangjie-m273-inferiority-three-directions]
 ---
