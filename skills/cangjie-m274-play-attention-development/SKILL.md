@@ -91,5 +91,5 @@ related_skills: [cangjie-m274-social-interest-practice, cangjie-m274-character-a
 
 ## 审计信息
 - **三重验证**：V1 ✓（第一编第六章页68–71）／V2 ✓（儿童观察、学习支持和教育设计）／V3 ✓（注意力表现须与兴趣、任务和健康条件分开解释）
-- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
