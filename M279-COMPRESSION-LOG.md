@@ -1,0 +1,63 @@
+# M279《真实的幸福》技能体系压缩记录
+
+- 作品：Martin E. P. Seligman, *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*（Free Press, 2002）
+- 书目编号：m279
+- 重构日期：2026-12-28
+- 重构范围：心理学仓颉 Skill 库中的 M279 技能体系与索引
+- 结果：19 张压缩为 13 张；全库技能总数由 1113 更新为 1107。
+
+## 一、压缩映射
+
+| 保留技能 | 合并来源 | 保留的独立方法 |
+|---|---|---|
+| `cangjie-m279-happiness-formula-set-range-adaptation` | `circumstances-association-causality` | H=S+C+V、生活境况、选择效应、反向因果与第三变量 |
+| `cangjie-m279-optimistic-explanatory-style-two-dimensions` | `abcde-belief-disputation` | 持久性/普遍性归因、ABCDE证据性辩驳 |
+| `cangjie-m279-via-six-virtues-24-strengths` | `signature-strength-identification-use` | VIA分类、优势识别、行为证据与情境化使用 |
+| `cangjie-m279-pleasant-good-meaningful-life-distinction` | `meaning-purpose-beyond-self` | 愉悦生活、良好生活、有意义生活、超越自我的贡献 |
+| `cangjie-m279-descriptive-normative-ethics-boundary` | `perma-three-good-things-source-boundary`、`positive-psychology-evidence-critical-audit` | 2002/2005/2011模型年代、证据层级、描述与规范的伦理边界 |
+
+## 二、保留的独立技能
+
+1. 积极心理学三支柱
+2. 幸福结构与生活境况
+3. 过去的积极情绪
+4. 乐观解释与ABCDE
+5. 愉悦、满足与心流
+6. VIA优势分类与标志性优势
+7. 三种生活路径与意义目的
+8. 工作意义重构
+9. 亲密关系
+10. 积极养育
+11. 体验与记忆的幸福测量
+12. 幸福科学审查
+13. 五步幸福实践整合
+
+工作、亲密关系和养育保留为三个应用场景，避免把不同对象与关系机制压成同一张泛化卡片。体验与记忆的测量问题也独立保留，不并入幸福公式。
+
+## 三、索引与关联修复
+
+- 更新 `catalog.json`：M279 由 19 项改为 13 项。
+- 更新 `README.md`：M279 列表同步为 13 项；全库总数同步为 1107。
+- 按 `tools/mkindex2.py` 的生成逻辑重建 `SKILL-INDEX.md`：99 册、1107 张。
+- 更新 `FRAMEWORK.md` 的总量说明为 1107。
+- 修复合并后关联字段中的失效引用、自引用和重复引用。
+
+## 四、结构检查结果
+
+对保留的 13 张卡逐项检查：
+- frontmatter 必需字段齐全；
+- R/I/A1/A2/E/B、相关 skills、审计信息等规定标题齐全；
+- 日期字段存在；
+- related_skills 均指向本书现存技能；
+- 无指向六张已合并删除卡的残留引用；
+- YAML 关联列表无自引用和重复项。
+
+## 五、尚未完成的证据工作
+
+本轮完成的是结构压缩、方法合并和索引闭合，不等于重新完成原著逐页校勘。当前 Library 检索未找到《真实的幸福》的独立原著文件或解析稿；现存卡片记载的底本为2002年版，PDF为第三方托管文本，OCR可能有误，尚未逐页对照扫描图像。
+
+因此：
+- 不把旧版卡片的 V1/V2/V3 标记自动扩张为合并后全部新增内容均已重新验证；
+- 2002年原著内容、2005年干预研究和2011年 PERMA 理论继续分层；
+- 下一轮应优先补齐合并卡的原著锚点与案例回溯，再进行场景迁移和反例检查；
+- 当前卡片正文长度仍低于生成规范建议的 6–9 KB，后续应通过补充可核验案例、执行判据和失败边界增加实质内容，不以重复文字扩写。
