@@ -2,7 +2,7 @@
 name: cangjie-m282-education-target-interaction
 description: |
   要决定"早教该抢跑还是该补互动"、或设计课程强度时使用：教育干预的靶子是交互本身——供给高质量交互经验、保护修剪与髓鞘化的时程，比"赶在成熟前抢跑"更符合脑的发育逻辑；交互密度（谁与谁、多频繁、是否有回应）比时长与内容难度更关键。四步：判断当前缺的是"更多时间"还是"更好的交互"；把课程改成有回应、有来回、有共同目标的活动；控制强度以保护发育节律；用"三周后能观察到的新行为"验收。适用于早教与幼小衔接、语言与双语启蒙、音乐与运动启蒙、家庭教育安排、课程产品设计。不适用于用"重交互"否定系统知识教学。语言信号：「不能输在起跑线」。英文触发：target the interaction.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 2.3 节；第 3.3 节
 tags: [psychology, johnson, education, interaction, early-childhood]
 related_skills: [cangjie-m282-interactive-specialization, cangjie-m282-pruning-window, cangjie-m282-sensitive-period-three-layer-gap]
