@@ -1,6 +1,6 @@
 # SKILL-INDEX · 心理学
 
-- 册数 **99**，skill 总数 **1097**。本文件由 tools/mkindex2.py 从 catalog.json 自动生成，勿手改。
+- 册数 **99**，skill 总数 **1096**。本文件由 tools/mkindex2.py 从 catalog.json 自动生成，勿手改。
 - 命名规则：cangjie-<册号>-<语义 slug>；册号与书名见下表，slug 与其册号见字母索引。
 
 ## 按册索引
