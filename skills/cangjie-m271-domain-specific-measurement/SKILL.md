@@ -3,7 +3,7 @@ name: cangjie-m271-domain-specific-measurement
 description: |
   要"量一量他的信心"时使用：领域化与任务级测量——自我效能不是一个人的总体属性，必须绑定具体领域与具体任务难度来问；用一个"总体自信分"去预测具体表现，必然高分低能。四步：把"自信"换成"你能不能做 X"；按难度分三级各问一次；用 0—100 的强度作答；同题再问"换到 Y 场景你还敢吗"（广度）。适用于测评工具选择、招聘面试、教学前测、康复评估、以及自我盘点。不适用于只需粗筛的场景，也不能用总分给人贴"自信/不自信"标签。语言信号：「他自信吗」「打个分看信心几分」「这个人心理素质怎么样」。英文触发：domain-specific measurement。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 2 节表 2、表 6；第 3 节二三维结构；第 5 节表 5
+source_chapter: Chapter 2: The Nature and Structure of Self-Efficacy（Multidimensionality of Self-Efficacy Belief Systems）；Chapter 3: Sources of Self-Efficacy（Integration of Efficacy Information）
 tags: [psychology, measurement, assessment, management, method]
 related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-six-step-efficacy-intervention, cangjie-m271-efficacy-not-confidence]
 ---
