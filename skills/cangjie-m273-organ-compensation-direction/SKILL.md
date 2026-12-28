@@ -12,6 +12,8 @@ related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-mind-bo
 
 ## R — 原著理论与后设分类边界
 
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；source_chapter所列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
+
 选编本第一编“心灵与肉体”“自卑感与优越感”与阿德勒关于器官/身体不足、自卑感和补偿的理论主题相对应。候选原作包括 *Menschenkenntnis* 中“Minderwertigkeitsgefühl und Geltungsstreben”章节、*The Science of Living* 第二至三章，以及 *What Life Should Mean to You* Chapter III。
 
 阿德勒讨论身体或能力上的不足如何影响个体的补偿努力，但补偿并不自动成功，也不能仅凭某项身体差异推断人格目标。本卡把补偿行为分为能力建设、支配竞争和回避保护，是蒸馏者的操作化分类，不是已经核实的原著三方向模型。现实劣势需要资源、辅助和制度支持，不能被心理化。
@@ -33,6 +35,8 @@ related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-mind-bo
 ---
 
 ## A1 — 迁移示例（后设分类，非原著案例）
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 示例：口吃者面对公开表达
 - **现实条件**：确认语言支持、训练和场景要求。
