@@ -2,8 +2,8 @@
 name: cangjie-m274-gender-role-historical-audit
 description: |
   当阅读心理学经典中关于男性、女性、性别角色或家庭分工的判断，并准备将其用于当代教育和关系时使用。语言信号：「这是生理差异还是社会角色」「作者是不是把时代偏见当自然规律」「这套性别观还能否成立」。适用于经典文本批判阅读、性别角色讨论和家庭制度分析；不适用于把历史文本直接当作当代性别科学结论。英文触发：historical gender-role claim audit.
-source_book: 《理解人性》 阿尔弗雷德·阿德勒
-source_chapter: 第一编第七章 Sex
+source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_chapter: VII. Kapitel. Das Verhältnis der Geschlechter — 2. Der Vorrang des Mannes in der heutigen Kultur; 3. Das Vorurteil von der Minderwertigkeit der Frau
 tags: [adlerian, gender, history, critical-reading, social-roles]
 related_skills: [cangjie-m274-social-context-reading, cangjie-m274-observation-to-hypothesis, cangjie-m274-family-constellation-context]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-observation-t
 
 ## R — 原文 (Reading)
 > 阿德勒批判男性特权和女性能力低下的社会偏见，并讨论这些偏见如何影响女性的自信、训练机会和社会角色。【转述·推断】
-— 原著锚点：第一编第七章“Sex”，尤其“Dominance of the Male in the Culture of Today”与“The Alleged Inferiority of Women”，英文译本页87–96；德文原文未核读。
+— 原著锚点：第一编第七章“Sex”，尤其“Dominance of the Male in the Culture of Today”与“The Alleged Inferiority of Women”，英文译本页87–96；德文原文已核读。
 
 ## I — 方法论骨架 (Interpretation)
 本章一方面批判男性支配、女性能力低下的社会偏见，指出不平等的制度和期待会影响教育机会、自我评价和发展；另一方面，文本仍保留20世纪初的二元性别框架和部分本质化措辞。阅读时必须将作者的社会批判与其时代前提拆开。
@@ -87,5 +87,5 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-observation-t
 
 ## 审计信息
 - **三重验证**：V1 ✓（第一编第七章页87–96）／V2 ✓（经典阅读、家庭与教育讨论）／V3 ✓（作者反对性别压迫不等于其时代性别框架全部有效）
-- **来源文件**：Alfred Adler, Understanding Human Nature, trans. W. Beran Wolfe, Greenberg, 1927。
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
 - **蒸馏时间**：2026-12-28
