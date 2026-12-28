@@ -12,6 +12,8 @@ related_skills: [cangjie-m273-memory-as-index-not-evidence, cangjie-m273-emotion
 
 ## R — 原著概念与访谈工具边界
 
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；source_chapter所列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
+
 选编本第二编“早期的回忆”与阿德勒早期回忆理论相对应。候选原作包括 *What Life Should Mean to You* Chapter IV — “Early Memories” 与 *The Science of Living* Chapter V — “Old Remembrances”。阿德勒把早期回忆作为理解个体主观生活风格的线索；它们不是历史事实证明，也不构成单独的人格诊断。
 
 本卡的五个访谈问题（最早片段、本人行动、他人行动、情绪、结局）是蒸馏者为访谈设计的结构化提问，不是已核实的阿德勒原著五问法。访谈者应避免暗示、追问创伤细节或把记忆解释成固定人格结论。
@@ -35,6 +37,8 @@ related_skills: [cangjie-m273-memory-as-index-not-evidence, cangjie-m273-emotion
 ---
 
 ## A1 — 访谈示例（构造流程，非原著案例）
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 示例：咨询初期探索一段早期记忆
 - **邀请**：请对方自愿选择愿意讲述的记忆片段。
