@@ -3,7 +3,7 @@ name: cangjie-m270-six-step-observation-to-conclusion
 description: |
   要把"我看到一件事"变成"我敢下的结论"时使用：观察→结论六步工序——设情境、记行为、排除替代解释、横向验证（同类对象）、纵向追踪（同一对象隔时再测）、理论归位。关键在第三步：不能排除替代解释，就只是"看到"而非"证明"。适用于用户研究、儿童观察、质量事故追溯、面试评价、以及任何"我看到了所以我认为"的判断。不适用于需要立刻决策的场合（先决策后补证），也不能用流程掩盖证据不足。语言信号：「我观察到」「这说明」「他就是这样的人」。英文触发：from observation to inference。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 5 节（二）六步还原；第 6 节谬误
+source_chapter: 第一至第六章；结论（六步证据流程为蒸馏者自建工具）
 tags: [method, research, quality, assessment, reasoning]
 related_skills: [cangjie-m270-failure-locates-structure, cangjie-m270-capability-vs-performance, cangjie-m270-naturalistic-micro-experiment-method]
 ---
