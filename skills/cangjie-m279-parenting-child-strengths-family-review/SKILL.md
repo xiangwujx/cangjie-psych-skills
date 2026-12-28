@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-parenting-child-strengths-family-review
 description: |
-  当你教育孩子时只关注缺点和纠错，或想把优势分类转化为家庭日常支持。时使用。语言信号：「“孩子的优势怎么发现”」「“怎样鼓励孩子而不贴标签”」「“每天复盘好事有什么用”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：parenting child strengths family review.
+  当你教育孩子时只关注缺点和纠错，或想把优势分类转化为家庭日常支持时使用。语言信号：「“孩子的优势怎么发现”」「“怎样鼓励孩子而不贴标签”」「“每天复盘好事有什么用”」。适用于家庭支持与儿童发展，不把优势标签固定为儿童身份。 不替代临床诊断或独立伦理判断。英文触发：parenting child strengths family review.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 12: Raising Children
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -47,8 +47,8 @@ related_skills: [cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 需要理解幸福、积极情绪、优势和意义之间的关系。
-2. 需要把理论转成个人、家庭、教育或组织行动，并核对证据边界。
+1. 养育中只关注纠错，想通过观察具体行为识别儿童优势时。
+2. 需要设计家庭日终回顾或为儿童创造优势练习机会时。
 
 ### 语言信号（出现这些就应激活）
 
@@ -66,21 +66,14 @@ related_skills: [cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie
 ## E — 可执行步骤 (Execution)
 
 1. **观察儿童在不同情境中的自发行为。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 2. **记录可重复的优势表现，而非一次结果。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 3. **设计儿童能自主选择的练习机会。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 4. **用具体语言反馈行为和努力。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 5. **定期复核优势是否发展、变化或需要不同支持。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
-
-**完成标准**：留下可核对的事实、判断或行动记录；关键资料缺失或行动增加伤害时停止强结论。
 
 **完成标准**：形成可复核记录，能区分原著观点、外部证据、蒸馏者流程和实际结果。关键条件缺失时停止作强结论。
 
