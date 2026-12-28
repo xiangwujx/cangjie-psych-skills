@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-experienced-vs-remembered-happiness
 description: |
-  当你用一次回忆或一个显著事件判断整段生活是否幸福，或把生活满意度问卷当作完整体验测量。时使用。语言信号：「“我记得那段时间很幸福”」「“一个因素决定了我对生活的评价”」「“住在某地一定更幸福”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：experienced vs remembered happiness.
+  当你用一次回忆或一个显著事件判断整段生活是否幸福，或把生活满意度问卷当作完整体验测量时使用。语言信号：「“我记得那段时间很幸福”」「“一个因素决定了我对生活的评价”」「“住在某地一定更幸福”」。适用于幸福测量与研究设计，不把单一指标当作完整幸福。 不替代临床诊断或独立伦理判断。英文触发：experienced vs remembered happiness.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 1: Positive Feeling and Positive Character；Chapter 4: Can You Make Yourself Lastingly Happier?
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -47,8 +47,8 @@ related_skills: [cangjie-m279-descriptive-normative-ethics-boundary]
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 需要理解幸福、积极情绪、优势和意义之间的关系。
-2. 需要把理论转成个人、家庭、教育或组织行动，并核对证据边界。
+1. 需要区分即时体验、回顾性记忆与总体生活满意度时。
+2. 设计幸福调查或解释单一显著事件为何扭曲总体评价时。
 
 ### 语言信号（出现这些就应激活）
 
@@ -60,27 +60,18 @@ related_skills: [cangjie-m279-descriptive-normative-ethics-boundary]
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：本卡处理“体验与记忆：防止用单一回忆替代幸福测量”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
-- 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
 
 1. **明确测量的是即时情绪、回顾记忆还是生活满意度。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 2. **记录测量时点和问题提示。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 3. **同时收集逐时体验与总体评价。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 4. **检查是否存在显著线索造成的聚焦偏差。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 5. **报告不同测量指标之间的差异，而不强行合并。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
-
-**完成标准**：留下可核对的事实、判断或行动记录；关键资料缺失或行动增加伤害时停止强结论。
 
 **完成标准**：形成可复核记录，能区分原著观点、外部证据、蒸馏者流程和实际结果。关键条件缺失时停止作强结论。
 
