@@ -2,8 +2,8 @@
 name: cangjie-m276-science-truth-subject
 description: |
   研究者把科学知识、真理话语和研究主体的位置视为完全无关，或把精神分析直接宣称为科学的替代物。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: 《文集 Écrits》 雅克·拉康（1966）
-source_chapter: 《科学与真理》（1965）
+source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_chapter: La science et la vérité (1965)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-kant-sade-paradox, cangjie-m276-negation-and-return]
 ---
