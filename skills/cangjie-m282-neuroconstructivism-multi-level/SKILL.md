@@ -1,129 +1,134 @@
 ---
 name: cangjie-m282-neuroconstructivism-multi-level
 description: |
-  面对一个发展问题，被要求"只看基因""只看环境""只看脑"时使用：神经建构主义整合模型——基因、脑、行为三层以渐成机制互相塑造，任何单层还原都会失真；但整合是研究纲领，操作路径仍弱，不能当"什么都考虑"的万能口号。四步：把问题写成三层陈述（基因/体质、脑与神经、行为与环境）；标出层间的作用方向（谁影响谁）；找出目前唯一有证据的那条路径；对其余路径明确写"假设"。适用于跨学科研究设计、教育方案论证、发展咨询、政策解释、家庭教养讨论。不适用于把"三层互塑"当不表态的托词。语言信号：「这是基因决定的」。英文触发：neuroconstructivism.
-source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
-source_chapter: 第 11 章；第 3.1 节
-tags: [psychology, johnson, neuroconstructivism, multilevel, theory]
-related_skills: [cangjie-m282-three-views-triage, cangjie-m282-karmiloff-crack, cangjie-m282-premise-audit-brain-development]
+  当你需要用神经建构主义解释认知能力如何在多层约束与经验互动中形成时使用。语言信号：「基因如何影响认知发展」「如何把细胞、脑、行为和环境放在一起解释」「发展障碍能否从发展轨迹理解」。适用于发展研究与理论比较；不把多层框架当作个体诊断模型。英文触发：neuroconstructivism; multi-level developmental constraints; developmental trajectory.
+source_book: Supplementary external framework, not a direct distillation of Johnson's 2005 second edition. Primary sources: Karmiloff-Smith (1998, 2006); Westermann et al. (2007); Mareschal et al. (2007), *Neuroconstructivism: How the Brain Constructs Cognition*.
+source_chapter: External theoretical literature; related to the broader developmental framework of Johnson's book, but not attributed to the 2005 second edition as a named model.
+tags: [neuroconstructivism, developmental-trajectory, multi-level-constraints, external-framework]
+related_skills: [cangjie-m282-interactive-specialization, cangjie-m282-atypical-developmental-trajectory, cangjie-m282-cross-level-transfer, cangjie-m282-evidence-level-discipline]
 ---
 
-# 三层互塑，别只说一层
+# 神经建构主义：多层约束如何塑造发展轨迹
 
-## R — 原文 (Reading)
+## R — 外部理论依据 (Reading)
 
-> **神经建构主义是整合取向：以渐成机制统一基因、脑与行为三层，反对任何单一层面的还原**。（2.2 第 6 条，锚点·第 11 章"神经建构主义"节题核验）
->
-> **边界：整合口号强、操作路径弱；作为研究纲领多于作为可检验理论**。（3.1 神经建构主义整合模型·边界）
+神经建构主义是发展理论中的外部框架，不能未经核对就归入Johnson 2005年第2版的作者模型。
 
-— 第 11 章；第 3.1 节
+Karmiloff-Smith（1998）主张，理解发展障碍需要追踪发展过程，而不只是从成人脑功能定位反推模块损伤；她强调初始发展约束、经验互动和功能专门化的形成。Karmiloff-Smith（2006）进一步讨论从基因到行为的复杂发展路径。Westermann等人（2007）将神经建构主义概括为多层约束共同参与表征建构的框架；Mareschal等人（2007）出版专著 *Neuroconstructivism: How the Brain Constructs Cognition*。
 
----
+这些外部来源与Johnson第2版的交互式特异化主题有理论关联，但概念来源和作者归属必须分开。
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**三层都要写，路径要指明。**
+### 多层约束结构
 
-| 层 | 例子 |
-|---|---|
-| 基因/体质 | 多基因倾向、气质 |
-| 脑/神经 | 修剪、活化模式 |
-| 行为/环境 | 练习、互动、文化 |
+1. **细胞／分子层**：神经元、突触、基因表达和生理约束。
+2. **神经网络层**：脑区连接、局部与长程互动、功能组织。
+3. **认知／行为层**：表征、注意、记忆、语言和任务策略。
+4. **环境／社会层**：感觉输入、互动、教育、文化和制度条件。
 
-两条纪律：
-- **标作用方向**。
-- **假设要标明**。
+神经建构主义强调这些层级在发展过程中相互制约。多层模型必须说明具体作用路径，不能只罗列因素。
 
----
+### 可迁移原则
 
-## A1 — 书中的应用 (Past Application)
+- 发展轨迹比单一时间点的功能标签更有解释力。
+- 初始约束不等于终身固定模块。
+- 认知结果可能由较低层机制与环境互动逐步形成。
+- 不同层级之间的因果路径需要各自的测量和证据。
 
-### 案例：整合取向的提出（第 11 章）
-- **问题**：单层还原失真。
-- **方法论的使用**：渐成机制统一三层。
-- **结论**：互塑而非单向。
-- **结果**：成研究纲领。
+## A1 — 外部理论案例 (Past Application)
 
----
+### 案例：从成人模块定位转向发展轨迹分析
+
+- **问题**：某种发展障碍是否意味着一个特定认知模块先天损坏？
+- **理论依据**：Karmiloff-Smith（1998）批评将发展障碍直接解释为成人式模块损伤，强调追踪发展过程和较低层机制。
+- **方法论意义**：需要观察能力如何形成、偏离或补偿，而非只比较成熟阶段的强弱项。
+- **边界**：神经建构主义是一种理论框架，不能替代具体障碍的诊断标准和实证机制。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
-### 用户会在什么情境下需要此 skill？
+1. 解释基因、脑、认知与环境如何共同影响发展。
+2. 比较神经建构主义与强先天模块论、简单经验论。
+3. 分析发展障碍是否需要从发展轨迹而非单一模块损伤解释。
+4. 设计多层次纵向研究。
 
-1. 跨学科研究设计。
-2. 教育方案的多层论证。
-3. 发展咨询与家长沟通。
-4. 政策解释与公共讨论。
-5. 读书会讨论理论章节。
-
-### 语言信号（出现这些就应激活）
-
-- 「这是基因决定的」「都是环境的错」
-- 「脑科学已经解释了一切」
-- 英文：it's genetic / it's all environment
+语言信号：
+- 「基因如何影响认知发展」
+- 「如何把细胞、脑、行为和环境放在一起解释」
+- 「发展障碍能否从发展轨迹理解」
+- 英文：neuroconstructivism; multi-level developmental constraints; developmental trajectory.
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m282-three-views-triage` 的区别：那张给发育机制分类。
-- 与 `cangjie-m282-karmiloff-crack` 的区别：那张讲阵营内部裂缝。
-- 与 `cangjie-m282-premise-audit-brain-development` 的区别：那张审默认前提。
-
----
+- 与 `cangjie-m282-interactive-specialization`：交互式特异化是Johnson第2版的核心理论框架；神经建构主义是外部理论，关注多层约束与表征建构。
+- 与 `cangjie-m282-atypical-developmental-trajectory`：非典型发展卡用于审查个体发展与支持；本卡解释神经建构主义的理论结构。
+- 与 `cangjie-m282-cross-level-transfer`：跨层推断卡审查证据桥梁；本卡提供多层发展理论视角。
 
 ## E — 可执行步骤 (Execution)
 
-1. **写三层**：每层一句陈述。
-   - 完成标准：三句。
-2. **标方向**：谁影响谁。
-   - 完成标准：≥1 条箭头。
-3. **找实证**：哪条路径有证据。
-   - 完成标准：一条。
-4. **标假设**：其余写明为假设。
-   - 完成标准：一句。
-5. **定检验**：什么数据能验。
-   - 完成标准：一项。
-6. **复查**：是否用"互塑"回避表态。
-   - 判停条件：三层都写却无一条可检验 → 停；用"基因决定"终止讨论 → 停。
+1. **界定发展现象**
+   - 明确认知或行为结果及其发展阶段。
+   - 完成标准：结果变量可观察，发展时间线明确。
+   - 判停条件：只有诊断标签而无发展轨迹资料时，不提出机制解释。
 
----
+2. **拆分层级约束**
+   - 分别列出细胞／分子、神经网络、认知行为和环境因素。
+   - 完成标准：每层至少有一项具体变量或明确标注证据缺口。
+   - 判停条件：仅罗列层级名称而没有变量时，不视为多层分析。
+
+3. **提出作用路径**
+   - 说明各层如何相互影响，标注时间顺序和方向。
+   - 完成标准：至少形成一条可检验的跨层路径。
+   - 判停条件：作用方向完全不明时，标记为概念模型而非机制结论。
+
+4. **检查发展证据**
+   - 查找纵向研究、任务表现、神经测量和环境变化的相互支持。
+   - 完成标准：说明哪些路径有数据支持，哪些仍属假设。
+   - 判停条件：只有横断相关数据时，不断言完整的发展因果链。
+
+5. **评估异质性与边界**
+   - 检查不同个体、任务、文化和发展路径是否存在差异。
+   - 完成标准：结论说明适用范围和可能的多条发展路径。
+   - 判停条件：若用单一路径解释所有个体，重新限定理论范围。
+
+**整卡完成标准**：形成有具体变量、时间顺序、作用方向和证据等级的多层发展解释。
 
 ## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 
-- 用"三层互塑"当不表态的托词。
-- 把纲领当成熟理论。
-- 忽略层间时间尺度差异。
-- 用整合掩盖证据不足。
+- 把神经建构主义当作已经验证的统一病因模型。
+- 仅凭多层因素清单宣称完成机制解释。
+- 把发展障碍一概归结为“特化中断”。
+- 用理论框架替代临床诊断和个体评估。
 
-### 作者在书中警告的失败模式
+### 本卡应防止的失败模式
 
-- **整合口号强、操作路径弱；纲领多于理论**（3.1）。
-- **"交互"宽容度太大**（7.1）。
-- **阵营三分是否穷尽理论空间属默认前提**（7.2）。
-- **教科书文体放大结论**（5.3）。
-
-### 作者的盲点 / 时代局限
-
-- 2005 版未纳入多基因评分与网络科学的具体工具（7.1）。
-- 未给跨层研究的统计方案。
+- 单层还原论：只用基因或单一脑区解释复杂认知结果。
+- 空泛整体论：列出很多层级却不说明作用路径。
+- 静态模块论：只看成熟阶段结果，忽略发展过程。
+- 过度外推：把一个发展障碍案例推广为所有障碍机制。
 
 ### 容易混淆的邻近方法论
 
-- 与「生物心理社会模型」互补：那给临床三层，本 skill 给发展三层。
-- 与「发展系统理论」互补：那给动力学，本 skill 给纲领定位。
-- 与「基因—环境交互统计」互补：那给方法，本 skill 给概念结构。
-
----
+- **多层解释与因素堆砌**：层级之间必须有明确机制路径。
+- **发展轨迹与终点标签**：相似终点可能来自不同路径。
+- **理论框架与临床模型**：理论启发研究，不自动构成诊断工具。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m282-three-views-triage`（分类）
-- composes-with: `cangjie-m282-karmiloff-crack`（裂缝）
-- composes-with: `cangjie-m282-premise-audit-brain-development`（前提）
+- related-to: `cangjie-m282-interactive-specialization`
+- composes-with: `cangjie-m282-atypical-developmental-trajectory`
+- audited-by: `cangjie-m282-cross-level-transfer`
+- audited-by: `cangjie-m282-evidence-level-discipline`
 
 ## 审计信息
-- **三重验证**：V1 ✓（2.2 第 6 条与第 11 章节题"逐字核验"；3.1 整合模型边界原文；7.1；7.2；5.3）／V2 ✓（可外推至研究设计、教育论证、咨询、政策、读书会）／V3 ✓（「写三层＋标方向＋找实证＋标假设」，与"基因决定"相比给结构）
-- **证据边界说明**：中译本对应原著第二版（2005）；神经建构主义章题经核验，内容为转述
-- **来源文件**：马克·H.约翰逊《发展认知神经科学》.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **外部主要来源**：
+  - Karmiloff-Smith, A. (1998). Development itself is the key to understanding developmental disorders. *Trends in Cognitive Sciences*, 2(10), 389–398. DOI: 10.1016/S1364-6613(98)01230-3.
+  - Karmiloff-Smith, A. (2006). The tortuous route from genes to behaviour: A neuroconstructivist approach. *Cognitive, Affective, & Behavioral Neuroscience*, 6(1), 9–17.
+  - Westermann, G. et al. (2007). Neuroconstructivism. *Developmental Science*, 10(1), 75–83. DOI: 10.1111/j.1467-7687.2007.00567.x.
+  - Mareschal, D. et al. (2007). *Neuroconstructivism: How the Brain Constructs Cognition*. Oxford University Press.
+- **方法归属**：多层分析五步流程为蒸馏者操作化。
+- **版本边界**：不得将2007年之后的神经建构主义系统论述倒写为Johnson 2005年第2版原文。
+- **修订时间**：2026-12-29
