@@ -71,12 +71,13 @@ catalog.json登记26张Skill：
 
 ## 三、2026-12-29续接进度
 
-已重蒸馏5/26张：
+已重蒸馏6/26张：
 1. ai-observers-1980：纠正原著章节来源，定位到Maturana 1970年单著《Biology of Cognition》Section III.A与VI；区分1980年合著论文中的自创生机器理论，避免把Maturana单著主张归给Varela，也避免对所有未来人工系统作绝对排除。
 2. autopoiesis-three-clauses：纠正“外源养分＝部分自创生”及“长期运作测试”错误；明确原著认为自创生组织无中间态，三检查点是蒸馏者拆分，且定义与必要充分主张分属不同章节。
 3. autopoiesis-vs-allopoiesis：删除不存在的“定理二”和“反抗”等推论；区分产物归属、机器组织、观察者外部I/O描述与异创生用途。
 4. beer-and-luhmann-overreach：区分Stafford Beer序言、作者正文的未决态度与Luhmann后续理论；修正Mingers文献年份和“只能是隐喻”的过度概括。
 5. cognitive-domain-two-sides：区分Maturana 1970年单著与1980年合著第V章两处认知域定义；纠正“观察者域包含系统域”的集合化说法及工具扩展年代错误。
+6. coupling-higher-order：区分Maturana 1970年蜂群“third-order self-referring system”与1980年合著论文的高阶自创生定义；纠正“耦合绝不生成新统一体”和“结构耦合只在附录出现”等错误。
 
 ## 四、原文核验资源与证据范围
 
