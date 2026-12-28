@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 4: Can You Make Yourself Lastingly Happier?；Chapter 11: Love
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m279-past-satisfaction-gratitude-forgiveness, cangjie-m279-optimistic-explanatory-style-two-dimensions]
+related_skills: [cangjie-m279-past-satisfaction-gratitude-forgiveness, cangjie-m279-optimistic-explanatory-style-two-dimensions]
 ---
 
 # 幸福结构与生活境况：区分设定范围、自主活动和因果作用
@@ -110,9 +110,10 @@ H=S+C+V是概念模型，不能当作临床预测公式。遗传率和方差比�
 
 ## 相关 skills
 
-- composes-with: `cangjie-m279-happiness-formula-set-range-adaptation`
 - composes-with: `cangjie-m279-past-satisfaction-gratitude-forgiveness`
 - composes-with: `cangjie-m279-optimistic-explanatory-style-two-dimensions`
+
+
 
 ## 审计信息
 
