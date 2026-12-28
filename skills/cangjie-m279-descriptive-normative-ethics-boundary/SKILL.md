@@ -3,12 +3,12 @@ name: cangjie-m279-descriptive-normative-ethics-boundary
 description: |
   当你把幸福、优势或意义感当作行为正当性的证明，或把积极心理学当成完整的道德理论。时使用。语言信号：「“他很幸福，所以做法是对的”」「“有使命感就一定有价值”」「“积极心理学能告诉我们什么是善”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：descriptive normative ethics boundary.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
-source_chapter: Preface；Chapter 13: Reprise；Chapter 14: Meaning and Purpose
+source_chapter: Preface；Chapter 13: Reprise；Chapter 14: Meaning and Purpose；外部后续来源：Seligman et al. (2005)；Seligman, Flourish (2011)；积极心理学干预系统综述
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-perma-three-good-things-source-boundary, cangjie-m279-positive-psychology-evidence-critical-audit, cangjie-m279-five-step-happiness-practice-synthesis]
+related_skills: [cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m279-five-step-happiness-practice-synthesis]
 ---
 
-# 幸福科学的伦理边界：描述性幸福不等于道德正当
+# 幸福科学审查：模型年代、证据强度与伦理边界
 
 ## R — 原文 (Reading)
 
@@ -59,8 +59,8 @@ related_skills: [cangjie-m279-perma-three-good-things-source-boundary, cangjie-m
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-perma-three-good-things-source-boundary` 的区别：本卡处理“幸福科学的伦理边界：描述性幸福不等于道德正当”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-positive-psychology-evidence-critical-audit` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
+- 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：本卡处理“幸福科学的伦理边界：描述性幸福不等于道德正当”的具体问题；相邻卡处理相关但不同的幸福机制。
+- 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-five-step-happiness-practice-synthesis` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
@@ -102,10 +102,20 @@ related_skills: [cangjie-m279-perma-three-good-things-source-boundary, cangjie-m
 ### 容易混淆的邻近方法论
 - **积极思考**是态度或口号；积极心理学强调测量、理论和可检验研究。
 - **临床治疗与伦理学**不能由幸福指标替代。
+### 理论年代与模型来源审查补充
+
+使用本书时必须区分三个时间层：2002年《真实的幸福》序言提出积极情绪、积极特质和积极制度三支柱；2005年Seligman等人的研究报告了包括Three Good Things在内的积极心理学干预；2011年《Flourish》提出PERMA幸福理论。作者相同不意味着理论属于同一版本。原著第十二章的家庭日终回顾，也不能直接等同于2005年论文中的标准化Three Good Things干预。
+
+### 实证证据审查补充
+
+积极心理学主张应按证据层级审查：理论倡议、单项研究、随机对照试验、系统综述与元分析不可混为一谈。报告效果时同时检查效应量、置信区间、样本特征、研究异质性、依从性、发表偏倚、随访长度和潜在副作用。平均效果不能直接预测某个个体的收益；乐观也不是所有人、所有任务和所有处境下的最佳策略，防御性悲观在部分情境中可能具有适应作用。
+
+**追加执行判据**：先标明主张来自2002原著、后续作者著作还是外部研究；再标注证据类型和研究年份；检查目标人群与当前对象是否匹配；记录效果大小及不确定性；最后独立审查目标、手段、受影响者和现实后果。任何幸福收益都不能抵消对他人的不当伤害。
+
 ## 相关 skills
 
-- composes-with: `cangjie-m279-perma-three-good-things-source-boundary`
-- composes-with: `cangjie-m279-positive-psychology-evidence-critical-audit`
+- composes-with: `cangjie-m279-descriptive-normative-ethics-boundary`
+- composes-with: `cangjie-m279-descriptive-normative-ethics-boundary`
 - composes-with: `cangjie-m279-five-step-happiness-practice-synthesis`
 
 ## 审计信息
