@@ -14,7 +14,7 @@ related_skills: [cangjie-m283-organization-vs-structure, cangjie-m283-autopoiesi
 
 > 自创生系统是这样一个网络：**它的组分生产过程持续生产出构成它自身的组分与边界**，从而把自己从背景中区分出来并规定自己的存在域。（第 2 章〈THE EMERGENCE OF LIVING BEINGS〉）
 >
-> 【自译】"The most striking feature of an autopoietic system is that it pulls itself up by its own bootstraps and becomes distinct from its environment through its own dynamics, in such a way that both things are inseparable." 自创生系统最显著的特征，是它拽着自己的鞋带把自己提起来，经由自身动力学从环境中区分出来，以至于两者不可分离。
+> 【据英译本转译；非西班牙语原文】"The most striking feature of an autopoietic system is that it pulls itself up by its own bootstraps and becomes distinct from its environment through its own dynamics, in such a way that both things are inseparable." 自创生系统最显著的特征，是它拽着自己的鞋带把自己提起来，经由自身动力学从环境中区分出来，以至于两者不可分离。
 >
 > 反例清单：病毒（不自行代谢，借宿主网络生产）、火焰（物质开放、自我延续，但不生产自身组分与边界）、恒温器与晶体（不生产，只维持）。
 
@@ -131,7 +131,7 @@ related_skills: [cangjie-m283-organization-vs-structure, cangjie-m283-autopoiesi
 - composes-with: `cangjie-m283-ai-autonomy-ruler`（用在 AI 上）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 2 章自创生定义与金句 4 逐字核验；第 4 章二阶自创生；病毒／火焰／恒温器／晶体反例见第 3.3 概念表与 4.1 失效条件）／V2 ✓（可外推至合成生物、AI 宣称、组织诊断、教学）／V3 ✓（"划界＋查组分＋查边界＋查目标＋降级"，与"它有生命吗"相比给三问）
+- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（第 2 章自创生定义与金句 4 英译本文字核验；西班牙语原文未核；第 4 章二阶自创生；病毒／火焰／恒温器／晶体反例见第 3.3 概念表与 4.1 失效条件）／V2 ✓（可外推至合成生物、AI 宣称、组织诊断、教学）／V3 ✓（"划界＋查组分＋查边界＋查目标＋降级"，与"它有生命吗"相比给三问）
 - **证据边界说明**：中译为解析稿自译；"三问"为解析者据第 2 章定义整理，非作者原列清单
 - **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
 - **蒸馏时间**：2026-12-23
