@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-happiness-formula-set-range-adaptation
 description: |
-  当你引用H=S+C+V，或把遗传基线、生活境况和主动活动的比例当作个人命运计算器。时使用。语言信号：「“幸福有固定的50%基因”」「“环境只能影响8%”」「“我天生不幸福，改不了”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：happiness formula set range adaptation.
+  当你讨论幸福的来源、生活境况的影响，或把相关研究直接写成人人适用的处方。语言信号：「幸福有固定的50%基因」「环境只能影响8%」「结婚一定让人更幸福」「幸福者是否更容易结婚」。适用于幸福归因、个人发展和生活决策；不替代临床诊断或伦理判断。英文触发：happiness formula; set range; circumstances and happiness; correlation versus causation.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 4: Can You Make Yourself Lastingly Happier?；Chapter 11: Love
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -56,6 +56,10 @@ related_skills: [cangjie-m279-past-satisfaction-gratitude-forgiveness, cangjie-m
 - “环境只能影响8%”
 - “我天生不幸福，改不了”
 - 英文触发：happiness formula set range adaptation；authentic happiness；positive psychology。
+
+- 「结婚一定让人更幸福」
+- 「幸福者更容易结婚吗」
+- 「钱对幸福完全没用」
 
 ### 与相邻 skill 的区分
 
