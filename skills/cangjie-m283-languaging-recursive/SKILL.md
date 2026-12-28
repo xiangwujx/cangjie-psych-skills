@@ -2,8 +2,8 @@
 name: cangjie-m283-languaging-recursive
 description: |
   要区分"动物也有信号"与"人类才有语言"，或要理解"语言不是词库而是一种活动"时使用：行语言——语言只作为持续进行的活动存在，不是孤立的行为项目；人类的独特性在于对协调再作协调、对区分再作区分（递归），由此出现对象、自我与反思。四步：先看是否只是行为协调（一阶）；再看是否出现"对前一协调的协调"（二阶）；再看是否出现"对区分本身的区分"（反思层）；只有到第三层才叫语言。适用于人机对话能力判断、动物认知争论、儿童语言发展观察、组织"话术"与"真沟通"之别、AI"会不会语言"的评估。不适用于把语言等同于句法系统。语言信号：「猫踩钢琴也算说话吗」。英文触发：languaging.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 9 章〈SEMANTIC DESCRIPTIONS〉"Language"框
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapter IX: Dominios lingüísticos y conciencia humana (English auxiliary mapping: Chapter 9, Linguistic Domains and Human Consciousness).
 tags: [psychology, maturana, language, recursion, distinction]
 related_skills: [cangjie-m283-communication-no-transmission, cangjie-m283-mind-not-in-brain, cangjie-m283-ai-autonomy-ruler]
 ---
