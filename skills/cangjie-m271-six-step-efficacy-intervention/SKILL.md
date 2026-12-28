@@ -3,7 +3,7 @@ name: cangjie-m271-six-step-efficacy-intervention
 description: |
   要为一个"做不成事"的问题做完整方案而不是零散建议时使用：五步干预流程——①定任务（拆成难度递增的层级，若不可分级则换框架）②测信念（每级 0—100，记强度与广度，禁单总分）③查四源（须有具体事例）④判通道（区分技能缺失与信念缺失）⑤设干预（成功须可信、可复制、可归因，写明失效条件与退出机制）。适用于培训方案设计、康复计划、教学干预、团队改造、个人改变计划。不适用于任务无法分级或时间极紧的应急场景，也不能跳过第②步直接给建议。语言信号：「帮我做个提升方案」「从哪下手」「给点具体措施」。英文触发：intervention design。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 4 节表 3 五步流程；第 4 节二
+source_chapter: Chapter 2: The Nature and Structure of Self-Efficacy；Chapter 3: Sources of Self-Efficacy；Chapter 4: Mediating Processes；Chapter 8: Clinical Functioning（本卡六步流程为蒸馏者自建）
 tags: [psychology, method, intervention, management, planning]
 related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-mastery-first-intervention]
 ---
