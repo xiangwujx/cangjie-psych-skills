@@ -12,7 +12,7 @@ related_skills: [cangjie-m283-love-normative-gap, cangjie-m283-observer-logical-
 
 ## R — 原文 (Reading)
 
-> 【自译】"we have only the world that we bring forth with others, and only love helps bring it forth." 我们只拥有那个我们与他人共同带来的世界，而只有爱有助于把它带来。（第 10 章〈THE KNOWLEDGE OF KNOWLEDGE COMPELS〉）
+> 【据英译本转译；非西班牙语原文】"we have only the world that we bring forth with others, and only love helps bring it forth." 我们只拥有那个我们与他人共同带来的世界，而只有爱有助于把它带来。（第 10 章〈THE KNOWLEDGE OF KNOWLEDGE COMPELS〉）
 >
 > 推理链：一切所说皆为某人所言 → 每一方的确定性都来自其存在域 → 冲突是两个确定域之间的相互否定，在冲突域内部无法解决 → 解决只能在另一域中实现共存 → 故伦理即对他人存在的接纳。（论点 8）
 >
@@ -126,7 +126,7 @@ related_skills: [cangjie-m283-love-normative-gap, cangjie-m283-observer-logical-
 - composes-with: `cangjie-m283-three-misreadings`（读法纠偏）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 10 章金句 10 逐字核验；论点 8 推理链与限制；苏菲派"一吨卷心菜"；7.1 第四条；7.2 时代边界；8.4 选题五）／V2 ✓（可外推至家庭、部门、社区、谈判、网络冲突）／V3 ✓（"停说服＋承认双向＋找新场域＋按共存验收"，与"讲不通道理"相比给路径）
+- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（第 10 章金句 10 英译本文字核验；西班牙语原文未核；论点 8 推理链与限制；苏菲派"一吨卷心菜"；7.1 第四条；7.2 时代边界；8.4 选题五）／V2 ✓（可外推至家庭、部门、社区、谈判、网络冲突）／V3 ✓（"停说服＋承认双向＋找新场域＋按共存验收"，与"讲不通道理"相比给路径）
 - **证据边界说明**：中译为解析稿自译；本卡同时记录作者命题与其自我承认的规范缺口
 - **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
 - **蒸馏时间**：2026-12-23
