@@ -2,8 +2,8 @@
 name: cangjie-m283-ai-autonomy-ruler
 description: |
   要判断某个 AI 系统"有没有自主性""算不算活的""能不能'知道'"，而不是凭感觉下结论时使用：用自创生与结构耦合两把尺子逐项检验——①它的组分与边界由谁生产；②它有无与用户共同漂变的结构史（训练一次成形不算）；③它的"有效"由谁定义；④它是否被人类语言域吸纳为扰动源（这是社会效应问题，不是它拥有语言）。四步：逐项查；把"它没有生命"与"它改变了人类协调"分开说；标明类比失效处；如遇真正门槛案例（能自产组件并能历史性耦合），明说旧尺子失效。适用于 AI 能力与地位讨论、产品宣传审查、伦理评估、技术尽调。不适用于用"没有生命"否定其社会影响。语言信号：「它有自主意识吗」。英文触发：AI autonomy test.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 4.5 节场景一；7.2 时代边界
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Contemporary AI application of concepts from Spanish Chapters II, IV, V and VII; not present in the 1984 original.
 tags: [psychology, maturana, ai, autonomy, criteria]
 related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-autopoiesis-overreach, cangjie-m283-languaging-recursive]
 ---
