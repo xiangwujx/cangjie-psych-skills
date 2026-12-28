@@ -1,7 +1,7 @@
 ---
 name: cangjie-m272-anger-suppression-or-action
 description: |
-  有人被告知"你太情绪化了"、或被要求"先把情绪管理好"时使用：愤怒用途辨析——把愤怒列为不健康情绪，容易被用来要求弱势者保持沉默、掩盖不公；临床上的关键是区分"压抑愤怒"与"把愤怒转为行动"。四步：判断这股愤怒指向什么（具体不公/被冒犯的尊严/失控的控制欲）；判断压制它会带来什么（沉默、躯体化、爆发）；把它转为可执行的诉求与行动；保留关系与手段的边界。适用于职场不公、家庭冲突、被要求"别激动"的场合、以及帮人判断"该忍还是该争"。不适用于把一切愤怒都合理化为正义。语言信号：「你太激动了」「先把情绪放一边」「算了别闹」。英文触发：anger as information.
+  愤怒被简单要求压下，或被直接合理化时使用：愤怒与行动辨析。先识别愤怒所指向的事实与价值冲突，再区分健康的愤慨/恼怒、破坏性暴怒和实际行动选择。可把情绪转化为取证、沟通、申诉或求助；不能把所有愤怒都判为病态，也不能把所有愤怒都等同正义。不适用于替代安全计划或法律程序。语言信号：「你太激动了」「先把情绪放一边」「算了别闹」。英文触发：anger as information.
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 3: Theory (healthy/unhealthy negative emotions); Chapter 4: The Therapy Process (emotive and behavioral techniques); feminist/critical-psychology critique is external commentary
 tags: [psychology, emotion, ethics, conflict, method]
