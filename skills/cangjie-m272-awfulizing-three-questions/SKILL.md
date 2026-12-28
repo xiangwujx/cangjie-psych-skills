@@ -1,7 +1,7 @@
 ---
 name: cangjie-m272-awfulizing-three-questions
 description: |
-  有人说"要是……我这辈子就完了"、且越劝越慌时使用：糟糕至极三问拆解——把"无限坏"拆成有限坏：这件事发生的概率多大？真发生，实际后果是什么（具体到钱、时间、关系）？多久能恢复？三问落成一句改写句。四步：抄原句；逐问填数；估恢复期；改写为"可能发生，代价是 X，X 时间后还能 Y"。适用于考前焦虑、求职与面试、医疗等待结果、创业风险评估、以及家长安抚孩子"考砸了怎么办"。不适用于真实灾难正在发生（先处置），也不能用"没那么糟"式安慰替代拆解。语言信号：「完了」「全废了」「人生就毁了」「再也翻不了身」。英文触发：awfulizing。
+  出现“这事发生我就完了”“人生全毁了”等灾难化表达时使用：糟糕至极评估。把极端结论拆成发生可能性、具体影响、可用恢复路径；三问是本卡的操作化工具，不是已核实的原著固定程序。适用于考试、求职、医疗等待和风险决策。不适用于正在发生的真实灾难或严重损失，不能用概率估计淡化真实风险。语言信号：「完了」「全废了」「再也翻不了身」。英文触发：awfulizing.
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 3: Theory (awfulizing); Chapter 4: The Therapy Process (disputation); the three-question sequence is an operational tool, not yet verified as an original protocol
 tags: [psychology, cbt, anxiety, risk, method]
@@ -67,20 +67,18 @@ related_skills: [cangjie-m272-four-pairs-emotion-grading, cangjie-m272-low-frust
 
 ## E — 可执行步骤 (Execution)
 
-1. **抄原句**：你的"完了"是什么。
-   - 完成标准：一句。
-2. **问概率**：多大可能发生。
-   - 完成标准：一个数或档。
-3. **问后果**：钱、时间、关系各损多少。
-   - 完成标准：三项。
-4. **问恢复**：多久能回到可行动状态。
-   - 完成标准：一个时限。
-5. **改写**：可能发生，代价 X，X 后还能 Y。
-   - 完成标准：一句。
-6. **复测焦虑**：0—10 分是否下降。
-   - 判停条件：灾难正在发生 → 先处置；真实重大损失（丧亲、重病）→ 不作三问，先陪同。
-
----
+1. **写出灾难化判断**：明确“完了”具体指什么。
+   - 完成标准：一条可讨论的判断。
+2. **评估可能性**：根据现有信息估计发生概率或不确定范围。
+   - 完成标准：有依据的估计，不编造精确数字。
+3. **拆具体后果**：列出真正可能发生的损失与影响。
+   - 完成标准：与事件相关的后果清单。
+4. **查恢复路径**：识别补救、支持、替代方案和时间。
+   - 完成标准：至少一条可行路径。
+5. **改写评价**：承认事情可能很糟，但不自动等同毁灭。
+   - 完成标准：一条符合事实的替代信念。
+6. **复核行动**：判断下一步最需要的信息或行动。
+   - 判停条件：真实重大损失或危机 → 先提供支持与实际处置，不强行做认知拆解。
 
 ## B — 边界 (Boundary) ★
 
