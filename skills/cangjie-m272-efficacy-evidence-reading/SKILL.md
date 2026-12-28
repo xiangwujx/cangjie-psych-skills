@@ -1,7 +1,7 @@
 ---
 name: cangjie-m272-efficacy-evidence-reading
 description: |
-  有人拿“研究证明这疗法有效”说服你，或你要给REBT项目投入预算时使用：疗效证据判读。区分组间与组内效应、对照类型、异质性、随访、研究质量和样本范围。David等2018年元分析报告中等平均效应，但研究间异质性较高，不能把合并效应当成任何情境下的保证。适用于选疗法、采购培训和方案论证。不适用于仅凭单一效应量作优劣排名。语言信号：「研究证明有效」「数据说明一切」。英文触发：REBT effect size, control condition, heterogeneity.
+  有人拿“研究证明这疗法有效”说服你，或你要给REBT项目投入预算时使用：疗效证据判读。区分组间与组内效应、对照类型、异质性、随访、研究质量和样本范围。David等（2017在线发表、2018卷期）元分析报告中等平均效应，但研究间异质性较高；对其他心理治疗的优势小于对等待名单的效应，不能把合并效应当成任何情境下的保证。适用于选疗法、采购培训和方案论证。不适用于仅凭单一效应量作优劣排名。语言信号：「研究证明有效」「数据说明一切」。英文触发：REBT effect size, control condition, heterogeneity.
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 5: Evaluation; David et al. (2018) meta-analysis is post-2011 external research, not part of the first edition
 tags: [psychology, evidence, method, critical-thinking, management]
@@ -10,11 +10,15 @@ related_skills: [cangjie-m272-claim-strength-audit,  cangjie-m272-rebt-vs-ct-div
 
 # 中等效应是"有效但不神奇"
 
-## R — 外部研究与原著章节边界
+## R — 外部证据与原著章节边界
 
-原著 **Chapter 5: Evaluation** 讨论REBT的疗效评价与研究证据。解析稿提及的David等（2018）元分析发表于2011年第一版之后，属于外部后续研究，不能写成Ellis与Joffe Ellis在原著中报告的结果。
+原著 **Chapter 5: Evaluation** 讨论REBT的疗效评价；本卡的主要数值来自David、Cotet、Matu、Mogoase与Stefan的后续系统综述和元分析，文章2017年在线发表、2018年刊于 *Journal of Clinical Psychology* 74(3), 304–318，DOI: 10.1002/jclp.22514。该研究不是2011年原著内容。
 
-效应量必须连同研究纳入标准、对照条件、样本、结局指标、异质性和偏倚风险一起解释。不能仅凭一个合并效应量就推出REBT优于其他治疗，也不能把等待名单对照与活性治疗对照视为同等强度的比较。原先解析稿中的“84篇/68篇”和具体d值须回到该元分析原文逐项核实后才能保留。
+研究检索到84篇文章；68项研究提供组间分析数据，39项提供组内分析数据。摘要报告组间比较的平均效应：结局指标d=0.58，非理性信念d=0.70；组内前后测分别为d=0.56与d=0.61。**这些是跨多种比较条件的合并效应，不等于REBT相对所有积极治疗都具有同样优势。**
+
+全文进一步显示，组间结局效应的异质性较高（I²约69%）。按对照类型分层，REBT相对等待名单/无治疗的效应较大（d约0.88）；相对安慰剂约0.47、常规治疗约0.46；相对其他心理干预约0.26。部分比较的置信区间跨零。研究者也指出研究质量、对照类型、样本和干预形式会影响结果。因此必须报告比较对象和异质性，不能只引用一个总d值。
+
+来源：[PubMed摘要与书目信息](https://pubmed.ncbi.nlm.nih.gov/28898411/)；[Wiley全文及分层结果](https://onlinelibrary.wiley.com/doi/full/10.1002/jclp.22514)；[PMC全文入口](https://pmc.ncbi.nlm.nih.gov/articles/PMC5836900/)。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -35,11 +39,12 @@ related_skills: [cangjie-m272-claim-strength-audit,  cangjie-m272-rebt-vs-ct-div
 
 ## A1 — 外部证据阅读示例（非原著案例）
 
-### 示例：审查一篇REBT元分析
-- **问题**：研究是否支持REBT有效，是否优于其他治疗。
-- **核对**：检索策略、纳入研究数量、对照组类型、结局指标和随访时长。
-- **判断**：分别报告治疗前后变化、与对照组差异及与其他积极治疗的比较。
-- **归属**：David等2018年研究属于外部后续文献；本卡不在未核原文时复述具体效应量。
+### 示例：判断REBT是否优于其他心理治疗
+- **总效应**：先说明d=0.58是跨对照条件的组间总体效应。
+- **对照分层**：比较等待名单、安慰剂、常规治疗和其他心理干预的结果，不能混为一类。
+- **异质性**：报告研究间差异较高，避免把平均效应外推到所有人群和场景。
+- **结论**：证据支持REBT具有疗效，但相对优势取决于比较条件；不能据此宣称其普遍优于其他有效治疗。
+- **归属**：以上数值来自2017/2018年外部元分析，不属于Ellis与Joffe Ellis 2011年原著。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
