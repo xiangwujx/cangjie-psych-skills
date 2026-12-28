@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-job-career-calling-work-recrafting
 description: |
-  当你工作缺乏满足感，或认为只有高薪、高地位职业才能成为有意义的工作。时使用。语言信号：「“这只是份工作”」「“怎样把工作变成使命”」「“我的优势在岗位上用不上”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：job career calling work recrafting.
+  当你工作缺乏满足感，或认为只有高薪、高地位职业才能成为有意义的工作时使用。语言信号：「“这只是份工作”」「“怎样把工作变成使命”」「“我的优势在岗位上用不上”」。适用于工作意义和岗位重构，不鼓励忽视合同、安全或组织责任。 不替代临床诊断或独立伦理判断。英文触发：job career calling work recrafting.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 10: Work and Personal Satisfaction
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -47,8 +47,8 @@ related_skills: [cangjie-m279-love-relationships-strengths-attachment, cangjie-m
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 需要理解幸福、积极情绪、优势和意义之间的关系。
-2. 需要把理论转成个人、家庭、教育或组织行动，并核对证据边界。
+1. 工作被体验为单纯谋生、职业晋升或使命投入，需要辨析三种工作取向时。
+2. 希望在不违反岗位职责的前提下，调整任务与优势使用方式时。
 
 ### 语言信号（出现这些就应激活）
 
@@ -66,21 +66,14 @@ related_skills: [cangjie-m279-love-relationships-strengths-attachment, cangjie-m
 ## E — 可执行步骤 (Execution)
 
 1. **列出岗位职责、约束和真实服务对象。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 2. **识别个人标志性优势。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 3. **寻找优势与岗位任务的匹配点。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 4. **协商一个低风险的工作重构试验。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 5. **评估工作质量、员工福祉和团队影响。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
-
-**完成标准**：留下可核对的事实、判断或行动记录；关键资料缺失或行动增加伤害时停止强结论。
 
 **完成标准**：形成可复核记录，能区分原著观点、外部证据、蒸馏者流程和实际结果。关键条件缺失时停止作强结论。
 
