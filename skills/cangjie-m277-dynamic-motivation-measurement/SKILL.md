@@ -98,6 +98,10 @@ related_skills: [cangjie-m277-clinical-assessment-boundary, cangjie-m277-persona
 - composes-with: `cangjie-m277-personality-integration-context`
 
 ## 审计信息
+- **版本校正**：本卡对应 *The Scientific Analysis of Personality*（1965），不是1957年 *Personality and Motivation: Structure and Measurement*。
+- **页码依据**：章名与页码锚点依据1965年作品目录及可得重印样章；Penguin 1965书目记录395页，Routledge/Transaction重印样章页码延伸至397，引用时注明具体版本。
+- **正文范围**：样章不是全书；R/A1已区分正文片段已核、目录级锚点和蒸馏者构造步骤，不宣称完整逐页核读。
+
 
 - **三重验证**：V1 ✓（Chapter 2 — The Formation of Personality by Environment and Heredity (pp.28–29); Chapter 7 — The Main Features of Our Dynamic Structure (pp.164–204)；目录和页码锚点核对）／V2 ✓（员工口头表示对项目有兴趣，但长期投入时间和实际选择不一致；需要从持续行为和机会成本检验动机假设。）／V3 ✓（反直觉判据：不以单一测量或一次行为直接推断稳定人格）。
 - **来源文件**：Raymond B. Cattell, *The Scientific Analysis of Personality* (1965)；2017 Routledge 重印预览；M277 原有 Skill 仅作审计线索。
