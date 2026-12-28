@@ -5,7 +5,7 @@ description: |
 source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 10 章"区域化和自然出现的模块化"节；第 3 节
 tags: [psychology, johnson, modularity, disorder, intervention]
-related_skills: [cangjie-m282-disorder-as-interrupted-specialization, cangjie-m282-interactive-specialization, cangjie-m282-karmiloff-crack]
+related_skills: [cangjie-m282-atypical-developmental-trajectory, cangjie-m282-interactive-specialization, cangjie-m282-karmiloff-crack]
 ---
 
 # 模块在终点，不在起点
@@ -65,7 +65,7 @@ related_skills: [cangjie-m282-disorder-as-interrupted-specialization, cangjie-m2
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m282-disorder-as-interrupted-specialization` 的区别：那张专讲干预操作。
+- 与 `cangjie-m282-atypical-developmental-trajectory` 的区别：那张专讲干预操作。
 - 与 `cangjie-m282-interactive-specialization` 的区别：那张讲正常特化过程。
 - 与 `cangjie-m282-karmiloff-crack` 的区别：那张讲同盟论敌的裂缝。
 
@@ -119,7 +119,7 @@ related_skills: [cangjie-m282-disorder-as-interrupted-specialization, cangjie-m2
 
 ## 相关 skills
 
-- composes-with: `cangjie-m282-disorder-as-interrupted-specialization`（干预）
+- composes-with: `cangjie-m282-atypical-developmental-trajectory`（干预）
 - composes-with: `cangjie-m282-interactive-specialization`（过程）
 - composes-with: `cangjie-m282-karmiloff-crack`（裂缝）
 
