@@ -12,9 +12,9 @@ related_skills: [cangjie-m283-operational-closure, cangjie-m283-certainty-suspen
 
 ## R — 原文 (Reading)
 
-> 【自译】"Knowing is effective action, that is, operating effectively in the domain of existence of living beings." 知道就是有效行动，即在生命体的存在域中有效地运作。（第 1 章〈EXPLANATION〉"Knowing"框）
+> 【据英译本转译；非西班牙语原文】"Knowing is effective action, that is, operating effectively in the domain of existence of living beings." 知道就是有效行动，即在生命体的存在域中有效地运作。（第 1 章〈EXPLANATION〉"Knowing"框）
 >
-> 【自译】"All doing is knowing, and all knowing is doing." 一切作为皆是知道，一切知道皆是作为。（第 1 章〈A CRYING SHAME〉）
+> 【据英译本转译；非西班牙语原文】"All doing is knowing, and all knowing is doing." 一切作为皆是知道，一切知道皆是作为。（第 1 章〈A CRYING SHAME〉）
 >
 > 学生量塔高的笑话：他量出了塔高，却答错了老师问的那个问题——"有效"总是相对于一个提问；评价知识总相对于域与问题。（第 7 章〈KNOWLEDGE AND NERVOUS SYSTEM〉）
 
@@ -125,7 +125,7 @@ related_skills: [cangjie-m283-operational-closure, cangjie-m283-certainty-suspen
 - composes-with: `cangjie-m283-education-as-perturbation`（教学应用）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 1 章"Knowing"框金句 1 与金句 2 逐字核验；第 7 章量塔高笑话与"知识"框；论点 3 限制；6.4 过度概括）／V2 ✓（可外推至面试、培训、专家边界、AI 判断、自我评估）／V3 ✓（"写提问＋写域＋换断言＋查窄化"，与"懂不懂"相比给判准）
+- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（第 1 章"Knowing"框金句 1 与金句 2 英译本文字核验；西班牙语原文未核；第 7 章量塔高笑话与"知识"框；论点 3 限制；6.4 过度概括）／V2 ✓（可外推至面试、培训、专家边界、AI 判断、自我评估）／V3 ✓（"写提问＋写域＋换断言＋查窄化"，与"懂不懂"相比给判准）
 - **证据边界说明**：中译为解析稿自译；"四步"为解析者据论点 3 整理
 - **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
 - **蒸馏时间**：2026-12-23
