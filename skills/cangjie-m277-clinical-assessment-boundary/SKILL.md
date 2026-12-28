@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-clinical-assessment-boundary
 description: |
-  当你用人格量表分数直接诊断心理障碍，或用一个临床案例概括一般人格规律。 使用本技能：临床人格测量：区分测量结果与诊断结论。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“量表能诊断吗”」「“临床分数代表稳定人格吗”」「“筛查结果能直接当诊断吗”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：clinical assessment boundary.
+  将人格测验用于临床场景时使用：人格测量的临床边界检查。区分筛查、描述和诊断，核对量表适配性，并与访谈、病程、功能和风险资料交叉验证。适用于专业评估流程审查。不适用于自我诊断或由非专业人员独立作出诊断。语言信号：「测验能诊断吗」「分数高是否代表有障碍」。英文触发：clinical personality assessment.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 8 — The Clinical Measurement of Conflict and Maladjustment (pp.205–237); Chapter 12 — Personality Measurement and the Solution of Some Social Problems (pp.326–343)
 tags: [psychology, cattell, personality, measurement, methodology]
