@@ -2,8 +2,8 @@
 name: cangjie-m283-knowing-is-effective-action
 description: |
   当"知道"被当成"头脑里有一张正确的图"，而你要判断某人（或某个系统）究竟知不知道时使用：认知即有效行动——知道就是能在自己的存在域里把事做成；"一切作为皆是知道，一切知道皆是作为"；活着本身就是最低限度的知道。评估知识不看"他懂不懂原理"，看"他能不能在这个提问下做成"。四步：明确"在哪个域、回答哪个问题"；把知识断言换成可观测的有效行为；查这个有效是否只在窄条件下成立；标注它的域边界。适用于技能评估、面试、培训验收、专业判断的边界、AI"它到底会不会"的判断。不适用于用"有效"取消原理学习。语言信号：「他到底懂不懂」。英文触发：knowing is effective action.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 1 章〈EXPLANATION〉"Knowing"框；第 7 章〈KNOWLEDGE AND NERVOUS SYSTEM〉
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapters I: Conocer el conocer and VII: Sistema nervioso y conocimiento.
 tags: [psychology, maturana, knowing, assessment, action]
 related_skills: [cangjie-m283-operational-closure, cangjie-m283-certainty-suspension, cangjie-m283-education-as-perturbation]
 ---
