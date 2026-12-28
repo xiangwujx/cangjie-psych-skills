@@ -10,7 +10,7 @@ related_skills: [cangjie-m277-trait-state-role-context, cangjie-m277-trait-taxon
 
 # 行为预测：情境与人格共同建模
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
 
 卡特尔提出 R=f(S·P)：行为反应 R 是刺激情境 S 与人格 P 共同作用的函数；行为可反向用于推断人格，但受情境和测量限制。
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m277-trait-state-role-context, cangjie-m277-trait-taxon
 
 行为判断必须同时记录个体与情境。人格只是预测变量之一，不能把行为结果直接等同于人格。
 
-## A1 — 原著中的问题与应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
 
 原著以公共汽车上与陌生女性互动为例，说明害羞程度可以影响反应，但不是唯一决定因素。
 
-## A2 — 触发场景 (Future Trigger)
+## A2 — 触发场景 (Future Trigger) ★
 
 - 从一次行为直接推断人格，或预测行为时忽略具体情境。
 - 出现人格标签、单次行为定性、测验分数直接决策或遗传决定论时，先检查本卡适用范围。
@@ -41,13 +41,13 @@ related_skills: [cangjie-m277-trait-state-role-context, cangjie-m277-trait-taxon
 
 **完成标准：** 形成区分事实、假设、证据、边界与决策用途的记录；关键证据缺失时降低结论强度。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 R=f(S·P)是研究纲领式表达，不是可直接套用的通用数值公式；单一事件不能诊断人格。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m277-trait-state-role-context
 - composes-with: cangjie-m277-trait-taxonomy
