@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-three-pillars-of-positive-psychology
 description: |
-  当你讨论积极心理学的研究对象，或把积极心理学误解为只研究快乐和正面情绪。时使用。语言信号：「“积极心理学就是让人开心”」「“积极心理学只研究个人性格”」「“制度和环境在幸福研究里不重要”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：three pillars of positive psychology.
+  当你讨论积极心理学的研究对象，或把积极心理学误解为只研究快乐和正面情绪时使用。语言信号：「“积极心理学就是让人开心”」「“积极心理学只研究个人性格”」「“制度和环境在幸福研究里不重要”」。适用于学科定位、研究框架与制度环境分析。 不替代临床诊断或独立伦理判断。英文触发：three pillars of positive psychology.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Preface；Chapter 1: Positive Feeling and Positive Character
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m2
 
 【转述·推断】塞利格曼在序言中把积极心理学分为三支柱：积极情绪、积极特质（尤其优势与美德）和积极制度。作者同时说明，本书主要展开前两者，积极制度只作有限讨论。
 
-— 原著锚点：Preface 对 Positive Psychology has three pillars 的定义；Chapter 1 对 Nikki 的成长与积极动机讨论。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：Preface 对 Positive Psychology has three pillars 的定义；Chapter 1 对 Nikki 的成长与积极动机讨论。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -47,8 +47,8 @@ related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m2
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 需要理解幸福、积极情绪、优势和意义之间的关系。
-2. 需要把理论转成个人、家庭、教育或组织行动，并核对证据边界。
+1. 需要区分积极心理学的研究对象，判断讨论的是积极情绪、积极特质还是积极制度。
+2. 当个人幸福解释忽略家庭、组织或社会制度条件时，检查是否把结构问题错误归因于个人心态。
 
 ### 语言信号（出现这些就应激活）
 
@@ -60,27 +60,19 @@ related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m2
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：本卡处理“积极心理学三支柱：积极情绪、积极特质与积极制度”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-past-satisfaction-gratitude-forgiveness` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
 
 1. **先确定研究对象属于情绪、特质还是制度。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 2. **明确三个层面之间的作用关系。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 3. **分别选择个人、关系和制度层面的证据。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 4. **检查是否遗漏环境或权力条件。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 5. **把结论限定在实际取证的层面。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
-
-**完成标准**：留下可核对的事实、判断或行动记录；关键资料缺失或行动增加伤害时停止强结论。
 
 **完成标准**：形成可复核记录，能区分原著观点、外部证据、蒸馏者流程和实际结果。关键条件缺失时停止作强结论。
 
