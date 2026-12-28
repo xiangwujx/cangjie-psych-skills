@@ -2,8 +2,8 @@
 name: cangjie-m283-communication-no-transmission
 description: |
   当沟通不畅被诊断成"信号不清、他说得不明白"，而实际上双方反复开会仍不通时使用：沟通＝行为协调，不是信息传递——不存在从 A 搬到 B 的"意义小包裹"；每当结构耦合中出现行为协调，沟通就发生了。四步：把"他没听懂"改成"我们没能在行为上对上"；找双方各自的结构与域差异（术语、经验、利害）；设计一个"共同做一件事"的小任务而不是再解释一遍；以"配合得上"而非"理解一致"验收。适用于跨部门协作、家校沟通、医患沟通、客户需求澄清、跨文化谈判、提示词工程。不适用于否认语言与文本的作用。语言信号：「我解释得很清楚了他还是不懂」。英文触发：communication is coordination.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 8 章〈SOCIAL PHENOMENA AND COMMUNICATION〉
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapter VIII: Los fenómenos sociales (English auxiliary mapping: Chapter 8, Social Phenomena).
 tags: [psychology, maturana, communication, coordination, diagnosis]
 related_skills: [cangjie-m283-languaging-recursive, cangjie-m283-trigger-not-instruct, cangjie-m283-structural-coupling]
 ---
