@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 12: Raising Children
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-meaning-purpose-beyond-self, cangjie-m279-experienced-vs-remembered-happiness, cangjie-m279-descriptive-normative-ethics-boundary]
+related_skills: [cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie-m279-experienced-vs-remembered-happiness, cangjie-m279-descriptive-normative-ethics-boundary]
 ---
 
 # 积极养育：识别儿童优势并创造可练习的机会
@@ -59,7 +59,7 @@ related_skills: [cangjie-m279-meaning-purpose-beyond-self, cangjie-m279-experien
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-meaning-purpose-beyond-self` 的区别：本卡处理“积极养育：识别儿童优势并创造可练习的机会”的具体问题；相邻卡处理相关但不同的幸福机制。
+- 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：本卡处理“积极养育：识别儿童优势并创造可练习的机会”的具体问题；相邻卡处理相关但不同的幸福机制。
 - 与 `cangjie-m279-experienced-vs-remembered-happiness` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
@@ -104,7 +104,7 @@ related_skills: [cangjie-m279-meaning-purpose-beyond-self, cangjie-m279-experien
 - **临床治疗与伦理学**不能由幸福指标替代。
 ## 相关 skills
 
-- composes-with: `cangjie-m279-meaning-purpose-beyond-self`
+- composes-with: `cangjie-m279-pleasant-good-meaningful-life-distinction`
 - composes-with: `cangjie-m279-experienced-vs-remembered-happiness`
 - composes-with: `cangjie-m279-descriptive-normative-ethics-boundary`
 
