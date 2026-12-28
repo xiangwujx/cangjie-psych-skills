@@ -14,7 +14,7 @@ related_skills: [cangjie-m283-razor-edge, cangjie-m283-observer-logical-accounti
 
 > 我们看不见自己的盲点，也看不见自己视网膜上那个"没有图像"的区域；当视野里出现彩色阴影时，我们"看见"的颜色其实是大脑补出来的。**我们看不见我们看不见**。而"确定性不是真理的证明"：对自己确信无疑，只说明我们站在某个域里，不说明我们站在世界外面。（第 1 章〈THE GREAT TEMPTATION〉；第 10 章）
 >
-> 【自译】"The knowledge of knowledge compels. It compels us to adopt an attitude of permanent vigilance against the temptation of certainty." 关于知识的知识迫使人：它迫使我们永久警觉，以对抗确定性的诱惑。（第 10 章）
+> 【据英译本转译；非西班牙语原文】"The knowledge of knowledge compels. It compels us to adopt an attitude of permanent vigilance against the temptation of certainty." 关于知识的知识迫使人：它迫使我们永久警觉，以对抗确定性的诱惑。（第 10 章）
 
 — 第 1 章；第 10 章
 
@@ -122,7 +122,7 @@ related_skills: [cangjie-m283-razor-edge, cangjie-m283-observer-logical-accounti
 - composes-with: `cangjie-m283-three-misreadings`（纠读法偏差）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 1 章盲点／彩色阴影（盖里克 1672）／埃舍尔《画手》整节；第 10 章"确定性的诱惑"与"确定性不是真理的证明"；金句 9 逐字核验）／V2 ✓（可外推至诊断、投资、招聘、课堂、僵持争论）／V3 ✓（"找一个可亲历反例＋拆域＋改写判断"，与"人都有偏见"相比给动作）
+- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（第 1 章盲点／彩色阴影（盖里克 1672）／埃舍尔《画手》整节；第 10 章"确定性的诱惑"与"确定性不是真理的证明"；金句 9 英译本文字核验；西班牙语原文未核）／V2 ✓（可外推至诊断、投资、招聘、课堂、僵持争论）／V3 ✓（"找一个可亲历反例＋拆域＋改写判断"，与"人都有偏见"相比给动作）
 - **证据边界说明**：中文引文为解析稿自译；页码不给逐句，只给章与节标题（据 1992 修订版目录）
 - **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿，据 1992 修订版英文文本）
 - **蒸馏时间**：2026-12-23
