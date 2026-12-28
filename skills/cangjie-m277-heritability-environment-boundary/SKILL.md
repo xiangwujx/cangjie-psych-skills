@@ -10,11 +10,16 @@ related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-fact
 
 # 遗传与环境：群体方差估计的推断边界
 
-## R — 原文 (Reading)
+## R — 原著方法与外部方法学争议
 
-【转述·推断】第二章介绍 M.A.V.A. 多重方差分析思路，通过不同亲缘关系及共同／分开养育组合，估计家庭内外遗传与环境差异；作者也指出遗传与环境可能相关，早期估计仍粗略。
+【转述·推断】1965年本书第二章讨论人格形成中的遗传与环境影响。现有可得正文不足以逐页核对该章全部论证，因此本卡不复述未经核实的具体遗传率数值。MAVA（Multiple Abstract Variance Analysis，多重抽象方差分析）是Cattell发展的一种方差成分分析方案，试图利用不同亲缘结构和养育环境资料区分遗传、环境及其相关成分；其方法细节可追溯至Cattell 1960年论文。
 
-— 原著锚点：Chapter 2 — The Formation of Personality by Environment and Heredity (pp.32–51)。底本为 *The Scientific Analysis of Personality*, Penguin Books, 1965；本章正文未取得完整可读文本。
+必须并列方法学批评：Loehlin于1965年发表对MAVA方程一致性及测量误差校正问题的批评；后续文献继续讨论其设计要求、参数解释和估计稳定性。因此MAVA在本卡中只作为Cattell提出的历史方法模型，不作为已经无争议验证的现代遗传分析标准。
+
+- 原著锚点：Chapter 2 — The Formation of Personality by Environment and Heredity (pp.32–51)。
+- 外部原始方法文献：Cattell (1960), “The Multiple Abstract Variance Analysis Equations and Solutions”.
+- 同期批评：Loehlin (1965), “Some Methodological Problems in Cattell’s Multiple Abstract Variance Analysis”.
+
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -27,19 +32,14 @@ related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-fact
 
 ### 可迁移原则
 把概念转成可观察变量和可检验判断；不把标签当作解释。
-## A1 — 书中的应用 (Past Application)
+## A1 — 外部方法学材料（非本书原著案例）
 
-### 案例 1：原著材料（目录级锚点，非正文案例）
-- **问题**：原著在Chapter 2 — The Formation of Personality by Environment and Heredity (pp.32–51)中列出本卡主题，说明该问题属于卡特尔的研究范围。
-- **方法论的使用**：原著比较共同养育兄弟、分开养育兄弟和分开养育同卵双生子，说明多种亲缘结构比单一双生子比较能识别更多来源。
-- **结论**：当前只能确认主题归属和章节位置，不能将目录标题扩写成未经核实的作者论证。
-- **结果**：保留真实来源锚点，所有细化流程明确标记为蒸馏者设计。
-
-### 案例 2：场景迁移演练（蒸馏者构造，非原著案例）
-- **问题**：研究者发现某一群体特质具有较高遗传率，随后有人据此断言个体能力无法改变；需要把群体方差解释和个体发展可能性分开。
-- **方法论的使用**：先按本卡方法分解研究对象、情境、指标和证据，再检查是否存在其他合理解释。
-- **结论**：该练习展示方法如何迁移，不构成对卡特尔原著内容的补充引文。
-- **结果**：形成一份可复核的观察记录，并明确哪些判断仍需数据支持。
+### MAVA方法的证据层级
+- **Cattell原始方法论文**：1960年论文提出MAVA方程与自然—养育研究设计。
+- **1965年本书**：第二章主题涉及遗传与环境，但本轮未取得完整正文，不能把外部论文的全部方法细节都归为本书原文。
+- **同期批评**：Loehlin 1965年指出模型方程与测量误差处理存在方法学问题。
+- **使用边界**：引用MAVA时同时报告原始方法与批评，不把Cattell估计结果当作无争议事实。
+- **归属**：以上为文献溯源和方法比较，不是本书中的个案。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -86,13 +86,13 @@ related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-fact
 - 研究问题涉及临床诊断或高风险决策，却没有专业证据和程序保障。
 - 将统计关系写成因果关系，或把群体结论套用到个体。
 
-### 作者在书中警告的失败模式
+### 本卡需要防止的误读
 - 1965年原著含时代背景下的优生学主张。本卡只提取方差推断边界，不认可优生学价值判断；现代应用须用当代证据复核。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 - 将统计归纳、概念分类或测量分数当作心理机制本身。
 
-### 作者的盲点 / 时代局限
+### 理论边界与后续讨论
 - 本书出版于1965年；相关章节仅取得目录锚点，正文未完整核验，现代应用须结合当代研究和伦理规范复核。
 
 ### 容易混淆的邻近方法论
