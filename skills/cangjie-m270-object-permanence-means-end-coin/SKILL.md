@@ -3,7 +3,7 @@ name: cangjie-m270-object-permanence-means-end-coin
 description: |
   判断"这个人是否已经能为了目的绕一步"时使用：客体永久性与手段—目的分化是一枚硬币的两面——只有当他知道"东西不在眼前也还在"，他才可能知道"我的动作是达到目的的手段"。四步：测"看不见还在吗"（藏起来他找不找）；测"要不要绕一步"（要移开障碍才拿到）；测"能不能换个手段"（拉绳、垫高、借工具）；两项同现说明分化成立，只成立一项说明还在过渡。适用于儿童发展观察、产品交互设计（用户是否会绕路完成任务）、项目管理（是否有人只盯目标不管手段）、以及自我检查。不适用于成人能力评估的单一指标，也不能把一次成功当稳定能力。语言信号：「他明明知道在那儿就是不拿」「不会绕，直接放弃」。英文触发：object permanence, means-end differentiation。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 3 节表 2 第 5 条；第 3 节一第二段；第 6 节表 6 第 4 章
+source_chapter: 第四章：第四阶段；第六章：第六阶段（客体永久性理论须另参1937年《儿童现实的建构》）
 tags: [cognition, development, design, assessment, method]
 related_skills: [cangjie-m270-violation-of-expectation-check, cangjie-m270-capability-vs-performance, cangjie-m270-stage-is-structure-not-calendar]
 ---
