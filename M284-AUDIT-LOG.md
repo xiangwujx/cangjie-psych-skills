@@ -71,8 +71,9 @@ catalog.json登记26张Skill：
 
 ## 三、2026-12-29续接进度
 
-已重蒸馏1/26张：
+已重蒸馏2/26张：
 1. ai-observers-1980：纠正原著章节来源，定位到Maturana 1970年单著《Biology of Cognition》Section III.A与VI；区分1980年合著论文中的自创生机器理论，避免把Maturana单著主张归给Varela，也避免对所有未来人工系统作绝对排除。
+2. autopoiesis-three-clauses：纠正“外源养分＝部分自创生”及“长期运作测试”错误；明确原著认为自创生组织无中间态，三检查点是蒸馏者拆分，且定义与必要充分主张分属不同章节。
 
 ## 四、原文核验资源与证据范围
 
