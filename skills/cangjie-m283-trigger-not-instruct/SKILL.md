@@ -1,136 +1,128 @@
 ---
 name: cangjie-m283-trigger-not-instruct
 description: |
-  当"我给的指令明明很清楚，为什么对方（孩子、下属、用户、系统）反应完全不同"时使用：触发而非指令——任何外部作用只能"扰动"一个系统，系统会怎么变化由它自身的结构说了算；环境不指定效应内容。四步：把"我输入了什么"改写成"我触发了什么"；去查对方此刻的结构（经验、状态、处境）；把"他没照做"改写成"他的结构接不住这个扰动"；若真要让变化发生，就改结构（积累经验、改条件），而不是加大音量。适用于教育、管理、产品设计、AI 提示工程、亲密关系沟通、政策落地。不适用于否认环境是必要条件。语言信号：「我跟他说过一百遍了」。英文触发：trigger not instruct.
-source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
-source_chapter: Spanish Chapter V: La deriva natural de los seres vivos; related concept: structural determination and coupling. Exact section wording requires verification.
-tags: [psychology, maturana, structure, influence, communication]
-related_skills: [cangjie-m283-structural-coupling, cangjie-m283-education-as-perturbation, cangjie-m283-communication-no-transmission]
+  当你发现同一指令对不同人或系统产生不同结果，需要分析外部作用如何与系统自身结构相互作用时使用。语言信号：「我讲得很清楚为什么还是没效果」「同样输入为什么反应不同」「环境能否直接决定系统变化」。适用于教育、管理、产品设计和人机交互分析；不把结构决定论当作推卸责任的万能解释。英文触发：structural determination; perturbation not instruction; system response.
+source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (Editorial Universitaria / OEA, 1984); English auxiliary translation: *The Tree of Knowledge* (Shambhala, 1987; revised 1992).
+source_chapter: Spanish Chapter VI: Dominios conductuales; related conceptual background in Chapters IV and V.
+tags: [structural-determination, perturbation, interaction, system-response, methodology]
+related_skills: [cangjie-m283-structural-coupling, cangjie-m283-education-as-perturbation, cangjie-m283-communication-no-transmission, cangjie-m283-five-step-maturana-loop]
 ---
 
-# 你只能敲门，不能替他开
+# 扰动而非指令：外部作用不直接指定系统变化
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 【据英译本转译；非西班牙语原文】"it is the structure of the living being that determines what change occurs in it. This interaction is not instructive, for it does not determine what its effects are going to be." 正是生命体的结构决定了它会发生什么变化。这种互动不是指令性的，因为它并不决定其效应将是什么。（第 5 章〈STRUCTURAL DETERMINATION AND COUPLING〉）
->
-> 你推一个站着的人，他倒向哪边取决于他的重心与姿势，而不是你推的"意思"。环境扰动生物，生物依自己的结构响应。（第 5 章；论点 2）
->
-> 反例：蝌蚪眼球被旋转 180 度后，捕食行为出现固定偏差——不是"世界变了"，是结构变了。（第 6 章〈ON FROGS AND WOLF CHILDREN〉）
+Maturana与Varela在《知识之树》中讨论结构决定与结构耦合。其核心观点是：环境中的事件可以扰动系统，但系统发生何种结构变化，取决于系统当下的结构和互动历史；外部事件不能像指令代码一样，逐项规定系统内部变化的具体内容。
 
-— 第 5 章
+这不等于环境无关，也不等于系统无法学习或改变。扰动是变化发生的条件之一，系统结构则约束变化可能采取的形式。长期经验和环境变化也可能参与系统结构的持续改变。
 
----
+本卡把这一概念转化为互动分析工具。它不应被用来把所有失败都归因于“对方结构如此”，从而免除设计者、教师或管理者的责任。
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**你想给的是内容，你实际给的只是扰动。**
+### 三个不同环节
 
-| 我以为 | 实际 |
-|---|---|
-| 我输入了信息 | 我施加了扰动 |
-| 他应当照做 | 他按结构响应 |
-| 没照做=不听 | 没接住=结构不匹配 |
+1. **外部扰动**：输入、要求、任务、反馈或环境变化。
+2. **系统当前结构**：系统已有组织、经验、能力、状态和约束。
+3. **实际变化结果**：系统在特定扰动和结构条件下发生的变化。
 
-两条纪律：
-- **不否认环境必要**。没有扰动，什么也不会发生；扰动只是不"指定"结果。
-- **"被决定"不等于"可预测"**。作者特意分开这两个词——正因不可预测，才不能靠"我想清楚了"来推。
+### 可迁移原则
 
----
+- 指令可以提供目标和约束，但不能保证接收者按发送者预想的方式变化。
+- 同样输入在不同系统中可能产生不同结果。
+- 结构不是永远固定；经验和持续互动也可能改变结构。
+- “结构决定”不能作为不可反驳的万能解释，必须具体说明结构变量和可观察预测。
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著中的理论线索 (Past Application)
 
-### 案例：眼球旋转的青蛙（第 6 章）
-- **问题**：为什么同样的世界，行为却系统性出错。
-- **方法论的使用**：不改环境，只改结构（旋转视神经），观察行为偏差。
-- **结论**：行为由结构决定，环境只触发。
-- **结果**：一个可重复的实验范例，把"触发／指令"从哲学命题变成可见事实。
+### 案例：结构决定与行为域（西班牙语Chapter VI）
 
-### 案例：与母羊隔离数小时的羔羊（第 6 章）
-- **问题**：早期经验缺失为何造成持久差异。
-- **方法论的使用**：看结构在关键期被塑造后的后果。
-- **结论**：结构一旦成形，后来的丰富环境也不能简单"补回"。
-- **结果**：为"改结构比改说法更要紧"提供例证。
-
----
+- **问题**：为什么外部刺激不能直接决定生命体的行为结果？
+- **原著依据**：第VI章讨论行为域，相关章节论述结构决定和扰动的关系。
+- **方法论意义**：解释行为时，既要记录外部条件，也要分析系统自身结构和互动历史。
+- **边界**：旧卡提到的蝌蚪眼球旋转和幼体隔离案例，需回到英译本具体段落及对应西班牙语原文核验；本卡不将其作为已逐页核实的原著案例。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
-### 用户会在什么情境下需要此 skill？
+1. 教师反复讲解，学生仍未理解。
+2. 管理制度发布后，执行结果与预期不同。
+3. 产品说明清晰，用户仍以不同方式操作。
+4. AI提示词相同，模型在不同上下文中给出不同响应。
+5. 政策落地后，基层实践发生变形。
 
-1. 教育：讲了多遍，学生仍不会。
-2. 管理：制度发了，行为没变。
-3. 产品：说明写得再清楚，用户还是用错。
-4. 亲密关系：说了很多次，对方"听不进去"。
-5. 政策落地：文件到了基层，执行走形。
-
-### 语言信号（出现这些就应激活）
-
-- 「我跟他说过一百遍了」「已经讲得很清楚了」
-- 「他就是不听」「这届用户不行」
-- 英文：I told them clearly
+语言信号：
+- 「我讲得很清楚为什么还是没效果」
+- 「同样输入为什么反应不同」
+- 「环境能否直接决定系统变化」
+- 英文：structural determination; perturbation not instruction; system response.
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-structural-coupling` 的区别：那是历史层面的"反复互动形成贴合"；这张是单次互动的性质。
-- 与 `cangjie-m283-education-as-perturbation` 的区别：那张专讲教与学。
-- 与 `cangjie-m283-communication-no-transmission` 的区别：那张讲"意义没有被搬运"。
-
----
+- 与 `cangjie-m283-structural-coupling`：本卡分析单次或局部扰动；结构耦合卡追踪长期互动历史。
+- 与 `cangjie-m283-education-as-perturbation`：教育应用卡将扰动概念用于师生互动设计。
+- 与 `cangjie-m283-communication-no-transmission`：沟通卡讨论消息与行为协调；本卡分析外部输入和系统响应的一般关系。
 
 ## E — 可执行步骤 (Execution)
 
-1. **改写动词**：把"我输入/传达/要求"改成"我施加了什么扰动"。
-   - 完成标准：一句话。
-2. **查结构**：对方此刻的结构是什么（既有经验、当前状态、所处条件）？
-   - 完成标准：至少三条。
-3. **解释失配**：为什么这个扰动接不住？
-   - 完成标准：一句因果说明。
-4. **换成改结构**：能做的是积累经验、改条件、缩小步幅。
-   - 完成标准：一个具体动作。
-5. **设观测**：怎么知道结构真的变了（而不是这次恰好照做）？
-   - 完成标准：一个可观测指标。
-6. **复查**：是否把"结构决定"用成万能解释。
-   - 判停条件：出现"他就是这种人，结构如此"式的不可反驳说法 → 停，回到第 2 步写具体结构；若完全否认环境影响 → 收窄。
+1. **描述外部扰动**
+   - 记录实际输入、任务、反馈或环境条件。
+   - 完成标准：输入可被第三方复现或准确描述。
+   - 判停条件：只写“我已经讲清楚”而无实际输入记录时，先补证据。
 
----
+2. **明确目标结果**
+   - 说明希望系统发生什么可观察变化。
+   - 完成标准：目标有行为、任务或状态指标。
+   - 判停条件：目标仅为“听话”“理解”“改变观念”等抽象词时，先操作化。
+
+3. **检查系统当前结构**
+   - 记录已有知识、经验、能力、资源、情境和限制。
+   - 完成标准：至少识别两个可能影响响应的具体变量。
+   - 判停条件：把“结构”当作无法观察的黑箱时，不作因果归因。
+
+4. **比较不同响应**
+   - 比较不同系统或同一系统在不同条件下对相似扰动的响应。
+   - 完成标准：指出响应差异及其可能来源。
+   - 判停条件：没有对照或历史资料时，不把差异归因于单一结构因素。
+
+5. **调整扰动与条件并复核**
+   - 改变任务难度、支持、反馈、环境或互动历史，观察响应是否变化。
+   - 完成标准：形成可观察的调整方案和复核指标。
+   - 判停条件：若“结构决定”被用来解释一切且没有可反驳预测，停止该解释并重新设计研究或干预。
+
+**整卡完成标准**：输入、目标、系统结构、响应差异和调整结果均有可复核记录。
 
 ## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 
-- 用它为不作为开脱："结构决定，我改不了"。
-- 用它取消责任与权力分析（谁有权力改结构？）。
-- 把它读成"环境不重要"。
-- 用在需要即刻制止的危险行为上（先制止，再谈结构）。
+- 用“结构决定”否认环境、教育、制度和资源的重要性。
+- 将“系统按自身结构响应”当作免除责任的理由。
+- 把结构当作不可观察、不可改变、不可反驳的实体。
+- 在即时危险情境中先做理论分析而不采取安全行动。
 
-### 作者在书中警告的失败模式
+### 本卡应防止的失败模式
 
-- **"把'结构决定'读成'环境不重要'"**（4.2 常见误用）。
-- **"把'被决定'误当作'可预测'"**（5.3 质量检查点）。
-- **"结构决定若被无条件使用即不可反驳"**（6.1 框架 B 最易失效处）——这是全书最大的方法风险之一（7.1 第一条理论局限）。
-
-### 作者的盲点 / 时代局限
-
-- 未给"结构"的独立具体规定，因而难以产出可反驳预测（7.1）。
-- 对"能被外部编程的系统"（传统意义的可编程）未作讨论，模型在此需重写（4.2 失效条件）。
+- 将发送者意图等同接收者实际变化。
+- 将外部扰动写成内部变化的直接指令。
+- 将系统结构理解为永远固定。
+- 把所有失败都归因于接收者，而不检查输入设计和环境条件。
 
 ### 容易混淆的邻近方法论
 
-- 与「建构主义教学」互补：那给课堂做法，本 skill 给作用机制。
-- 与「行为强化」对立又互补：强化也是扰动，只是它假定效应可比。
-- 与「系统思考的杠杆点」互补：那给"改哪里"，本 skill 给"为什么改了也没用"。
-
----
+- **扰动与指令**：指令可以设定任务目标，但不能保证内部变化按发送者设想发生。
+- **结构决定与宿命论**：结构约束变化范围，不意味着结构不可改变。
+- **结构解释与责任归属**：解释响应机制不自动免除设计者和管理者的责任。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m283-structural-coupling`（历史贴合）
-- composes-with: `cangjie-m283-education-as-perturbation`（教与学）
-- composes-with: `cangjie-m283-communication-no-transmission`（沟通）
+- composes-with: `cangjie-m283-structural-coupling`
+- applied-in: `cangjie-m283-education-as-perturbation`
+- related-to: `cangjie-m283-communication-no-transmission`
+- used-in: `cangjie-m283-five-step-maturana-loop`
 
 ## 审计信息
-- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（第 5 章金句 5 英译本文字核验；西班牙语原文未核；第 6 章蝌蚪眼球旋转与羔羊隔离；4.2 误用清单；5.3 检查点；7.1 第一条局限）／V2 ✓（可外推至教育、管理、产品、关系、政策）／V3 ✓（"改写动词＋查结构＋解释失配＋改结构＋设观测"，与"说过一百遍"相比给机制）
-- **证据边界说明**：中译为解析稿自译；"结构"指系统自身物质—经验构成，非社会结构
-- **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **原著依据**：西班牙语Chapter VI；相关概念见Chapter IV、V。
+- **方法归属**：五步分析流程为蒸馏者操作化，不是作者原文程序。
+- **证据边界**：1984年西班牙语完整正文未取得；旧卡具体实验案例与原著位置仍待核验。
+- **修订时间**：2026-12-29
