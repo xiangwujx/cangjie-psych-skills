@@ -2,7 +2,7 @@
 name: cangjie-m282-karmiloff-crack
 description: |
   讨论"模块到底是不是天生就有"时使用：同盟内部裂缝——约翰逊与卡米洛夫-史密斯同属神经建构主义，但她对"先天特异性"的怀疑更激进：模块连"起点"都不该有；这条裂缝比阵营之间（先天论 vs 建构论）的更深，意味着"交互式特异化"内部也仍在争论初始约束有多少。四步：区分"有初始约束的建构"与"无初始模块的建构"；看对方的立场落在哪一档；找出可裁决的经验差异（新生儿是否已有特异反应）；不把同盟当一致。适用于理论辨析、读书会、写综述、评估"建构主义"标签、教育学派讨论。不适用于把学术裂缝夸大为"理论崩塌"。语言信号：「建构主义都一样」。英文触发：allies disagree.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 7.3 节（卡米洛夫-史密斯）
 tags: [psychology, johnson, karmiloff-smith, modularity, debate]
 related_skills: [cangjie-m282-neuroconstructivism-multi-level, cangjie-m282-innate-constraint-not-blueprint, cangjie-m282-three-views-triage]
