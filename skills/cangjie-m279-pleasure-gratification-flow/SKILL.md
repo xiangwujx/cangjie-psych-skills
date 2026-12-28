@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-pleasure-gratification-flow
 description: |
-  当你把幸福等同于即时快乐，或把高投入工作误判为缺乏愉悦，因为当事人当下没有明显正面情绪时使用。语言信号：「“快乐就是舒服”」「“工作很投入但不觉得开心”」「“怎么安排愉悦和满足”」。适用于活动设计、投入状态识别和休闲工作平衡。 不替代临床诊断或独立伦理判断。英文触发：pleasure gratification flow.
+  当你把幸福等同于即时快乐，或把高投入工作误判为缺乏愉悦，因为当事人当下没有明显正面情绪时使用。语言信号：「“快乐就是舒服”」「“工作很投入但不觉得开心”」「“怎么安排愉悦和满足”」。适用于活动设计、投入状态识别和休闲工作平衡；不替代临床诊断或独立伦理判断。英文触发：pleasure gratification flow.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 7: Happiness in the Present
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -31,14 +31,10 @@ related_skills: [cangjie-m279-via-six-virtues-24-strengths, cangjie-m279-pleasan
 
 ### 案例 1：品味一顿饭（2002年原著材料）
 - **问题**：原著以感官愉悦说明注意、节奏和品味会影响体验；快速吞咽和分心会削弱愉悦。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例 2：工作中的心流（2002年原著材料）
 - **问题**：书中讨论运动、教学和专业工作中的高度投入，指出满足可能在行动过程中发生，即使当下并无强烈快乐感。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例使用纪律
@@ -55,7 +51,7 @@ related_skills: [cangjie-m279-via-six-virtues-24-strengths, cangjie-m279-pleasan
 - “快乐就是舒服”
 - “工作很投入但不觉得开心”
 - “怎么安排愉悦和满足”
-- 英文触发：pleasure gratification flow；authentic happiness；positive psychology。
+- 英文触发：pleasure gratification flow。
 
 ### 与相邻 skill 的区分
 
