@@ -2,8 +2,8 @@
 name: cangjie-m272-half-learned-rebt-risk
 description: |
   学了某套方法反而人际变差时使用：学半套自检——REBT 的危险"不在于错，而在于半对"：只用 D 不用 E 会变成凡事都能驳倒别人、自己情绪照旧的"辩手"；只用认知不用行为，新信念停在纸上；只学"必须"不学"分级"，会把所有负性情绪当病，最后变成情感压抑。四步：自查三处（有没有 E、有没有行为作业、有没有分级）；找出缺的那一半；补齐；观察关系与情绪是否同时改善。适用于培训后的落地检查、教练与咨询师的自我督导、家长学了新方法后的副作用、以及"我用了半年怎么反而更僵"。不适用于尚未系统学习该方法的初学者（先学完整再说）。语言信号：「我现在特别会讲道理」「我一看别人就必须化」。英文触发：half-learned technique risk。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 第 7 节五；第 4 章；表 2-1
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 4: The Therapy Process: Primary Change Mechanisms; Chapter 5: Evaluation; “half-learned REBT” is a later synthesis of misuse risks
 tags: [psychology, cbt, self-check, training, ethics]
 related_skills: [cangjie-m272-three-channels-cbt, cangjie-m272-four-pairs-emotion-grading, cangjie-m272-resistance-style-adaptation]
 ---
