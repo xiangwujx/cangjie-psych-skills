@@ -10,7 +10,7 @@ related_skills: [cangjie-m277-personality-integration-context, cangjie-m277-scho
 
 # 临床人格测量：区分测量结果与诊断结论
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
 
 第八章目录涉及冲突与适应不良的临床测量、神经质结构和客观分析测验；第十二章涉及测验在临床工作和心理治疗中的使用。正文未取得。
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m277-personality-integration-context, cangjie-m277-scho
 
 测量数据可为临床评估提供信息，但诊断还需要症状史、功能损害、病程、情境和专业判断。群体差异不能自动用于个体诊断。
 
-## A1 — 原著中的问题与应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
 
 原著分别设置临床测量与测验诊断用途章节，表明测量与临床解释需要单独论证。
 
-## A2 — 触发场景 (Future Trigger)
+## A2 — 触发场景 (Future Trigger) ★
 
 - 用人格量表分数直接诊断心理障碍，或用一个临床案例概括一般人格规律。
 - 出现人格标签、单次行为定性、测验分数直接决策或遗传决定论时，先检查本卡适用范围。
@@ -41,13 +41,13 @@ related_skills: [cangjie-m277-personality-integration-context, cangjie-m277-scho
 
 **完成标准：** 形成区分事实、假设、证据、边界与决策用途的记录；关键证据缺失时降低结论强度。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 不能用于自我诊断或替代专业评估；不提炼未取得正文的诊断算法或治疗程序。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m277-personality-integration-context
 - composes-with: cangjie-m277-school-social-assessment-ethics
