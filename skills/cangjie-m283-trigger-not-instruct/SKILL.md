@@ -2,8 +2,8 @@
 name: cangjie-m283-trigger-not-instruct
 description: |
   当"我给的指令明明很清楚，为什么对方（孩子、下属、用户、系统）反应完全不同"时使用：触发而非指令——任何外部作用只能"扰动"一个系统，系统会怎么变化由它自身的结构说了算；环境不指定效应内容。四步：把"我输入了什么"改写成"我触发了什么"；去查对方此刻的结构（经验、状态、处境）；把"他没照做"改写成"他的结构接不住这个扰动"；若真要让变化发生，就改结构（积累经验、改条件），而不是加大音量。适用于教育、管理、产品设计、AI 提示工程、亲密关系沟通、政策落地。不适用于否认环境是必要条件。语言信号：「我跟他说过一百遍了」。英文触发：trigger not instruct.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 5 章〈STRUCTURAL DETERMINATION AND COUPLING〉
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapter V: La deriva natural de los seres vivos; related concept: structural determination and coupling. Exact section wording requires verification.
 tags: [psychology, maturana, structure, influence, communication]
 related_skills: [cangjie-m283-structural-coupling, cangjie-m283-education-as-perturbation, cangjie-m283-communication-no-transmission]
 ---
