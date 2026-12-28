@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-research-method-choice
 description: |
-  当你研究人格时需要在实验室控制和自然情境整体观察之间选择。 使用本技能：研究设计：单变量实验与多变量研究。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“单变量还是多变量”」「“实验室控制还是自然观察”」「“人格差异怎么研究”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：research method choice.
+  研究人格时，需要在控制实验、相关研究、多变量分析和自然情境观察之间选择时使用：研究设计选择。先明确问题是描述、预测还是因果解释，再匹配样本、变量和方法。适用于人格研究设计和方法论评估。不适用于用单一方法回答所有研究问题。语言信号：「实验室控制还是自然观察」「单变量还是多变量」。英文触发：research method choice.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 1 — By What Methods Can Personality be Studied? (relevant section pp.18–24)
 tags: [psychology, cattell, personality, measurement, methodology]
