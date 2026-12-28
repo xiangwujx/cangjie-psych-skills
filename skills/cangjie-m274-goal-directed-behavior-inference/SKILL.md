@@ -3,7 +3,7 @@ name: cangjie-m274-goal-directed-behavior-inference
 description: |
   当一个人的行为看似矛盾、动机不明，或需要理解情绪与行动背后的方向时使用。语言信号：「他为什么偏偏这样做」「这行为想达到什么结果」「明明不愿意却反复做」。适用于自我反思、关系理解、教育观察与个案初步概念化；不适用于仅凭单一动作推断隐秘动机或替代临床评估。英文触发：goal-directed behavior analysis.
 source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
-source_chapter: 第一编第一章 The Soul — Teleology in the Psychic Life
+source_chapter: I. Kapitel. Die Seele des Menschen — 3. Zielstrebigkeit im Seelenleben
 tags: [adlerian, teleology, behavior, formulation, evidence]
 related_skills: [cangjie-m274-whole-pattern-synthesis, cangjie-m274-observation-to-hypothesis, cangjie-m274-social-context-reading]
 ---
