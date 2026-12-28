@@ -3,7 +3,7 @@ name: cangjie-m270-failure-locates-structure
 description: |
   有人反复犯同一个错时使用：以失败定位结构——不看他做对了什么，看他"怎么错"；同一错误反复出现，说明它是结构性的，不是偶然。四步：记录错法（不是"错了"而是"错在哪一步"）；看是否重复（不同时间、不同对象仍同样错）；由错法反推他的"内部格式"；针对该格式设计一次矫正，而不是再讲一遍。适用于孩子做题、员工反复出纰漏、产品反复在同一环节流失、自己反复踩坑。不适用于偶发失误（疲劳、环境导致），也不能把"错法"直接当人格评价。语言信号：「又是这个错」「怎么老在这一步出错」「每次都是这里出问题」。英文触发：error pattern, structural error。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 5 节（一）3；第 5 节（二）第三步；第 6 节谬误一
+source_chapter: 第一至第六章：感觉运动行为观察材料（“失败定位结构”为蒸馏者的方法归纳）
 tags: [method, diagnosis, learning, management, quality]
 related_skills: [cangjie-m270-naturalistic-micro-experiment-method, cangjie-m270-capability-vs-performance, cangjie-m270-six-step-observation-to-conclusion]
 ---
