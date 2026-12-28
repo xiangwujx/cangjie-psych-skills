@@ -1,7 +1,7 @@
 ---
 name: cangjie-m273-cooperation-three-conditions
 description: |
-  评估一段关系（伴侣、合伙、上下级、亲子）能不能长期维持时使用：合作三条件——关系质量不取决于激情强度，而取决于三点：是否以平等身份承担共同任务、是否把对方的发展纳入目标、冲突时是争胜负还是解问题。四步：列出你们的共同任务；查是否双方真的承担（不只是口头）；问"对方的成长在你的目标里吗"；观察一次真实冲突看它落在"争胜负"还是"解问题"。适用于婚前评估、合伙前尽调、团队搭配、亲子关系调整。不适用于权力与资源严重不对等或存在暴力的情境（先处理安全），也不能把合作读成单方忍让。语言信号：「我们老是争对错」「什么事都得按他的来」。英文触发：cooperation test.
+  评估伴侣、合伙或团队关系是否具备合作基础时使用：共同任务、相互发展和冲突处理三维观察（本卡自建框架）。它是分析清单，不是阿德勒原著的正式三条件模型，也不是关系质量量表。适用于关系复盘和协作设计。不适用于以三项打分审判婚姻，或忽略权力、资源和安全问题。语言信号：「我们总在争对错」「什么事都得按他的来」。英文触发：cooperation assessment.
 source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
 source_chapter: 第二编：战胜自卑—（三）爱情、婚姻；候选原作：What Life Should Mean to You, Chapter XII — Love and Marriage；Menschenkenntnis, Allgemeiner Teil, VII. Kapitel — Das Verhältnis der Geschlechter；The Science of Living, Chapter XI — Love and Marriage（主题对应，未逐段确认）
 tags: [psychology, adlerian, relationship, assessment, method]
