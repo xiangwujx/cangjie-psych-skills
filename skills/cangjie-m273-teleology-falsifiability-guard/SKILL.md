@@ -12,6 +12,8 @@ related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-memory-as-i
 
 ## R — 原著理论与方法论审查边界
 
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；source_chapter所列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
+
 选编本第四编“人性的本质”“人的心理现象”及第五编“个体的目标”与阿德勒的目的论、生活风格和虚构性目标等思想主题相连。候选原作包括 *Menschenkenntnis* 第一章“Die Seele des Menschen”及第五章“Minderwertigkeitsgefühl und Geltungsstreben”，*The Science of Living* 第四章“The Style of Life”，以及 *What Life Should Mean to You* 第一章“The Meaning of Life”。
 
 阿德勒的目的论是一种解释取向；本卡提出的“写出反证条件、寻找替代解释、降低断言强度”是现代科学方法论约束，不是阿德勒原著中的证伪程序。解释必须接受事实、当事人反馈和竞争性假设的检验，不能把任何行为都解释为某个隐藏目的。
@@ -34,6 +36,8 @@ related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-memory-as-i
 ---
 
 ## A1 — 目的假设检验示例（自建方法，非原著案例）
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 示例：把对方哭泣解释为“操纵”
 - **原假设**：对方通过哭泣迫使我让步。
