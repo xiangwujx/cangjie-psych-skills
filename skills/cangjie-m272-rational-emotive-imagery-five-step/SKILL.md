@@ -2,8 +2,8 @@
 name: cangjie-m272-rational-emotive-imagery-five-step
 description: |
   道理都懂了、情绪却一点没变时使用：理性情绪想象五步——这是 REBT 少见的情绪技术：先在想象中把最坏情境演到情绪升起，再在想象中把不健康情绪替换为健康版本并维持一分钟，最后记录与复练。五步：演到最具体→升到 8/10→换成健康情绪降到 4/10 并持一分钟→睁眼写下那句替换用的话→一周三次每次十分钟。适用于"知道但做不到"、上台前预演、愤怒预案、以及对被拒绝的耐受训练。不适用于情绪调节能力极弱或创伤激活者（须在专业陪伴下做），也不能只做想象不落到真实行为。语言触发：「道理我全懂，就是做不到」。英文触发：rational emotive imagery。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 第 3 节模型六；表 4-1 情绪通道；第 4 章
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 4: The Therapy Process (emotive techniques); Maultsby’s rational emotive imagery work (1971) is an external antecedent; the five-step schedule is not verified as an original protocol
 tags: [psychology, cbt, emotion, imagination, method]
 related_skills: [cangjie-m272-three-channels-cbt, cangjie-m272-four-pairs-emotion-grading, cangjie-m272-e-must-be-weaker]
 ---
