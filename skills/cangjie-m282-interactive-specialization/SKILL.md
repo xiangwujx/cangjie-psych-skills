@@ -2,7 +2,7 @@
 name: cangjie-m282-interactive-specialization
 description: |
   讨论"这块脑区长大了负责什么""功能区域是不是生来就定好的"时使用：交互式特异化——脑区功能随发育越来越特化，特化的驱动力来自脑区之间、以及脑与环境之间的持续交互活动；它不是先天注定功能定位，也不是经验任意书写，而是"从粗到精"的分化过程。四步：把"预先定位"换为"逐渐分化"；找出该能力的粗加工起点（婴儿能做什么）；找出推动分化的交互（与谁、多密）；用"激活随年龄越来越分域"的证据检查。适用于教育设计、康复训练、技能习得路径、产品对儿童的设计、人才发展。不适用于把"交互"当万能解释。语言信号：「脑区天生负责」。英文触发：interactive specialization.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 10 章"交互式特异化"节；第 3 节
 tags: [psychology, johnson, specialization, plasticity, development]
 related_skills: [cangjie-m282-three-views-triage, cangjie-m282-innate-constraint-not-blueprint, cangjie-m282-education-target-interaction]
