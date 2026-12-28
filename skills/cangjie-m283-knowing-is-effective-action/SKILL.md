@@ -2,44 +2,59 @@
 name: cangjie-m283-knowing-is-effective-action
 description: |
   当你需要判断“知道”是否应从一个具体行动域和问题来理解，而不是仅看头脑中是否有正确表象时使用。语言信号：「他到底懂不懂」「理论上懂但实操不行」「这个系统在什么条件下算知道」。适用于技能评估、教育、专业能力边界和AI能力分析；不把“有效行动”简化为有用即真。英文触发：knowing is effective action; domain of existence; cognition as action.
-source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (Editorial Universitaria / OEA, 1984); English auxiliary translation: *The Tree of Knowledge* (Shambhala, 1987; revised 1992).
-source_chapter: Spanish Chapter I: Conocer el conocer; related neural account in Chapter VII: Sistema nervioso y conocimiento.
+source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (1984); Spanish text checked against Lumen / Editorial Universitaria 2003 edition, ©1984.
+source_chapter: Spanish Chapter I: Conocer el conocer; Chapter VII: Sistema nervioso y conocimiento.
 tags: [knowing, effective-action, cognition, domain, assessment]
 related_skills: [cangjie-m283-operational-closure, cangjie-m283-certainty-suspension, cangjie-m283-education-as-perturbation, cangjie-m283-generative-explanation]
 ---
 
-# 认知即有效行动：知识必须绑定存在域与问题
+# 认识即有效行动：知识必须绑定存在域、问题与观察者
 
 ## R — 原著依据 (Reading)
 
-Maturana与Varela在西班牙语第I章提出，认识应从生命体在其存在域中的有效行动来理解。英译本辅助表述为“knowing is effective action”，并以“all doing is knowing, and all knowing is doing”概括行动与认识的关系。
+Maturana与Varela在西班牙语第I章提出，认识应从生命体在其存在域中的有效行动来理解。原文将“conocer”描述为使生命体能够在特定环境中继续存在的有效行动（acción efectiva），即生命体在其存在域中的操作有效性。
 
-这里的“有效”必须绑定具体存在域、行动条件和所回答的问题。它不等于“只要有用就是真的”，也不意味着原理知识、解释能力或抽象思考没有价值。作者是在挑战把认识简化为内部表象复制外部世界的观点。
+第VII章“神经系统与认识”进一步讨论观察者如何判断某个行动是否构成知识：观察者在提出问题时指定一个回应域，再根据行动者在该域中的行为是否有效来评价其知识。相同个体在相同条件下，面对不同问题，可能被赋予不同的认知评价。
+
+第VII章的“用气压计测量大学塔楼高度”故事正是这一点的案例：学生用多种方式测出塔高，但没有按教师预期的方式使用气压计，因此在教师所设定的问题域中被判为失败；换一个观察域，学生则表现出更多知识。
+
+必须区分两层：
+- **生命存在层**：生命体通过持续维持与环境的结构耦合而“活着即认识”。
+- **观察者评价层**：观察者根据问题、任务和预期效果，评价某个具体行为是否体现相关知识。
 
 ## I — 方法论骨架 (Interpretation)
 
-### 评价知识时要明确四项
+### 评价知识时要明确五项
 
 1. **存在域**：行动者在哪类环境和条件中运作？
-2. **问题**：当前行动需要回答什么问题？
-3. **有效行动**：行动者能否在该域中实现相应行为？
-4. **边界**：该能力在哪些条件下失效，能否迁移到新情境？
+2. **问题域**：观察者提出的任务或问题是什么？
+3. **有效行动**：行动者能否在该域中实现所要求的行为？
+4. **评价标准**：谁在评价，依据什么标准，期待什么结果？
+5. **边界与迁移**：该能力在哪些条件下失效，能否迁移到新情境？
 
 ### 可迁移原则
 
 - 不脱离存在域评价知识。
+- 评价结果与问题域有关，必须说明观察者的提问和标准。
 - 一次偶然成功不足以证明稳定能力。
 - 操作有效性不等于理论解释充分。
-- 知识表现需要说明条件、任务和边界。
+- “有效行动”不是“只要有用就是真”，也不是取消事实核查和专业标准。
 
 ## A1 — 原著中的方法线索 (Past Application)
 
-### 案例：测量塔高的学生（西班牙语Chapter I）
+### 案例 1：认识作为存在域中的有效行动（Chapter I）
 
-- **问题**：学生用测量方法得到一个数值，但没有按教师预期的方式回答问题，能否简单判定其“不知道”？
-- **原著线索**：英译本第1章通过测量塔高的故事讨论行动有效性与提问域的关系。
-- **方法论意义**：评价知识前，先确定提问是什么、行动者在哪个域中操作，以及结果是否回应了该问题。
-- **边界**：故事用于说明作者的认识论观点，不应据此取消标准答案、事实核查或专业规范。
+- **问题**：认识是否只是头脑内部对外部世界的表象复制？
+- **原著论述**：作者把认识的起点放在生命体在其存在域中的有效行动，强调认识与生命体的存在和行动不可分。
+- **方法论意义**：评价认识时应关注生命体在其存在域中的实际运作，而不只假设内部存有外部世界的复制品。
+- **边界**：这是作者的生物学认识论立场，不等于对所有知识主张采用“有用即真”的实用主义标准。
+
+### 案例 2：气压计与塔高问题（Chapter VII）
+
+- **问题**：学生是否知道如何测量塔高？
+- **原著案例**：学生用绳子、三角测量等不同方法计算塔高，但教师要求“用气压计”测量；在教师指定的问题域中，学生的答案被判不合格。
+- **方法论意义**：同一行动在不同问题域和评价标准下，可能得到不同的认知评价。
+- **边界**：该故事说明知识评价的情境依赖性，不意味着任务标准可以任意取消，也不意味着学生每种解法都同样满足原任务要求。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -47,6 +62,7 @@ Maturana与Varela在西班牙语第I章提出，认识应从生命体在其存�
 2. 培训验收：学习者能复述原理，却无法在真实任务中运用。
 3. 专业能力评估：专家在本领域有效，跨领域表现不同。
 4. AI能力判断：模型在哪类任务、上下文和工具条件下有效？
+5. 教育评价：学生的解法与教师预期不同，需区分任务目标和评价方式。
 
 语言信号：
 - 「他到底懂不懂」
@@ -56,19 +72,20 @@ Maturana与Varela在西班牙语第I章提出，认识应从生命体在其存�
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-operational-closure`：操作闭合卡解释神经系统机制；本卡讨论认识的定义和评价。
-- 与 `cangjie-m283-certainty-suspension`：确定性卡处理认知态度；本卡处理知识与行动的关系。
-- 与 `cangjie-m283-education-as-perturbation`：教育扰动卡讨论教学互动；本卡帮助定义学习结果。
+- cangjie-m283-operational-closure：解释神经系统的运作机制；本卡讨论认识的定义和评价。
+- cangjie-m283-certainty-suspension：处理认知态度；本卡处理知识与行动的关系。
+- cangjie-m283-education-as-perturbation：讨论教学互动；本卡帮助定义学习结果和评价域。
+- cangjie-m283-generative-explanation：审查科学解释是否满足生成性条件；本卡讨论认知与有效行动。
 
 ## E — 可执行步骤 (Execution)
 
 1. **写出待评价的知识主张**
-   - 明确行动者声称知道什么。
+   - 明确行动者声称知道什么，或评价者要判断什么能力。
    - 完成标准：主张具体到概念、技能或任务。
    - 判停条件：只用“懂了”“会了”等笼统表述时，先具体化。
 
-2. **界定存在域和问题**
-   - 记录任务、环境、资源、时间限制和评价问题。
+2. **界定存在域和问题域**
+   - 记录任务、环境、资源、时间限制、观察者问题和评价标准。
    - 完成标准：评价条件可重复描述。
    - 判停条件：评价者和行动者对任务理解不同却未澄清时，先统一问题。
 
@@ -87,7 +104,7 @@ Maturana与Varela在西班牙语第I章提出，认识应从生命体在其存�
    - 完成标准：区分操作表现、概念理解和迁移能力。
    - 判停条件：把“能做”当作无需理解原理，或把“会说”当作已经能做时，分别修正。
 
-**整卡完成标准**：知识主张、存在域、问题、有效行动和能力边界均有清楚记录。
+**最终交付物**：一份知识评价记录，包含存在域、问题域、观察者标准、有效行动、能力边界和迁移证据。
 
 ## B — 边界 (Boundary) ★
 
@@ -97,30 +114,33 @@ Maturana与Varela在西班牙语第I章提出，认识应从生命体在其存�
 - 把偶然成功或服从指令当作稳定知识。
 - 用实践表现取消理论理解和解释能力。
 - 将某一情境中的有效性直接外推到所有领域。
+- 以观察者评价具有情境性为由，取消公开、合理的任务标准。
 
-### 本卡应防止的失败模式
+### 主要失败模式
 
-- 脱离存在域评价知识。
-- 把知识等同于头脑中的正确图像。
-- 把行动有效性误解为实用主义真理标准。
-- 忽略能力迁移、稳定性和失败边界。
+- **脱离存在域评价知识**：忽略任务和环境条件。
+- **问题域不明**：评价者没有明确自己提出了什么问题。
+- **观察者标准隐身**：把评价标准伪装成唯一自然标准。
+- **有效行动实用主义化**：把作者观点简化为“有用就是真”。
+- **能力迁移过度**：忽略稳定性和失败边界。
 
 ### 容易混淆的邻近方法论
 
 - **有效行动与实用主义真理**：作者讨论认识与生命行动的关系，不等于“有用即真”。
 - **操作能力与概念理解**：两者相关但不完全相同。
+- **观察者评价与任意主观**：评价依赖问题域，不意味着任何评价标准都同样合理。
 - **一次成功与稳定知识**：稳定能力需要在相应域和条件下反复表现。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m283-operational-closure`
-- related-to: `cangjie-m283-certainty-suspension`
-- applied-in: `cangjie-m283-education-as-perturbation`
-- uses-explanation-test: `cangjie-m283-generative-explanation`
+- composes-with: cangjie-m283-operational-closure
+- related-to: cangjie-m283-certainty-suspension
+- applied-in: cangjie-m283-education-as-perturbation
+- uses-explanation-test: cangjie-m283-generative-explanation
 
 ## 审计信息
 
-- **原著依据**：西班牙语Chapter I；神经系统层面的讨论见Chapter VII。
-- **方法归属**：存在域—问题—有效行动—边界的五步评估为蒸馏者操作化。
-- **证据边界**：1984年西班牙语全文未取得；“测量塔高”故事按英译本辅助定位在Chapter I，西班牙语原句待核。
+- **原著依据**：西班牙语第I章“Conocer el conocer”及第VII章“Sistema nervioso y conocimiento”；已核对“acción efectiva”定义和气压计测塔高案例。
+- **方法归属**：存在域—问题域—评价标准—有效行动—迁移边界的五步评估为蒸馏者操作化。
+- **证据边界**：完整核对本为Lumen／Editorial Universitaria 2003年西班牙语版，版权页标注©1984；未取得1984年首版扫描。
 - **修订时间**：2026-12-29
