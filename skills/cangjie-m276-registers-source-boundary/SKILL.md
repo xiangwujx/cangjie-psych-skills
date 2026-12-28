@@ -2,8 +2,8 @@
 name: cangjie-m276-registers-source-boundary
 description: |
   使用拉康的想象界、象征界、实在界概念时，先检查具体文本年代和论述成熟度。此卡防止把后期研讨班中系统化的三界结构无标记地回投到《Écrits》早期文章。
-source_book: 《文集 Écrits》 雅克·拉康（1966）
-source_chapter: 《论心理因果性》（1946）；《精神分析中的言语与语言的功能和领域》（1953）；三界系统的后期展开不属于本书单独可证范围
+source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_chapter: Propos sur la causalité psychique (1946)；Fonction et champ de la parole et du langage en psychanalyse (1953)；后期三界系统化不属于《Écrits》单篇可证范围
 tags: [psychology, lacan, chronology, concept-boundary, theory]
 related_skills: [cangjie-m276-speech-language-field, cangjie-m276-psychic-causality-levels]
 ---
