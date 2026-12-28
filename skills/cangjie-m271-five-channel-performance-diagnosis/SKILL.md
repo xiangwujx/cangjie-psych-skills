@@ -3,7 +3,7 @@ name: cangjie-m271-five-channel-performance-diagnosis
 description: |
   知道一个人"信念低"但不知道它怎么影响表现时使用：五通道定位——效能信念只通过五条通道起作用：选择（做什么、避开什么）、努力（投入多少）、坚持（遇挫撑多久）、思维（目标高低、归因内外、注意在任务还是自我）、情绪（焦虑、沮丧、耗竭）。四步：逐一问"这条通道有没有被堵"；找出最先断的那条（通常是注意转向自我）；只在断点处干预；观察是否形成下行螺旋。适用于绩效诊断、运动员状态、员工掉链子、学生学习退步、自我复盘。不适用于把五通道当五项独立能力评分，也不能跳过"技能是否具备"直接谈通道。语言信号：「他不是不会，是不敢」「一遇挫就散」「越紧张越糟」。英文触发：five channels of efficacy。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 3 节三；第 6 节论点三；第 4 节二操作五
+source_chapter: Chapter 4: Mediating Processes（Cognitive, Motivational, Affective, and Selection Processes）；Chapter 2: The Nature and Structure of Self-Efficacy
 tags: [psychology, diagnosis, performance, management, method]
 related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-arousal-reinterpretation, cangjie-m271-self-regulation-loop]
 ---
