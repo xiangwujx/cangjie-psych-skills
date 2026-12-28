@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-test-validity-purpose-fit
 description: |
-  当你看到量表有标准化分数或内部一致性指标，就认为适合任何人群和决策。 使用本技能：测验质量：信度、效度与用途匹配。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“信度高就一定有效吗”」「“量表适合这个人群吗”」「“测验能支持这个决策吗”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：test validity purpose fit.
+  选择人格测验或解释测验分数前使用：信效度与用途匹配审查。核对信度、效度证据、常模、文化适配和错误后果；效度必须针对具体解释与用途。适用于教育、招聘、研究和临床辅助评估。不适用于仅凭标准化名称就认为测验适用。语言信号：「这个量表能用来选人吗」「测验结果可信吗」。英文触发：test validity, reliability, intended use.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 4 — Further Traits, and their Integration (pp.81–88); Chapter 5 — The Techniques of Objective Personality Measurement (pp.103–131)
 tags: [psychology, cattell, personality, measurement, methodology]
