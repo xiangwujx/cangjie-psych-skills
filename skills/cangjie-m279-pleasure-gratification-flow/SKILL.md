@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 7: Happiness in the Present
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-via-six-virtues-24-strengths, cangjie-m279-via-six-virtues-24-strengths, cangjie-m279-pleasant-good-meaningful-life-distinction]
+related_skills: [cangjie-m279-via-six-virtues-24-strengths, cangjie-m279-pleasant-good-meaningful-life-distinction]
 ---
 
 # 愉悦与满足：区分感官快乐、投入体验和心流
@@ -105,8 +105,9 @@ related_skills: [cangjie-m279-via-six-virtues-24-strengths, cangjie-m279-via-six
 ## 相关 skills
 
 - composes-with: `cangjie-m279-via-six-virtues-24-strengths`
-- composes-with: `cangjie-m279-via-six-virtues-24-strengths`
 - composes-with: `cangjie-m279-pleasant-good-meaningful-life-distinction`
+
+
 
 ## 审计信息
 
