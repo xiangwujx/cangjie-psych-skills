@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-trait-taxonomy
 description: |
-  当你人格描述混合能力、情绪风格和兴趣动机，或把个体独有内容当作人人可比维度。 使用本技能：特质分类：能力、气质、动力与共同／独特特质。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“这是能力、气质还是动力”」「“共同特质还是独特特质”」「“不同人格维度如何区分”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：trait taxonomy.
+  需要给人格特质分类，或把可见行为直接当作深层人格时使用：特质层级辨析。区分表层/来源特质、能力/气质/动力特质，以及共同/个别特质；每类判断都需测量证据。适用于人格理论学习和测评解释。不适用于用单一行为推断潜在特质。语言信号：「这算哪一种特质」「行为背后的来源特质是什么」。英文触发：Cattell trait taxonomy.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 2 — The Formation of Personality by Environment and Heredity (pp.28–29); Chapter 3 — Personality Structure: The Larger Dimensions (pp.53–76)
 tags: [psychology, cattell, personality, measurement, methodology]
