@@ -97,7 +97,7 @@ related_skills: [cangjie-m270-assimilation-accommodation-three-beat, cangjie-m27
 - **对婴儿内部体验只能推论**（第 2 节限度段）。
 - **阶段实体化**（第 6 节谬误四）。
 
-### 作者的盲点 / 时代局限
+### 理论边界与后续讨论
 
 - 忽视语言与成人协助（第 7 节局限四）。
 - 1930 年代无眼动与视频逐帧（第 7 节时代边界）。
