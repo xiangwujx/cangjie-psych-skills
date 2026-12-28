@@ -2,8 +2,8 @@
 name: cangjie-m283-five-step-maturana-loop
 description: |
   要完整复现本书式的分析（不是"读书笔记"，而是自己走一遍这条推理）时使用：五步流程——一 悬置确定性（找一个亲历反例）；二 找最小自创生统一体（过程网络—边界—存在域，并区分组织与结构）；三 把互动还原为结构决定与耦合（改"输入"为"扰动"）；四 逐级扩展统一体层级（一阶→二阶→行为域→神经闭合→三阶耦合→语言）；五 回到观察者并检验伦理蕴含（标出规范跳跃）。每步有产出与质量检查点。适用于研究设计、方案论证、深度写作、教学备课、跨学科转译。不适用于把流程当捷径跳过证据。语言信号：「怎么系统地分析这个问题」。英文触发：five-step loop.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 5.3 节
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Cross-chapter distiller workflow based on the Spanish Chapters I—IX; not a named five-step model in the original.
 tags: [psychology, maturana, method, protocol, research]
 related_skills: [cangjie-m283-generative-explanation, cangjie-m283-autopoiesis-judge, cangjie-m283-observer-logical-accounting]
 ---
