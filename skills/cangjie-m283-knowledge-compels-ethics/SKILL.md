@@ -2,8 +2,8 @@
 name: cangjie-m283-knowledge-compels-ethics
 description: |
   当一场冲突里双方都"有充分理由"、任何一方都无法说服另一方，而你需要一条出路的思路时使用：知知迫使——一切所说皆为某人所言；每一方的确定性都来自其存在域；冲突是两个确定域之间的相互否定，在冲突域内部无法解决，只能在另一个域中重建共存。四步：承认双方确定性都真实（不判定谁更客观）；指出"在冲突域内解决"已失败；共同寻找一个能同时容纳双方的新说法/新场域；以"能否共存"而非"谁对"验收。适用于家庭争执、部门对立、社区矛盾、谈判僵局、网络骂战、政策执行冲突。不适用于把"和"当作压倒对错的借口。语言信号：「跟他讲不通道理」。英文触发：seek a domain of coexistence.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 10 章〈THE KNOWLEDGE OF KNOWLEDGE COMPELS〉
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Closing section of the Spanish original after Chapter IX; English revised edition labels the concluding section as Chapter 10, The Tree of Knowledge. Spanish chapter number 10 is not assumed.
 tags: [psychology, maturana, conflict, ethics, coexistence]
 related_skills: [cangjie-m283-love-normative-gap, cangjie-m283-observer-logical-accounting, cangjie-m283-three-misreadings]
 ---
