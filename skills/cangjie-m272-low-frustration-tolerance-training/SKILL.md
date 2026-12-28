@@ -1,7 +1,7 @@
 ---
 name: cangjie-m272-low-frustration-tolerance-training
 description: |
-  有人（或自己）对小事反应过激——排队暴躁、消息不回就慌、方案被改就崩——时使用：低挫折耐受（LFT）训练——问题不在"痛"，在"受不了"这个判断。四步：把"我受不了"改成"我不喜欢，但我能撑过接下来十分钟"；给不适设容器（限时、限量、有出口）；事后复盘"我以为撑不住，实际撑住了几次"；逐步延长容器时长。适用于脾气管理、冲动控制、拖延（逃避不适）、戒烟减重的戒断期、以及对不确定性的容忍训练。不适用于真实超负荷（该减负不是硬撑），也不能把耐受训练做成"忍到坏掉"。语言信号：「我受不了」「这不该发生」「等不了」「一刻都待不住」。英文触发：low frustration tolerance。
+  对等待、受阻或不适反应强烈时使用：低挫折耐受训练。识别“我受不了”的绝对化判断，区分可承受的不适与真实超负荷，再设计安全、可退出、符合个人能力的渐进练习。练习时长和难度按个体反应调整，不固定十分钟，也不要求不断加时。适用于拖延、冲动和对不确定性的容忍训练。不适用于真实危险、过劳、疼痛或不公情境下要求个体硬撑。语言信号：「我受不了」「等不了」「一刻都待不住」。英文触发：low frustration tolerance.
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 3: Theory (low frustration tolerance); Chapter 4: The Therapy Process; the 10/15-minute container and training steps are operational additions
 tags: [psychology, cbt, self-control, emotion, method]
@@ -67,20 +67,18 @@ related_skills: [cangjie-m272-awfulizing-three-questions, cangjie-m272-four-pair
 
 ## E — 可执行步骤 (Execution)
 
-1. **抓句**：写下"我受不了……"。
-   - 完成标准：一句。
-2. **改句**：不喜欢，但撑十分钟。
-   - 完成标准：一句。
-3. **设容器**：多久、多少、出口在哪。
-   - 完成标准：三项写明。
-4. **执行一次**：按容器走一遍。
-   - 完成标准：一次记录。
-5. **复盘**：以为撑不住 vs 实际撑住。
-   - 完成标准：一句对比。
-6. **加时**：下次延长五到十分钟。
-   - 判停条件：实际超负荷 → 减负而非硬撑；忍到躯体化 → 停并求助。
-
----
+1. **抓住绝对化判断**：写下“我受不了……”及具体情境。
+   - 完成标准：一条真实信念。
+2. **区分不适与超负荷**：判断是否存在真实风险、疼痛或资源不足。
+   - 完成标准：风险与能力边界清楚。
+3. **改写信念**：表达为“不喜欢/很难受，但在条件允许时可以逐步应对”。
+   - 完成标准：保留不适，不否认现实。
+4. **设计渐进练习**：选择可承受、可退出的任务和时长。
+   - 完成标准：个人化练习计划。
+5. **执行并记录**：记录预期、实际体验和应对行为。
+   - 完成标准：一次完整记录。
+6. **按反应调整**：维持、降低或小幅增加难度。
+   - 判停条件：实际超负荷、症状加重或安全受损 → 停止练习并调整环境，不硬撑。
 
 ## B — 边界 (Boundary) ★
 
