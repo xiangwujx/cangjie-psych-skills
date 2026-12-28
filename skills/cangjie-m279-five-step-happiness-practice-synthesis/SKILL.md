@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: 蒸馏者整合流程：综合Chapter 4–14；非Seligman原文程序
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-three-pillars-of-positive-psychology, cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m279-circumstances-association-causality]
+related_skills: [cangjie-m279-three-pillars-of-positive-psychology, cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m279-happiness-formula-set-range-adaptation]
 ---
 
 # 五步幸福实践整合：从测量、优势到意义的后设流程
@@ -61,7 +61,7 @@ related_skills: [cangjie-m279-three-pillars-of-positive-psychology, cangjie-m279
 
 - 与 `cangjie-m279-three-pillars-of-positive-psychology` 的区别：本卡处理“五步幸福实践整合：从测量、优势到意义的后设流程”的具体问题；相邻卡处理相关但不同的幸福机制。
 - 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
-- 与 `cangjie-m279-circumstances-association-causality` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
+- 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
 
@@ -106,7 +106,7 @@ related_skills: [cangjie-m279-three-pillars-of-positive-psychology, cangjie-m279
 
 - composes-with: `cangjie-m279-three-pillars-of-positive-psychology`
 - composes-with: `cangjie-m279-happiness-formula-set-range-adaptation`
-- composes-with: `cangjie-m279-circumstances-association-causality`
+- composes-with: `cangjie-m279-happiness-formula-set-range-adaptation`
 
 ## 审计信息
 
