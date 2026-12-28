@@ -10,7 +10,7 @@ related_skills: [cangjie-m277-school-social-assessment-ethics, cangjie-m277-rese
 
 # 人格整合：从维度剖面理解个体与情境交互
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
 
 第九章目录涉及个体维度表示、独特人格与独特情境、特质交互、类型的使用与误用，以及人格与环境的适应整合。正文未完整取得。
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m277-school-social-assessment-ethics, cangjie-m277-rese
 
 人格剖面需结合情境解释；不同特质可能交互，个体与情境组合具有独特性。类型标签不能取代维度剖面和行为证据。
 
-## A1 — 原著中的问题与应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
 
 原著目录把维度表示、特质交互和类型误用并列。
 
-## A2 — 触发场景 (Future Trigger)
+## A2 — 触发场景 (Future Trigger) ★
 
 - 把人格看成互不相关的单项分数，或用单一类型标签概括所有行为。
 - 出现人格标签、单次行为定性、测验分数直接决策或遗传决定论时，先检查本卡适用范围。
@@ -40,13 +40,13 @@ related_skills: [cangjie-m277-school-social-assessment-ethics, cangjie-m277-rese
 
 **完成标准：** 形成区分事实、假设、证据、边界与决策用途的记录；关键证据缺失时降低结论强度。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 本卡按目录锚点蒸馏，不把后来的大五模型倒灌为卡特尔结论；相关关系须回到第九章全文复核。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m277-school-social-assessment-ethics
 - composes-with: cangjie-m277-research-method-choice
