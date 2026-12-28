@@ -11,26 +11,29 @@
 
 ## 二、原著正式结构
 
-**Book I: Human Behavior**
-1. The Soul
-2. Social Aspects of the Psychic Life
-3. Child and Society
-4. The World We Live In
-5. The Feeling of Inferiority and the Striving for Recognition
-6. The Preparation for Life
-7. Sex
-8. The Family Constellation
+**Allgemeiner Teil（总论）**
+1. Einleitung
+2. I. Kapitel. Die Seele des Menschen
+3. II. Kapitel. Soziale Beschaffenheit des Seelenlebens
+4. III. Kapitel. Kind und Gesellschaft
+5. IV. Kapitel. Eindrücke der Außenwelt
+6. V. Kapitel. Minderwertigkeitsgefühl und Geltungsstreben
+7. VI. Kapitel. Die Vorbereitung auf das Leben
+8. VII. Kapitel. Das Verhältnis der Geschlechter
+9. VIII. Kapitel. Geschwister
 
-**Book II: The Science of Character**
-1. General Considerations
-2. Aggressive Character Traits
-3. Non-Aggressive Character Traits
-4. Other Expressions of Character
-5. Affects and Emotions
+**Die Lehre vom Charakter（性格论）**
+1. I. Kapitel. Allgemeines
+2. II. Kapitel. Charakterzüge aggressiver Natur
+3. III. Kapitel. Charakterzüge nicht aggressiver Natur
+4. IV. Kapitel. Sonstige Ausdrucksformen des Charakters
+5. V. Kapitel. Die Affekte
 
-Appendix：General Remarks on Education；Conclusion。
+**Anhang**
+- Allgemeine Bemerkungen zur Erziehung
+- Schlußwort
 
-以上章节名按本轮核读的德文第三版目录记录，并与1927年英译本目录对照。不能把后续解析稿中的“模型一至六”“命题编号”“盲区编号”当作原著正式章节。
+以上德文标题依据1929年第三版目录；1927年初版书目信息由德文原文网页和馆藏记录交叉确认。技能锚点优先使用德文原文标题。后续解析稿中的“模型一至六”“命题编号”“盲区编号”不属于原著正式章节。
 
 ## 三、本轮重建的Skill
 
