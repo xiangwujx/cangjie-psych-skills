@@ -2,8 +2,8 @@
 name: cangjie-m283-autopoiesis-judge
 description: |
   要判断某个东西"算不算活的""有没有自主性"时使用：自创生判据三问——①它的组分是否由它自己的过程网络生产出来，而不是被外部组装；②它的边界是否也由这个网络生产；③它是否以维持自身为运作目标，而非为外部任务服务。三问全中才是自创生统一体；差一条，只能说"像"。病毒、火焰、恒温器、晶体都在边界情形上失败：火焰在物质上开放、能自我延续，但它不生产自己的组分与边界。适用于判断合成细胞与类器官的生命性、审 AI 自主性宣称、区分"制度在自我维持"与"制度在服务目标"、分辨"一个人在活着"与"一个人在消耗"。不适用于把判据当万能否定票。语言信号：「这算什么生命」「它有自主性吗」。英文触发：autopoiesis test.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 2 章〈THE EMERGENCE OF LIVING BEINGS〉〈AUTONOMY AND AUTOPOIESIS〉
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapter II: La organización de lo vivo (English auxiliary mapping: Chapter 2, The Organization of Living Things).
 tags: [psychology, maturana, autopoiesis, criteria, life]
 related_skills: [cangjie-m283-organization-vs-structure, cangjie-m283-autopoiesis-overreach, cangjie-m283-ai-autonomy-ruler]
 ---
