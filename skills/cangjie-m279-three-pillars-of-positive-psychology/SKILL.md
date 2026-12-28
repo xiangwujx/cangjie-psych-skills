@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Preface；Chapter 1: Positive Feeling and Positive Character
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m279-past-satisfaction-gratitude-forgiveness]
+related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m279-past-satisfaction-gratitude-forgiveness]
 ---
 
 # 积极心理学三支柱：积极情绪、积极特质与积极制度
@@ -105,8 +105,9 @@ related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m2
 ## 相关 skills
 
 - composes-with: `cangjie-m279-happiness-formula-set-range-adaptation`
-- composes-with: `cangjie-m279-happiness-formula-set-range-adaptation`
 - composes-with: `cangjie-m279-past-satisfaction-gratitude-forgiveness`
+
+
 
 ## 审计信息
 
