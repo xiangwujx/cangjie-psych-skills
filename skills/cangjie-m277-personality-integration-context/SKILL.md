@@ -2,8 +2,8 @@
 name: cangjie-m277-personality-integration-context
 description: |
   把人格看成互不相关的单项分数，或用单一类型标签概括所有行为。 使用本技能：人格整合：从维度剖面理解个体与情境交互。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。
-source_book: The Scientific Analysis of Personality — Raymond B. Cattell (1965)
-source_chapter: 第9章 pp.238–265
+source_book: "The Scientific Analysis of Personality — Raymond B. Cattell (1965; English; 12 chapters; Penguin 1965 record: 395 p.; accessible Routledge/Transaction reprint sample: page anchors preserved, index to p.397)"
+source_chapter: Chapter 9 — Analysis of the Concept of Integration of Personality (pp.238–265)
 tags: [psychology, cattell, personality, measurement, methodology]
 related_skills: [cangjie-m277-school-social-assessment-ethics, cangjie-m277-research-method-choice, cangjie-m277-behavior-situation-personality-equation]
 ---
