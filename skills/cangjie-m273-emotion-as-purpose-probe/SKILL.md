@@ -1,7 +1,7 @@
 ---
 name: cangjie-m273-emotion-as-purpose-probe
 description: |
-  情绪反复出现、却总被当成"我又失控了"时使用：情绪功能三问——先别问"我怎么又这样"，而问三件事：它在什么场合出现？它替你达成了什么（控制、求助、回避决断、免除表现）？代价是什么？情感强度与对象选择，通常暴露当事人想达成什么。四步：抓一次具体事件；答三问；给出一条非工具化解释（它也可能只是反应）；定一个替代手段。适用于家庭与职场的情绪博弈、亲子对抗、伴侣争吵、以及自我觉察。不适用于把创伤反应一律工具化，也不能用"你是在操纵"否定他人的真实痛苦。语言信号：「我一说就哭」「每次都在同一处爆」。英文触发：what is this emotion doing.
+  情绪反复出现、但原因尚不清楚时使用：情绪功能探索。结合场景、身体状态、信念、关系和行为后果，提出“它可能起什么作用”的假设；目的论只是解释视角，不能推断当事人有意识操纵。适用于自我观察和关系沟通。不适用于否定痛苦或替代创伤、医学和风险评估。语言信号：「我一说就哭」「每次都在同一处爆」。英文触发：emotion function hypothesis.
 source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
 source_chapter: 第四编：对人生的挑战—（四）行动与情感；候选原作：Menschenkenntnis, Die Lehre vom Charakter, V. Kapitel — Die Affekte；The Science of Living, Chapter VI — Attitudes and Movements（主题对应，未逐段确认）
 tags: [psychology, adlerian, emotion, communication, method]
