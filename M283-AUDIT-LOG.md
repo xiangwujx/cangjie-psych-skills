@@ -45,7 +45,7 @@ catalog.json登记24张Skill，按目录顺序：
 
 ## 三、2026-12-29续接进度
 
-已重蒸馏19/24张：
+已重蒸馏20/24张：
 1. adaptivity-patch：依据Di Paolo（2005）全文重建自创生、稳健性和适应性的区别，明确适应性为后续外部理论，不归入1984年原著。
 2. ai-autonomy-ruler：修正“依赖外部资源即否定自创生”的逻辑错误；区分任务自主、结构耦合、自创生组织和道德地位，并要求明确系统边界。
 3. autopoiesis-judge：依据西班牙语第II章正文重建细胞代谢网络、组分整合、边界参与和统一体实现四项关系条件；补入第III章“繁殖非生命组织定义条件”的限定。
@@ -65,6 +65,7 @@ catalog.json登记24张Skill，按目录顺序：
 17. observer-logical-accounting：依据第VI章“Contabilidad lógica”重建双描述域区分，补入潜艇驾驶员类比；明确观察者的逻辑记账不等于主观主义。
 18. operational-closure：依据第VII章西班牙语正文重写神经网络操作闭合、感觉扰动和有机体行为的关系；明确神经操作闭合不等于细胞自创生组织。
 19. organization-vs-structure：依据第II章西班牙语原词重写组织与结构定义，明确组织关系由具体结构实现，并补足结构变化与系统身份的关系。
+20. razor-edge：纠正英译标题归属，明确“filo de la navaja”是第VI章“Contabilidad lógica”中的论述短语；重建表征主义、唯我论和逻辑记账的关系。
 
 ## 四、方法论与跨库调用
 
