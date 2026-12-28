@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 10: Work and Personal Satisfaction
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-love-relationships-strengths-attachment, cangjie-m279-parenting-child-strengths-family-review, cangjie-m279-meaning-purpose-beyond-self]
+related_skills: [cangjie-m279-love-relationships-strengths-attachment, cangjie-m279-parenting-child-strengths-family-review, cangjie-m279-pleasant-good-meaningful-life-distinction]
 ---
 
 # 工作意义重构：区分工作、职业与使命
@@ -61,7 +61,7 @@ related_skills: [cangjie-m279-love-relationships-strengths-attachment, cangjie-m
 
 - 与 `cangjie-m279-love-relationships-strengths-attachment` 的区别：本卡处理“工作意义重构：区分工作、职业与使命”的具体问题；相邻卡处理相关但不同的幸福机制。
 - 与 `cangjie-m279-parenting-child-strengths-family-review` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
-- 与 `cangjie-m279-meaning-purpose-beyond-self` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
+- 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
 
@@ -106,7 +106,7 @@ related_skills: [cangjie-m279-love-relationships-strengths-attachment, cangjie-m
 
 - composes-with: `cangjie-m279-love-relationships-strengths-attachment`
 - composes-with: `cangjie-m279-parenting-child-strengths-family-review`
-- composes-with: `cangjie-m279-meaning-purpose-beyond-self`
+- composes-with: `cangjie-m279-pleasant-good-meaningful-life-distinction`
 
 ## 审计信息
 
