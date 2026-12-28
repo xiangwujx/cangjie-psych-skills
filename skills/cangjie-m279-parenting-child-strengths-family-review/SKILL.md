@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-parenting-child-strengths-family-review
 description: |
-  当你教育孩子时只关注缺点和纠错，或想把优势分类转化为家庭日常支持时使用。语言信号：「“孩子的优势怎么发现”」「“怎样鼓励孩子而不贴标签”」「“每天复盘好事有什么用”」。适用于家庭支持与儿童发展，不把优势标签固定为儿童身份。 不替代临床诊断或独立伦理判断。英文触发：parenting child strengths family review.
+  当你教育孩子时只关注缺点和纠错，或想把优势分类转化为家庭日常支持时使用。语言信号：「“孩子的优势怎么发现”」「“怎样鼓励孩子而不贴标签”」「“每天复盘好事有什么用”」。适用于家庭支持与儿童发展，不把优势标签固定为儿童身份；不替代临床诊断或独立伦理判断。英文触发：parenting child strengths family review.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 12: Raising Children
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -31,14 +31,10 @@ related_skills: [cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie
 
 ### 案例 1：儿童优势展示（2002年原著材料）
 - **问题**：原著以家庭活动和儿童的学习、勇气、好奇心等表现说明，成人可以通过观察具体行为识别正在形成的优势。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例 2：家庭日终回顾（2002年原著材料）
 - **问题**：书中提到家庭晚间回顾一天发生的好事与困难，帮助孩子把注意力放在可描述的经验上；这不等于2005年标准化的Three Good Things干预。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例使用纪律
@@ -55,7 +51,7 @@ related_skills: [cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie
 - “孩子的优势怎么发现”
 - “怎样鼓励孩子而不贴标签”
 - “每天复盘好事有什么用”
-- 英文触发：parenting child strengths family review；authentic happiness；positive psychology。
+- 英文触发：parenting child strengths family review。
 
 ### 与相邻 skill 的区分
 
