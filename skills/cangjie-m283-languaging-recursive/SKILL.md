@@ -12,7 +12,7 @@ related_skills: [cangjie-m283-communication-no-transmission, cangjie-m283-mind-n
 
 ## R — 原文 (Reading)
 
-> 【自译】"Language is an ongoing process that only exists as languaging, not as isolated items of behavior." 语言是一个持续进行的过程，只作为"行语言"而存在，而不是孤立的行为项目。（第 9 章〈SEMANTIC DESCRIPTIONS〉"Language"框）
+> 【据英译本转译；非西班牙语原文】"Language is an ongoing process that only exists as languaging, not as isolated items of behavior." 语言是一个持续进行的过程，只作为"行语言"而存在，而不是孤立的行为项目。（第 9 章〈SEMANTIC DESCRIPTIONS〉"Language"框）
 >
 > **语言域**：在个体发生的结构耦合中发生、观察者可作语义描述的行为。**语言**：当语言域中的操作产生"对属于语言域本身的行为之协调"时，经由递归协调而出现的新现象域。（第 9 章定义框）
 >
@@ -130,7 +130,7 @@ related_skills: [cangjie-m283-communication-no-transmission, cangjie-m283-mind-n
 - composes-with: `cangjie-m283-ai-autonomy-ruler`（AI 判据）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 9 章"Language"框金句 8 逐字核验；语言域与语言定义框；猫踩钢琴比喻；猿类训练；鲁滨逊；论点 7 限制；4.3 失效条件；7.2 时代边界）／V2 ✓（可外推至 AI 评估、动物争论、儿童发展、组织话术、翻译）／V3 ✓（"找协调＋问二阶＋问三层＋定层＋去名词化"，与"鹦鹉学舌"相比给层级）
+- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（第 9 章"Language"框金句 8 英译本文字核验；西班牙语原文未核；语言域与语言定义框；猫踩钢琴比喻；猿类训练；鲁滨逊；论点 7 限制；4.3 失效条件；7.2 时代边界）／V2 ✓（可外推至 AI 评估、动物争论、儿童发展、组织话术、翻译）／V3 ✓（"找协调＋问二阶＋问三层＋定层＋去名词化"，与"鹦鹉学舌"相比给层级）
 - **证据边界说明**：中译为解析稿自译；三层划分为解析者依第 9 章整理
 - **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
 - **蒸馏时间**：2026-12-23
