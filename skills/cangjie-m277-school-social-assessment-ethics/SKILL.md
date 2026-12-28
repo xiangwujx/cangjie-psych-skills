@@ -2,8 +2,8 @@
 name: cangjie-m277-school-social-assessment-ethics
 description: |
   人格测量用于学校分流、招聘、临床管理或广告影响，却只关注预测准确率。 使用本技能：人格测量的学校与社会应用：用途和伦理审查。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。
-source_book: The Scientific Analysis of Personality — Raymond B. Cattell (1965)
-source_chapter: 第1章 pp.11–24；第11–12章 pp.287–366
+source_book: "The Scientific Analysis of Personality — Raymond B. Cattell (1965; English; 12 chapters; Penguin 1965 record: 395 p.; accessible Routledge/Transaction reprint sample: page anchors preserved, index to p.397)"
+source_chapter: Chapter 1 — By What Methods Can Personality be Studied? (pp.11–24); Chapter 11 — Personality Testing and the School Child (pp.287–325); Chapter 12 — Personality Measurement and the Solution of Some Social Problems (pp.326–366)
 tags: [psychology, cattell, personality, measurement, methodology]
 related_skills: [cangjie-m277-research-method-choice, cangjie-m277-behavior-situation-personality-equation, cangjie-m277-trait-state-role-context]
 ---
