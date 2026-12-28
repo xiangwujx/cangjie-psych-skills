@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-pleasant-good-meaningful-life-distinction
 description: |
-  当你把愉悦、优势发挥和意义混成一个幸福指标，或将三种生活解释成人人必须依次通过的阶梯。时使用。语言信号：「“幸福是不是只有一种”」「“有意义的生活一定比快乐更高级吗”」「“三种生活是固定发展阶段吗”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：pleasant good meaningful life distinction.
+  当你需要区分愉悦生活、良好生活与有意义生活，或在成就和快乐之外追问人生目的及公共贡献。语言信号：「做得不错但没有意义」「怎样找到人生目的」「意义是不是必须来自宗教」「如何把优势用于更大的事业」。适用于价值澄清、人生规划和优势应用；不以意义感证明目标在伦理上正当。英文触发：pleasant life; good life; meaningful life; meaning and purpose.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 13: Reprise；Chapter 14: Meaning and Purpose
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -56,6 +56,10 @@ related_skills: [cangjie-m279-job-career-calling-work-recrafting, cangjie-m279-l
 - “有意义的生活一定比快乐更高级吗”
 - “三种生活是固定发展阶段吗”
 - 英文触发：pleasant good meaningful life distinction；authentic happiness；positive psychology。
+
+- 「做得不错但没有意义」
+- 「怎样找到人生目的」
+- 「意义是不是必须来自宗教」
 
 ### 与相邻 skill 的区分
 
