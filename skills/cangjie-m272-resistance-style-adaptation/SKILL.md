@@ -1,7 +1,7 @@
 ---
 name: cangjie-m272-resistance-style-adaptation
 description: |
-  想帮一个人却总把人推远时使用：风格适配与阻抗——高对抗式驳斥对低自尊、创伤、依恋受损者可能造成二次伤害，联盟破裂率上升；艾利斯式辩论、幽默、直白是其个人风格，不宜照搬。四步：评估对方的承受度（自尊稳定度、创伤史、关系阶段）；从低对抗开始（提问而非断言）；看反应决定加不加力度；关系裂痕出现时先修复再继续。适用于带人、家教、咨询与教练、家人劝说、以及团队反馈。不适用于需要立即制止的危险行为（那时先止血）。语言信号：「好心劝他反而生气」「一说就翻脸」「不想再来」。英文触发：therapeutic alliance, confrontational style.
+  直接质疑让对方退缩或关系紧张时使用：治疗沟通风格适配。REBT具有主动和直接的传统，但具体表达强度应结合来访者偏好、治疗联盟、文化背景、风险和准备度调整。强对抗可能对部分人不适配，不能仅凭创伤史或低自尊标签预测反应。适用于咨询、教练、家教和团队反馈。不适用于用风格适配回避必要的安全干预。语言信号：「好心劝他反而生气」「一说就翻脸」「不想再来」。英文触发：therapeutic alliance, style adaptation.
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 4: The Therapy Process: Primary Change Mechanisms; Chapter 5: Evaluation; Wampold/common-factors and trauma-alliance findings are external literature
 tags: [psychology, communication, therapy, management, ethics]
