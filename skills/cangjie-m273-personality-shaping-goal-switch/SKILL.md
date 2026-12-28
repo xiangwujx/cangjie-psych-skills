@@ -2,8 +2,8 @@
 name: cangjie-m273-personality-shaping-goal-switch
 description: |
   有人说"我这脾气改不了"、或改了很久行为又弹回去时使用：个性塑造从目标入手——塑造不是改造性格特质，而是调整目标与态度：把"证明自己"换成"完成事情"，把"被认可"换成"有贡献"。四步：写清"你在向谁证明什么"；问"这件事本身要交付什么"；把目标句换成任务句；配环境与反馈（否则只是口号）。适用于脾气管理、完美主义、职场较劲、家长改教育目标、以及"我知道该改但总弹回去"。不适用于把人格改变当意志一决，也不能忽略环境与时间条件。语言信号：「我天生就这样」「我改不了了」。英文触发：change the goal not the temperament.
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第二编"塑造个性"；核心命题六；论点六
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第二编：战胜自卑—（一）塑造个性；候选原作：Menschenkenntnis, Allgemeiner Teil, VI. Kapitel — Die Vorbereitung auf das Leben；The Science of Living, Chapter IV — The Style of Life；What Life Should Mean to You, Chapter I（主题对应，未逐段确认）
 tags: [psychology, adlerian, change, coaching, method]
 related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-meaning-is-assigned-not-found, cangjie-m273-common-vs-private-meaning]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-meaning
 # 改不了脾气，可以先改"你想证明什么"
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **核心命题六**：**个性可以被塑造。塑造不是任意改造，而是调整目标与态度：把"证明自己"换成"完成事情"，把"被认可"换成"有贡献"**〔锚点：第二编"塑造个性"〕。
 >
@@ -39,6 +41,8 @@ related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-meaning
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：汇报焦虑者改目标（第 2.3 节迁移演示一）
 - **问题**：以"证明不犯错"为目标。
