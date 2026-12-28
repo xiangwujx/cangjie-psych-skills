@@ -3,7 +3,7 @@ name: cangjie-m270-five-step-empirical-classic-reading
 description: |
   要读一本"观察日志＋理论小结"式的实证经典（研究专著、行业调研、实验报告集）时使用：五步读法——先读结论（拿骨架）、读三个关键章（拿最著名的观察）、抓机制（找出机制实例各两处）、查方法（列出他没想到的替代解释）、做批判（读一篇后续研究，写"哪条结论被动摇"）。五步约十三小时；时间不足只做第一、二、五步。适用于读皮亚杰这类书、读行业研究报告、读经典实验著作、带读书会。不适用于小说与随笔（不必这样拆），也不能跳过第五步就宣称"读完了"。语言信号：「这本书怎么读」「读一半读不下去」「读了记不住」。英文触发：how to read an empirical classic。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 5 节（三）专属五步流程；表 5；附 SQ3R
+source_chapter: 全书（五步阅读流程为蒸馏者自建工具，非皮亚杰原著章节）
 tags: [reading, method, learning, teaching, research]
 related_skills: [cangjie-m270-six-step-observation-to-conclusion, cangjie-m270-three-controversy-sorting, cangjie-m270-stage-is-structure-not-calendar]
 ---
