@@ -1,7 +1,7 @@
 ---
 name: cangjie-m273-early-recall-interview-five-questions
 description: |
-  要做一次低成本的"了解一个人"的对话（招聘、带人、咨询开场、相亲观察）时使用：早期回忆访谈五问——用最早的记忆作入口，问场景、问角色、问情绪、问结局、问它说明了什么。五问：你最早记得的一件事是什么（越具体越好）？那时你在做什么？别人在做什么？你当时最强烈的感受是什么？如果这件事有结局，是什么？适用于咨询开场、团队一对一、招聘深聊、亲子沟通、以及自我探索。不适用于司法、取证或任何需要事实认定的场合，也不能凭一段记忆给人下人格结论。语言信号：「聊聊你小时候吧」「你最早记得什么」。英文触发：earliest memory interview.
+  在自愿、非取证的对话中探索早期回忆时使用：五问访谈结构（蒸馏者自建）。围绕记忆片段、本人行动、他人行动、情绪和结局提问；它不是阿德勒原著的固定五问法。适用于咨询开场和自我探索。不适用于司法取证、创伤事实认定或招聘人格判断。语言信号：「你最早记得什么」「小时候那件事对你意味着什么」。英文触发：earliest memory interview.
 source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
 source_chapter: 第二编：战胜自卑—（二）早期的回忆；候选原作：What Life Should Mean to You, Chapter IV — Early Memories；The Science of Living, Chapter V — Old Remembrances（主题对应，五问流程为蒸馏者操作化）
 tags: [psychology, adlerian, interview, method, hr]
