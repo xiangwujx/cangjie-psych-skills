@@ -2,7 +2,7 @@
 name: cangjie-m282-method-question-pairing
 description: |
   面对一个发展/认知问题却不知道该用什么证据回答，或看到有人用小样本行为数据去回答神经问题（反之亦然）时使用：方法配问题——婴儿 ERP 回答"何时出现什么成分"，fNIRS 回答"哪块皮层在做什么（血氧）"，结构 MRI 回答"灰白质体积与皮层厚度随龄怎么变"，损伤双分离回答"这个功能是否依赖该区"，动物模型回答机制，纵向队列回答发展轨迹，计算建模回答"能否用学习机制复现"。四步：先把问题归类；再选能回答它的方法；检查原研究用的方法能否回答该问题；跨界时要额外证据。适用于评审研究设计、设计儿童测评、评估教育产品证据、写综述、判断新闻里的"脑科学"依据。不适用于用"方法不对"否定所有非理想研究。语言信号：「研究证明孩子……」。英文触发：match method to question.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 2 章；第 4.1 节
 tags: [psychology, johnson, methods, erp, fnirs]
 related_skills: [cangjie-m282-erp-component-caution, cangjie-m282-cross-level-transfer, cangjie-m282-evidence-level-discipline]
