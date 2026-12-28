@@ -3,7 +3,7 @@ name: cangjie-m279-via-six-virtues-24-strengths
 description: |
   当你需要识别个人优势、理解VIA六类美德与二十四项优势，或把优势转成可观察的日常行动。语言信号：「我的优势是什么」「VIA的24项优势怎么分类」「标志性优势如何在工作中使用」。适用于个人发展、教育、工作设计与关系实践；不把测验结果当作固定人格诊断。英文触发：VIA classification; character strengths; signature strengths.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
-source_chapter: Chapter 8: Renewing Strengths and Virtues；Appendix；Chapter 9: Work and Personal Satisfaction
+source_chapter: Chapter 8: Renewing Strength and Virtue；Chapter 9: Your Signature Strengths；Appendix；Chapter 9: Work and Personal Satisfaction
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
 related_skills: [cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie-m279-job-career-calling-work-recrafting]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie
 
 ## R — 原文 (Reading)
 
-【转述·推断】第八章提出六类美德及二十四项性格优势，试图建立积极性格的分类体系；作者以跨文化传统和心理学研究作为分类依据。
+【转述·推断】第八章提出六类美德及二十四项性格优势，试图建立积极性格的分类体系；第九章进一步讨论如何识别个人标志性优势并将其用于生活领域。作者以跨文化传统和心理学研究作为分类依据。
 
 — 原著锚点：Chapter 8: Renewing Strengths and Virtues；VIA classification criteria；Appendix。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
