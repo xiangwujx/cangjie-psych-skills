@@ -2,8 +2,8 @@
 name: cangjie-m273-memory-as-index-not-evidence
 description: |
   有人反复讲同一段童年记忆、或咨询里想"从最早记忆推断创伤"时使用：早期回忆是人格索引，不是史实——记忆不按重要性筛选，而按"是否符合当前态度"筛选；它浓缩了"我是谁、世界如何、我该怎么办"的答案，所以该问"它替此人说明了什么"，而不是"它是否真实"。四步：请他讲最早那段记忆（场景、角色、情绪）；问"这段里你在做什么、别人在做什么"；提炼一句"世界是怎样的、我必须怎样"；把结论只当假设，用其他情境交叉验证。适用于咨询开场、自我复盘、理解重复性关系模式、写人物。不适用于以记忆指控他人或推断创伤事件。语言信号：「我记得小时候……所以我一直……」。英文触发：earliest recollection.
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第一编"人的记忆"、第二编"早期的回忆"；模型四
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第一编：自卑与超越—（四）人的记忆；第二编：战胜自卑—（二）早期的回忆；候选原作：What Life Should Mean to You, Chapter IV — Early Memories；The Science of Living, Chapter V — Old Remembrances（主题对应，未逐段确认）
 tags: [psychology, adlerian, memory, interview, method]
 related_skills: [cangjie-m273-early-recall-interview-five-questions, cangjie-m273-teleology-falsifiability-guard, cangjie-m273-meaning-is-assigned-not-found]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-early-recall-interview-five-questions, cangjie-m27
 # 那段记忆是索引，不是证据
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **核心命题四**：**记忆是选择性的，且服务于当前的态度。人记住的往往不是最重要的事，而是最符合其生活计划的事；早期回忆因此成为人格的索引**〔锚点：第一编"人的记忆"、第二编"早期的回忆"〕。
 >
@@ -40,6 +42,8 @@ related_skills: [cangjie-m273-early-recall-interview-five-questions, cangjie-m27
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：汇报焦虑者的早期记忆（第 2.3 节迁移演示一）
 - **问题**：为何"必须完美才安全"。
