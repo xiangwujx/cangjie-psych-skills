@@ -3,12 +3,12 @@ name: cangjie-m279-via-six-virtues-24-strengths
 description: |
   当你需要系统识别个人优势，或把VIA分类当作固定人格诊断、普遍文化定律或完整道德体系。时使用。语言信号：「“我的优势是什么”」「“VIA的24项优势怎么分类”」「“六类美德是否适用于所有文化”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：via six virtues 24 strengths.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
-source_chapter: Chapter 8: Renewing Strengths and Virtues；Appendix
+source_chapter: Chapter 8: Renewing Strengths and Virtues；Appendix；Chapter 9: Work and Personal Satisfaction
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-signature-strength-identification-use, cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie-m279-job-career-calling-work-recrafting]
+related_skills: [cangjie-m279-via-six-virtues-24-strengths, cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie-m279-job-career-calling-work-recrafting]
 ---
 
-# VIA分类：六类美德与二十四项优势的结构化识别
+# VIA优势分类与标志性优势：从识别到情境化使用
 
 ## R — 原文 (Reading)
 
@@ -59,7 +59,7 @@ VIA分类的功能是提供共同词汇，帮助研究和实践者识别优势�
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-signature-strength-identification-use` 的区别：本卡处理“VIA分类：六类美德与二十四项优势的结构化识别”的具体问题；相邻卡处理相关但不同的幸福机制。
+- 与 `cangjie-m279-via-six-virtues-24-strengths` 的区别：本卡处理“VIA分类：六类美德与二十四项优势的结构化识别”的具体问题；相邻卡处理相关但不同的幸福机制。
 - 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-job-career-calling-work-recrafting` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
@@ -102,9 +102,15 @@ VIA分类的功能是提供共同词汇，帮助研究和实践者识别优势�
 ### 容易混淆的邻近方法论
 - **积极思考**是态度或口号；积极心理学强调测量、理论和可检验研究。
 - **临床治疗与伦理学**不能由幸福指标替代。
+### 标志性优势识别与使用补充
+
+VIA分类提供共同语言，个人优势识别则需要回到具体行为。候选优势应同时满足：本人感到真实、在不同情境中反复出现、能带来活力或投入，并得到他人可观察行为的支持。优势不是固定身份标签，也不意味着任何优势在任何情境下都适用。
+
+**追加执行判据**：从真实事件而非自我形容词中提取优势证据；用自评、他评和行为记录交叉核对；选出少量候选优势；在工作、学习或关系中设计小规模新用法；复盘效果、过度使用风险及情境适配。测验结果只作为假设，不单独定性。
+
 ## 相关 skills
 
-- composes-with: `cangjie-m279-signature-strength-identification-use`
+- composes-with: `cangjie-m279-via-six-virtues-24-strengths`
 - composes-with: `cangjie-m279-pleasant-good-meaningful-life-distinction`
 - composes-with: `cangjie-m279-job-career-calling-work-recrafting`
 
