@@ -1,0 +1,80 @@
+# M276 Jacques Lacan《Écrits》原著对照审计
+
+## 一、版本锁定
+
+- 原著：*Écrits*
+- 作者：Jacques Lacan
+- 出版社：Éditions du Seuil, Paris
+- 出版年：1966
+- 原著语言：法语
+- 权威馆藏记录：Bibliothèque Sigmund Freud，标注“1ère édition”，1966，911页，丛书Le Champ freudien；编辑/索引工作涉及Jacques-Alain Miller。
+- 可检索法文扫描本：标题页标注Éditions du Seuil, 1966，ISBN 2-02-002752-6；扫描目录页标注“Sommaire: p. 923”。扫描本的页码/总页数与馆藏记录的911页存在差异，不能未经核对就把两者视为完全相同的物理版次。当前以1966年法文原版为作品版本锚点，以法文篇名和原始发表年份定位，不把扫描页码直接移植到馆藏版。
+- BNF/西格蒙德·弗洛伊德图书馆记录列出本书正式篇目，并确认1966年第一版、法语、911页。
+- 扫描本含版权声明；只用于研究核对和必要的短引文，不复制或传播全文。
+
+来源：
+- Bibliothèque Sigmund Freud馆藏记录及篇目表：https://bsf.spp.asso.fr/index.php?id=71182&lvl=notice_display
+- 法文扫描本（标题页、目录与正文）：https://lacanterafreudiana.com.ar/2.4.1%20%20%20ESCRITOS%20LACAN%20FRANCES.ED%20SEOUIL.SILICET.pdf
+- CiNii书目记录：https://ci.nii.ac.jp/ncid/BA0345739X
+
+## 二、版本与作品结构判断
+
+《Écrits》是由不同时期论文、报告、研讨班文本和回应文章组成的文集，不是一部按单一理论顺序写成的专著。每张Skill必须锚定具体法文篇名和原始写作/发表年份；1966是文集收入年份，不能替代每篇文章的原始年份。
+
+馆藏目录列出多篇作品，包括：
+- Le séminaire sur «La lettre volée»
+- De nos antécédents
+- Au-delà du «principe de réalité»
+- Le stade du miroir comme formateur de la fonction du Je…
+- L'agressivité en psychanalyse
+- Introduction théorique aux fonctions de la psychanalyse en criminologie
+- Propos sur la causalité psychique
+- Le temps logique et l'assertion de certitude anticipée
+- Intervention sur le transfert
+- Fonction et champ de la parole et du langage en psychanalyse
+- Variantes de la cure-type
+- Introduction au commentaire de Jean Hyppolite sur la «Verneinung» de Freud
+- Réponse au commentaire de Jean Hyppolite sur la «Verneinung» de Freud
+- La psychanalyse et son enseignement
+- Situation de la psychanalyse et formation du psychanalyste en 1956
+- L'instance de la lettre dans l'inconscient ou la raison depuis Freud
+- D'une question préliminaire à tout traitement possible de la psychose
+- La direction de la cure et les principes de son pouvoir
+- La signification du phallus
+- Propos directifs pour un congrès sur la sexualité féminine
+- Kant avec Sade
+- Subversion du sujet et dialectique du désir dans l'inconscient freudien
+- Position de l'inconscient
+- Du «Trieb» de Freud et du désir du psychanalyste
+- La science et la vérité
+- Commentaire parlé sur la «Verneinung» de Freud（Jean Hyppolite）
+- La métaphore du sujet
+- Index raisonné des concepts majeurs
+- Table commentée des représentations graphiques
+
+## 三、21张Skill的法文篇名锚点
+
+现有source_chapter应统一使用上述法文篇名和原始年份；中文标题作为辅助译名。若某张Skill综合多篇文章，必须明确列出多篇，不用“拉康理论”作模糊来源。
+
+## 四、理论与方法边界
+
+1. **镜像阶段与攻击性**：区分镜像认同、想象性竞争与具体社会冲突，不把所有竞争都诊断为镜像攻击。
+2. **言语、语言与能指链**：分析文本时要保留法文术语（parole、langage、signifiant、chaîne signifiante），中文译名不自动一一对应。
+3. **需要、要求、欲望**：区分 besoin、demande、désir；不能把欲望当作一般愿望清单。
+4. **移情与治疗方向**：拉康的历史技术和分析者位置不能改写成通用咨询流程。
+5. **精神病与除权**：forclusion是特定结构概念，不可泛化为日常拒绝、压抑、创伤或沟通困难；不得据此诊断个人。
+6. **逻辑时间**：文章是主体间推理的逻辑寓言，不是普遍决策算法。
+7. **被窃的信**：文学文本是理论演示，不足以证明精神分析理论整体成立。
+8. **阳具意指与性差异**：phallus作为能指/象征功能，不等于生理解剖器官；性差异论述需并列现代女性主义批评。
+9. **否认（Verneinung）**：否定句不证明被否定内容是真实事实或隐藏记忆。
+10. **科学与真理**：哲学认识论论证不能冒充经验科学结论，也不能宣称精神分析可替代科学。
+11. **康德与萨德**：哲学并置和悖论分析不构成对现实暴力或伤害的辩护。
+12. **犯罪学**：历史精神分析论述不能替代现代犯罪学证据、司法程序和受害者保护。
+13. **三界系统**：文集中不同年代的想象界、象征界、实在界线索不能直接等同后期研讨班中系统化的三界结构。
+
+## 五、当前证据边界
+
+- 已确认1966年法语原版身份、正式篇目表和法文扫描本的标题页/目录。
+- 现有21张Skill均已提供对应法文篇名，但仍需逐张核对法文标题拼写、发表年份、篇章语境和关键术语。
+- 911页馆藏记录与扫描本目录页码923存在差异；在具体页码引用时必须注明所用扫描本或馆藏版，不混用页码。
+- 现有Skill多为概念阅读与分析启发式，不构成诊断或治疗技术。所有应用示例应明确为现代构造示例，不能冒充拉康原文案例。
