@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-psychometric-source-triangulation
 description: |
-  当你仅凭一种自陈问卷或单一测验结果作全面人格判断。 使用本技能：人格测量：交叉核对生活记录、问卷与客观测验。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“单一问卷够不够”」「“不同测量来源为何冲突”」「“L数据、Q数据、T数据怎么交叉”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：psychometric source triangulation.
+  自陈问卷、生活记录和任务测验结果互相矛盾时使用：L/Q/T多源测量核对。区分生活记录（L-data）、问卷（Q-data）和客观测验（T-data），检查不同来源是否测量同一构念及其偏差。适用于人格测量和研究设计。不适用于把多源一致性自动当成因果证明。语言信号：「问卷和实际表现不一致」「哪种数据更可信」。英文触发：L-data Q-data T-data.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 3 — Personality Structure: The Larger Dimensions (p.60); Chapter 5 — The Techniques of Objective Personality Measurement (pp.103–131); Chapter 6 — Finer Issues in Personality Measurement: States, Instruments, Roles (pp.132–163)
 tags: [psychology, cattell, personality, measurement, methodology]
