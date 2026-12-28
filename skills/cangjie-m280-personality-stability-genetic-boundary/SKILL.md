@@ -5,7 +5,7 @@ description: |
 source_book: 《认识自己，接纳自己》 *What You Can Change and What You Can't* — 马丁·E·P·塞利格曼（Martin E. P. Seligman，1993/1994）
 source_chapter: 中译本第2章《人定胜天只是传说吗》；第14章（英文原版Ch.2–3, 15）
 tags: [psychology, changeability, clinical-psychology, evidence, methodology]
-related_skills: [cangjie-m280-acceptance-change-safety-resources, cangjie-m280-statistical-claim-provenance-audit, cangjie-m280-individual-difference-normalization-neurodiversity]
+related_skills: [cangjie-m280-changeability-spectrum-triage, cangjie-m280-treatment-effect-evidence-boundary, cangjie-m280-individual-difference-normalization-neurodiversity]
 ---
 
 # 人格稳定与遗传：区分倾向、行为和可训练能力
@@ -67,8 +67,8 @@ related_skills: [cangjie-m280-acceptance-change-safety-resources, cangjie-m280-s
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m280-acceptance-change-safety-resources` 的区别：本卡聚焦“人格稳定与遗传：区分倾向、行为和可训练能力”所处理的问题，不替代相邻卡的机制或领域判断。
-- 与 `cangjie-m280-statistical-claim-provenance-audit` 的区别：同一案例可串联调用，但必须分别记录原著依据与后设更新。
+- 与 `cangjie-m280-changeability-spectrum-triage` 的区别：本卡聚焦“人格稳定与遗传：区分倾向、行为和可训练能力”所处理的问题，不替代相邻卡的机制或领域判断。
+- 与 `cangjie-m280-treatment-effect-evidence-boundary` 的区别：同一案例可串联调用，但必须分别记录原著依据与后设更新。
 - 与 `cangjie-m280-individual-difference-normalization-neurodiversity` 的区别：本卡不提供诊断、处方或法律意见。
 
 ## E — 可执行步骤 (Execution)
@@ -125,8 +125,8 @@ related_skills: [cangjie-m280-acceptance-change-safety-resources, cangjie-m280-s
 
 ## 相关 skills
 
-- composes-with: `cangjie-m280-acceptance-change-safety-resources`
-- composes-with: `cangjie-m280-statistical-claim-provenance-audit`
+- composes-with: `cangjie-m280-changeability-spectrum-triage`
+- composes-with: `cangjie-m280-treatment-effect-evidence-boundary`
 - composes-with: `cangjie-m280-individual-difference-normalization-neurodiversity`
 
 ## 审计信息
