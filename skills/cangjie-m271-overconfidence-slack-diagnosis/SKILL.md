@@ -3,7 +3,7 @@ name: cangjie-m271-overconfidence-slack-diagnosis
 description: |
   一个人"越有信心反而越不使劲"时使用：过度自信—松懈诊断——个体内部研究发现，效能升高之后努力有时会下降（"反正我行"），尤其在任务简单或反馈滞后时。四步：查是否把"我能"当作"不必用力"；查任务难度是否被低估；查反馈是否来得太晚；把"能"与"必须做的具体动作"重新绑在一起。适用于老手翻车、运动员轻敌、熟练工出安全事故、团队"稳了"就松。不适用于正在建立最小信心的阶段（那时不应打击），也不能用它否定一切信心建设。语言信号：「这活闭眼都能干」「稳了」「我熟」。英文触发：overconfidence, complacency.
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 5 节表 7；第 5 节五最脆弱；第 4 节五
+source_chapter: Chapter 2: The Nature and Structure of Self-Efficacy（Self-Efficacy Causality）；Vancouver, Thompson & Williams (2001) is a post-1997 external study, not part of this book
 tags: [psychology, risk, safety, management, diagnosis]
 related_skills: [cangjie-m271-causal-direction-check, cangjie-m271-believable-success-threshold, cangjie-m271-five-channel-performance-diagnosis]
 ---
