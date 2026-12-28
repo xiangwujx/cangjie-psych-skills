@@ -1,9 +1,9 @@
 ---
 name: cangjie-m282-five-step-johnson-loop
 description: |
-  当你需要分析某项认知能力如何随发展与经验变化，并比较成熟、技能学习和交互式特异化等解释时使用。语言信号：「这是先天成熟还是后天学习」「脑区变化能说明功能发展吗」「如何比较不同发育理论」。适用于发展心理学研究、教育方案论证、康复研究与神经科学证据审查；不用于个体诊断或直接制定临床治疗。英文触发：developmental explanation; maturational view; skill learning view; interactive specialization.
-source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
-source_chapter: Chapter 1: The Biology of Change; Chapter 10: Interactive Specialization; Chapter 11: Toward an Integrated Developmental Cognitive Neuroscience. 五步流程为蒸馏者综合，不是Johnson命名模型。
+  当分析某项认知能力如何随发展与经验变化，并比较成熟、技能学习和交互式特异化等解释时使用。语言信号：「这是先天成熟还是后天学习」「脑区变化能说明功能发展吗」「如何比较不同发育理论」「研究设计能区分不同发展解释吗」。适用于发展心理学研究、教育方案论证和神经科学证据审查；不用于个体诊断或直接制定临床治疗。英文触发：developmental explanation; maturational view; skill learning view; interactive specialization.
+source_book: Mark H. Johnson, Developmental Cognitive Neuroscience: An Introduction, 2nd ed. (Blackwell, 2005, ISBN 9781405126298). The five-step loop is curator-developed, not a named Johnson model.
+source_chapter: Chapter 1: The Biology of Change; Chapter 10: Interactive Specialization; Chapter 11: Toward an Integrated Developmental Cognitive Neuroscience.
 tags: [developmental-cognitive-neuroscience, developmental-psychology, evidence, methods, theory-comparison]
 related_skills: [cangjie-m282-three-views-triage, cangjie-m282-method-question-pairing, cangjie-m282-premise-audit-brain-development, cangjie-m282-evidence-level-discipline, cangjie-m282-textbook-edition-awareness]
 ---
@@ -12,15 +12,15 @@ related_skills: [cangjie-m282-three-views-triage, cangjie-m282-method-question-p
 
 ## R — 原著依据 (Reading)
 
-Johnson在导论中比较人类功能性脑发展的不同解释视角，包括成熟取向、技能学习取向和交互式特异化框架；第10章集中讨论交互式特异化，第11章尝试整合发展认知神经科学。全书再以视觉、物体加工、社会认知、记忆、语言、前额叶功能等领域呈现脑与认知功能的发育问题。
+Johnson第2版第1章讨论人类功能性脑发展的不同解释视角，包括成熟取向、技能学习取向和交互式特异化框架；第10章集中讨论交互式特异化，第11章尝试整合发展认知神经科学。全书再以视觉、物体加工、社会认知、记忆、语言和前额叶功能等领域呈现脑与认知功能的发育问题。
 
-本卡把上述理论比较与证据评估要求整理成五步流程。**五步流程是蒸馏者构造的审查工具，不是Johnson在原著中命名或验证的模型。**“每一理论对应唯一方法”的简化配对也不能机械使用；方法的解释力取决于研究问题、样本、任务、发展阶段和替代解释。
+本卡把理论比较与证据评估要求整理成五步流程。**五步流程是蒸馏者构造的审查工具，不是Johnson在原著中命名或验证的模型。**“每一理论对应唯一方法”的简化配对也不能机械使用；方法的解释力取决于研究问题、样本、任务、发展阶段和替代解释。
 
-— 原著锚点：英文第2版Chapter 1: The Biology of Change；Chapter 10: Interactive Specialization；Chapter 11: Toward an Integrated Developmental Cognitive Neuroscience。可直接核对书目、正式目录和部分预览；本轮未取得英文第2版完整正文。
+原著锚点：英文第2版Chapter 1 “The Biology of Change”、Chapter 10 “Interactive Specialization”、Chapter 11 “Toward an Integrated Developmental Cognitive Neuroscience”。本轮已核对书目、正式目录和出版社版本说明；未取得英文第2版完整正文。
 
 ## I — 方法论骨架 (Interpretation)
 
-发展问题容易被压缩成“先天还是后天”的二分题。Johnson的理论组织提醒研究者：脑与认知功能发展可以从成熟、技能学习、交互式特异化等不同角度解释；不同视角对同一发展现象提出不同机制预期。方法的任务是区分这些预期，而不是替某个理论阵营找支持性例子。
+发展问题容易被压缩成“先天还是后天”的二分题。Johnson的理论组织提醒研究者：脑与认知功能发展可以从成熟、技能学习、交互式特异化等不同角度解释；不同视角对同一发展现象提出不同机制预期。方法的任务是区分这些预期，而不是替某个理论阵营寻找支持性例子。
 
 ### 五步流程
 
@@ -39,7 +39,7 @@ Johnson在导论中比较人类功能性脑发展的不同解释视角，包括�
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：人类功能性脑发展三种观点（Chapter 1）
+### 案例 1：人类功能性脑发展的不同观点（Chapter 1）
 
 - **问题**：某项功能随年龄变化，如何解释其发展来源？
 - **原著依据**：Chapter 1介绍成熟取向、技能学习取向和交互式特异化框架，展示发展认知神经科学中的不同解释立场。
@@ -62,16 +62,13 @@ Johnson在导论中比较人类功能性脑发展的不同解释视角，包括�
 
 ## A2 — 触发场景 (Future Trigger) ★
 
-### 用户会在什么情境下需要这个 skill？
-
 1. 讨论某项能力是成熟、练习经验还是脑网络互动促成。
 2. 设计发展心理学或认知神经科学研究，需比较不同理论解释。
 3. 评估脑成像、行为实验或纵向研究是否足以支持发展结论。
 4. 把发展研究转化为教育或康复方案时，需要检查跨层推断。
 5. 阅读不同版次教材，判断其结论是否需要后续研究更新。
 
-### 语言信号
-
+语言信号：
 - 「这是先天成熟还是后天学习」
 - 「脑区变化能说明功能发展吗」
 - 「如何区分成熟、练习和交互作用」
@@ -80,10 +77,10 @@ Johnson在导论中比较人类功能性脑发展的不同解释视角，包括�
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m282-three-views-triage`：三观点卡先识别解释视角；本卡把视角比较扩展为研究问题到证据更新的完整流程。
-- 与 `cangjie-m282-method-question-pairing`：方法配对卡细化各研究方法能回答什么问题；本卡负责总体的理论比较顺序。
-- 与 `cangjie-m282-premise-audit-brain-development`：前提审计卡检查隐含假设；本卡把审计结果带入证据比较。
-- 与 `cangjie-m282-evidence-level-discipline`：证据纪律卡分辨证据层级；本卡在每一步调用该纪律。
+- cangjie-m282-three-views-triage：先识别解释视角；本卡把视角比较扩展为研究问题到证据更新的完整流程。
+- cangjie-m282-method-question-pairing：细化各研究方法能回答什么问题；本卡负责总体理论比较顺序。
+- cangjie-m282-premise-audit-brain-development：检查隐含假设；本卡把审计结果带入证据比较。
+- cangjie-m282-evidence-level-discipline：分辨来源和证据层级；本卡在每一步调用该纪律。
 
 ## E — 可执行步骤 (Execution)
 
@@ -112,7 +109,7 @@ Johnson在导论中比较人类功能性脑发展的不同解释视角，包括�
    - 完成标准：他人能够据此复现证据范围并判断知识是否过时。
    - 判停条件：若把旧版教材当作当前研究前沿，先补查后续研究，不发布时效性结论。
 
-**整卡完成标准**：形成一份可复核的发展问题审查记录，包含问题定义、竞争解释、方法选择、证据比较和版本更新信息。
+**最终交付物**：一份可复核的发展问题审查记录，包含问题定义、竞争解释、方法选择、证据比较和版本更新信息。
 
 ## B — 边界 (Boundary) ★
 
@@ -123,12 +120,12 @@ Johnson在导论中比较人类功能性脑发展的不同解释视角，包括�
 - 把成熟、技能学习和交互式特异化当作互斥且穷尽所有可能的理论分类。
 - 把五步流程说成Johnson原著中的作者模型。
 
-### 本卡应防止的失败模式
+### 主要失败模式
 
-- 将先天／后天二分化，忽略发展过程中的多层互动。
-- 用单一方法替代发展机制解释。
-- 将脑结构、脑活动、行为表现和学习结果混为同一层证据。
-- 让某个理论只面对支持性案例，而不与竞争解释比较。
+- **先天／后天二分化**：忽略发展过程中的多层互动。
+- **方法替代理论**：用单一方法替代发展机制解释。
+- **层级混淆**：将脑结构、脑活动、行为表现和学习结果混为同一层证据。
+- **选择性比较**：只让理论面对支持性案例，不比较反证和竞争解释。
 
 ### 作者的盲点 / 时代局限
 
@@ -145,11 +142,11 @@ Johnson在导论中比较人类功能性脑发展的不同解释视角，包括�
 
 ## 相关 skills
 
-- composes-with: `cangjie-m282-three-views-triage`
-- uses-methods: `cangjie-m282-method-question-pairing`
-- audited-by: `cangjie-m282-premise-audit-brain-development`
-- uses-evidence-discipline: `cangjie-m282-evidence-level-discipline`
-- updates-with: `cangjie-m282-textbook-edition-awareness`
+- composes-with: cangjie-m282-three-views-triage
+- uses-methods: cangjie-m282-method-question-pairing
+- audited-by: cangjie-m282-premise-audit-brain-development
+- uses-evidence-discipline: cangjie-m282-evidence-level-discipline
+- updates-with: cangjie-m282-textbook-edition-awareness
 
 ## 审计信息
 
