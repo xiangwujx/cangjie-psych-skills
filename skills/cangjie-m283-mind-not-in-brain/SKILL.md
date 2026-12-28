@@ -2,8 +2,8 @@
 name: cangjie-m283-mind-not-in-brain
 description: |
   当"自我""意识""心智"被默认放在颅骨里，而你要解释为什么某些人（狼孩、重度隔离者、失语者）的"我"出了问题、或为什么"独处时我还在思考"时使用：心智不在大脑之内——自我、意识、心智是在语言与社会耦合中出现的关系性现象；神经是必要条件，不是充分条件。四步：先找"这个自我由哪些共同活动维持"；再找语言条件（谁在与他互相区分）；再找缺失案例作反证（狼孩、裂脑人保罗）；最后把"神经基础"与"生成条件"分开写。适用于孤独与社交剥夺的评估、远程协作与团队认同、AI 陪伴的边界、意识研究的定位、教育与人格发展。不适用于否认神经基础。语言信号：「我的大脑就是我」。英文触发：mind not in the brain.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 9 章〈MIND AND CONSCIOUSNESS〉
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapter IX: Dominios lingüísticos y conciencia humana; exact subheading and scope require verification against the Spanish text.
 tags: [psychology, maturana, self, consciousness, social]
 related_skills: [cangjie-m283-languaging-recursive, cangjie-m283-experience-gap, cangjie-m283-communication-no-transmission]
 ---
