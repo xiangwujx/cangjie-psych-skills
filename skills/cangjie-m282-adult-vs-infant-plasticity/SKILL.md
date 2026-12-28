@@ -2,7 +2,7 @@
 name: cangjie-m282-adult-vs-infant-plasticity
 description: |
   把婴儿可塑性的结论套到成人（或反过来）时使用：可塑性有年龄梯度——发展期的特化窗口与修剪节律使早期经验影响深远；成人仍有可塑性（学习、康复、重组），但速度、幅度与代价不同；"皮层可再谈判"不等于"成人也能像婴儿一样重来"。四步：先问证据来自哪个年龄段；比较窗口、剂量与代价三项差异；把结论限定到能支持的年龄段；对成人用"技能与策略补偿"而非"重走发展过程"。适用于成人转岗与再学习、康复预期、企业培训设计、家长与成人的对照沟通、继续教育。不适用于用年龄宿命论劝退成人学习。语言信号：「小时候没学，现在来不及了」。英文触发：age-graded plasticity.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 7.3 节；第 10 章
 tags: [psychology, johnson, plasticity, adulthood, learning]
 related_skills: [cangjie-m282-plastic-reallocation, cangjie-m282-pruning-window, cangjie-m282-education-target-interaction]
