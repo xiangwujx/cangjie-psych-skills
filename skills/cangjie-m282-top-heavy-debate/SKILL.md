@@ -2,7 +2,7 @@
 name: cangjie-m282-top-heavy-debate
 description: |
   面对"新生儿天生就会识别人脸""婴儿天生懂语法"这类先天特异主张时使用：上重原则论战——新生儿的面孔偏好可能不是面孔特异机制，而是对"上重图形"（上方元素多）的通用知觉偏好；同理，很多被当作"先天特异"的能力，可能只是通用知觉或统计学习的副产品。四步：找出主张的"特异机制"；查是否存在更简单的通用解释（上重、对比、运动、频率）；查关键控制实验是否排除了通用解释；把结论降级为"在现有证据下两说均存"。适用于评估先天论宣传、早教课程卖点、特殊能力的解释、科普写作。不适用于用"通用解释"抹平一切特异现象。语言信号：「天生就会」。英文触发：top-heavy alternative.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 5 章；第 7.3 节（西苗奥内等）
 tags: [psychology, johnson, innateness, face-perception, critique]
 related_skills: [cangjie-m282-conspec-conlern-relay, cangjie-m282-innate-constraint-not-blueprint, cangjie-m282-erp-component-caution]
