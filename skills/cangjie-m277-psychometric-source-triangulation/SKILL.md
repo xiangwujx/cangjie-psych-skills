@@ -10,7 +10,7 @@ related_skills: [cangjie-m277-test-validity-purpose-fit, cangjie-m277-objective-
 
 # 人格测量：交叉核对生活记录、问卷与客观测验
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
 
 第三章目录列出心理测量的三类数据基础；后续章节讨论客观测量、工具因素、心境状态和角色。L/Q/T通常分别指生活记录、问卷和客观测验数据；本轮未取得完整正文核对其细节定义。
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m277-test-validity-purpose-fit, cangjie-m277-objective-
 
 不同数据来源有不同误差。多源交叉可减少单一方法偏差，但不能自动消除偏差；冲突结果需要解释，不宜强行平均。
 
-## A1 — 原著中的问题与应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
 
 原著把三类数据基础与客观测量、工具因素分章处理。
 
-## A2 — 触发场景 (Future Trigger)
+## A2 — 触发场景 (Future Trigger) ★
 
 - 仅凭一种自陈问卷或单一测验结果作全面人格判断。
 - 出现人格标签、单次行为定性、测验分数直接决策或遗传决定论时，先检查本卡适用范围。
@@ -41,13 +41,13 @@ related_skills: [cangjie-m277-test-validity-purpose-fit, cangjie-m277-objective-
 
 **完成标准：** 形成区分事实、假设、证据、边界与决策用途的记录；关键证据缺失时降低结论强度。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 不能把三类数据视为同等有效；未核对正文前不把后世版本的分类细节直接归给1965年版。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m277-test-validity-purpose-fit
 - composes-with: cangjie-m277-objective-test-method-effect
