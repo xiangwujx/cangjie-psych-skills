@@ -1,7 +1,7 @@
 ---
 name: cangjie-m273-common-vs-private-meaning
 description: |
-  要判断某人（或自己）的生活方向站不站得住时使用：共同意义与私人意义之辨——私人意义只含自我（我要赢、我要被看得起），共同意义把他人纳入目标（我要把这件事做成，让别人也受益）；判据不是口号是否崇高，而是"撞墙时能不能继续"。四步：把他的意义句写出来；标"含他人"的部分有几句；问他上一次撞墙时改了什么；只含自我的，补一个"对他人的具体贡献"再试。适用于团队价值共识、育儿目标、职业动机诊断、公益与志愿动员。不适用于把"为他人"变成道德绑架，也不能用"你太自私"替代分析。语言信号：「我这么拼到底图谁」「我就是想赢」。英文触发：common vs private meaning。
+  讨论“个人判断是否脱离共同现实”时使用：共同常识（common sense）与私人逻辑（private logic）辨析。检查个人假设是否经得起共享事实、他人视角和共同任务的检验；它不等于“自私/利他”道德评分，也不等于“私人意义/共同意义”二分。适用于团队决策、关系冲突和自我反思。不适用于用多数意见压制少数权利。语言信号：「只有我的判断合理」「别人都不懂」。英文触发：common sense vs private logic.
 source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
 source_chapter: 第一编：自卑与超越—（一）生活的意义；候选原作：What Life Should Mean to You, Chapter I — The Meaning of Life；The Science of Living, Chapter I — The Science of Living（主题对应，未逐段确认）
 tags: [psychology, adlerian, values, team, diagnosis]
