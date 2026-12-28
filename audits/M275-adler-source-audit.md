@@ -74,7 +74,7 @@
 ## 六、文件状态与验收
 
 - catalog.json：M275从旧25张更新为新15张。
-- README.md：更新M275书目行及全库技能总数。
+- README.md：更新M275书目行；README本身未列全库Skill总数。
 - SKILL-INDEX.md：更新M275技能数、slug和索引行。
 - audits/M275-adler-source-audit.md：新增本审计记录。
 - 旧25张M275技能文件从活动目录退役；新15张技能写入活动目录。
