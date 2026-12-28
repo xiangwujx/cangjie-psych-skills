@@ -3,7 +3,7 @@ name: cangjie-m270-assimilation-accommodation-three-beat
 description: |
   有人学不会、或自己卡住时使用：三拍引擎——同化（用旧办法处理新情况）→ 失衡（旧办法不管用，卡住、失败、烦躁）→ 顺应（改办法）→ 平衡（新办法稳住）。关键判断：没有失衡就不会有顺应；只讲道理不制造失衡，等于没教。四步：找出他现在的旧办法；确认旧办法在哪失效；指出"失衡信号"（失败/卡住/情绪）；设计一个"改一点点"的入口。适用于带人、教孩子、自己突破瓶颈、组织变革阻力分析。不适用于需要立即止损的危机处置，也不能把一切学习都归结为三拍（技能型知识有时靠讲解即可）。语言信号：「我按老办法做不通」「说了他也不改」「道理懂但不动」。英文触发：assimilation, accommodation, disequilibrium。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 2 节四个方面之二；第 3 节表 3；第 4 节七要素
+source_chapter: 前言与导论；结论（“三拍”为本卡的操作化概括）
 tags: [cognition, learning, teaching, change, management]
 related_skills: [cangjie-m270-seven-element-gap-model, cangjie-m270-optimal-gap-inverted-u, cangjie-m270-schema-as-action-format]
 ---
