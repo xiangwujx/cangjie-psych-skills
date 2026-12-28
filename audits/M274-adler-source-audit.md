@@ -34,7 +34,7 @@ Appendix：General Remarks on Education；Conclusion。
 
 ## 三、本轮重建的Skill
 
-本轮新建10张技能，目录已由旧23张切换为以下10张：
+本轮新建12张技能，目录已由旧23张切换为以下10张：
 
 1. cangjie-m274-goal-directed-behavior-inference：目的论行为解释；提出目标假设并要求竞争证据。
 2. cangjie-m274-whole-pattern-synthesis：整体模式综合；将单一表现放入时间与情境脉络。
@@ -46,6 +46,8 @@ Appendix：General Remarks on Education；Conclusion。
 8. cangjie-m274-family-constellation-context：家庭位置分析；调查关系经验，不用排行预测人格。
 9. cangjie-m274-emotion-as-directed-action：情绪的行动方向；分析情绪、情境、行动和互动后果。
 10. cangjie-m274-early-memory-context：早期记忆情境化；将记忆作为意义材料，不作事实证明。
+11. cangjie-m274-play-attention-development：游戏与注意；将儿童游戏、兴趣和注意放入发展情境观察。
+12. cangjie-m274-gender-role-historical-audit：性别角色历史审读；区分阿德勒的结构性批判与其时代性别前提。
 
 ## 四、重建原则
 
@@ -72,8 +74,8 @@ Appendix：General Remarks on Education；Conclusion。
 
 ## 六、文件状态
 
-- catalog.json：M274由旧23张更新为新10张。
+- catalog.json：M274由旧23张更新为新12张。
 - README.md：更新M274索引和全库Skill计数。
 - SKILL-INDEX.md：更新M274条目。
 - 旧23张M274技能文件已从skills目录删除，避免旧解析稿锚点继续被自动调用。
-- 新10张技能文件已写入skills目录。
+- 新12张技能文件已写入skills目录。
