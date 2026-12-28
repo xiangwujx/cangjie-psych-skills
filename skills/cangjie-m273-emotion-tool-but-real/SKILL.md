@@ -12,6 +12,8 @@ related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-cooperation
 
 ## R — 现代解释综合与理论边界
 
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；source_chapter所列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
+
 选编本第四编“行动与情感”与阿德勒关于情感及生活风格的讨论相关；候选原作包括 *Menschenkenntnis* 性格论第五章“Die Affekte”及 *The Science of Living* 第六章“Attitudes and Movements”。具体段落尚未逐段确认。
 
 “情绪可能具有某种人际功能，同时也是真实体验”是本卡的现代解释综合，不应冒充阿德勒原著的正式命题。情绪的功能性不意味着当事人有意识操纵；真实痛苦也不意味着相关行为后果可以免于讨论。需要同时承认体验、核实情境、处理行为边界。
@@ -34,6 +36,8 @@ related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-cooperation
 ---
 
 ## A1 — 沟通示例（现代构造案例，非原著案例）
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 示例：伴侣争吵中一方哭泣
 - **承认体验**：确认对方此刻确实难受。
