@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-via-six-virtues-24-strengths
 description: |
-  当你需要系统识别个人优势，或把VIA分类当作固定人格诊断、普遍文化定律或完整道德体系。时使用。语言信号：「“我的优势是什么”」「“VIA的24项优势怎么分类”」「“六类美德是否适用于所有文化”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：via six virtues 24 strengths.
+  当你需要识别个人优势、理解VIA六类美德与二十四项优势，或把优势转成可观察的日常行动。语言信号：「我的优势是什么」「VIA的24项优势怎么分类」「标志性优势如何在工作中使用」。适用于个人发展、教育、工作设计与关系实践；不把测验结果当作固定人格诊断。英文触发：VIA classification; character strengths; signature strengths.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 8: Renewing Strengths and Virtues；Appendix；Chapter 9: Work and Personal Satisfaction
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -56,6 +56,9 @@ VIA分类的功能是提供共同词汇，帮助研究和实践者识别优势�
 - “VIA的24项优势怎么分类”
 - “六类美德是否适用于所有文化”
 - 英文触发：via six virtues 24 strengths；authentic happiness；positive psychology。
+
+- 「如何识别自己的标志性优势」
+- 「优势如何转化为日常行动」
 
 ### 与相邻 skill 的区分
 
