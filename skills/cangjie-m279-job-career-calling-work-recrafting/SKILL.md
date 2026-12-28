@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-job-career-calling-work-recrafting
 description: |
-  当你工作缺乏满足感，或认为只有高薪、高地位职业才能成为有意义的工作时使用。语言信号：「“这只是份工作”」「“怎样把工作变成使命”」「“我的优势在岗位上用不上”」。适用于工作意义和岗位重构，不鼓励忽视合同、安全或组织责任。 不替代临床诊断或独立伦理判断。英文触发：job career calling work recrafting.
+  当你工作缺乏满足感，或认为只有高薪、高地位职业才能成为有意义的工作时使用。语言信号：「“这只是份工作”」「“怎样把工作变成使命”」「“我的优势在岗位上用不上”」。适用于工作意义和岗位重构，不鼓励忽视合同、安全或组织责任；不替代临床诊断或独立伦理判断。英文触发：job career calling work recrafting.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 10: Work and Personal Satisfaction
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -31,14 +31,10 @@ related_skills: [cangjie-m279-love-relationships-strengths-attachment, cangjie-m
 
 ### 案例 1：Dominick外交官（2002年原著材料）
 - **问题**：原著用Dominick的社交智能、学习热情和领导力说明，工作因持续调用标志性优势并服务公共目标而具有使命感。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例 2：律师事务所岗位重构（2002年原著材料）
 - **问题**：书中建议为员工安排每周一段非例行任务，让不同优势用于客户关系、研究和团队问题解决。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例使用纪律
@@ -55,7 +51,7 @@ related_skills: [cangjie-m279-love-relationships-strengths-attachment, cangjie-m
 - “这只是份工作”
 - “怎样把工作变成使命”
 - “我的优势在岗位上用不上”
-- 英文触发：job career calling work recrafting；authentic happiness；positive psychology。
+- 英文触发：job career calling work recrafting。
 
 ### 与相邻 skill 的区分
 
