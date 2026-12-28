@@ -2,8 +2,8 @@
 name: cangjie-m272-awfulizing-three-questions
 description: |
   有人说"要是……我这辈子就完了"、且越劝越慌时使用：糟糕至极三问拆解——把"无限坏"拆成有限坏：这件事发生的概率多大？真发生，实际后果是什么（具体到钱、时间、关系）？多久能恢复？三问落成一句改写句。四步：抄原句；逐问填数；估恢复期；改写为"可能发生，代价是 X，X 时间后还能 Y"。适用于考前焦虑、求职与面试、医疗等待结果、创业风险评估、以及家长安抚孩子"考砸了怎么办"。不适用于真实灾难正在发生（先处置），也不能用"没那么糟"式安慰替代拆解。语言信号：「完了」「全废了」「人生就毁了」「再也翻不了身」。英文触发：awfulizing。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 第 3 节模型二；表 2-2 对世界行；第 10 节模板问⑥
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 3: Theory (awfulizing); Chapter 4: The Therapy Process (disputation); the three-question sequence is an operational tool, not yet verified as an original protocol
 tags: [psychology, cbt, anxiety, risk, method]
 related_skills: [cangjie-m272-four-pairs-emotion-grading, cangjie-m272-low-frustration-tolerance-training, cangjie-m272-three-disputations]
 ---
