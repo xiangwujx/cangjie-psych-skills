@@ -1,48 +1,63 @@
 ---
 name: cangjie-m283-observer-logical-accounting
 description: |
-  当你需要审查一个知识主张是否把观察者、观察条件和使用的区分隐藏起来时使用。语言信号：「是谁在这样描述」「观察者的立场影响了什么」「事实描述中有哪些未说明的区分」。适用于科学研究、哲学论证、政策分析和跨文化沟通；不把观察者参与误解为事实完全主观。英文触发：observer inclusion; distinctions; observer-dependent description.
-source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (Editorial Universitaria / OEA, 1984); English auxiliary translation: *The Tree of Knowledge* (Shambhala, 1987; revised 1992). Later Maturana's “objectivity in parentheses” is supplementary, not automatically attributed to the 1984 book.
-source_chapter: Spanish Chapter I: Conocer el conocer; related discussion in Chapters VI and IX. Later terminology “objectivity in parentheses” requires separate source attribution.
-tags: [observer, epistemology, distinctions, objectivity, scientific-description]
+  当你需要审查一个知识主张是否把观察者、观察条件和使用的区分隐藏起来，或在系统内部运作与外部观察描述之间不自觉切换时使用。语言信号：「是谁在这样描述」「观察者的立场影响了什么」「这个行为是系统自身的还是观察者描述的」「内部状态和外部行为如何对应」。适用于科学研究、哲学论证、政策分析和跨文化沟通；不把观察者参与误解为事实完全主观。英文触发：observer inclusion; logical accounting; observer-dependent description.
+source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (1984); Spanish text checked against Lumen / Editorial Universitaria 2003 edition, ©1984.
+source_chapter: Spanish Chapter I: Conocer el conocer; Chapter VI: Dominios conductuales, section “Contabilidad lógica”; related discussion in Chapter IX.
+tags: [observer, epistemology, distinctions, logical-accounting, objectivity, scientific-description]
 related_skills: [cangjie-m283-generative-explanation, cangjie-m283-certainty-suspension, cangjie-m283-languaging-recursive, cangjie-m283-love-normative-gap]
 ---
 
-# 观察者纳入：把描述者与其区分写进解释
+# 观察者与逻辑记账：区分系统内部运作和外部描述
 
 ## R — 原著依据 (Reading)
 
-Maturana与Varela在西班牙语第I章讨论认识者与观察者。英译本中的关键表述是“everything said is said by an observer”：任何描述都由某个观察者在特定区分和语言域中作出。
+Maturana与Varela在西班牙语第I章提出“所说的一切都是某人所说”（todo lo dicho es dicho por alguien），要求把观察者纳入认识活动的描述。第VI章“行为域”专门讨论“逻辑记账”（contabilidad lógica），并以认识论中的两个极端——表象主义与唯我论——说明为什么观察者必须明确区分描述域。
 
-这不等于事实完全主观，也不意味着观察者可以任意决定结果。观察者的生物结构、经验、语言和观察条件会影响其能够作出的区分；同时，描述仍然受到对象、互动结果和共同体检验的约束。
+作者指出，观察者可以从两个不同域描述同一个单位：
+1. **系统内部运作域**：描述系统组成部分的运作、内部状态和结构变化。在这一域中，外部环境对系统内部运作而言并不作为其操作内容出现。
+2. **系统与环境互动域**：观察者描述系统与环境的互动历史，并把环境特征与系统行为联系起来。
 
-需要注意，“objectivity in parentheses（括号中的客观性）”是Maturana在其他后续文本中进一步发展的术语，不能在未核对的情况下写成1984年《知识之树》的原著章节标题或原句。
+两个描述域本身都有效，也都必要。观察者在更广阔的描述域中建立它们之间的关联；错误发生在观察者不自觉地从一个域切换到另一个域，并要求自己建立的外部对应关系也必须作为系统内部运作的一部分存在。
+
+第VI章用潜艇驾驶员说明这一点：外部观察者看到潜艇避开暗礁、浮出水面；驾驶员只操作仪表、按钮和读数之间的关系，并不以外部观察者的“暗礁”“海面”表象来组织自己的内部操作。
+
+“括号中的客观性”（objectivity in parentheses）是Maturana在后续文本中进一步发展的术语，不能未经核对就当作1984年《知识之树》的原著章节标题或原句。
 
 ## I — 方法论骨架 (Interpretation)
 
-### 观察者逻辑记账的五项内容
+### 逻辑记账的六项内容
 
 1. **观察者是谁**：个人、研究团队、机构或共同体。
 2. **观察条件是什么**：时间、工具、任务、环境和资料来源。
 3. **使用了哪些区分**：分类、变量、边界和评价标准。
-4. **描述属于哪个域**：生物学、心理学、社会学、伦理或制度描述。
-5. **如何接受检验**：他人能否复核观察过程和推论。
+4. **描述属于哪个域**：系统内部运作、系统—环境互动，或更高层观察者描述。
+5. **跨域关联如何建立**：谁把内部状态与外部行为联系起来，依据什么证据。
+6. **如何接受检验**：他人能否复核观察过程、区分和推论。
 
 ### 可迁移原则
 
 - 不隐藏描述者的位置。
-- 不把观察者的区分冒充为对象天然自带的分类。
+- 不把观察者建立的外部描述，误当成系统内部实际运作的内容。
+- 内部运作域与外部互动域都有效，但不能无标记地互相替代。
 - 观察者参与不等于事实任意。
-- 跨领域论证必须说明从一个描述域转到另一个描述域的理由。
+- 跨领域论证必须说明从一个描述域转到另一个描述域的理由和证据。
 
 ## A1 — 原著中的理论线索 (Past Application)
 
-### 案例：观察者与认识活动（西班牙语Chapter I）
+### 案例：表象主义与唯我论之间的“逻辑记账”（Chapter VI）
 
-- **问题**：科学描述能否完全排除观察者？
-- **原著依据**：第I章把认识活动与观察者的区分联系起来，要求反思认识者如何参与描述。
-- **方法论意义**：研究者应说明观察条件、概念区分和推论方式。
-- **边界**：这不是说观察结果没有客观约束，也不是说所有观点同样正确。
+- **问题**：如何避免一方面把环境表象当作直接进入神经系统，另一方面又把神经系统理解为完全孤立、与环境无关？
+- **原著论述**：作者区分系统内部状态变化与系统—环境互动两种描述域，并要求观察者在更广阔的域中建立二者的关联。
+- **方法论意义**：内部运作不包含外部观察者的所有描述；外部互动描述也不能直接冒充系统内部机制。
+- **边界**：这不是否认环境影响，而是要求说明环境扰动如何触发由系统自身结构决定的变化。
+
+### 案例：潜艇驾驶员（Chapter VI）
+
+- **问题**：外部观察者看到潜艇避开暗礁，驾驶员是否也以“暗礁”和“海面”这些概念组织内部操作？
+- **原著类比**：驾驶员依靠仪表读数及其变化来操作；外部观察者才描述潜艇与暗礁、海面之间的关系。
+- **方法论意义**：外部行为描述与系统内部运作不是同一种描述。
+- **边界**：该类比说明描述域的差异，不证明所有内部表征或环境模型都不存在。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -50,18 +65,22 @@ Maturana与Varela在西班牙语第I章讨论认识者与观察者。英译本�
 2. 讨论科学事实是否独立于观察者。
 3. 分析政策或制度文件如何定义“问题”。
 4. 处理跨文化、跨学科争论中的概念差异。
+5. 检查是否把外部行为描述误写为系统内部机制。
+6. 审查神经科学或AI研究是否把观察者解释当成系统自身状态。
 
 语言信号：
 - 「是谁在这样描述」
 - 「观察者的立场影响了什么」
-- 「事实描述中有哪些未说明的区分」
-- 英文：observer inclusion; distinctions; observer-dependent description.
+- 「这个行为是系统自身的还是观察者描述的」
+- 「内部状态和外部行为如何对应」
+- 英文：observer inclusion; logical accounting; observer-dependent description.
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-generative-explanation`：生成性解释卡检查机制和观察检验；本卡先检查观察者如何定义现象。
-- 与 `cangjie-m283-certainty-suspension`：确定性卡用于暂缓过早封闭判断；本卡要求具体列出观察者和区分。
-- 与 `cangjie-m283-languaging-recursive`：语言卡讨论共享语言域如何形成；本卡讨论观察者如何使用语言作出描述。
+- cangjie-m283-generative-explanation：检查机制和观察检验；本卡先检查现象、观察者和描述域。
+- cangjie-m283-certainty-suspension：帮助暂缓过早封闭判断；本卡具体列出观察者、区分和描述域。
+- cangjie-m283-languaging-recursive：讨论共享语言域如何形成；本卡讨论观察者如何使用语言作出描述。
+- cangjie-m283-love-normative-gap：审查从观察者参与到伦理规范的推论；本卡处理描述域的逻辑边界。
 
 ## E — 可执行步骤 (Execution)
 
@@ -70,27 +89,27 @@ Maturana与Varela在西班牙语第I章讨论认识者与观察者。英译本�
    - 完成标准：观察者位置与角色清楚。
    - 判停条件：把机构、算法或研究团队的判断写成无主体的“事实”时，补充责任主体。
 
-2. **记录观察条件**
-   - 记录工具、样本、时间、情境和资料来源。
-   - 完成标准：关键观察条件可复核。
-   - 判停条件：观察条件缺失且可能影响结果时，不作强结论。
+2. **划分描述域**
+   - 区分系统内部运作、系统与环境互动，以及观察者的外部描述。
+   - 完成标准：每项陈述都标明属于哪个描述域。
+   - 判停条件：内部机制与外部行为混在一起时，先拆开。
 
-3. **列出使用的区分**
-   - 记录变量定义、分类规则、边界和评价标准。
-   - 完成标准：每项关键区分都有操作定义。
+3. **记录观察条件与区分**
+   - 记录工具、样本、时间、情境、变量定义、分类规则和评价标准。
+   - 完成标准：关键观察条件和区分可复核。
    - 判停条件：分类标准未说明时，不把分类结果当作自然事实。
 
-4. **检查描述域转换**
-   - 判断论证是否从生物学描述跳到心理、社会或伦理结论。
-   - 完成标准：跨域转换有明确桥梁和证据。
-   - 判停条件：从事实描述直接推出规范义务时，要求补足价值前提。
+4. **检查跨域关联**
+   - 判断论证如何把内部状态与外部行为联系起来，是否有独立证据支持。
+   - 完成标准：关联路径和证据来源明确。
+   - 判停条件：观察者的外部解释被直接写成系统内部操作时，停止该推断。
 
 5. **进行共同体复核**
    - 让其他观察者检查资料、区分和推论是否可复现或可讨论。
-   - 完成标准：存在独立复核或明确的争议记录。
+   - 完成标准：存在独立复核或明确争议记录。
    - 判停条件：结论只依赖单一观察者不可复核的直觉时，降低证据等级。
 
-**整卡完成标准**：观察者、条件、区分、描述域和复核方式均有明确记录。
+**最终交付物**：一份逻辑记账表，包含观察者、描述域、观察条件、关键区分、跨域关联和复核方式。
 
 ## B — 边界 (Boundary) ★
 
@@ -98,33 +117,36 @@ Maturana与Varela在西班牙语第I章讨论认识者与观察者。英译本�
 
 - 用观察者参与否认外部事实和证据约束。
 - 把“所有描述都由观察者作出”解释为“所有描述都同样正确”。
+- 将内部运作域与外部互动域视为彼此隔绝、无法关联。
 - 未核对后续文献就把“括号中的客观性”写成1984年原著术语。
 - 以观察者反思替代数据质量和研究设计审查。
 
 ### 本卡应防止的失败模式
 
-- 隐藏观察者位置。
-- 把分类和区分伪装成自然给定。
-- 将描述域之间的跳跃当作无需说明。
-- 将观察者依赖误读为主观任意。
+- **观察者隐身**：隐藏描述者位置。
+- **描述域偷换**：不说明就从内部运作切换到外部互动。
+- **外部解释内化**：把观察者描述的环境对象当成系统内部表征。
+- **区分自然化**：把分类和区分伪装成自然给定。
+- **主观任意化**：将观察者依赖误读为事实完全由个人决定。
 
 ### 容易混淆的邻近方法论
 
 - **观察者参与与主观主义**：前者要求说明描述条件，后者是更强的本体论主张。
+- **内部运作与外部互动**：两者可在观察者的更广阔描述域中关联，但不可互相替代。
 - **客观性与无观察者视角**：可复核性不要求假定完全无视角的观察者。
 - **区分与虚构**：区分由观察者作出，不代表其没有经验约束。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m283-generative-explanation`
-- composes-with: `cangjie-m283-certainty-suspension`
-- related-to: `cangjie-m283-languaging-recursive`
-- audited-by: `cangjie-m283-love-normative-gap`
+- composes-with: cangjie-m283-generative-explanation
+- composes-with: cangjie-m283-certainty-suspension
+- related-to: cangjie-m283-languaging-recursive
+- audited-by: cangjie-m283-love-normative-gap
 
 ## 审计信息
 
-- **原著依据**：西班牙语Chapter I；英译本辅助对照。
+- **原著依据**：西班牙语第I章“Conocer el conocer”及第VI章“Dominios conductuales”，尤其“Contabilidad lógica”小节和潜艇驾驶员类比；相关语言域讨论见第IX章。
 - **外部术语边界**：“objectivity in parentheses”须回到Maturana后续著作单独核验。
-- **方法归属**：五项观察者记账和五步流程为蒸馏者操作化。
-- **证据边界**：1984年西班牙语全文未取得；引文按英译本辅助核对，西班牙语原句待核。
+- **方法归属**：六项逻辑记账和五步流程为蒸馏者操作化；第VI章“contabilidad lógica”是作者原著术语。
+- **证据边界**：已用完整西班牙语2003年版核对原著第I、VI章正文；该版本版权页标注©1984，未取得1984年首版扫描。
 - **修订时间**：2026-12-29
