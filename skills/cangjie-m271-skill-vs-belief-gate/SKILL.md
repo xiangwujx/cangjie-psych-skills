@@ -3,7 +3,7 @@ name: cangjie-m271-skill-vs-belief-gate
 description: |
   有人"做不好"时先分岔再动手：技能缺失 vs 信念缺失判定门——技能缺失要训练，信念缺失才谈效能；判错方向，越鼓励越糟。四步：让他完整做一次并观察卡点（不会的人在动作上就断）；问"如果我说你能做到，你敢试吗"（回避型多为信念问题）；查有无成功先例（一次都没成过，多半是技能）；两项都缺则先训练后建信念。适用于家教、带新人、康复、运动指导、以及自我判断"我是不会还是不敢"。不适用于紧急场景（先救急后分辨），也不能用"他就是不敢"掩盖从未教过的技能。语言信号：「他还不敢」「他其实会，就是发挥不出来」「我真的不会」。英文触发：skill deficit vs efficacy deficit。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 4 节二操作五；第 3 节六末；第 4 节五
+source_chapter: Chapter 2: The Nature and Structure of Self-Efficacy（Sources of Discordance Between Efficacy Judgment and Action）；Chapter 3: Sources of Self-Efficacy；Chapter 4: Mediating Processes
 tags: [psychology, diagnosis, teaching, management, method]
 related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-five-channel-performance-diagnosis, cangjie-m271-mastery-first-intervention]
 ---
