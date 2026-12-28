@@ -2,8 +2,8 @@
 name: cangjie-m283-education-as-perturbation
 description: |
   要设计一次"教"或"带"的活动，而"讲清楚"已反复失败时使用：教即扰动——一个人不能把知识直接灌入另一个人的脑中，所能做的是以行为与语言反复扰动，等待对方依其结构发生变化；沟通的失败往往不是"信号不清"，而是结构耦合不成立。四步：先测对方此刻的结构（他已有的经验、可接住什么）；把要教的东西拆成"可被打扰的一小步"；设计反复的共同活动而非单次讲解；以"他做成了"验收并观察结构是否变。适用于课堂教学、带新人、家长辅导、培训设计、医患教育与康复指导。不适用于把"不能灌输"读成"讲解无用"。语言信号：「我讲了他就是不会」。英文触发：teaching as perturbation.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 2.4 节（现实启发）；4.3 适用场景
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapters VIII: Los fenómenos sociales and IX: Dominios lingüísticos y conciencia humana; education is a distiller's application, not a teaching procedure prescribed by the authors.
 tags: [psychology, maturana, education, teaching, design]
 related_skills: [cangjie-m283-trigger-not-instruct, cangjie-m283-knowing-is-effective-action, cangjie-m283-communication-no-transmission]
 ---
