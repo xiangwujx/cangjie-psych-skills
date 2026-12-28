@@ -3,7 +3,7 @@ name: cangjie-m270-lonely-constructivist-critique
 description: |
   自己（或团队）"全靠摸索、拒绝请教"时使用：孤独的建构者批评——很多能力不是一个人独自建构出来的，而是先在人际协助中出现，再被个体内化；"我能不能独立完成"这个问题，常常应该改成"在谁的帮助下我能完成"。四步：确认当下任务；列出可能提供协助的人与工具；判"协助下能做但独立不能"的区间（这是最有效的学习区间）；设计一次"协助→撤除支持"的过渡。适用于学习规划、带新人、组织知识管理、个人"什么都要自己扛"的自省。不适用于必须独立完成的评估场景（那时确实要单人测），也不能把"求人"当永久依赖。语言信号：「我自己琢磨」「不想麻烦别人」「教了也学不会」。英文触发：guided participation, scaffolding。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 全书（社会互动与维果茨基比较属于外部理论补充，非本书原著章节）
+source_chapter: 无直接原著章节（社会互动与维果茨基比较属于外部理论补充）
 tags: [critique, learning, collaboration, management, development]
 related_skills: [cangjie-m270-optimal-gap-inverted-u, cangjie-m270-three-controversy-sorting, cangjie-m270-seven-element-gap-model]
 ---
