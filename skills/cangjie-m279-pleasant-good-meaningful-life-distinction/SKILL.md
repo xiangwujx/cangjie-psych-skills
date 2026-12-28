@@ -3,7 +3,7 @@ name: cangjie-m279-pleasant-good-meaningful-life-distinction
 description: |
   当你需要区分愉悦生活、良好生活与有意义生活，或在成就和快乐之外追问人生目的及公共贡献。语言信号：「做得不错但没有意义」「怎样找到人生目的」「意义是不是必须来自宗教」「如何把优势用于更大的事业」。适用于价值澄清、人生规划和优势应用；不以意义感证明目标在伦理上正当。英文触发：pleasant life; good life; meaningful life; meaning and purpose.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
-source_chapter: Chapter 13: Reprise；Chapter 14: Meaning and Purpose
+source_chapter: Chapter 13: Reprise and Summary；Chapter 14: Meaning and Purpose
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
 related_skills: [cangjie-m279-job-career-calling-work-recrafting, cangjie-m279-love-relationships-strengths-attachment, cangjie-m279-parenting-child-strengths-family-review]
 ---
