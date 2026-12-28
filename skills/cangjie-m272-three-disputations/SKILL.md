@@ -2,8 +2,8 @@
 name: cangjie-m272-three-disputations
 description: |
   要驳倒一句"必须"却总变成吵架时使用：三种火力驳斥——逻辑驳斥问"从'我希望'能推出'必须'吗"（打推理跳跃）、实证驳斥问"有证据支持这条规则吗、反证是什么"（打事实基础）、功能驳斥问"照它活，我得到什么、失去什么"（打实用后果）。三问缺一就漏。四步：先判这句的毛病在哪（推理/事实/后果）；按病选火力；三问都问一遍再定；对固执的人优先用功能驳斥。适用于自助与咨询作业、说服固执的人、写反驳论证、以及会议中拆"我们必须要……"。不适用于只求赢得辩论，也不能把驳斥变成对人身的否定。语言信号：「我跟他说了他不听」「怎么讲道理都没用」。英文触发：logical empirical functional disputation。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 表 3-1 三种驳斥；第 3 节模型五；表 4-1
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 3: Theory; Chapter 4: The Therapy Process (disputing irrational beliefs)
 tags: [psychology, cbt, argumentation, communication, method]
 related_skills: [cangjie-m272-find-the-must-sentence, cangjie-m272-abcde-write-correctly, cangjie-m272-collective-b-dispute]
 ---
