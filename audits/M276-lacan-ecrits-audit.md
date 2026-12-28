@@ -78,3 +78,50 @@
 - 现有21张Skill均已提供对应法文篇名，但仍需逐张核对法文标题拼写、发表年份、篇章语境和关键术语。
 - 911页馆藏记录与扫描本目录页码923存在差异；在具体页码引用时必须注明所用扫描本或馆藏版，不混用页码。
 - 现有Skill多为概念阅读与分析启发式，不构成诊断或治疗技术。所有应用示例应明确为现代构造示例，不能冒充拉康原文案例。
+
+
+## 六、21张Skill法文锚点与结构验收（2026-12-28）
+
+### 21张Skill与法文原著篇名
+
+1. mirror-stage-identification — Le stade du miroir comme formateur de la fonction du Je… (1949)；L'agressivité en psychanalyse (1948)
+2. imaginary-aggressivity — L'agressivité en psychanalyse (1948)；Le stade du miroir… (1949)
+3. speech-language-field — Fonction et champ de la parole et du langage en psychanalyse (1953)
+4. signifier-chain-reading — L'instance de la lettre dans l'inconscient ou la raison depuis Freud (1957)；Fonction et champ… (1953)
+5. unconscious-signifier-structure — L'instance de la lettre… (1957)；Position de l'inconscient (1964)
+6. need-demand-desire — Subversion du sujet et dialectique du désir… (1960)；La direction de la cure… (1958)
+7. subject-desire-graph — Subversion du sujet et dialectique du désir… (1960)
+8. transference-structure — Intervention sur le transfert (1951)；La direction de la cure… (1958)
+9. direction-of-treatment-ethics — La direction de la cure et les principes de son pouvoir (1958)
+10. cure-variants-boundary — Variantes de la cure-type (1955)
+11. psychosis-foreclosure-boundary — D'une question préliminaire à tout traitement possible de la psychose (1957–1958)
+12. logical-time-decision — Le temps logique et l'assertion de certitude anticipée : un nouveau sophisme (1945)
+13. psychic-causality-levels — Propos sur la causalité psychique (1946)
+14. purloined-letter-structure — Le séminaire sur «La lettre volée» (séminaire 1955 ; publication 1956)
+15. phallus-signification-critical — La signification du phallus (1958)；Propos directifs pour un congrès sur la sexualité féminine (1960)
+16. negation-and-return — Introduction au commentaire de Jean Hyppolite sur la «Verneinung» de Freud (1954)；Réponse au commentaire… (1954)
+17. science-truth-subject — La science et la vérité (1965)
+18. kant-sade-paradox — Kant avec Sade (1963)
+19. criminology-social-structure — Introduction théorique aux fonctions de la psychanalyse en criminologie (1950)
+20. psychoanalytic-institution-training — Situation de la psychanalyse et formation du psychanalyste en 1956 (1956)；La psychanalyse et son enseignement (1957)
+21. registers-source-boundary — Propos sur la causalité psychique (1946)；Fonction et champ… (1953)；后期三界系统化标记为超出本书单篇证据范围。
+
+### 已完成
+- 21张Skill的source_book统一锁定为1966年法文版，source_chapter统一使用法文篇名和原始年份。
+- 21张A1标题统一改为“概念应用示例”，明确步骤和场景为蒸馏者操作化，不是拉康原著案例或标准临床流程。
+- 21张卡均保留R、I、A1、A2、E、B与审计信息；related_skills均指向catalog实际存在的M276条目，无悬空引用。
+- 保留各卡已有的重要边界：精神分析概念不等于现代实验心理学已证实机制；不得非专业诊断；不得把后期研讨班理论无标记地回投到早期文本。
+
+### 索引一致性
+- catalog.json：21张。
+- SKILL-INDEX.md：21张。
+- README.md：21张。
+- SKILL-INDEX与catalog集合一致：true。
+- README与catalog集合一致：true。
+
+### 版本与页码边界
+馆藏记录确认1966年第一版911页；可检索法文扫描本标题页标注Seuil 1966及ISBN 2-02-002752-6，目录页码到923。两者页码不一致，现阶段统一以法文篇名和原始年份为锚点；如引用页码，必须注明具体使用的扫描本/馆藏版，不能混用。
+
+## 七、M276当前验收状态
+
+M276的版本身份、法文篇名锚点、21张Skill的来源字段和应用示例边界已完成第一轮校正，内部索引与互链检查通过。尚未逐篇核对所有21篇的全部法文正文，因此不宣称整本文集逐页核验完成；后续按原著篇章逐项抽查关键理论主张，优先处理会造成概念误用的项目。
