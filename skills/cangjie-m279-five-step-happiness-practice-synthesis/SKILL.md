@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-five-step-happiness-practice-synthesis
 description: |
-  当你需要把《真实的幸福》的多个章节转成可执行的个人发展计划，而不是只阅读概念时使用。语言信号：「“怎样把整本书变成计划”」「“从幸福公式到每天行动怎么做”」「“优势如何连接工作和意义”」。适用于个人发展计划；该五步流程属于蒸馏者整合，不是原著标准干预。 不替代临床诊断或独立伦理判断。英文触发：five step happiness practice synthesis.
+  当你需要把《真实的幸福》的多个章节转成可执行的个人发展计划，而不是只阅读概念时使用。语言信号：「“怎样把整本书变成计划”」「“从幸福公式到每天行动怎么做”」「“优势如何连接工作和意义”」。适用于个人发展计划；该五步流程属于蒸馏者整合，不是原著标准干预；不替代临床诊断或独立伦理判断。英文触发：five step happiness practice synthesis.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: 蒸馏者整合流程：综合Chapter 4–14；非Seligman原文程序
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -31,14 +31,10 @@ related_skills: [cangjie-m279-three-pillars-of-positive-psychology, cangjie-m279
 
 ### 案例 1：原著的章节结构（2002年原著材料）
 - **问题**：第四至第七章处理持续幸福及过去、未来、当下；第八至第十二章转向优势和工作、爱情、养育；第十四章讨论意义。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例 2：后设实践演练（蒸馏者构造，非原著案例）
 - **问题**：个人先记录幸福与生活领域，再选择一个优势活动，放入工作或关系场景，最后评估其可持续性和对他人的影响。此例为蒸馏者构造。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例使用纪律
@@ -55,7 +51,7 @@ related_skills: [cangjie-m279-three-pillars-of-positive-psychology, cangjie-m279
 - “怎样把整本书变成计划”
 - “从幸福公式到每天行动怎么做”
 - “优势如何连接工作和意义”
-- 英文触发：five step happiness practice synthesis；authentic happiness；positive psychology。
+- 英文触发：five step happiness practice synthesis。
 
 ### 与相邻 skill 的区分
 
