@@ -3,7 +3,7 @@ name: cangjie-m270-repeat-then-vary
 description: |
   判断"练够了没有"时使用：重复与变式交替——只重复，格式僵化；只变式，格式不稳。皮亚杰的三级循环正是二者交替：先让结果再出现（重复），再变着花样做（变式）。四步：定一个最小动作；重复到稳定（第二次第三次还成）；变式（换对象、换角度、换材料）；概括出一句"原则"。适用于技能训练、教学巩固、内容创作套路化、产品功能复用判断。不适用于需要一次成型的场合（如应急），也不能用"多练就好"掩盖方法错误。语言信号：「练了多少遍还是不熟」「换个场景就不会了」「太套路了没新意」。英文触发：repetition and variation。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 3 节一第二段；第 4 节一要素六；第 4 节二其三
+source_chapter: 第五章：第五阶段——三级循环反应与主动实验
 tags: [learning, practice, creativity, teaching, method]
 related_skills: [cangjie-m270-optimal-gap-inverted-u, cangjie-m270-seven-element-gap-model, cangjie-m270-three-level-circular-reaction]
 ---
