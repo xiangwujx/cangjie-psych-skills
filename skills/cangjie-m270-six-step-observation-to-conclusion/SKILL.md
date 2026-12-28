@@ -103,7 +103,7 @@ related_skills: [cangjie-m270-failure-locates-structure, cangjie-m270-capability
 - **观察者效应**（第 6 节谬误二）。
 - **样本外推**（第 6 节谬误三）。
 
-### 作者的盲点 / 时代局限
+### 理论边界与后续讨论
 
 - 小样本补偿手段为"比一致性"（第 5 节一 5）。
 - 无统计检验。
