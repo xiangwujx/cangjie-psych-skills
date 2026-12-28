@@ -1,9 +1,9 @@
 ---
 name: cangjie-m283-organization-vs-structure
 description: |
-  当你需要区分一个系统作为某类统一体必须维持的关系，与它在某一时刻由哪些具体组分实现时使用。语言信号：「换了组成部分还是同一个系统吗」「什么变化会破坏系统身份」「组织和结构有什么区别」。适用于生命系统分析、产品架构、制度比较和系统设计；不把“组织”误解为超越物质的本质。英文触发：organization vs structure; system identity; structural change.
-source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (Editorial Universitaria / OEA, 1984); English auxiliary translation: *The Tree of Knowledge* (Shambhala, 1987; revised 1992).
-source_chapter: Spanish Chapter II: La organización de lo vivo (English auxiliary mapping: Chapter 2, The Organization of Living Things).
+  当你需要区分一个系统作为某类统一体必须维持的关系，与它在某一时刻由哪些具体组分及关系实现时使用。语言信号：「换了组成部分还是同一个系统吗」「什么变化会破坏系统身份」「组织和结构有什么区别」。适用于生命系统分析、产品架构、制度比较和系统设计；不把“组织”误解为超越物质的本质。英文触发：organization vs structure; system identity; structural change.
+source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (1984); Spanish text checked against Lumen / Editorial Universitaria 2003 edition, ©1984.
+source_chapter: Spanish Chapter II: La organización de lo vivo.
 tags: [organization, structure, system-identity, autopoiesis, systems-theory]
 related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-trigger-not-instruct, cangjie-m283-three-misreadings]
 ---
@@ -12,14 +12,16 @@ related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-trigger-not-instru
 
 ## R — 原著依据 (Reading)
 
-Maturana与Varela在西班牙语第II章区分**组织（organization）**与**结构（structure）**：
+Maturana与Varela在西班牙语第II章“生命的组织”中区分**组织（organización）**与**结构（estructura）**：
 
-- **组织**：某一类统一体要被认作该类系统，组成部分之间必须维持的关系。
-- **结构**：某个具体统一体在特定时刻实际具有的组成部分及其关系；这些具体关系实现该系统的组织。
+- **组织**：一个统一体属于某一类系统所必须满足的关系；这些关系说明该类系统作为该类系统得以成立的条件。
+- **结构**：某个具体统一体在特定时刻实际具有的组分及其关系；这些具体组分和关系实现该系统的组织。
 
-组织说明系统身份所依赖的关系条件；结构说明这些关系由哪些具体组分、以何种方式实现。结构变化可以在组织得以维持时发生；若变化破坏了组织，原来的统一体就不再以原有方式存在。
+组织与结构不是两个分离的实体。组织关系必须通过某种具体结构实现；结构可以在组织得以维持时发生变化。若结构变化破坏了组织，该统一体就不再以原有方式存在，或转变为另一类统一体。
 
-组织不是脱离物质的“本质”，结构也不是表面装饰。两者都需要在具体系统中说明。
+对自创生单位而言，其组织是自创生组织；具体细胞结构则以当下的分子组分和相互作用实现这一组织。组织不是脱离物质的“本质”，结构也不是表面装饰。
+
+本卡依据西班牙语2003年Lumen／Editorial Universitaria版本核对第II章正文；该版版权页标注©1984。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -27,28 +29,29 @@ Maturana与Varela在西班牙语第II章区分**组织（organization）**与**�
 
 | 层次 | 核心问题 | 需要记录 |
 |---|---|---|
-| 组织 | 成为这一类系统必须维持哪些关系？ | 必要关系和组织条件 |
-| 结构 | 当前由哪些组分和具体关系实现？ | 组分、状态和关系配置 |
+| 组织 | 成为这一类系统必须维持哪些关系？ | 必要关系、关系约束和组织条件 |
+| 结构 | 当前由哪些组分和具体关系实现？ | 组分、状态、配置和相互作用 |
 
 ### 可迁移原则
 
 - 先确定系统身份依赖的组织关系，再讨论结构变化。
-- 同一组织可以由不同具体结构实现，但可能实现的结构受系统条件限制。
-- 结构变化不必然破坏系统身份；但变化若破坏组织，系统就可能解体或转变为另一类统一体。
+- 同一组织可由不同具体结构实现，但可实现的结构受系统条件限制。
+- 结构变化不必然破坏系统身份；变化若破坏组织，系统就可能解体或转变为另一类统一体。
+- 组织关系必须通过具体结构实现，不能把组织说成脱离物质的抽象本质。
 - 在社会和技术领域应用时，必须重新定义“组分”和“组织关系”，不能照搬生物学判据。
 
 ## A1 — 原著中的理论场景 (Past Application)
 
-### 案例：生命组织与具体结构（西班牙语Chapter II）
+### 案例：生命组织与具体结构（Chapter II）
 
 - **问题**：生命体的组成部分持续变化时，什么使其仍作为一个生命单位存在？
-- **原著依据**：第II章通过组织与结构的区分，说明生命单位的身份条件与具体实现不同。
+- **原著依据**：第II章通过组织与结构的区分，说明生命单位的身份条件与具体实现不同；自创生组织由具体的分子网络和边界关系实现。
 - **方法论意义**：研究生命系统时，需要区分维持生命组织的关系和当下的物质组成。
-- **边界**：旧卡中的抽水马桶、软件架构等例子属于蒸馏者类比，不是作者原著案例。
+- **边界**：组织维持不等于所有组分保持不变；结构变化也不自动意味着系统身份改变。
 
 ### 蒸馏者类比：软件接口与实现
 
-软件系统可以在不改变外部接口和核心依赖关系的情况下替换内部实现；但如果关键关系被破坏，系统功能或身份就可能改变。这个类比只用于帮助理解，不能直接证明生物组织与软件架构具有相同的组织条件。
+软件系统可以在不改变某些核心关系的情况下替换内部实现；但如果关键关系被破坏，系统功能或身份就可能改变。这个类比只用于帮助理解，不能直接证明生物组织与软件架构具有相同的组织条件。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -56,6 +59,7 @@ Maturana与Varela在西班牙语第II章区分**组织（organization）**与**�
 2. 制度移植：哪些关系必须保留，哪些具体做法可以调整。
 3. 组织重构：结构调整是否破坏核心组织关系。
 4. 生命系统研究：组分变化与生命组织维持如何区分。
+5. 分析系统身份在长期变化中如何保持或发生转变。
 
 语言信号：
 - 「换了组成部分还是同一个系统吗」
@@ -65,9 +69,9 @@ Maturana与Varela在西班牙语第II章区分**组织（organization）**与**�
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-autopoiesis-judge`：自创生判定卡检查生产网络是否满足生命组织条件；本卡先澄清组织与结构的概念。
-- 与 `cangjie-m283-trigger-not-instruct`：扰动卡解释结构如何约束变化；本卡说明结构和组织的区别。
-- 与 `cangjie-m283-three-misreadings`：误读卡纠正把组织当成超验本质的误解。
+- cangjie-m283-autopoiesis-judge：自创生判定卡检查生产网络是否满足生命组织条件；本卡先澄清组织与结构的概念。
+- cangjie-m283-trigger-not-instruct：扰动卡解释结构如何约束变化；本卡说明结构和组织的区别。
+- cangjie-m283-three-misreadings：误读卡纠正把组织当成超验本质的误解。
 
 ## E — 可执行步骤 (Execution)
 
@@ -96,7 +100,7 @@ Maturana与Varela在西班牙语第II章区分**组织（organization）**与**�
    - 完成标准：结论附带具体关系证据。
    - 判停条件：把组织当成不可改变的本质，或把任何结构变化都说成无关紧要时，重新审查。
 
-**整卡完成标准**：组织关系、当前结构、变化影响和系统身份判断相互对应。
+**最终交付物**：一份组织—结构对照表，包含系统单位、必要关系、当前组分、结构变化和身份判断。
 
 ## B — 边界 (Boundary) ★
 
@@ -119,16 +123,17 @@ Maturana与Varela在西班牙语第II章区分**组织（organization）**与**�
 - **组织与本质**：组织是系统关系条件，不是超验实体。
 - **结构与表象**：结构是具体组分和关系，不是外部包装。
 - **类型与实例**：组织与结构的区分涉及系统的实际组织关系，不只是逻辑分类。
+- **组织维持与组分不变**：组织可以在结构变化中维持，不要求每个组分保持不变。
 
 ## 相关 skills
 
-- uses-concepts: `cangjie-m283-autopoiesis-judge`
-- related-to: `cangjie-m283-trigger-not-instruct`
-- clarified-by: `cangjie-m283-three-misreadings`
+- uses-concepts: cangjie-m283-autopoiesis-judge
+- related-to: cangjie-m283-trigger-not-instruct
+- clarified-by: cangjie-m283-three-misreadings
 
 ## 审计信息
 
-- **原著依据**：西班牙语Chapter II；英译本Chapter 2辅助对照。
+- **原著依据**：西班牙语第II章“La organización de lo vivo”；已用完整西班牙语2003年版核对organización与estructura的定义。
 - **方法归属**：五步判断流程和软件类比为蒸馏者操作化。
-- **证据边界**：1984年西班牙语全文未取得；具体定义按英译本辅助核对，西班牙语措辞待核。
+- **证据边界**：完整核对本为Lumen／Editorial Universitaria 2003年西班牙语版，版权页标注©1984；未取得1984年首版扫描。
 - **修订时间**：2026-12-29
