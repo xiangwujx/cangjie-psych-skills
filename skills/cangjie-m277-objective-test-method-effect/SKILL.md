@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-objective-test-method-effect
 description: |
-  当你把客观测验分数直接解释为人格本身，忽略任务内容和仪器影响。 使用本技能：客观人格测验：检查任务与工具带来的方法效应。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“客观测验也会有工具效应吗”」「“测验表现是否等于人格”」「“任务难度会污染分数吗”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：objective test method effect.
+  使用行为任务或客观测验测量人格时，担心分数受题目、仪器、施测条件或策略影响时使用：客观测验方法效应审查。拆解任务要求，检查工具与情境效应，再用独立证据验证。适用于测验开发和结果解释。不适用于把任务表现直接等同人格。语言信号：「这测出来的是人格还是做题能力」。英文触发：objective test method effect.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 5 — The Techniques of Objective Personality Measurement (pp.103–131); Chapter 6 — Finer Issues in Personality Measurement: States, Instruments, Roles (pp.132–143)
 tags: [psychology, cattell, personality, measurement, methodology]
