@@ -2,7 +2,7 @@
 name: cangjie-m282-conspec-conlern-relay
 description: |
   争论"人到底是先天还是后天"时使用：CONSPEC／CONLERN 接力模型——面孔定向可由先天引导机制（CONSPEC）点火，再由经验驱动的学习机制（CONLERN）接管；先天与学习不是争同一段赛道，而是接力队员：一个负责引导，一个负责接棒。四步：找出这项能力有没有"点火装置"（出生即可用的偏好或反射）；找出接棒期（经验开始塑造的年龄）；判断当前处在哪一棒；按棒次给不同支持（点火期给合适刺激，接棒期给丰富互动）。适用于婴儿养育、早教课程设计、天赋与训练之争、招聘中的"是否可培养"判断。不适用于把接力当固定分段。语言信号：「要么天生要么练」。英文触发：conspec and conlern.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 5 章；第 3 节
 tags: [psychology, johnson, nature-nurture, face, infancy]
 related_skills: [cangjie-m282-three-views-triage, cangjie-m282-top-heavy-debate, cangjie-m282-interactive-specialization]
