@@ -1,130 +1,134 @@
 ---
 name: cangjie-m283-autopoiesis-overreach
 description: |
-  当有人把"自创生""自我生产""闭环"这类生物学概念搬到公司、城市、社会、平台、AI 系统上，并当作字面结论时使用：越界检查——自创生是分子层面的组织方式；马图拉纳本人晚年反复强调它是误用；社会系统没有由内部过程生产的边界，成员也不是由系统生产的组分；明格斯据此论证社会自创生只能是隐喻。四步：查三条硬条件（组分自产、边界自产、以自我维持为运作目标）；缺几条就降为隐喻；若仍要用，标明它借来的是哪个启发；不要让它承担因果结论。适用于管理学借词、组织理论、平台生态学、系统论热词、咨询话术。不适用于把生物学概念一律拒之门外。语言信号：「公司就是一个自创生系统」。英文触发：autopoiesis overreach.
-source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
-source_chapter: External debate: Maturana (2002) and Mingers (1995/2002); related original context: Spanish Chapter II, La organización de lo vivo.
-tags: [psychology, maturana, boundary, metaphor, organization]
-related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-organization-vs-structure, cangjie-m283-ai-autonomy-ruler]
+  当你判断“公司、社会、组织、城市或制度是否具有自创生性”时，需要区分生物学原义、Maturana对社会现象的解释与Luhmann等人的社会系统扩展时使用。语言信号：「社会系统能否自创生」「组织是不是生命体」「Luhmann把自创生用于社会是否合理」。适用于系统理论、组织研究和社会理论比较；不预设所有扩展都是错误或正确。英文触发：social autopoiesis; Luhmann; autopoiesis in organizations.
+source_book: External debate related to Maturana & Varela, *El árbol del conocimiento* (1984): Maturana (1980), “Man and Society”; Maturana (2002), “Autopoiesis, Structural Coupling and Cognition”; Mingers (2002), “Can Social Systems Be Autopoietic? Assessing Luhmann's Social Theory”.
+source_chapter: Related original context: Spanish Chapter VIII, Los fenómenos sociales; social-system extension is a later theoretical debate, not a separate chapter in the 1984 book.
+tags: [autopoiesis, social-systems, Luhmann, Maturana, systems-theory, concept-boundary]
+related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-structural-coupling, cangjie-m283-ai-autonomy-ruler, cangjie-m283-adaptivity-patch]
 ---
 
-# 好用的词，别当结论用
+# 自创生的社会系统扩展：区分生物学原义与社会理论
 
-## R — 原文 (Reading)
+## R — 理论依据 (Reading)
 
-> **马图拉纳本人晚年反复强调，自创生是分子层面的组织方式；社会系统不是自创生统一体，把这一概念用于社会学是误用。**（7.3；马图拉纳〈Autopoiesis, Structural Coupling and Cognition〉, 2002【卷期页码待核实】）
->
-> **明格斯**：社会系统并不满足自创生的严格条件（没有自我生产的统一"边界"、成员不是由系统生产的组分），故自创生在社会理论中的应用只能作**隐喻**。（〈Can Social Systems Be Autopoietic?〉, 2002【待核实】）
->
-> 公司与城市：边界由法律与市场界定／行政划定，均非由内部过程网络生产；成员是人，不是由组织过程生产的组分。**可借用"自创生"作启发性隐喻，但不能作字面判定。**（4.5 场景三）
+Maturana与Varela在1984年原著第VIII章讨论社会现象，核心是有机体在反复互动中形成行为协调和结构耦合。该论述不能简单等同于“社会本身是一个生物学自创生单位”。
 
-— 7.3；4.5
+Maturana在1980年的“Man and Society”以及2002年的“Autopoiesis, Structural Coupling and Cognition”进一步强调自创生的生物学组织基础，并将社会现象理解为生命体之间的递归结构耦合。2002年文章明确将自创生的严格发生域限定在分子组织层面。
 
----
+与此同时，Luhmann将自创生概念扩展到社会系统，尤其强调沟通的自我再生产。Mingers（2002）专门批判性评估这一扩展，讨论原始生物学定义能否适用于社会系统，以及是否存在较弱的扩展版本。
+
+因此，本卡不把“社会系统自创生”判为一句话即可解决的问题，而是要求说明使用的是严格生物学定义、类比性应用，还是Luhmann式社会系统理论。
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**缺了"谁生产谁"，只剩一个漂亮的比方。**
+### 三种不同用法
 
-| 三条硬条件 | 公司／城市／平台 |
-|---|---|
-| 组分自产 | ✗（人不是被造的） |
-| 边界自产 | ✗（法律/行政划定） |
-| 自我为的 | 半（常混服务外部目标） |
+1. **严格生物学自创生**：系统通过分子生产网络再生产自身组分并实现边界。
+2. **Maturana式社会现象解释**：社会现象由生命体之间的结构耦合、行为协调和互动历史构成；社会不因此自动成为新的分子自创生单位。
+3. **Luhmann式社会系统扩展**：社会系统以沟通为基本操作，讨论沟通如何递归地再生产沟通；这是理论扩展，不等于生物学原义的直接应用。
 
-两条纪律：
-- **隐喻可用，结论不可**。借它的"启发"，不借它的"因为所以"。
-- **越界者往往是原作者之外的人**。这条最该记住：马图拉纳自己反对社会自创生。
+### 判断时必须问
 
----
+- 分析单位是什么：个体生命体、组织、互动网络还是沟通系统？
+- 系统“生产”的究竟是什么：分子组分、行为协调、沟通事件还是制度规则？
+- 系统边界如何形成和维持？
+- 这种用法是严格定义、结构类比还是理论扩展？
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 外部理论案例 (Past Application)
 
-### 案例：卢曼的社会系统理论（下游，7.3）
-- **问题**：把"自创生"改造成"沟通自我再生产"。
-- **方法论的使用**：明格斯按三条硬条件逐项检验。
-- **结论**：社会系统不满足严格条件，只能作隐喻。
-- **结果**：形成一场持续二十年的跨学科争论，本书被追认为源头——但源头本人不认这个用法。
+### 案例：Luhmann的社会系统理论与Mingers批评
 
----
+- **问题**：社会系统能否按原始自创生定义理解？
+- **理论背景**：Luhmann把自创生概念用于社会系统，以沟通的递归再生产作为核心。
+- **批判性评估**：Mingers（2002）从原始生物学定义出发，分析社会系统是否满足自我生产和边界等条件，并讨论是否存在较弱版本。
+- **结论**：社会系统扩展需要明确说明“自我生产”的对象和边界，不能只因组织能够持续运行就判定为自创生。
+- **边界**：Mingers的论文是对Luhmann的批判性评估，不应简化为“所有社会应用都只是隐喻”的单一结论。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
-### 用户会在什么情境下需要此 skill？
+1. 公司或组织被称为“自创生系统”。
+2. 讨论Luhmann社会系统理论是否延伸了自创生。
+3. 判断社会、法律、经济或文化系统的“自我再生产”是否符合严格生物学定义。
+4. 分析AI平台、在线社群或制度网络是否可作自创生类比。
 
-1. 管理学与咨询话术：把公司说成"活的系统"。
-2. 组织理论：用自创生解释"制度为什么改不动"。
-3. 平台生态：把平台说成"自我再生产的有机体"。
-4. 系统论热词：韧性、涌现、闭环被随意堆叠。
-5. 教学：讲清"概念迁移"与"概念越界"的界线。
-
-### 语言信号（出现这些就应激活）
-
-- 「公司就是一个自创生系统」「组织像细胞一样」
-- 「它有自我再生的能力」
-- 英文：the organization is autopoietic
+语言信号：
+- 「社会系统能否自创生」
+- 「组织是不是生命体」
+- 「Luhmann把自创生用于社会是否合理」
+- 英文：social autopoiesis; Luhmann; autopoiesis in organizations.
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-autopoiesis-judge` 的区别：那张给三问；这张专治把三问答案硬套到社会层。
-- 与 `cangjie-m283-organization-vs-structure` 的区别：那张讲身份；这张讲适用范围。
-- 与 `cangjie-m283-ai-autonomy-ruler` 的区别：那张用在人工系统上。
-
----
+- 与 `cangjie-m283-autopoiesis-judge`：自创生判定卡检验严格定义；本卡讨论概念向社会系统的扩展。
+- 与 `cangjie-m283-structural-coupling`：结构耦合卡解释个体间互动；本卡区分互动网络与社会系统理论。
+- 与 `cangjie-m283-ai-autonomy-ruler`：AI卡分析当代技术系统；本卡提供社会系统概念扩展的背景。
 
 ## E — 可执行步骤 (Execution)
 
-1. **抓越界句**：把"X 是自创生系统"这句抄下来。
-   - 完成标准：一句原话。
-2. **查组分**：X 的组分由 X 自己的过程生产吗？
-   - 完成标准：是/否＋理由。
-3. **查边界**：X 的边界由谁划定？
-   - 完成标准：一句。
-4. **降级**：缺条件→改为"借用其 X 面作隐喻"。
-   - 完成标准：一句改写，指明借的是哪一面。
-5. **禁承担因果**：删掉所有以该隐喻为前提的因果结论。
-   - 完成标准：删改记录。
-6. **复查**：是否因噎废食。
-   - 判停条件：开始说"生物学概念不能用于社会" → 停，回到第 4 步（隐喻可用）；若隐喻被反复用来论证资源分配 → 停。
+1. **界定理论用法**
+   - 标记使用的是严格生物学自创生、Maturana式社会耦合还是Luhmann式社会系统扩展。
+   - 完成标准：用法和理论来源明确。
+   - 判停条件：只使用“自创生”一词而不说明含义时，不进入结论判断。
 
----
+2. **确定分析单位**
+   - 明确分析的是生命个体、组织、互动网络还是沟通系统。
+   - 完成标准：系统边界与组成关系可描述。
+   - 判停条件：分析单位在论证中不断切换时，暂停判断。
+
+3. **识别再生产对象**
+   - 说明系统持续再生产的是分子组分、行为协调、沟通事件还是制度规则。
+   - 完成标准：再生产机制有具体操作定义。
+   - 判停条件：只说“系统维持自己”而未说明维持什么时，不称为自创生。
+
+4. **检查边界与组成**
+   - 判断边界由内部操作实现还是由外部法律、管理或观察者划定。
+   - 完成标准：边界生成和维持方式有证据。
+   - 判停条件：外部划定边界被直接写成系统自创生边界时，修正论证。
+
+5. **给出限定结论**
+   - 区分严格成立、类比性使用、理论扩展和证据不足。
+   - 完成标准：结论明确标注理论传统和适用范围。
+   - 判停条件：未说明扩展条件就把社会系统等同生物体时，停止该类比。
+
+**整卡完成标准**：明确概念用法、分析单位、再生产对象、边界机制和理论扩展的证据条件。
 
 ## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 
-- 用它否定一切跨学科借词（借词是思想史常态）。
-- 用它为组织的封闭化、官僚化辩护（书里明列此误用）。
-- 用它把"成员"降格为"组分"（这遮蔽人的自主性、权力与利益冲突）。
-- 在需要实务判断时停在"这只是隐喻"。
+- 预先断言Luhmann的扩展必然错误或必然正确。
+- 把社会互动和组织持续运行直接等同生物学自创生。
+- 把Maturana对社会现象的结构耦合分析简化成“社会没有结构”。
+- 把Mingers的批评概括成未经核对的单一结论。
 
-### 作者在书中警告的失败模式
+### 本卡应防止的失败模式
 
-- **"把自创生推广到社会、组织与人工智能系统"列为解析者"暂不接受"**（4.6）。
-- **"若把组织视作自创生系统，就会把'成员'降格为'组分'，遮蔽人的自主性、权力与利益冲突"**（4.5 场景三失效处）。
-- **"用'自创生'为组织的官僚化、封闭化辩护（把'操作闭合'误作'拒绝交流'）"**（4.1 常见误用）。
-
-### 作者的盲点 / 时代局限
-
-- 马图拉纳 2002 年的限定散见访谈与文集，未形成系统方法论（7.3 注）。
-- 对"部分自创生"这类门槛情形未给判据（4.5 场景二失效处）。
+- 将生物学定义和社会系统理论混为一谈。
+- 忽略“生产对象”和“系统边界”的差异。
+- 把理论类比写成字面生物学事实。
+- 把争论双方的论证压缩成“是／不是”的简单裁决。
 
 ### 容易混淆的邻近方法论
 
-- 与「隐喻分析（Lakoff）」互补：那给隐喻识别，本 skill 给越界判定。
-- 与「机制迁移的相似性论证」互补：那问"结构是否同构"，本 skill 问"条件是否满足"。
-- 与「卢曼系统论」并立：那是另一套理论构造，不能追溯为本书的结论（4.5 场景三）。
-
----
+- **结构耦合与自创生**：个体之间存在结构耦合，不意味着它们构成一个新的自创生单位。
+- **社会再生产与分子生产**：制度或沟通的再生产不自动满足生物学组分生产条件。
+- **理论扩展与概念误用**：扩展需要明确映射规则和限制，不宜仅凭词语相同判定。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m283-autopoiesis-judge`（三问）
-- composes-with: `cangjie-m283-organization-vs-structure`（身份）
-- composes-with: `cangjie-m283-ai-autonomy-ruler`（人工系统）
+- uses-strict-definition: `cangjie-m283-autopoiesis-judge`
+- uses-interaction-concept: `cangjie-m283-structural-coupling`
+- applied-to-ai: `cangjie-m283-ai-autonomy-ruler`
+- contrasts-with: `cangjie-m283-adaptivity-patch`
 
 ## 审计信息
-- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（7.3 马图拉纳与明格斯两条具名反方；4.5 场景三成立条件与失效处；4.6"暂不接受"栏；4.1 常见误用）／V2 ✓（可外推至管理话术、组织理论、平台生态、系统论热词、教学）／V3 ✓（"抓越界句＋查组分＋查边界＋降级＋禁承担因果"，与"公司像细胞"相比给边界）
-- **证据边界说明**：马图拉纳 2002 与明格斯 2002 的卷期页码在解析稿中均标【待核实】；中译为解析稿自译
-- **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **原著背景**：Maturana & Varela (1984), Spanish Chapter VIII: Los fenómenos sociales.
+- **外部来源**：
+  - Maturana, H. R. (1980). “Man and Society”, in Benseler, Hejl & Köck (eds.).
+  - Maturana, H. R. (2002). “Autopoiesis, Structural Coupling and Cognition”, *Cybernetics & Human Knowing*, 9(3–4), 5–34.
+  - Mingers, J. (2002). “Can Social Systems Be Autopoietic? Assessing Luhmann's Social Theory”, *The Sociological Review*, 50(2), 278–299. DOI: 10.1111/1467-954X.00367.
+- **方法归属**：三种用法分类与五步审查为蒸馏者工具。
+- **证据边界**：Maturana 2002与Mingers 2002均为外部后续论述，不归入1984原著。
+- **修订时间**：2026-12-29
