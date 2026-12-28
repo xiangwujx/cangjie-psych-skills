@@ -2,7 +2,7 @@
 name: cangjie-m282-pruning-window
 description: |
   要解释"为什么某些经验在某段时间更有效"、或设计训练窗口与课程排期时使用：有选择的修剪与时序——突触与联结先过量增殖、再被活动依赖地淘汰，塑造功能区域边界；修剪与髓鞘化有时序，为可塑性窗口提供"生物节律"，但这个节律只是节奏参考，不是教学日程表。四步：分清"增殖期、修剪期、稳定期"各在做什么；找出该能力的时序材料（组织学或成像）；判断经验在哪一段最划算；设定"窗口内高质供给＋窗口后维持"的双段计划。适用于早教与语言学习、乐器与运动训练、康复时机、教育排课、产品引导设计。不适用于把修剪时序当精确日程。语言信号：「错过就学不会了」。英文触发：selective pruning windows.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 4 章；第 10 章"有选择的修剪"节
 tags: [psychology, johnson, pruning, myelination, timing]
 related_skills: [cangjie-m282-sensitive-period-three-layer-gap, cangjie-m282-education-target-interaction, cangjie-m282-interactive-specialization]
