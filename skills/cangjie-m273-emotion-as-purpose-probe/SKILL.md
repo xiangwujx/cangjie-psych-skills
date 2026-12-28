@@ -2,8 +2,8 @@
 name: cangjie-m273-emotion-as-purpose-probe
 description: |
   情绪反复出现、却总被当成"我又失控了"时使用：情绪功能三问——先别问"我怎么又这样"，而问三件事：它在什么场合出现？它替你达成了什么（控制、求助、回避决断、免除表现）？代价是什么？情感强度与对象选择，通常暴露当事人想达成什么。四步：抓一次具体事件；答三问；给出一条非工具化解释（它也可能只是反应）；定一个替代手段。适用于家庭与职场的情绪博弈、亲子对抗、伴侣争吵、以及自我觉察。不适用于把创伤反应一律工具化，也不能用"你是在操纵"否定他人的真实痛苦。语言信号：「我一说就哭」「每次都在同一处爆」。英文触发：what is this emotion doing.
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第 2.3 节模型五；论点五；第 2.4 节第三步
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第四编：对人生的挑战—（四）行动与情感；候选原作：Menschenkenntnis, Die Lehre vom Charakter, V. Kapitel — Die Affekte；The Science of Living, Chapter VI — Attitudes and Movements（主题对应，未逐段确认）
 tags: [psychology, adlerian, emotion, communication, method]
 related_skills: [cangjie-m273-emotion-tool-but-real, cangjie-m273-same-spot-explosion-pattern, cangjie-m273-mind-body-one-process]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-emotion-tool-but-real, cangjie-m273-same-spot-expl
 # 别问"我怎么又这样"，问"它在替我做什么"
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **模型五**：**情感有其使用场合与功能：愤怒用于夺取控制、悲伤与眼泪用于获取支持、焦虑用于推迟决断、羞怯用于免除表现；情感强度与对象选择，暴露当事人想达成什么；情感亦可被习惯化，成为固定的人际策略**。失效条件：**创伤反应与神经生理机制有独立作用，不可一律工具化解读**。常见误用：**把对方的痛苦读成操纵，从而否定其真实感受，这是本书最危险的误用**。（第 2.3 节）
 >
@@ -40,6 +42,8 @@ related_skills: [cangjie-m273-emotion-tool-but-real, cangjie-m273-same-spot-expl
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：汇报前焦虑的职员（第 2.3 节迁移演示一）
 - **问题**：焦虑总在汇报前爆发。
