@@ -92,6 +92,6 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-soc
 - audited-by: cangjie-m274-observation-to-hypothesis
 
 ## 审计信息
-- **三重验证**：V1 ✓（第一编第二章，英文译本页24–25）／V2 ✓（家庭、团队、组织和社会关系分析）／V3 ✓（情境解释与责任判断分离）
-- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
+- **三重验证**：V1 ✓（II. Kapitel. Soziale Beschaffenheit des Seelenlebens；德文第三版1929，初版1927）／V2 ✓（家庭、团队、组织和社会关系分析）／V3 ✓（情境解释与责任判断分离）
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
