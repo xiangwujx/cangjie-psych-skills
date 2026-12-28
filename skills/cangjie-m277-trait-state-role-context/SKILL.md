@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-trait-state-role-context
 description: |
-  当你一个人因一次情绪波动或角色行为被评价为性格改变。 使用本技能：人格判断：区分特质、心境与社会角色。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“这是特质还是状态”」「“角色改变了行为吗”」「“一次情绪能代表人格吗”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：trait state role context.
+  一个人因一次情绪波动或角色行为被评价为“性格变了”时使用：特质、状态与社会角色区分。比较跨时间稳定性、短期状态变化和角色要求，避免把一次表现归因为人格。适用于教育、组织和人格测量。不适用于替代临床评估。语言信号：「一次情绪能代表人格吗」「换了岗位就变了」。英文触发：trait state role context.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 2 — The Formation of Personality by Environment and Heredity (pp.26–28); Chapter 6 — Finer Issues in Personality Measurement: States, Instruments, Roles (pp.132–163)
 tags: [psychology, cattell, personality, measurement, methodology]
