@@ -97,7 +97,7 @@ related_skills: [cangjie-m270-optimal-gap-inverted-u, cangjie-m270-seven-element
 - **同化不是"记忆"**（第 3 节表 3）。
 - **阶段实体化**（第 6 节谬误四）。
 
-### 作者的盲点 / 时代局限
+### 理论边界与后续讨论
 
 - 未讨论反馈质量与指导强度。
 - 变式的"度"未量化。
