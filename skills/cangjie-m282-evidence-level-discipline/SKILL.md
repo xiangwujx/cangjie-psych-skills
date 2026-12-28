@@ -2,7 +2,7 @@
 name: cangjie-m282-evidence-level-discipline
 description: |
   引用教科书或综述来支撑强主张时使用：教材的证据分级纪律——教科书文体为求流畅会放大结论、压缩不确定性，把有争议的推断写成定论；使用时应自行补上被压缩的证据等级（样本多大、有无独立重复、是机制推断还是行为证据）。四步：找出该句在书里是什么身份（章题、正文断言、还是作者展望）；查它背后的原始研究；判断证据强度（小样本/无重复/推断）；把引用改写为与证据相称的强度。适用于写论文与报告、做课件、政策论证、讲书与科普、投资与决策引用。不适用于用"证据不足"拒绝一切二手综合。语言信号：「书上说」。英文触发：textbook evidence levels.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 5.3 节；第 7.2 节前提审计五
 tags: [psychology, johnson, evidence, citation, textbook]
 related_skills: [cangjie-m282-sensitive-period-three-layer-gap, cangjie-m282-textbook-edition-awareness, cangjie-m282-premise-audit-brain-development]
