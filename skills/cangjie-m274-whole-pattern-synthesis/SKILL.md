@@ -2,8 +2,8 @@
 name: cangjie-m274-whole-pattern-synthesis
 description: |
   当某个行为、情绪或症状被孤立解释，或需要把童年经验与成年表现放在同一条时间线上时使用。语言信号：「不能只看这一件事」「他一直有同一种模式」「童年和现在有什么联系」。适用于长期行为理解、个案概念化和自我反思；不适用于凭回忆重建完整人格或作确定性诊断。英文触发：whole-pattern synthesis.
-source_book: 《理解人性》 阿尔弗雷德·阿德勒
-source_chapter: 引言；第一编第一章 The Soul
+source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_chapter: Einleitung; I. Kapitel. Die Seele des Menschen
 tags: [adlerian, lifestyle, longitudinal, formulation, context]
 related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-observation-to-hypothesis, cangjie-m274-early-memory-context]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-obs
 
 ## R — 原文 (Reading)
 > 阿德勒指出，心理生活的单个表现不能被视为自足实体；只有放入整体行为模式和生活风格中，才能理解其意义。【转述·推断】
-— 原著锚点：引言，英文译本页11–14；德文原文未核读。
+— 原著锚点：Einleitung; I. Kapitel. Die Seele des Menschen；依据1929年第三版德文全文（初版1927），章节锚点按德文原版。
 
 ## I — 方法论骨架 (Interpretation)
 本技能提取阿德勒的整体论要求：单个情绪、记忆、症状或性格表现，只有放在个人与环境持续互动的脉络中才具有解释意义。分析时需要同时观察时间连续性、情境变化和目标方向。
@@ -92,5 +92,5 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-obs
 
 ## 审计信息
 - **三重验证**：V1 ✓（引言，英文译本页11–14）／V2 ✓（长期行为理解、个案概念化、自我反思）／V3 ✓（整体模式必须同时容纳连续性与变化证据，不能由单点倒推人格）
-- **来源文件**：Alfred Adler, Understanding Human Nature, trans. W. Beran Wolfe, Greenberg, 1927。
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
 - **蒸馏时间**：2026-12-28
