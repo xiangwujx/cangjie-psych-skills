@@ -2,8 +2,8 @@
 name: cangjie-m283-experience-gap
 description: |
   当有人（或你自己）用"它是社会/语言/关系里生成的"来解释意识，并以为这就说完了时使用：经验缺口审计——"自我与心智在语言中"说明了意识的社会—语言条件（没有语言与共同生活，就没有自我描述与反思），却没有说明为什么语言网络的运作会"被体验为"某种样子。四步：把"条件"与"机制"分开写；追问"被体验为"这一层有没有被解释；查该解释是否只覆盖了自我感、意识内容、意识状态中的一层；若缺口仍在，明说未解决而不是话术遮盖。适用于意识研究争论、AI 是否"有体验"的判断、心理治疗的机制假设、灵性话语的科学化追问。不适用于用缺口否定社会条件的作用。语言信号：「所以意识就是社会建构」。英文触发：explanatory gap.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 6.3 节（最脆弱一环）；7.1 第二条
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: External critique of the explanatory limits of the original; related context: Spanish Chapter IX, Dominios lingüísticos y conciencia humana. Exact external source must be confirmed before strong attribution.
 tags: [psychology, maturana, consciousness, gap, critique]
 related_skills: [cangjie-m283-mind-not-in-brain, cangjie-m283-operational-closure, cangjie-m283-ai-autonomy-ruler]
 ---
