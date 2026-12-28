@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 8: Renewing Strengths and Virtues；Appendix；Chapter 9: Work and Personal Satisfaction
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-via-six-virtues-24-strengths, cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie-m279-job-career-calling-work-recrafting]
+related_skills: [cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie-m279-job-career-calling-work-recrafting]
 ---
 
 # VIA优势分类与标志性优势：从识别到情境化使用
@@ -110,9 +110,10 @@ VIA分类提供共同语言，个人优势识别则需要回到具体行为。�
 
 ## 相关 skills
 
-- composes-with: `cangjie-m279-via-six-virtues-24-strengths`
 - composes-with: `cangjie-m279-pleasant-good-meaningful-life-distinction`
 - composes-with: `cangjie-m279-job-career-calling-work-recrafting`
+
+
 
 ## 审计信息
 
