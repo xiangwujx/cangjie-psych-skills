@@ -2,8 +2,8 @@
 name: cangjie-m274-inferiority-compensation-path
 description: |
   当一个人因不足感而过度竞争、回避挑战、追求认可或控制他人时使用。语言信号：「我不能输」「必须证明自己」「我怕被看不起」「一遇到挑战就躲」。适用于自我反思、教育观察和关系理解；不适用于把普通自卑感病理化或仅凭表现诊断自卑情结。英文触发：inferiority and compensation.
-source_book: 《理解人性》 阿尔弗雷德·阿德勒
-source_chapter: 第一编第五章 The Feeling of Inferiority and the Striving for Recognition
+source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_chapter: V. Kapitel. Minderwertigkeitsgefühl und Geltungsstreben — 1. Die frühkindliche Situation; 2. Ausgleich des Minderwertigkeitsgefühls, Streben nach Geltung und Überlegenheit
 tags: [adlerian, inferiority, compensation, motivation, self-evaluation]
 related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-social-interest-practice, cangjie-m274-observation-to-hypothesis]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-soc
 
 ## R — 原文 (Reading)
 > 阿德勒把儿童的无力感视为努力与目标形成的起点，并讨论补偿可能发展为过度补偿和支配追求。【转述·推断】
-— 原著锚点：第一编第五章“The Feeling of Inferiority and the Striving for Recognition”，英文译本页53–57；德文原文未核读。
+— 原著锚点：第一编第五章“The Feeling of Inferiority and the Striving for Recognition”，英文译本页53–57；德文原文已核读。
 
 ## I — 方法论骨架 (Interpretation)
 阿德勒区分客观处境中的不足与个体对不足的主观解释。自卑感可以推动学习、适应和补偿；当不足感被放大，或个体认为无法通过现实行动改善处境时，补偿可能转向过度补偿、支配或逃避。
@@ -90,5 +90,5 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-soc
 
 ## 审计信息
 - **三重验证**：V1 ✓（第一编第五章页53–57）／V2 ✓（自我反思、教育观察、关系理解）／V3 ✓（客观不足与主观评价分离，补偿不必然等于病理）
-- **来源文件**：Alfred Adler, Understanding Human Nature, trans. W. Beran Wolfe, Greenberg, 1927。
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
 - **蒸馏时间**：2026-12-28
