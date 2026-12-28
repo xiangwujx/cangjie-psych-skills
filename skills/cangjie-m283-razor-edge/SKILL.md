@@ -2,8 +2,8 @@
 name: cangjie-m283-razor-edge
 description: |
   当只有两个选项、两个都很糟（"要么承认有一个客观正确答案，要么一切随你怎么说"）时使用：剃刀边缘——不在两极之间选边，而是换一个问题：把两方共享的前提（"知识是表征"）指出，再把提问改成"在哪个域里描述"。四步：写出两极（斯库拉／卡律布狄斯）；指出它们共享的隐含前提；把前提换掉；在新前提下重述问题并检验是否还两难。适用于价值观对立、路线之争、方法论争论、评估标准冲突、团队二选一僵局。不适用于把"中道"当和稀泥。语言信号：「要么…要么…没有第三条路」。英文触发：razor's edge / via media.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 6 章〈ON THE RAZOR'S EDGE〉
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapter VI: Dominios conductuales (English auxiliary mapping: Chapter 6, Behavioral Domains); verify exact Spanish section title against the original before quoting.
 tags: [psychology, maturana, dilemma, reframing, epistemology]
 related_skills: [cangjie-m283-observer-logical-accounting, cangjie-m283-certainty-suspension, cangjie-m283-representation-pressure-test]
 ---
