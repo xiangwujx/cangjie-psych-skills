@@ -2,8 +2,8 @@
 name: cangjie-m272-resistance-style-adaptation
 description: |
   想帮一个人却总把人推远时使用：风格适配与阻抗——高对抗式驳斥对低自尊、创伤、依恋受损者可能造成二次伤害，联盟破裂率上升；艾利斯式辩论、幽默、直白是其个人风格，不宜照搬。四步：评估对方的承受度（自尊稳定度、创伤史、关系阶段）；从低对抗开始（提问而非断言）；看反应决定加不加力度；关系裂痕出现时先修复再继续。适用于带人、家教、咨询与教练、家人劝说、以及团队反馈。不适用于需要立即制止的危险行为（那时先止血）。语言信号：「好心劝他反而生气」「一说就翻脸」「不想再来」。英文触发：therapeutic alliance, confrontational style.
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 第 7 节一具名反方；第 4 章阻抗；第 2 节作者风格
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 4: The Therapy Process: Primary Change Mechanisms; Chapter 5: Evaluation; Wampold/common-factors and trauma-alliance findings are external literature
 tags: [psychology, communication, therapy, management, ethics]
 related_skills: [cangjie-m272-three-disputations, cangjie-m272-half-learned-rebt-risk, cangjie-m272-abcde-write-correctly]
 ---
