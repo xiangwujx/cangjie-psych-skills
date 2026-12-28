@@ -84,3 +84,12 @@
 - 序言明确提出积极心理学三支柱（行123–127）。
 
 PDF入口：`https://www.savetovalistebalans.rs/wp-content/uploads/2021/06/Authentic-Happiness-Using-the-New-Positive-Psychology-to-Realize-Your-Potential-for-Lasting-Fulfillment-by-Martin-E.P.-Seligman.pdf`。以上为文本层抽查，不替代扫描页逐页校对。
+
+## 七、合并后案例回填
+
+为避免只合并概念而丢失可追溯应用，已向五张合并卡回填原著案例或原著框架：
+- 幸福公式卡：婚姻—幸福相关中的因果、反向因果与第三变量解释（Chapter 4 / 11）。
+- 乐观解释卡：一周ABCDE日常记录练习（Chapter 6）。
+- VIA优势卡：作者以教学和委员会工作对照标志性优势使用的自述（Preface / Chapter 9）。
+- 三种生活卡：愉悦生活、良好生活、有意义生活的原著递进框架（Chapter 13 / 14）。
+- 幸福科学审查卡：第十三章关于幸福描述与独立伦理评价的区分（Chapter 13）。
