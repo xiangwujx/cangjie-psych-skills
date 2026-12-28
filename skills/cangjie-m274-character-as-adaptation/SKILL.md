@@ -2,8 +2,8 @@
 name: cangjie-m274-character-as-adaptation
 description: |
   当某种性格标签被当作天生本质，或需要理解某个特征在具体环境中发挥什么作用时使用。语言信号：「他天生就懒」「她就是控制欲强」「这个特征帮他避免了什么」。适用于行为理解、教育反馈、团队管理和自我观察；不适用于把所有特征都简化为有意策略。英文触发：character as adaptation.
-source_book: 《理解人性》 阿尔弗雷德·阿德勒
-source_chapter: 第二编第一章 General Considerations — The Nature and Origin of Character
+source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_chapter: Die Lehre vom Charakter — I. Kapitel. Allgemeines — 1. Wesen und Entstehung des Charakters
 tags: [adlerian, character, adaptation, traits, behavior]
 related_skills: [cangjie-m274-inferiority-compensation-path, cangjie-m274-whole-pattern-synthesis, cangjie-m274-social-interest-practice]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-inferiority-compensation-path, cangjie-m274-whole-
 
 ## R — 原文 (Reading)
 > 阿德勒把性格特征理解为个体适应环境、追求意义时形成的表达方式，并强调应将特征放在其生活模式中理解。【转述·推断】
-— 原著锚点：第二编第一章“The Nature and Origin of Character”，英文译本页115–117；德文原文未核读。
+— 原著锚点：Die Lehre vom Charakter — I. Kapitel. Allgemeines — 1. Wesen und Entstehung des Charakters；依据1929年第三版德文全文（初版1927），章节锚点按德文原版。
 
 ## I — 方法论骨架 (Interpretation)
 阿德勒认为性格特征与个体所处环境有关，是其面对生活要求时形成的行为方式。此视角将“他是什么样的人”改写为“他在什么环境下以什么方式应对什么要求”。
@@ -92,5 +92,5 @@ related_skills: [cangjie-m274-inferiority-compensation-path, cangjie-m274-whole-
 
 ## 审计信息
 - **三重验证**：V1 ✓（第二编第一章页115–117）／V2 ✓（教育反馈、团队管理、自我观察）／V3 ✓（性格标签必须还原为情境中的行为，且须与其他解释竞争）
-- **来源文件**：Alfred Adler, Understanding Human Nature, trans. W. Beran Wolfe, Greenberg, 1927。
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
 - **蒸馏时间**：2026-12-28
