@@ -2,8 +2,8 @@
 name: cangjie-m276-speech-language-field
 description: |
   对话内容看似清楚，但说话者真正要求的回应、承认或关系位置并不清楚。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: 《文集 Écrits》 雅克·拉康（1966）
-source_chapter: 《精神分析中的言语与语言的功能和领域》（1953）
+source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_chapter: Fonction et champ de la parole et du langage en psychanalyse (1953)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-signifier-chain-reading, cangjie-m276-imaginary-aggressivity]
 ---
