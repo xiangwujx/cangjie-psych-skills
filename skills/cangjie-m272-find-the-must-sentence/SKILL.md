@@ -1,7 +1,7 @@
 ---
 name: cangjie-m272-find-the-must-sentence
 description: |
-  有情绪但说不出"我在想什么"时使用：找"必须句"——非理性信念在语言上有一个硬标记：句子里含"必须、应该、一定要、不能、绝不"。找不到这句，就等于还没找到 B，后面所有驳斥都打在空处。四步：把心里那句话原样说出来；扫描五个硬标记词；找出被省略的主语与对象（谁必须对谁做什么）；把这句话补全成完整句式。适用于情绪上来时的即时自问、咨询作业、与他人争辩前的自查、以及识别他人话里的要求。不适用于情绪源于生理状态或创伤反应的情形（那时先处理状态），也不能把"我希望"误判为"必须"。语言信号：「我就是说不出为什么难受」「我知道不该这样但控制不住」。英文触发：musturbation detection。
+  有情绪但说不出“我在想什么”时使用：识别绝对化要求。留意“必须、应该、一定、不能、受不了、太可怕”等显性或隐性表达，再追问当事人是否把偏好升级成绝对要求。字面关键词只是线索，不是必要条件；出现“必须”也不自动代表非理性。适用于情绪记录、咨询作业和信念辨析。不适用于把合理法律义务、安全边界或真实责任一概当作非理性要求。语言信号：「我就是说不出为什么难受」「我知道不该这样但控制不住」。英文触发：musturbation detection.
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 3: Theory; Chapter 4: The Therapy Process: Primary Change Mechanisms; requiring a literal must-word is an operational shortcut, not a verified necessary condition
 tags: [psychology, cbt, emotion, language, method]
@@ -69,20 +69,18 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-kinds-of
 
 ## E — 可执行步骤 (Execution)
 
-1. **原样说出来**：心里那句话。
-   - 完成标准：一句。
-2. **扫硬词**：必须／应该／一定／不能／绝不。
-   - 完成标准：命中或未命中。
-3. **若未命中**：往下追一层"如果它发生，意味着什么"。
-   - 完成标准：追到出现硬词。
-4. **补全句式**：谁必须对谁做什么。
-   - 完成标准：完整一句。
-5. **判归属**：对自己／对他人／对世界。
-   - 完成标准：一类。
-6. **进 D**：三种驳斥各一问。
-   - 判停条件：情绪源于生理或创伤反应 → 先处理状态；把"我希望"当必须 → 停。
-
----
+1. **原样说出来**：记录当事人对事件的第一反应。
+   - 完成标准：一句原始表达。
+2. **寻找绝对化线索**：检查必须、应该、一定、不能、受不了等表达。
+   - 完成标准：显性或隐性线索。
+3. **追问隐含要求**：如果结果不如愿，意味着什么。
+   - 完成标准：一条待核信念。
+4. **核对真实含义**：确认是偏好、合理义务，还是绝对化要求。
+   - 完成标准：当事人确认的信念。
+5. **判断指向**：对自己、他人或生活环境的要求。
+   - 完成标准：一类或多类。
+6. **进入质疑**：选择与信念内容相符的逻辑、证据或功能问题。
+   - 判停条件：只出现“必须”字样但有合理依据 → 不自动判为非理性。
 
 ## B — 边界 (Boundary) ★
 
