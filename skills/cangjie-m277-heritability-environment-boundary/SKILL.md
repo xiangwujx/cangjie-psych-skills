@@ -10,7 +10,7 @@ related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-fact
 
 # 遗传与环境：群体方差估计的推断边界
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
 
 第二章介绍 M.A.V.A. 多重方差分析思路，通过不同亲缘关系及共同／分开养育组合，估计家庭内外遗传与环境差异；作者也指出遗传与环境可能相关，早期估计仍粗略。
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-fact
 
 遗传率描述特定样本和环境范围内的群体差异来源，不能直接解释单一个体；需审查环境范围、样本、测量和遗传—环境相关。
 
-## A1 — 原著中的问题与应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
 
 原著比较共同养育兄弟、分开养育兄弟和分开养育同卵双生子，说明多种亲缘结构比单一双生子比较能识别更多来源。
 
-## A2 — 触发场景 (Future Trigger)
+## A2 — 触发场景 (Future Trigger) ★
 
 - 把遗传率解释成某个人有多少比例由基因决定，或推断个体命运。
 - 出现人格标签、单次行为定性、测验分数直接决策或遗传决定论时，先检查本卡适用范围。
@@ -41,13 +41,13 @@ related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-fact
 
 **完成标准：** 形成区分事实、假设、证据、边界与决策用途的记录；关键证据缺失时降低结论强度。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 1965年原著含时代背景下的优生学主张。本卡只提取方差推断边界，不认可优生学价值判断；现代应用须用当代证据复核。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m277-personality-learning-mechanisms
 - composes-with: cangjie-m277-factor-analysis-inference
