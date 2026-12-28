@@ -2,8 +2,8 @@
 name: cangjie-m283-structural-coupling
 description: |
   要解释"为什么两方长期相处后配合得很好，却谁也说不清是怎么学会的"，或反过来说"为什么合作多年仍接不上"时使用：结构耦合——反复互动的历史让两个系统各自依自身结构变化，逐渐形成结构上的一致；这种一致就是"适应"，而适应是一种守恒的状态，不是可比较的程度。四步：追溯互动史（有多少次、多久）；找出双方各自变化了什么（不是谁改变了谁）；判断一致是"贴合"还是"迁就/病态停滞"；把"适应得好不好"改问"耦合是否仍在维持"。适用于团队磨合、亲子关系、跨部门协作、供应关系、跨文化沟通、人机协作。不适用于把耦合当感情好坏。语言信号：「我们磨合出来了」。英文触发：structural coupling.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 4 章〈STRUCTURAL COUPLING〉定义框；第 5 章
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapters IV: La vida de los metacelulares and V: La deriva natural de los seres vivos; confirm exact definition location in the original text.
 tags: [psychology, maturana, coupling, relationship, adaptation]
 related_skills: [cangjie-m283-trigger-not-instruct, cangjie-m283-natural-drift, cangjie-m283-communication-no-transmission]
 ---
