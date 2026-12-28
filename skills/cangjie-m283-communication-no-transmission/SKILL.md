@@ -1,131 +1,125 @@
 ---
 name: cangjie-m283-communication-no-transmission
 description: |
-  当沟通不畅被诊断成"信号不清、他说得不明白"，而实际上双方反复开会仍不通时使用：沟通＝行为协调，不是信息传递——不存在从 A 搬到 B 的"意义小包裹"；每当结构耦合中出现行为协调，沟通就发生了。四步：把"他没听懂"改成"我们没能在行为上对上"；找双方各自的结构与域差异（术语、经验、利害）；设计一个"共同做一件事"的小任务而不是再解释一遍；以"配合得上"而非"理解一致"验收。适用于跨部门协作、家校沟通、医患沟通、客户需求澄清、跨文化谈判、提示词工程。不适用于否认语言与文本的作用。语言信号：「我解释得很清楚了他还是不懂」。英文触发：communication is coordination.
-source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
-source_chapter: Spanish Chapter VIII: Los fenómenos sociales (English auxiliary mapping: Chapter 8, Social Phenomena).
-tags: [psychology, maturana, communication, coordination, diagnosis]
-related_skills: [cangjie-m283-languaging-recursive, cangjie-m283-trigger-not-instruct, cangjie-m283-structural-coupling]
+  当你需要用Maturana与Varela的观点分析沟通是否等于信息从发送者传到接收者时使用。语言信号：「沟通是不是信息传递」「同一句话为什么不同人理解不同」「沟通如何形成行为协调」。适用于传播理论、教育、组织沟通和人机交互分析；不把“非传递”误解为没有信号、内容或信息交换。英文触发：communication as coordination; information transmission; structural coupling.
+source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (Editorial Universitaria / OEA, 1984); English auxiliary translation: *The Tree of Knowledge* (Shambhala, 1987; revised 1992).
+source_chapter: Spanish Chapter VIII: Los fenómenos sociales; related concepts in Chapter IX: Dominios lingüísticos y conciencia humana.
+tags: [communication, structural-coupling, language, coordination, epistemology]
+related_skills: [cangjie-m283-structural-coupling, cangjie-m283-languaging-recursive, cangjie-m283-trigger-not-instruct, cangjie-m283-education-as-perturbation]
 ---
 
-# 通了＝对上了，不是搬过去了
+# 沟通不是信息搬运：沟通如何形成行为协调
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 【据英译本转译；非西班牙语原文】"there is no 'transmitted information' in communication. Communication takes place each time there is behavioral coordination in a realm of structural coupling." 在沟通中不存在"被传递的信息"。每当结构耦合的领域中发生行为协调，沟通就发生了。（第 8 章〈SOCIAL PHENOMENA AND COMMUNICATION〉）
->
-> 对"管道隐喻"的批判：把沟通想成"打包—传输—拆包"，会掩盖真正的失败点——结构耦合不成立。
->
-> 沟通可以成功，也可以失败；**成功不是"意义相同"，而是"协调成立"**。（7.5 误读二）
+Maturana与Varela在西班牙语第VIII章讨论社会现象，并在第IX章讨论语言域与人类意识。其沟通观强调：沟通发生在互动者的结构耦合过程中，表现为行为协调的形成和维持。英译本常以“沟通不是信息从发送者传递给接收者”的表述概括这一立场。
 
-— 第 8 章
-
----
+这里的“非传递”不能理解为没有信号、符号、内容或媒介。作者反对的是把沟通解释为一个独立的信息实体从一个头脑原封不动地搬到另一个头脑。接收者的结构决定其如何发生变化，发送者不能把内部状态直接复制到接收者内部。
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**别问"他听懂了吗"，问"我们能不能一起做成"。**
+### 区分三个过程
 
-| 管道模型 | 协调模型 |
-|---|---|
-| 意义是包裹 | 意义是观察者的描述 |
-| 失败＝信号不清 | 失败＝耦合不成立 |
-| 成功＝理解一致 | 成功＝行为协调 |
-| 对策＝说得更清楚 | 对策＝造共同活动 |
+1. **扰动**：语言、声音、文字或动作对互动者造成结构扰动。
+2. **结构变化**：各自系统依据自身结构发生变化，变化不由发送者逐项指定。
+3. **行为协调**：反复互动形成相互可协调的行为模式，构成沟通域。
 
-两条纪律：
-- **不否认语言的作用**。"没有信息传递"是说没有实体被搬运，不是说词不重要。
-- **验收标准换成行为**。否则永远在争论"你到底懂没懂"。
+### 可迁移原则
 
----
+- 信息载体和符号仍然存在；问题在于它们是否能决定接收者内部发生什么变化。
+- 同一信息可能在不同个体中引起不同理解和行动。
+- 沟通效果应从互动历史和行为协调观察，而不能只从发送者意图判断。
+- “非传递”不等于“无法沟通”，而是要求解释沟通如何实现协调。
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著中的理论场景 (Past Application)
 
-### 案例：鸟的二重唱、山雀啄奶瓶盖、猕猴 Imo 洗薯（第 8 章）
-- **问题**：动物之间"传的"是什么。
-- **方法论的使用**：只描述行为协调，不假设内容搬运。
-- **结论**：跨个体的行为协调可稳定发生，而无需"信息"这一实体。
-- **结果**：文化被重新定义为"跨代保持的协调模式"。
+### 案例：社会现象与行为协调（西班牙语Chapter VIII）
 
----
+- **问题**：多个生命体如何形成稳定的社会互动？
+- **原著依据**：第VIII章把社会现象与生命体之间的结构耦合、行为协调联系起来。
+- **方法论意义**：分析沟通时，观察互动双方如何在历史中形成协调，而不假设一方把完整信息直接装入另一方。
+- **边界**：本卡不否认语言内容、符号系统和媒介传递的经验事实；它质疑的是把信息搬运当作沟通的充分解释。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
-### 用户会在什么情境下需要此 skill？
+1. 解释教学中“教师讲了，学生却没理解”。
+2. 分析组织沟通中信息已发送但行动未协调。
+3. 讨论人机交互中提示词如何扰动模型状态或行为。
+4. 比较信息传递模型与结构耦合模型。
 
-1. 跨部门协作：邮件、会议都开了，仍然交付错。
-2. 家校沟通：老师说得很详细，家长仍误解。
-3. 医患沟通：医嘱写在纸上，执行走形。
-4. 客户需求澄清：反复确认"我明白了"，做出来不对。
-5. 提示词工程：给 AI 的解释越写越长，输出仍偏。
-
-### 语言信号（出现这些就应激活）
-
-- 「我说得很清楚了」「他怎么就是不明白」
-- 「沟通成本太高」
-- 英文：they didn't get it
+语言信号：
+- 「沟通是不是信息传递」
+- 「同一句话为什么不同人理解不同」
+- 「沟通如何形成行为协调」
+- 英文：communication as coordination; information transmission; structural coupling.
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-languaging-recursive` 的区别：那张讲语言的递归层级；这张讲沟通的最低条件。
-- 与 `cangjie-m283-trigger-not-instruct` 的区别：那张讲扰动的性质；这张讲验收标准。
-- 与 `cangjie-m283-structural-coupling` 的区别：那张讲长期贴合的历史。
-
----
+- 与 `cangjie-m283-structural-coupling`：结构耦合卡分析互动系统的结构变化；本卡聚焦沟通域中的行为协调。
+- 与 `cangjie-m283-languaging-recursive`：语言卡讨论语言作为递归协调的过程；本卡讨论沟通的一般机制。
+- 与 `cangjie-m283-trigger-not-instruct`：扰动卡解释外部事件不直接指令内部变化；本卡将其用于沟通。
 
 ## E — 可执行步骤 (Execution)
 
-1. **改诊断**：把"他没听懂"改成"我们没对上"。
-   - 完成标准：一句改写。
-2. **列域差**：术语、经验、利害、节奏，各差在哪？
-   - 完成标准：≥2 条具体差异。
-3. **停解释**：本轮不再增加说明文字。
-   - 完成标准：明确"不再解释"。
-4. **造共同活动**：设计一个 10 分钟能一起做完的小任务。
-   - 完成标准：一个任务，有可见产出。
-5. **按协调验收**：看行为是否对上，而不是问"懂了吗"。
-   - 完成标准：一个可观测的对上/没对上。
-6. **复查**：是否把"无信息传递"读成"语言无用"。
-   - 判停条件：出现"那还说什么" → 停；若只靠加长解释仍无协调 → 回第 4 步。
+1. **明确沟通目标**
+   - 区分信息发送、意义理解、行为协调和共同完成任务。
+   - 完成标准：目标可以通过接收者的理解或行动表现观察。
+   - 判停条件：只统计消息发送量就判断沟通成功时，先补充接收端指标。
 
----
+2. **记录发送端行为**
+   - 记录语言内容、符号、媒介、情境和发送者意图。
+   - 完成标准：发送端的行为和可见信息载体明确。
+   - 判停条件：把发送者意图直接当作接收者实际理解时，停止该推断。
+
+3. **记录接收端变化**
+   - 检查接收者如何解释信息、发生何种结构或行为变化。
+   - 完成标准：接收端结果有独立观察或反馈。
+   - 判停条件：没有接收端证据时，不声称信息已被理解。
+
+4. **追踪互动历史**
+   - 观察双方是否通过反馈、澄清和重复互动形成稳定协调。
+   - 完成标准：至少记录一个互动序列和协调结果。
+   - 判停条件：单次消息往返不足以证明稳定沟通域。
+
+5. **评估协调质量**
+   - 判断双方是否形成可持续、可修正且符合任务目标的行为协调。
+   - 完成标准：区分理解、服从、误解、协商和共同建构。
+   - 判停条件：将表面一致或单方服从当作充分沟通时，重新评估。
+
+**整卡完成标准**：分别记录发送端行为、接收端变化、互动历史和行为协调结果。
 
 ## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 
-- 用它否认文本、制度、合同在协调中的巨大作用。
-- 用它为含糊表达开脱（"反正意义不能传递"）。
-- 用它回避权力不对称：不是所有不协调都能靠"共同活动"解决。
-- 用它取消对事实性误解的纠正（有些误解就是信息不足）。
+- 用“沟通不是信息传递”否认符号、语言内容或媒介的重要性。
+- 把沟通失败一概归咎于接收者结构。
+- 把行为协调等同于共识、理解或道德正当性。
+- 将结构耦合直接当作所有沟通问题的唯一解释。
 
-### 作者在书中警告的失败模式
+### 本卡应防止的失败模式
 
-- **"把'沟通中无信息传递'读成'语言无用、意义不可传达'"**（7.5 误读二）。
-- **"'信息'作为观察者的描述性语言可以保留，只是不能当作传递的实体"**（论点 6）。
-- **对制度、权力与非语言因素着墨少**（6.1 框架 E 最易失效处；7.2）。
-
-### 作者的盲点 / 时代局限
-
-- "社会现象"以动物行为与面对面耦合为模型，缺现代复杂组织与媒介化沟通的分析（7.2）。
-- 未讨论书写、契约、算法中介带来的协调形态变化。
+- 把发送者意图等同接收者理解。
+- 把消息成功发送等同沟通成功。
+- 把信息传递模型当作沟通的完整机制。
+- 把“非传递”误读为语言内容不存在。
 
 ### 容易混淆的邻近方法论
 
-- 与「会话分析」互补：那给微观结构，本 skill 给本体论立场。
-- 与「共享心智模型」部分对立：那假定内部模型需一致，本 skill 只要求行为对上。
-- 与「非暴力沟通」互补：那给句式，本 skill 给验收标准。
-
----
+- **信息传递与信息载体**：作者质疑信息搬运模型，不是否认信号和符号。
+- **行为协调与意义一致**：行动协调不保证双方拥有相同体验或解释。
+- **结构耦合与单向控制**：互动双方都受自身结构约束，不由一方完全控制另一方。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m283-languaging-recursive`（递归层级）
-- composes-with: `cangjie-m283-trigger-not-instruct`（扰动性质）
-- composes-with: `cangjie-m283-structural-coupling`（长期贴合）
+- uses-mechanism: `cangjie-m283-structural-coupling`
+- related-to: `cangjie-m283-languaging-recursive`
+- uses-perturbation-model: `cangjie-m283-trigger-not-instruct`
+- applied-in: `cangjie-m283-education-as-perturbation`
 
 ## 审计信息
-- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（第 8 章金句 7 英译本文字核验；西班牙语原文未核；管道隐喻批判；论点 6 限制；7.5 误读二；6.1 框架 E；7.2 时代边界）／V2 ✓（可外推至跨部门、家校、医患、客户、提示词）／V3 ✓（"改诊断＋列域差＋停解释＋造共同活动＋按协调验收"，与"说得很清楚"相比给机制）
-- **证据边界说明**：中译为解析稿自译；"四步"为解析者据第 8 章与 7.5 整理
-- **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **原著依据**：西班牙语Chapter VIII、IX；英译本辅助对照。
+- **方法归属**：发送端—接收端—互动历史—协调结果的五步流程为蒸馏者操作化。
+- **证据边界**：1984年西班牙语全文未取得；“非信息搬运”表述按英译本辅助理解，西班牙语精确措辞待核。
+- **修订时间**：2026-12-29
