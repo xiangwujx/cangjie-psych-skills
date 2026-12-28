@@ -2,8 +2,8 @@
 name: cangjie-m273-cooperation-three-conditions
 description: |
   评估一段关系（伴侣、合伙、上下级、亲子）能不能长期维持时使用：合作三条件——关系质量不取决于激情强度，而取决于三点：是否以平等身份承担共同任务、是否把对方的发展纳入目标、冲突时是争胜负还是解问题。四步：列出你们的共同任务；查是否双方真的承担（不只是口头）；问"对方的成长在你的目标里吗"；观察一次真实冲突看它落在"争胜负"还是"解问题"。适用于婚前评估、合伙前尽调、团队搭配、亲子关系调整。不适用于权力与资源严重不对等或存在暴力的情境（先处理安全），也不能把合作读成单方忍让。语言信号：「我们老是争对错」「什么事都得按他的来」。英文触发：cooperation test.
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第二编"爱情、婚姻"；模型六；论点七
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第二编：战胜自卑—（三）爱情、婚姻；候选原作：What Life Should Mean to You, Chapter XII — Love and Marriage；Menschenkenntnis, Allgemeiner Teil, VII. Kapitel — Das Verhältnis der Geschlechter；The Science of Living, Chapter XI — Love and Marriage（主题对应，未逐段确认）
 tags: [psychology, adlerian, relationship, assessment, method]
 related_skills: [cangjie-m273-cooperation-not-unilateral-yielding, cangjie-m273-same-spot-explosion-pattern, cangjie-m273-common-vs-private-meaning]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-cooperation-not-unilateral-yielding, cangjie-m273-
 # 关系能不能过下去，看三个条件
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **核心命题七**：**爱情与婚姻是一项合作任务。其成败不取决于激情的强度，而取决于双方能否以平等身份共同承担任务、彼此鼓励而非彼此控制**〔锚点：第二编"爱情、婚姻"〕。
 >
@@ -39,6 +41,8 @@ related_skills: [cangjie-m273-cooperation-not-unilateral-yielding, cangjie-m273-
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：家务争吵（第 2.3 节迁移演示二）
 - **问题**：反复争对错。
