@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-heritability-environment-boundary
 description: |
-  当你把遗传率解释成某个人有多少比例由基因决定，或推断个体命运。 使用本技能：遗传与环境：群体方差估计的推断边界。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“遗传率能说明个人吗”」「“群体差异能否解释个体”」「“环境能改变多少”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：heritability environment boundary.
+  把遗传率解释成某个人有多少比例由基因决定，或据此推断个体命运时使用：遗传与环境推断边界。区分群体方差、家庭内外差异、遗传—环境相关和个体发展可能性；MAVA只作为历史方法模型，并列同期方法学批评。适用于研究结果解读。不适用于用遗传率作个体预测或政策正当化。语言信号：「遗传率能说明个人吗」「环境能改变多少」。英文触发：heritability, MAVA.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 2 — The Formation of Personality by Environment and Heredity (pp.32–51)
 tags: [psychology, cattell, personality, measurement, methodology]
@@ -10,18 +10,15 @@ related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-fact
 
 # 遗传与环境：群体方差估计的推断边界
 
-## R — 原文 (Reading)
-
-【转述·推断】本书第二章讨论环境与遗传对人格形成的影响。MAVA（Multiple Abstract Variance Analysis）是卡特尔相关研究中的一种历史方差分析方案；其具体方程与方法论争议主要来自本书之外的原始论文和同期评论，不能仅凭本书目录锚点归为本书完整论证。
-
+## R — 原著方法与外部方法学争议
 
 【转述·推断】1965年本书第二章讨论人格形成中的遗传与环境影响。现有可得正文不足以逐页核对该章全部论证，因此本卡不复述未经核实的具体遗传率数值。MAVA（Multiple Abstract Variance Analysis，多重抽象方差分析）是Cattell发展的一种方差成分分析方案，试图利用不同亲缘结构和养育环境资料区分遗传、环境及其相关成分；其方法细节可追溯至Cattell 1960年论文。
 
-必须并列方法学批评：Loehlin于1965年发表对MAVA方程一致性及测量误差校正问题的批评；后续文献继续讨论其设计要求、参数解释和估计稳定性。因此MAVA在本卡中只作为Cattell提出的历史方法模型，不作为已经无争议验证的现代遗传分析标准。
+必须并列方法学批评：Loehlin于1965年发表对MAVA方程一致性及测量误差校正问题的批评。因此MAVA在本卡中只作为Cattell提出的历史方法模型，不作为已经无争议验证的现代遗传分析标准。
 
 - 原著锚点：Chapter 2 — The Formation of Personality by Environment and Heredity (pp.32–51)。
-- 外部原始方法文献：Cattell (1960), “The Multiple Abstract Variance Analysis Equations and Solutions”.
-- 同期批评：Loehlin (1965), “Some Methodological Problems in Cattell’s Multiple Abstract Variance Analysis”.
+- 外部原始方法文献：Cattell (1960), “The Multiple Abstract Variance Analysis Equations and Solutions” — https://doi.org/10.1037/h0043487
+- 同期批评：Loehlin (1965), “Some Methodological Problems in Cattell’s Multiple Abstract Variance Analysis” — https://doi.org/10.1037/h0021706
 
 
 ## I — 方法论骨架 (Interpretation)
@@ -86,14 +83,14 @@ related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-fact
 - 研究问题涉及临床诊断或高风险决策，却没有专业证据和程序保障。
 - 将统计关系写成因果关系，或把群体结论套用到个体。
 
-### 作者在书中警告的失败模式
-- 1965年原著含时代背景下的优生学主张。本卡只提取方差推断边界，不认可优生学价值判断；现代应用须用当代证据复核。
+### 本卡需要防止的误读
+- 不能把群体遗传率转化为个体命运、能力上限或政策正当性；MAVA本身存在同期方法学批评。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 - 将统计归纳、概念分类或测量分数当作心理机制本身。
 
-### 作者的盲点 / 时代局限
-- 本书出版于1965年；相关章节仅取得目录锚点，正文未完整核验，现代应用须结合当代研究和伦理规范复核。
+### 理论边界与后续讨论
+- 本书出版于1965年；相关章节正文未完整取得，现代应用须结合当代遗传行为学、统计方法和伦理规范复核。
 
 ### 容易混淆的邻近方法论
 - **相关分析与因果识别**：相关结构有助于提出假设，不能单独证明因果。
