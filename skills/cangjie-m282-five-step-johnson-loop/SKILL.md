@@ -2,7 +2,7 @@
 name: cangjie-m282-five-step-johnson-loop
 description: |
   要系统回答一个"这个能力是怎么发展出来的、该怎么干预"的问题时使用：约翰逊式五步闭环——一 归阵营（成熟／技能学习／交互式特异化）；二 配方法（双分离／练习效应／激活龄变）；三 选试金石（证据最富的认知事件）；四 做裁决（比较三阵营对同一证据的解释力）；五 标版次（记下教科书版次与证据截止日期）。每步有明确产出，第五步常被跳过却最防过时。适用于教育方案论证、康复计划设计、研究选题、家长咨询、课程开发。不适用于把流程当捷径跳过证据。语言信号：「从哪下手研究这个问题」。英文触发：five-step loop.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 4.3 节
 tags: [psychology, johnson, method, protocol, research]
 related_skills: [cangjie-m282-three-views-triage, cangjie-m282-method-question-pairing, cangjie-m282-textbook-edition-awareness]
