@@ -10,7 +10,7 @@
 ## 规模
 
 - 已完成书籍：99 本（编号 m186–m284，其中 m191 已补齐）
-- 已完成 Skill：1166 个（每本 7 个起，多数 7–10 个）
+- 已完成 Skill：1155 个（每本 7 个起，多数 7–10 个）
 - 蒸馏日期：2026-12-20（首批 m186–m208）／2026-12-23（m209–m284 追加）
 - 结构：每个 Skill 含 frontmatter + R/I/A1/A2/E/B 六段 + 相关 skills + 审计信息
 
@@ -20,7 +20,7 @@
 
 ## 已完成书目索引
 
-| 编号 | 书名 / 作者 | 7 个 Skill |
+| 编号 | 书名 / 作者 | Skill 列表 |
 |---|---|---|
 | m186 | 《超越自由与尊严》 B.F.斯金纳 | m186-abc-functional-analysis, m186-claim-evidence-layering, m186-countercontrol-preflight, m186-credit-dignity-check, m186-freedom-exit-cost-map, m186-punishment-redesign, m186-small-step-design-test |
 | m187 | 《游戏与现实》 D.W.温尼科特 | m187-compliance-cost-screen, m187-good-enough-failure-calibration, m187-middle-zone-liveness-check, m187-object-survival-trust-test, m187-paradox-holding-check, m187-play-criterion-check, m187-transitional-bridge-guard |
