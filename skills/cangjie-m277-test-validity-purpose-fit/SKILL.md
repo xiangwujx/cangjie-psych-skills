@@ -98,6 +98,10 @@ related_skills: [cangjie-m277-objective-test-method-effect, cangjie-m277-dynamic
 - composes-with: `cangjie-m277-dynamic-motivation-measurement`
 
 ## 审计信息
+- **版本校正**：本卡对应 *The Scientific Analysis of Personality*（1965），不是1957年 *Personality and Motivation: Structure and Measurement*。
+- **页码依据**：章名与页码锚点依据1965年作品目录及可得重印样章；Penguin 1965书目记录395页，Routledge/Transaction重印样章页码延伸至397，引用时注明具体版本。
+- **正文范围**：样章不是全书；R/A1已区分正文片段已核、目录级锚点和蒸馏者构造步骤，不宣称完整逐页核读。
+
 
 - **三重验证**：V1 ✓（Chapter 4 — Further Traits, and their Integration (pp.81–88); Chapter 5 — The Techniques of Objective Personality Measurement (pp.103–131)；目录和页码锚点核对）／V2 ✓（学校准备将人格测验用于学生分流，必须核对量表的信效度、常模、适龄性和决策风险，而不能只看内部一致性。）／V3 ✓（反直觉判据：不以单一测量或一次行为直接推断稳定人格）。
 - **来源文件**：Raymond B. Cattell, *The Scientific Analysis of Personality* (1965)；2017 Routledge 重印预览；M277 原有 Skill 仅作审计线索。
