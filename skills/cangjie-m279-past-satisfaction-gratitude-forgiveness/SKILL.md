@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-past-satisfaction-gratitude-forgiveness
 description: |
-  当你过去经历持续占据注意力，或把感恩、宽恕误解为否认伤害和强迫积极思考时使用。语言信号：「“我无法放下过去”」「“感恩是不是要假装没受伤”」「“宽恕就等于和解吗”」。适用于过去情绪加工与关系边界澄清，不用于要求受伤者强行宽恕。 不替代临床诊断或独立伦理判断。英文触发：past satisfaction gratitude forgiveness.
+  当你过去经历持续占据注意力，或把感恩、宽恕误解为否认伤害和强迫积极思考时使用。语言信号：「“我无法放下过去”」「“感恩是不是要假装没受伤”」「“宽恕就等于和解吗”」。适用于过去情绪加工与关系边界澄清，不用于要求受伤者强行宽恕；不替代临床诊断或独立伦理判断。英文触发：past satisfaction gratitude forgiveness.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 5: Satisfaction about the Past
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -31,14 +31,10 @@ related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangj
 
 ### 案例 1：对过去帮助的重新识别（2002年原著材料）
 - **问题**：第五章引导读者回看生活中他人给予的支持，把感恩建立在具体帮助和真实关系上，而不是抽象地要求自己“知足”。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例 2：宽恕与持续怨恨（2002年原著材料）
 - **问题**：作者讨论宽恕如何改变过去伤害对当前情绪的占据；宽恕的目标是减少怨恨负担，不是证明伤害合理。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例使用纪律
@@ -55,7 +51,7 @@ related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangj
 - “我无法放下过去”
 - “感恩是不是要假装没受伤”
 - “宽恕就等于和解吗”
-- 英文触发：past satisfaction gratitude forgiveness；authentic happiness；positive psychology。
+- 英文触发：past satisfaction gratitude forgiveness。
 
 ### 与相邻 skill 的区分
 
