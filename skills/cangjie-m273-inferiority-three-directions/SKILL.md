@@ -12,6 +12,8 @@ related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-persona
 
 ## R — 原著理论与后设分类边界
 
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；source_chapter所列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
+
 选编本第一编“自卑感与优越感”与阿德勒关于自卑感、追求优越和补偿的理论相对应。候选原作包括 *What Life Should Mean to You* Chapter III — “Feelings of Inferiority and Superiority”，以及 *Menschenkenntnis* 中“Minderwertigkeitsgefühl und Geltungsstreben”章节。
 
 阿德勒讨论自卑感如何引发补偿努力，但本卡所列“能力型、支配型、退缩型”三向分类是蒸馏者从相关理论与行为例子中整理出的操作化框架；目前没有证据证明它是阿德勒原著正式提出的三分法。不能把完美主义、竞争、拖延或回避直接归入某一类型，更不能将临床抑郁、焦虑简化为补偿方向。
@@ -33,6 +35,8 @@ related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-persona
 ---
 
 ## A1 — 迁移示例（后设三向分类，非原著案例）
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 示例：面对能力短板的三种反应
 - **能力建设**：补足技能、寻找资源并尝试完成任务。
