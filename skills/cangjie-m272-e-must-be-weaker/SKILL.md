@@ -2,8 +2,8 @@
 name: cangjie-m272-e-must-be-weaker
 description: |
   驳倒旧信念后不知道"换成什么"、或换完发现只是另一种自我施压时使用：E 环弱化规则——理性的替代信念必须比原信念"更弱"（偏好而非命令），"我一定会成功"不是理性信念，只是换了一个方向的"必须"。四步：写原 B；判定它是命令还是偏好（含不含必须/一定/绝不）；把命令降级为偏好（我很想…但不必…）；检查 E 是否仍在对自我或他人加码。适用于自助改写、咨询作业、给下属反馈、育儿语言纠正、以及"积极过头"的自我暗示。不适用于需要立硬底线的情境（安全、法律、道德红线），也不能把弱化读成"放弃争取"。语言信号：「我现在要更积极地想」「改成'我一定能行'」。英文触发：preference vs demand。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 第 3 章规则三；表 2-1 E 行；表 3-1 演示纪律
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 3: Theory; Chapter 4: The Therapy Process: Primary Change Mechanisms; the “weaker E” formulation requires conceptual correction toward flexibility/non-absolutism
 tags: [psychology, cbt, language, self-management, method]
 related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-disputations, cangjie-m272-separate-behavior-from-global-rating]
 ---
