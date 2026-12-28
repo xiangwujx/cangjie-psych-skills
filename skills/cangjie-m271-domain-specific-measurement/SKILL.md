@@ -1,7 +1,7 @@
 ---
 name: cangjie-m271-domain-specific-measurement
 description: |
-  要"量一量他的信心"时使用：领域化与任务级测量——自我效能不是一个人的总体属性，必须绑定具体领域与具体任务难度来问；用一个"总体自信分"去预测具体表现，必然高分低能。四步：把"自信"换成"你能不能做 X"；按难度分三级各问一次；用 0—100 的强度作答；同题再问"换到 Y 场景你还敢吗"（广度）。适用于测评工具选择、招聘面试、教学前测、康复评估、以及自我盘点。不适用于只需粗筛的场景，也不能用总分给人贴"自信/不自信"标签。语言信号：「他自信吗」「打个分看信心几分」「这个人心理素质怎么样」。英文触发：domain-specific measurement。
+  需要测量某项任务上的自我效能时使用：任务级、领域化测量。把笼统的“自信”改为明确行为与难度等级，再分别考察效能判断的层级（level）、强度（strength）和普遍性/广泛性（generality）。避免用总体自信分数替代具体任务测量。适用于测评工具选择、教学前测、康复评估和技能训练。不适用于任务或行为标准尚不明确的场景。语言信号：「他总体自信吗」「这项任务他能做到哪一级」。英文触发：task-specific self-efficacy measurement.
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
 source_chapter: Chapter 2: The Nature and Structure of Self-Efficacy（Multidimensionality of Self-Efficacy Belief Systems）；Chapter 3: Sources of Self-Efficacy（Integration of Efficacy Information）
 tags: [psychology, measurement, assessment, management, method]
@@ -67,20 +67,18 @@ related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-s
 
 ## E — 可执行步骤 (Execution)
 
-1. **写任务句**：你能不能做 X。
-   - 完成标准：一句。
-2. **拆三级**：易／中／难。
-   - 完成标准：三题。
-3. **定标尺**：0—100。
-   - 完成标准：一把尺。
-4. **测强度**：三级各答。
-   - 完成标准：三个分数。
-5. **测广度**：换场景再问。
-   - 完成标准：至少一域。
-6. **读剖面**：哪级塌、哪域塌。
-   - 判停条件：只做粗筛 → 可用简版；要给人贴标签 → 停。
-
----
+1. **定义任务**：写清目标行为、情境和成功标准。
+   - 完成标准：一条可观察任务描述。
+2. **划分层级**：按真实任务难度或复杂度分级，不机械套用易中难。
+   - 完成标准：有行为依据的任务层级。
+3. **测量强度**：询问每一级任务的确信程度。
+   - 完成标准：每级均有记录。
+4. **测量普遍性（generality）**：选择相近但不同的任务或情境，检查效能判断的推广范围。
+   - 完成标准：至少一个相邻情境对照。
+5. **绘制任务画像**：分别呈现层级、强度与普遍性，不压成单一总分。
+   - 完成标准：三维结果清晰。
+6. **用行为证据复核**：安排适当的实际任务观察。
+   - 判停条件：任务标准不清或无法分级 → 暂停量化，先澄清构念。
 
 ## B — 边界 (Boundary) ★
 
