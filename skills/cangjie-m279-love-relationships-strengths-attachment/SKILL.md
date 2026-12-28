@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 11: Love
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-parenting-child-strengths-family-review, cangjie-m279-meaning-purpose-beyond-self, cangjie-m279-experienced-vs-remembered-happiness]
+related_skills: [cangjie-m279-parenting-child-strengths-family-review, cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie-m279-experienced-vs-remembered-happiness]
 ---
 
 # 亲密关系：安全依恋、优势欣赏与积极沟通
@@ -60,7 +60,7 @@ related_skills: [cangjie-m279-parenting-child-strengths-family-review, cangjie-m
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m279-parenting-child-strengths-family-review` 的区别：本卡处理“亲密关系：安全依恋、优势欣赏与积极沟通”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-meaning-purpose-beyond-self` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
+- 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-experienced-vs-remembered-happiness` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
@@ -105,7 +105,7 @@ related_skills: [cangjie-m279-parenting-child-strengths-family-review, cangjie-m
 ## 相关 skills
 
 - composes-with: `cangjie-m279-parenting-child-strengths-family-review`
-- composes-with: `cangjie-m279-meaning-purpose-beyond-self`
+- composes-with: `cangjie-m279-pleasant-good-meaningful-life-distinction`
 - composes-with: `cangjie-m279-experienced-vs-remembered-happiness`
 
 ## 审计信息
