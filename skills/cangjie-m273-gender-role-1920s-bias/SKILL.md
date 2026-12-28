@@ -12,6 +12,8 @@ related_skills: [cangjie-m273-edition-provenance-audit, cangjie-m273-structure-v
 
 ## R — 原著历史语境与外部批评分层
 
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；source_chapter所列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
+
 选编本第二编“爱情、婚姻”和第三编“家庭对孩子的影响”等内容，可能涉及阿德勒早期关于性别关系、婚姻与家庭角色的论述。候选原作包括 *What Life Should Mean to You* 第六至八章及第十二章，以及 *Menschenkenntnis* 第七章“Das Verhältnis der Geschlechter”。由于选编本没有逐段注明来源，具体论断仍须对照原作。
 
 “男性抗议”（masculine protest）是阿德勒理论中的历史术语；对其性别预设、权力关系和女性经验的批判属于后续女性主义与性别研究视角。不能把后设批评写成阿德勒自己的警告，也不能仅凭时代背景就断定所有相关论述均无价值。
@@ -34,6 +36,8 @@ related_skills: [cangjie-m273-edition-provenance-audit, cangjie-m273-structure-v
 ---
 
 ## A1 — 文本批判示例（现代分析，非原著案例）
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 示例：教材中“女性天生适合照料”的论断
 - **溯源**：确认该句来自阿德勒原作、编译者概括还是现代解释。
