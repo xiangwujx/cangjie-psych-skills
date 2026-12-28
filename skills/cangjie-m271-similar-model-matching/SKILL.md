@@ -3,7 +3,7 @@ name: cangjie-m271-similar-model-matching
 description: |
   想用"榜样"激励人却无效时使用：榜样相似性匹配——看奥运冠军不会让普通人觉得"我也行"，看同班同学做到了才会。相似性是多维的（年龄、性别、处境、起点、资源），匹配错一维就可能失效。四步：确认目标行为；列榜样的五个相似维度；逐维打分（是否"像我这类人"）；若不匹配，换更近的榜样或补"差距可控"的说明。适用于团队激励、教育示范、康复现身说法、内容选角与代言、以及自我学习对象的选择。不适用于需要"高标准参照"的场合（如质量对标），也不能把"必须像"变成"只能看同类"的封闭。语言信号：「人家是天才，我不是」「他条件比我好太多」「跟我一样的人做到了」。英文触发：coping model, similarity match。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 3 节表 2；第 6 节论点四；第 3 节六末
+source_chapter: Chapter 3: Sources of Self-Efficacy（Vicarious Experience）；Chapter 4: Mediating Processes（Cognitive Processes）
 tags: [psychology, motivation, teaching, management, communication]
 related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-mastery-first-intervention, cangjie-m271-collective-efficacy-not-sum]
 ---
