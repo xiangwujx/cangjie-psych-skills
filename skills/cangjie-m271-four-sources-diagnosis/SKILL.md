@@ -3,7 +3,7 @@ name: cangjie-m271-four-sources-diagnosis
 description: |
   要查"他的信念为什么低"时使用：四源诊断——掌握经验（有没有真做成过）、替代经验（有没有像他一样的人成功）、社会说服（收到的是具体反馈还是空泛鼓励）、生理情绪（他把紧张读成什么信号）。逐项取证，不凭印象。四步：四项分别找具体事例；判哪一项最弱；判哪一项在反向拖累（如成功的榜样太超常反而打击）；按最弱一项设计干预。适用于带下属、家教、康复陪护、团队激励失效排查、自我分析。不适用于技能尚未具备的情形（那要先训练），也不能只查"说服"这一源（最常见的偷懒）。语言信号：「鼓励了没用」「他看不到希望」「没人相信他能行」。英文触发：four sources of efficacy。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 3 节模型二与表 2；第 4 节操作三
+source_chapter: Chapter 3: Sources of Self-Efficacy（Enactive Mastery Experience; Vicarious Experience; Verbal Persuasion; Physiological and Affective States; Integration of Efficacy Information）
 tags: [psychology, diagnosis, management, teaching, health]
 related_skills: [cangjie-m271-mastery-first-intervention, cangjie-m271-similar-model-matching, cangjie-m271-arousal-reinterpretation]
 ---
