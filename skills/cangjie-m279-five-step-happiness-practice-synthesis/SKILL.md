@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-five-step-happiness-practice-synthesis
 description: |
-  当你需要把《真实的幸福》的多个章节转成可执行的个人发展计划，而不是只阅读概念。时使用。语言信号：「“怎样把整本书变成计划”」「“从幸福公式到每天行动怎么做”」「“优势如何连接工作和意义”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：five step happiness practice synthesis.
+  当你需要把《真实的幸福》的多个章节转成可执行的个人发展计划，而不是只阅读概念时使用。语言信号：「“怎样把整本书变成计划”」「“从幸福公式到每天行动怎么做”」「“优势如何连接工作和意义”」。适用于个人发展计划；该五步流程属于蒸馏者整合，不是原著标准干预。 不替代临床诊断或独立伦理判断。英文触发：five step happiness practice synthesis.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: 蒸馏者整合流程：综合Chapter 4–14；非Seligman原文程序
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -47,8 +47,8 @@ related_skills: [cangjie-m279-three-pillars-of-positive-psychology, cangjie-m279
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 需要理解幸福、积极情绪、优势和意义之间的关系。
-2. 需要把理论转成个人、家庭、教育或组织行动，并核对证据边界。
+1. 需要把《真实的幸福》多个章节整合为个人实践计划时。
+2. 需要把幸福基线、积极情绪练习、优势使用、生活领域和复盘安排成可检查的行动流程时。
 
 ### 语言信号（出现这些就应激活）
 
@@ -61,26 +61,18 @@ related_skills: [cangjie-m279-three-pillars-of-positive-psychology, cangjie-m279
 
 - 与 `cangjie-m279-three-pillars-of-positive-psychology` 的区别：本卡处理“五步幸福实践整合：从测量、优势到意义的后设流程”的具体问题；相邻卡处理相关但不同的幸福机制。
 - 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
-- 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
 
 1. **建立幸福、情绪和生活满意度的基线记录。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 2. **选择一项过去、未来或当下的积极情绪练习。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 3. **识别一至三项标志性优势并设计真实使用场景。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 4. **将优势连接到工作、关系、家庭或公共贡献。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 5. **复盘效果、成本、伦理影响和可持续性，再决定是否保留。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
-
-**完成标准**：留下可核对的事实、判断或行动记录；关键资料缺失或行动增加伤害时停止强结论。
 
 **完成标准**：形成可复核记录，能区分原著观点、外部证据、蒸馏者流程和实际结果。关键条件缺失时停止作强结论。
 
