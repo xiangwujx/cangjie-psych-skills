@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-behavior-situation-personality-equation
 description: |
-  当你从一次行为直接推断人格，或预测行为时忽略具体情境。 使用本技能：行为预测：情境与人格共同建模。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“一次行为能代表人格吗”」「“情境会改变行为吗”」「“如何预测行为”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：behavior situation personality equation.
+  需要解释某个行为究竟来自情境、人格还是二者交互时使用：行为—情境—人格函数分析。把反应R、情境S和人格P分开测量；R=f(S,P)表示函数依赖，不是算术乘法。适用于行为观察、组织评估和研究设计。不适用于凭一次行为给人贴人格标签。语言信号：「他平时不是这样」「是压力导致还是性格如此」。英文触发：specification equation, situation and personality.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 2 — The Formation of Personality by Environment and Heredity (pp.25–26)
 tags: [psychology, cattell, personality, measurement, methodology]
