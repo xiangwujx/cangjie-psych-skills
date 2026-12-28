@@ -56,9 +56,9 @@
 - 原著全文PDF（第三方托管）：https://www.savetovalistebalans.rs/wp-content/uploads/2021/06/Authentic-Happiness-Using-the-New-Positive-Psychology-to-Realize-Your-Potential-for-Lasting-Fulfillment-by-Martin-E.P.-Seligman.pdf
 - Simon & Schuster书目：https://www.simonandschuster.com/books/Authentic-Happiness/Martin-E-P-Seligman/9780743222983
 - Google Books书目与目录：https://books.google.com/books?id=3wOa0E6b7w0C
-- Seligman, Steen, Park & Peterson (2005), Positive Psychology Progress: Empirical Validation of Interventions.
-- Seligman (2011), Flourish: A Visionary New Understanding of Happiness and Well-being.
-- Norem & Cantor (1986), defensive pessimism research.
-- Sin & Lyubomirsky (2009), positive psychology interventions meta-analysis.
-- Bolier et al. (2013), positive psychology interventions meta-analysis.
-- Barbara Ehrenreich (2009), Bright-Sided: How Positive Thinking Is Undermining America.
+- Seligman, Steen, Park & Peterson (2005), “Positive Psychology Progress: Empirical Validation of Interventions,” *American Psychologist*, 60(5), 410–421. https://doi.org/10.1037/0003-066X.60.5.410
+- Seligman (2011), *Flourish: A Visionary New Understanding of Happiness and Well-being*（PERMA后续框架）。
+- Norem & Cantor (1986), “Anticipatory and Post Hoc Cushioning Strategies: Optimism and Defensive Pessimism in Risky Situations,” *Journal of Personality and Social Psychology*, 51(6), 1203–1214. https://doi.org/10.1037/0022-3514.51.6.1203
+- Sin & Lyubomirsky (2009), “Enhancing Well-Being and Alleviating Depressive Symptoms with Positive Psychology Interventions: A Practice-Friendly Meta-Analysis,” *Journal of Clinical Psychology*, 65(5), 467–487. https://doi.org/10.1002/jclp.20593
+- Bolier et al. (2013), “Positive Psychology Interventions: A Meta-Analysis of Randomized Controlled Studies,” *BMC Public Health*, 13, 119. https://doi.org/10.1186/1471-2458-13-119
+- Barbara Ehrenreich (2009), *Bright-Sided: How Positive Thinking Is Undermining America*（文化批评，不作为实证元分析）。
