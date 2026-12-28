@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-soc
 
 ## R — 原文 (Reading)
 > 阿德勒把儿童的无力感视为努力与目标形成的起点，并讨论补偿可能发展为过度补偿和支配追求。【转述·推断】
-— 原著锚点：第一编第五章“The Feeling of Inferiority and the Striving for Recognition”，英文译本页53–57；德文原文已核读。
+— 原著锚点：V. Kapitel. Minderwertigkeitsgefühl und Geltungsstreben；依据1929年第三版德文全文（初版1927），章节锚点按德文原版。
 
 ## I — 方法论骨架 (Interpretation)
 阿德勒区分客观处境中的不足与个体对不足的主观解释。自卑感可以推动学习、适应和补偿；当不足感被放大，或个体认为无法通过现实行动改善处境时，补偿可能转向过度补偿、支配或逃避。
