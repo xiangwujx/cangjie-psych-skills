@@ -3,7 +3,7 @@ name: cangjie-m271-structural-blindness-check
 description: |
   把一个人的"不敢/不做"全归到心理层面之前，先查结构：结构性盲点核查——自我效能模型默认机会与资源可得，但现实中缺钱、缺时间、缺人、缺制度允许，会把再高的信念也吞掉。四步：列这件事所需的四项条件（钱、时间、关系、规则许可）；逐项判"他现在有吗"；标出硬约束；对硬约束改环境而非改信念。适用于基层动员、扶贫与帮扶、就业辅导、教育公平议题、以及个人"我不行"的自我归因。不适用于条件齐备只需行动力的情况，也不能把结构当成不作为的借口。语言信号：「他就是不努力」「给他打打气就行」「条件都给了还不成」。英文触发：structure vs agency。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 5 节表 5；第 4 节五；第 7 节（一）
+source_chapter: Chapter 1: Theoretical Perspectives（Human Agency in Triadic Reciprocal Causation）；Chapter 10: Organizational Functioning；Chapter 11: Collective Efficacy（结构约束批判为后设补充）
 tags: [psychology, social, policy, diagnosis, ethics]
 related_skills: [cangjie-m271-causal-direction-check, cangjie-m271-proxy-control-audit, cangjie-m271-collective-efficacy-not-sum]
 ---
