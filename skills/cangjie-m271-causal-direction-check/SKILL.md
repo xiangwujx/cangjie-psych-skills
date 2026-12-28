@@ -3,7 +3,7 @@ name: cangjie-m271-causal-direction-check
 description: |
   看到"信念高的人表现好"就下结论"提高信念就能提高表现"之前，先做这道检验：因果方向核查——高相关可来自三条路径：信念→表现、表现→信念、第三变量（能力、资源、支持）同时抬高两者。四步：列出至少两条竞争解释；找能区分的证据（纵向、干预、控制变量）；若无，则把结论降到"相关"；只在能证成方向时才下因果断言。适用于引用研究做决策、培训投入评估、政策论证、以及自我改变计划。不适用于只需要相关性做筛选的场景，也不能因为方向存疑就否定全部干预价值。语言信号：「研究证明自信能提升成绩」「所以我们要先提士气」。英文触发：correlation vs causation。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 5 节五；第 5 节表 5；第 2 节表 1
+source_chapter: Chapter 2: The Nature and Structure of Self-Efficacy（Self-Efficacy Causality；Sources of Discordance Between Efficacy Judgment and Action）；Chapter 4: Mediating Processes
 tags: [psychology, method, evidence, research, critical-thinking]
 related_skills: [cangjie-m271-overconfidence-slack-diagnosis, cangjie-m271-term-clarity-audit, cangjie-m271-structural-blindness-check]
 ---
