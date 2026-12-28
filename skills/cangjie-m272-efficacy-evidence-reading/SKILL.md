@@ -2,8 +2,8 @@
 name: cangjie-m272-efficacy-evidence-reading
 description: |
   有人拿"研究证明这疗法有效"说服你、或你要给某方法投入预算时使用：疗效证据判读——看四个数、防三个坑。四个数：合并效应（REBT 对结局 d≈0.58，对非理性信念 d≈0.70，组内前后测 d≈0.56/0.61，属中等效应）；三个坑：对照组多为等待名单或常规治疗（非活性对照）、随访期普遍短、多数研究由阵营内主导（阵营偏倚）。四步：找效应量与"对谁比"；查对照类型；查随访长度；查作者阵营。适用于选疗法、采购培训、写方案论证、以及识别"某方法超有效"的宣传。不适用于把中等效应读成"没用"。语言信号：「研究证明有效」「数据说明一切」。英文触发：effect size and control condition。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 第 4 章三研究范式；第 7 节 David 等 2018；第 5 章评价
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 5: Evaluation; David et al. (2018) meta-analysis is post-2011 external research, not part of the first edition
 tags: [psychology, evidence, method, critical-thinking, management]
 related_skills: [cangjie-m272-claim-strength-audit,  cangjie-m272-rebt-vs-ct-division, cangjie-m272-half-learned-rebt-risk]
 ---
