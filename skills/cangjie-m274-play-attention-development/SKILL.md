@@ -2,8 +2,8 @@
 name: cangjie-m274-play-attention-development
 description: |
   当孩子的游戏、注意力或学习投入被简单评价为“贪玩、走神、不专心”时使用。语言信号：「他只对自己喜欢的事专注」「游戏能看出什么」「怎么把兴趣带入学习」。适用于儿童观察、学习支持和教育设计；不适用于用游戏行为诊断人格或以兴趣为由取消必要学习要求。英文触发：play and attention as development.
-source_book: 《理解人性》 阿尔弗雷德·阿德勒
-source_chapter: 第一编第六章 The Preparation for Life — Play；Attention and Distraction
+source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_chapter: VI. Kapitel. Die Vorbereitung auf das Leben — 1. Spiel; 2. Aufmerksamkeit und Zerstreutheit
 tags: [adlerian, play, attention, learning, development]
 related_skills: [cangjie-m274-social-interest-practice, cangjie-m274-character-as-adaptation, cangjie-m274-observation-to-hypothesis]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-social-interest-practice, cangjie-m274-character-a
 
 ## R — 原文 (Reading)
 > 阿德勒把儿童游戏视为面向未来的准备活动，并认为游戏选择和参与方式能呈现儿童与环境及他人的关系。【转述·推断】
-— 原著锚点：第一编第六章“Play”，英文译本页68–70；“Attention and Distraction”，页70–71；德文原文未核读。
+— 原著锚点：VI. Kapitel. Die Vorbereitung auf das Leben — 1. Spiel; 2. Aufmerksamkeit und Zerstreutheit；依据1929年第三版德文全文（初版1927），章节锚点按德文原版。
 
 ## I — 方法论骨架 (Interpretation)
 阿德勒认为游戏并非单纯消遣，而是儿童练习角色、关系和能力的场域。观察游戏时可关注孩子如何选择活动、如何与同伴合作、是否争夺主导、如何处理失败，以及是否表现创造性。游戏表现提供观察线索，但不能由一次游戏推断固定人格。
@@ -91,5 +91,5 @@ related_skills: [cangjie-m274-social-interest-practice, cangjie-m274-character-a
 
 ## 审计信息
 - **三重验证**：V1 ✓（第一编第六章页68–71）／V2 ✓（儿童观察、学习支持和教育设计）／V3 ✓（注意力表现须与兴趣、任务和健康条件分开解释）
-- **来源文件**：Alfred Adler, Understanding Human Nature, trans. W. Beran Wolfe, Greenberg, 1927。
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
 - **蒸馏时间**：2026-12-28
