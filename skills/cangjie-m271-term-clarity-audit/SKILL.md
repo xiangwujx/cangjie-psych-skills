@@ -3,7 +3,7 @@ name: cangjie-m271-term-clarity-audit
 description: |
   讨论"效能""预期""控制点""自尊"混作一团时使用：概念交叠审计——自我效能与结果预期、控制点、自尊/核心自我评价的条目高度重叠，混用会得出错误结论。四步：把正在用的词列出来；逐词问"它指的是'我能做'还是'做了有用'还是'我这个人好不好'"；给每个词配一个可观察的判据；若两词判据相同，则合并使用不再区分。四步一次，十分钟。适用于读书会、量表选择、论文写作、培训教材审核、以及自我反思时的用词自查。不适用于确需合并使用的实务场合（合并即够用），也不能因概念重叠就否定测量价值。语言信号：「效能感、自信、自尊不是一回事吗」「控制点和效能有什么区别」。英文触发：construct overlap。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 2 节表 2、表 6；第 5 节表 5、表 7
+source_chapter: Chapter 2: The Nature and Structure of Self-Efficacy；Judge, Erez, Bono & Thoresen (2002) is post-1997 external research, not part of this book
 tags: [psychology, concept, method, research, critical-thinking]
 related_skills: [cangjie-m271-efficacy-vs-outcome-expectation, cangjie-m271-causal-direction-check, cangjie-m271-three-misreadings-guard]
 ---
