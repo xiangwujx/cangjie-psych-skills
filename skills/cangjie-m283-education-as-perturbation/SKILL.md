@@ -1,131 +1,128 @@
 ---
 name: cangjie-m283-education-as-perturbation
 description: |
-  要设计一次"教"或"带"的活动，而"讲清楚"已反复失败时使用：教即扰动——一个人不能把知识直接灌入另一个人的脑中，所能做的是以行为与语言反复扰动，等待对方依其结构发生变化；沟通的失败往往不是"信号不清"，而是结构耦合不成立。四步：先测对方此刻的结构（他已有的经验、可接住什么）；把要教的东西拆成"可被打扰的一小步"；设计反复的共同活动而非单次讲解；以"他做成了"验收并观察结构是否变。适用于课堂教学、带新人、家长辅导、培训设计、医患教育与康复指导。不适用于把"不能灌输"读成"讲解无用"。语言信号：「我讲了他就是不会」。英文触发：teaching as perturbation.
-source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
-source_chapter: Spanish Chapters VIII: Los fenómenos sociales and IX: Dominios lingüísticos y conciencia humana; education is a distiller's application, not a teaching procedure prescribed by the authors.
-tags: [psychology, maturana, education, teaching, design]
-related_skills: [cangjie-m283-trigger-not-instruct, cangjie-m283-knowing-is-effective-action, cangjie-m283-communication-no-transmission]
+  当你把结构决定、扰动和结构耦合概念应用到教学互动时使用。语言信号：「教学能否直接改变学生」「教师如何提供有效扰动」「为什么同样教学对学生效果不同」。适用于教育理念分析和课堂互动设计；不把Maturana与Varela的生物学理论直接当作已验证的教学法。英文触发：education as perturbation; structural coupling in education; teaching interaction.
+source_book: Contemporary educational application of concepts from Maturana & Varela, *El árbol del conocimiento* (1984); related later educational writing: Maturana, *Emociones y lenguaje en educación y política* (1990). The classroom workflow is a distiller's application, not a procedure in the 1984 original.
+source_chapter: Conceptual basis: Spanish Chapters V, VIII and IX; educational application is external to the book's formal chapter structure.
+tags: [education, perturbation, structural-coupling, teaching, application-boundary]
+related_skills: [cangjie-m283-structural-coupling, cangjie-m283-trigger-not-instruct, cangjie-m283-communication-no-transmission, cangjie-m283-love-normative-gap]
 ---
 
-# 教不是灌，是反复敲同一扇门
+# 教育作为扰动与结构耦合：提供条件，不代替学习者变化
 
-## R — 原文 (Reading)
+## R — 理论依据与应用边界 (Reading)
 
-> 在沟通与教育中，"无信息传递"意味着：**一个人不能把知识直接灌入另一个人的脑中，所能做的是以行为与语言反复扰动，等待对方依其结构发生变化；沟通的失败往往不是"信号不清"，而是结构耦合的不成立。**（2.4 现实启发）
->
-> 反过来："教不是灌，而是共同活动中的协调"（4.3 适用场景）；"重新理解教育（教不是灌，而是共同活动中的协调）、心理治疗（系统治疗）、组织沟通、跨文化对话"。
->
-> 失败模式的警告：把"无信息传递"读成"词语无关紧要"是常见误用。（4.3）
+Maturana与Varela在《知识之树》中讨论结构决定、扰动、结构耦合、社会现象和语言。将这些概念应用到教育，可以提出一个重要提醒：教师的教学行为能够改变学习者所处的互动条件，但不能像写入程序一样，直接指定学习者内部发生何种结构变化。
 
-— 2.4；4.3
-
----
+这是一种教育应用解释，不是1984年原著提出的课堂教学流程。若要引用Maturana对教育的明确论述，应另查其后期教育著作，例如 *Emociones y lenguaje en educación y política*（1990），不能将后期观点倒写为《知识之树》的原文。
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**先看他能接住什么，再决定敲哪一下。**
+### 教学互动的四个要素
 
-| 灌输式 | 扰动式 |
-|---|---|
-| 一次讲透 | 反复小步 |
-| 讲得清楚 | 结构可接 |
-| 听众统一 | 各按结构变 |
-| 验收＝复述 | 验收＝做成 |
+1. **教师提供的扰动**：问题、材料、反馈、示范、任务和互动情境。
+2. **学习者当前结构**：已有知识、经验、注意、情绪、语言和技能。
+3. **互动历史**：师生之间持续发生的反馈、协商和共同活动。
+4. **可观察变化**：学习者的理解、策略、行为和迁移表现。
 
-两条纪律：
-- **不取消讲解**。讲解是扰动的一种，只是它不指定结果。
-- **"反复"是关键词**。结构靠历史改变，不靠一次冲击。
+### 可迁移原则
 
----
+- 教师可以设计学习条件，不能直接规定学习者内部变化。
+- 同一教学扰动可能因学习者结构和互动历史不同而产生不同结果。
+- 结构耦合不是放任学习者；教师仍需设计、观察、反馈和调整。
+- 教学有效性必须由学习结果和迁移证据验证，不能只凭理论隐喻判断。
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 应用示例 (Past Application)
 
-### 案例：本书的写作定位（前言；2.3）
-- **问题**：如何让没有专业准备的听众"发生变化"。
-- **方法论的使用**：以讲演—整理—再讲的方式反复扰动；用概念地图、惊异实验、日常比喻降低门槛。
-- **结论**：读者不是被灌入一套术语，而是被带着走完一段概念行程。
-- **结果**：一本"高级入门读物"同时面向公众与专业读者。
+### 案例：同一教学任务对不同学生产生不同变化
 
----
+- **问题**：教师使用相同讲解和练习，学生却表现出不同理解和迁移结果。
+- **理论应用**：将教学内容视为扰动，将学习者已有结构和互动历史纳入解释。
+- **方法论意义**：教师应观察学习者如何回应，依据反馈调整任务、支架和互动方式。
+- **边界**：这是蒸馏者的教育应用情境，不是Maturana与Varela在1984年原著中给出的课堂案例或实证教学方案。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
-### 用户会在什么情境下需要此 skill？
+1. 解释为什么相同教学对不同学生效果不同。
+2. 设计具有反馈和调整机制的课堂互动。
+3. 讨论教师能否“把知识传递给学生”。
+4. 将结构耦合概念应用于师生关系和学习环境。
 
-1. 课堂教学：讲了三遍仍不会。
-2. 带新人：SOP 写得再细仍出错。
-3. 家长辅导：讲题讲到发火。
-4. 培训设计：课时排满，转化率低。
-5. 医患与康复指导：医嘱执行走形。
-
-### 语言信号（出现这些就应激活）
-
-- 「我讲了他就是不会」「该说的都说了」
-- 「这么简单怎么就不明白」
-- 英文：I've explained it already
+语言信号：
+- 「教学能否直接改变学生」
+- 「教师如何提供有效扰动」
+- 「为什么同样教学对学生效果不同」
+- 英文：education as perturbation; structural coupling in education; teaching interaction.
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-trigger-not-instruct` 的区别：那张给互动机制；这张给教学设计。
-- 与 `cangjie-m283-knowing-is-effective-action` 的区别：那张给验收标准；这张给过程设计。
-- 与 `cangjie-m283-communication-no-transmission` 的区别：那张给诊断；这张给动作。
-
----
+- 与 `cangjie-m283-structural-coupling`：结构耦合卡解释互动系统如何形成协调；本卡将其用于师生互动。
+- 与 `cangjie-m283-trigger-not-instruct`：扰动卡解释外部作用不直接指定内部变化；本卡用于教学设计。
+- 与 `cangjie-m283-communication-no-transmission`：沟通卡解释信息与行为协调；本卡关注教学任务和学习变化。
+- 与 `cangjie-m283-love-normative-gap`：规范性卡讨论教育关系中的价值前提；本卡只处理互动机制。
 
 ## E — 可执行步骤 (Execution)
 
-1. **测结构**：他现在能接住什么（已会什么、怕什么、缺什么前置）？
-   - 完成标准：≥3 条。
-2. **切小步**：把目标拆成"比现有能力高半步"的一步。
-   - 完成标准：一步，可在一节课内完成。
-3. **设共同活动**：设计一个双方都要动手的任务。
-   - 完成标准：一个任务，有可见产出。
-4. **反复**：同一结构在不同场景下重复扰动 ≥3 次。
-   - 完成标准：三次，场景不同。
-5. **按做成验收**：看他能否独立做成，而不是能否复述。
-   - 完成标准：一次独立完成。
-6. **复查**：是否把"不能灌输"当成"不用讲"。
-   - 判停条件：出现"反正讲了也没用" → 停，回到第 3 步；若三步之内没有任何进展 → 回第 1 步重测结构（可能是前置缺失）。
+1. **明确学习目标**
+   - 将目标写成可观察的知识、技能、理解或迁移表现。
+   - 完成标准：学习目标可通过任务或行为评估。
+   - 判停条件：只有“成长”“觉醒”等抽象目标时，先操作化。
 
----
+2. **识别学习者当前结构**
+   - 收集先备知识、经验、语言、技能和任务理解。
+   - 完成标准：至少有一项基线测量或诊断性任务。
+   - 判停条件：未了解学习者起点就假设所有人需要同样扰动时，先补充诊断。
+
+3. **设计教学扰动**
+   - 选择问题、材料、示范、任务、反馈和支架。
+   - 完成标准：每项设计都对应具体学习目标和预期行为。
+   - 判停条件：活动热闹但无法说明其与目标的关系时，重新设计。
+
+4. **观察互动与结构变化迹象**
+   - 记录学习者的解释、策略变化、错误类型和任务表现。
+   - 完成标准：有连续反馈记录，能区分教师输入与学习者回应。
+   - 判停条件：仅凭教师讲授完成或学生表面服从判定学习发生时，停止该判断。
+
+5. **调整支架并评估迁移**
+   - 根据反馈调整任务难度、支持方式和互动结构，并检查新情境中的迁移。
+   - 完成标准：有后测、迁移任务或延迟评估。
+   - 判停条件：只测课堂即时表现、不测保持和迁移时，不宣称形成稳定学习。
+
+**整卡完成标准**：形成目标、学习者起点、教学扰动、互动反馈和学习结果的闭环记录。
 
 ## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 
-- 用它为"不讲解、只让学生自己摸索"的懒教辩护。
-- 用它把学习失败全归为"学生结构不行"。
-- 在必须传授硬性安全规程时以"共同活动"替代明确指令。
-- 忽略班级规模、课时与考核制度等现实约束。
+- 用结构决定论否认教师责任或教学设计价值。
+- 将“提供扰动”解释为教师不需要讲解、示范或明确教学。
+- 把课堂互动本身当作学习效果证据。
+- 将1984年生物学理论直接冒充经过验证的教育干预模型。
 
-### 作者在书中警告的失败模式
+### 本卡应防止的失败模式
 
-- **"把'无信息传递'读成'词语无关紧要'"**（4.3 常见误用）。
-- **"结构决定若被无条件使用即不可反驳"**——"他结构不行"很容易变成万能解释（6.1；7.1 第一条）。
-- **"教育与治疗的借用属三阶耦合，而非自创生"**——别把教学说成"在造一个人"（4.5 场景三）。
-
-### 作者的盲点 / 时代局限
-
-- 全书无教学实验证据，教育主张属"现实启发"而非实证结论（2.4）。
-- 未讨论评估、选拔、课程标准等制度性因素。
+- 教师输入等同学生理解。
+- 相同教学被假定对所有学生产生相同变化。
+- 以活动参与代替学习结果。
+- 将结构耦合当作不需要目标和评价的理由。
 
 ### 容易混淆的邻近方法论
 
-- 与「建构主义教学」互补：那给课堂形式（先备知识、情境任务），本 skill 给机制。
-- 与「最近发展区」高度互补：那给"半步"的量，本 skill 给"为什么不能直接给"。
-- 与「直接教学（direct instruction）」对立又互补：对程序性内容，明确指令常更有效。
-
----
+- **扰动与教学指令**：教师可以明确提出任务要求，但不能保证学习者内部按预期变化。
+- **结构耦合与放任**：耦合强调互动历史，不取消教学责任。
+- **学习表现与学习迁移**：课堂即时回应不等于长期保持和迁移。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m283-trigger-not-instruct`（互动机制）
-- composes-with: `cangjie-m283-knowing-is-effective-action`（验收标准）
-- composes-with: `cangjie-m283-communication-no-transmission`（诊断）
+- uses-concept: `cangjie-m283-structural-coupling`
+- uses-concept: `cangjie-m283-trigger-not-instruct`
+- composes-with: `cangjie-m283-communication-no-transmission`
+- contrasts-with: `cangjie-m283-love-normative-gap`
 
 ## 审计信息
-- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（2.4 现实启发段原文；4.3 适用场景与常见误用；6.1；7.1 第一条；4.5 场景三）／V2 ✓（可外推至课堂、带新人、家长辅导、培训、医患）／V3 ✓（"测结构＋切小步＋设共同活动＋反复＋按做成验收"，与"我讲了"相比给设计）
-- **证据边界说明**：教育主张在书中属"现实启发"，无实证教学研究支撑
-- **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **原著背景**：Maturana & Varela (1984), Spanish Chapters V, VIII, IX.
+- **后续教育来源**：Maturana (1990), *Emociones y lenguaje en educación y política*.
+- **方法归属**：课堂闭环和五步流程为蒸馏者教育应用，不是1984年原著中的教学程序。
+- **证据边界**：本卡为理论转译工具，不声称已由教育干预研究验证；实际教学效果需另查实证研究。
+- **修订时间**：2026-12-29
