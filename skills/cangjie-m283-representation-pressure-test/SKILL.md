@@ -1,9 +1,9 @@
 ---
 name: cangjie-m283-representation-pressure-test
 description: |
-  当你比较Maturana与Varela的生成性／非表征取向与经典计算主义、表征主义时，需要检查各自能否解释认知的系统性、组合性和可预测性时使用。语言信号：「认知是否需要内部表征」「没有表征如何解释组合性」「结构耦合能否解释抽象推理」。适用于认知科学理论比较；不把Fodor与Pylyshyn的论文误写成对《知识之树》的直接回应。英文触发：representationalism; connectionism critique; enactive cognition.
+  当你比较Maturana与Varela的生成性／行动取向与经典表征主义、连接主义时，需要检查各自能否解释认知的系统性、组合性和可预测性时使用。语言信号：「认知是否需要内部表征」「没有表征如何解释组合性」「结构耦合能否解释抽象推理」。适用于认知科学理论比较；不把Fodor与Pylyshyn的论文误写成对《知识之树》的直接回应。英文触发：representationalism; connectionism critique; enactive cognition.
 source_book: Comparative tool based on Maturana & Varela, *El árbol del conocimiento* (1984), and Fodor & Pylyshyn (1988), “Connectionism and Cognitive Architecture: A Critical Analysis”, *Cognition*, 28(1–2), 3–71. DOI: 10.1016/0010-0277(88)90031-5.
-source_chapter: Maturana & Varela context: Spanish Chapters VII—IX; Fodor & Pylyshyn is an external theoretical critique of connectionism, not a direct critique of the 1984 book.
+source_chapter: Maturana & Varela context: Spanish Chapters VI—IX; Fodor & Pylyshyn is an external theoretical critique of connectionism, not a direct critique of the 1984 book.
 tags: [representationalism, enactivism, connectionism, cognitive-architecture, theory-comparison]
 related_skills: [cangjie-m283-operational-closure, cangjie-m283-knowing-is-effective-action, cangjie-m283-mind-not-in-brain, cangjie-m283-experience-gap]
 ---
@@ -12,11 +12,13 @@ related_skills: [cangjie-m283-operational-closure, cangjie-m283-knowing-is-effec
 
 ## R — 理论依据 (Reading)
 
-Maturana与Varela在《知识之树》中强调认知是生命体在结构耦合中实现的有效行动，并反对把认识简单理解为内部表征对外部预成世界的复制。该立场属于生成性／行动取向的认识论。
+Maturana与Varela在《知识之树》中反对把认识简单理解为内部表征对外部预成世界的复制。第VI章区分系统内部运作与观察者对系统—环境关系的描述；第VII章讨论神经系统的操作闭合；第VIII、IX章讨论社会互动、语言域和意识。
 
-Fodor与Pylyshyn（1988）的论文则批判当时的连接主义模型，重点质疑它们能否解释认知的系统性、组合性和生产性。该文不是对Maturana与Varela 1984年原著的直接回应，也不能把连接主义与生成主义视为同一理论。
+作者的立场不等于否认神经系统存在内部状态、神经活动或内部相关性。受到质疑的是：把外部世界的对象和属性当作完整内容，原样进入神经系统并在那里被复制的简单表征模型。
 
-本卡把两种理论资源放在一起进行压力测试：非表征或生成性解释需要回答经典表征主义提出的认知系统性问题；经典表征主义也需要说明表征如何与身体、行动和环境互动相连。
+Fodor与Pylyshyn（1988）的论文批判当时的连接主义模型，重点质疑它们能否解释认知的系统性、组合性和生产性。该文不是对Maturana与Varela 1984年原著的直接回应，也不能把连接主义与生成性／行动取向视为同一理论。
+
+本卡将两种理论资源放在一起进行压力测试：生成性解释需要回答经典认知架构提出的系统性与组合性问题；经典表征主义也需要说明表征如何与身体、行动和环境互动相连。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -33,6 +35,7 @@ Fodor与Pylyshyn（1988）的论文则批判当时的连接主义模型，重点
 - 生成性解释不能只说“认知是行动”，还需说明具体机制。
 - Fodor与Pylyshyn的系统性批评针对连接主义，不应未经论证直接移植到所有非表征理论。
 - 理论比较应针对具体论点，不把不同理论阵营简化成两种口号。
+- 外部理论批评提出的是解释负担，不自动构成对原著的直接反证。
 
 ## A1 — 外部理论比较 (Past Application)
 
@@ -43,12 +46,20 @@ Fodor与Pylyshyn（1988）的论文则批判当时的连接主义模型，重点
 - **与生成性认知的关系**：这提出一个需要回应的问题：若不把认知解释为内部符号表征，如何解释抽象关系、组合和新情境迁移？
 - **边界**：该论文没有直接讨论Maturana与Varela的自创生理论，也不能据此断言生成性认知已经被反驳。
 
+### 案例：内部运作与外部描述域（Maturana & Varela, Chapter VI）
+
+- **问题**：观察者描述的外部对象是否等于神经系统内部操作的内容？
+- **原著依据**：作者要求区分神经系统内部运作与观察者描述的有机体—环境互动关系。
+- **方法论意义**：生成性解释不能只否认外部内容复制，还需要说明内部神经活动和外部互动如何在观察者的更广阔描述域中关联。
+- **边界**：这不是对所有形式的内部表征理论的直接否定。
+
 ## A2 — 触发场景 (Future Trigger) ★
 
 1. 比较表征主义、连接主义和生成性认知。
 2. 讨论认知是否需要内部表征。
 3. 评估结构耦合理论能否解释抽象推理和语言组合。
 4. 检查一个非表征理论是否提出了可检验的机制。
+5. 判断外部理论批评是否准确针对所比较的理论对象。
 
 语言信号：
 - 「认知是否需要内部表征」
@@ -58,9 +69,10 @@ Fodor与Pylyshyn（1988）的论文则批判当时的连接主义模型，重点
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-operational-closure`：操作闭合卡解释神经系统的运作关系；本卡比较其认识论后果。
-- 与 `cangjie-m283-knowing-is-effective-action`：有效行动卡说明作者的认知观；本卡检验其理论解释能力。
-- 与 `cangjie-m283-experience-gap`：经验缺口卡处理第一人称经验与第三人称解释；本卡聚焦表征与组合性。
+- cangjie-m283-operational-closure：操作闭合卡解释神经系统的运作关系；本卡比较其认识论后果。
+- cangjie-m283-knowing-is-effective-action：有效行动卡说明作者的认知观；本卡检验其理论解释能力。
+- cangjie-m283-experience-gap：经验缺口卡处理第一人称经验与第三人称解释；本卡聚焦表征与组合性。
+- cangjie-m283-mind-not-in-brain：讨论心智的身体和社会语言域；本卡聚焦内部表征理论的解释负担。
 
 ## E — 可执行步骤 (Execution)
 
@@ -89,41 +101,44 @@ Fodor与Pylyshyn（1988）的论文则批判当时的连接主义模型，重点
    - 完成标准：结论针对具体能力和证据，不外推为整体胜负。
    - 判停条件：用Fodor与Pylyshyn对连接主义的批评直接宣布生成主义失败时，纠正对象错置。
 
-**整卡完成标准**：比较对象清楚，理论机制具体，存在可区分预测，结论不超出论证范围。
+**最终交付物**：一份理论压力测试记录，包含比较命题、机制路径、系统性问题、可区分预测和未解决问题。
 
 ## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 
 - 将Fodor与Pylyshyn的论文说成直接反驳Maturana与Varela。
-- 把连接主义、生成主义和具身认知视为同一理论。
+- 把连接主义、生成性认知和具身认知视为同一理论。
 - 将非表征立场理解为否认所有内部神经状态。
 - 仅凭一项理论批评就宣布整个研究纲领失败。
+- 把对简单表征复制模型的批评，扩展为对所有内部表征理论的否定。
 
 ### 本卡应防止的失败模式
 
-- 比较对象错置。
-- 将“非表征”当作没有机制的解释。
-- 将系统性和组合性问题简化成哲学标签。
-- 忽略身体、行动和环境在认知中的作用。
+- **比较对象错置**：将针对连接主义的批评移植为对生成主义的直接反驳。
+- **机制空缺**：将“认知是行动”当作无需机制解释的口号。
+- **系统性问题回避**：不回答组合性、生产性和抽象推理问题。
+- **理论阵营化**：忽略各理论内部差异。
+- **概念扩大**：将非表征立场解释为不存在任何内部状态。
 
 ### 容易混淆的邻近方法论
 
-- **表征主义与内部状态**：否认镜像式表征不等于否认内部状态。
-- **连接主义与生成主义**：两者都可能反对某些经典符号模型，但理论承诺不同。
-- **理论批评与实证反证**：概念批评提出挑战，不自动构成实验反证。
+- **表征主义与内部状态**：否认镜像式表征不等于否认内部神经状态。
+- **连接主义与生成性认知**：两者可能都批评某些经典符号模型，但理论承诺不同。
+- **理论批评与实证反证**：概念批评提出解释挑战，不自动构成实验反证。
+- **系统性与句法规则**：系统性现象需要解释，但不同理论可以提出不同机制。
 
 ## 相关 skills
 
-- contrasts-with: `cangjie-m283-operational-closure`
-- compares-with: `cangjie-m283-knowing-is-effective-action`
-- related-to: `cangjie-m283-mind-not-in-brain`
-- related-to: `cangjie-m283-experience-gap`
+- contrasts-with: cangjie-m283-operational-closure
+- compares-with: cangjie-m283-knowing-is-effective-action
+- related-to: cangjie-m283-mind-not-in-brain
+- related-to: cangjie-m283-experience-gap
 
 ## 审计信息
 
-- **原著背景**：Maturana & Varela (1984), Spanish Chapters VII—IX.
+- **原著背景**：Maturana & Varela (1984), 西班牙语Chapter VI—IX；已用完整西班牙语2003年版核对相关章节。
 - **外部来源**：Fodor & Pylyshyn (1988), *Cognition*, 28(1–2), 3–71. DOI: 10.1016/0010-0277(88)90031-5.
 - **方法归属**：五步比较流程为蒸馏者工具。
-- **证据边界**：Fodor与Pylyshyn论文批评连接主义，不是对《知识之树》的直接回应。
+- **证据边界**：Fodor与Pylyshyn论文批评连接主义，不是对《知识之树》的直接回应；原著不应被简化为否认一切内部状态。
 - **修订时间**：2026-12-29
