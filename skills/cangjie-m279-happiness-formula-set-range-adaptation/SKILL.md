@@ -63,7 +63,7 @@ related_skills: [cangjie-m279-past-satisfaction-gratitude-forgiveness, cangjie-m
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：本卡处理“幸福公式与设定范围：区分遗传倾向、生活条件和自主活动”的具体问题；相邻卡处理相关但不同的幸福机制。
+- 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：本卡处理“幸福结构与生活境况：区分设定范围、自主活动和因果作用”的具体问题；相邻卡处理相关但不同的幸福机制。
 - 与 `cangjie-m279-past-satisfaction-gratitude-forgiveness` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
