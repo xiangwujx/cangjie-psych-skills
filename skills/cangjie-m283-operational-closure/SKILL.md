@@ -2,8 +2,8 @@
 name: cangjie-m283-operational-closure
 description: |
   当有人把知觉、记忆、情绪说成"对外界信息的接收与加工"，而你需要换一个更贴切的解释时使用：操作闭合——神经元只对别的神经元作出反应，整张网络不与外部直接相连，外部只能"搅动"它；它维持的是内部关联，不是世界的图像；它的功能是扩展行为可能域，不是搬运信息。四步：把"接收了什么"改写成"被什么搅动了"；问系统内部现在运行在哪个状态；问这次扰动扩展了哪些行为可能性；据此重估"他看到的不是客观世界"这类判断。适用于知觉争议、误判归因、AI 表征争论、团队"信息不通"诊断、把"封闭"与"不互动"分开。不适用于把闭合说成与外界无关。语言信号：「他没接收到信息」。英文触发：operational closure.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 7 章〈THE INTERNEURONAL NETWORK〉〈OPERATIONAL CLOSURE OF THE NERVOUS SYSTEM〉
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapter VII: Sistema nervioso y conocimiento (English auxiliary mapping: Chapter 7, The Nervous System and Cognition).
 tags: [psychology, maturana, neuroscience, perception, closure]
 related_skills: [cangjie-m283-knowing-is-effective-action, cangjie-m283-experience-gap, cangjie-m283-representation-pressure-test]
 ---
