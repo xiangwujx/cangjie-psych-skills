@@ -2,8 +2,8 @@
 name: cangjie-m277-test-validity-purpose-fit
 description: |
   看到量表有标准化分数或内部一致性指标，就认为适合任何人群和决策。 使用本技能：测验质量：信度、效度与用途匹配。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。
-source_book: The Scientific Analysis of Personality — Raymond B. Cattell (1965)
-source_chapter: 第4章 pp.81–88；第5章 pp.103–131
+source_book: "The Scientific Analysis of Personality — Raymond B. Cattell (1965; English; 12 chapters; Penguin 1965 record: 395 p.; accessible Routledge/Transaction reprint sample: page anchors preserved, index to p.397)"
+source_chapter: Chapter 4 — Further Traits, and their Integration (pp.81–88); Chapter 5 — The Techniques of Objective Personality Measurement (pp.103–131)
 tags: [psychology, cattell, personality, measurement, methodology]
 related_skills: [cangjie-m277-objective-test-method-effect, cangjie-m277-dynamic-motivation-measurement, cangjie-m277-clinical-assessment-boundary]
 ---
