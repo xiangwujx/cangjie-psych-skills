@@ -12,6 +12,8 @@ related_skills: [cangjie-m273-cooperation-not-unilateral-yielding, cangjie-m273-
 
 ## R — 蒸馏者自建的合作评估框架
 
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；source_chapter所列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
+
 选编本第二编“爱情、婚姻”与阿德勒关于合作、社会兴趣及两性关系的主题相连；候选原作包括 *What Life Should Mean to You* Chapter XII — “Love and Marriage” 与 *Menschenkenntnis* 的“性别关系”章节。选编本没有证明阿德勒提出过本卡所列的“合作三条件”正式模型。
 
 本卡将关系中的共同任务、相互发展和冲突处理整理为三个观察维度，是蒸馏者的操作化工具。不能把它当作婚姻质量量表，也不能用三项打分替代对权力、经济依赖、暴力和现实资源的评估。
@@ -33,6 +35,8 @@ related_skills: [cangjie-m273-cooperation-not-unilateral-yielding, cangjie-m273-
 ---
 
 ## A1 — 迁移示例（自建框架，非原著案例）
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 示例：评估合伙关系是否可持续
 - **共同任务**：双方是否清楚目标、责任和资源投入。
