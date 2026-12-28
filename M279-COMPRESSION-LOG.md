@@ -61,3 +61,15 @@
 - 2002年原著内容、2005年干预研究和2011年 PERMA 理论继续分层；
 - 下一轮应优先补齐合并卡的原著锚点与案例回溯，再进行场景迁移和反例检查；
 - 当前卡片正文长度仍低于生成规范建议的 6–9 KB，后续应通过补充可核验案例、执行判据和失败边界增加实质内容，不以重复文字扩写。
+
+## 六、原著版本与目录核对补充（2026-12-28）
+
+本轮另行取得并检查了第三方托管的英文 PDF 文本。版权页标明 The Free Press / Simon & Schuster、Copyright © 2002、ISBN 978-0-7432-4788-7；目录列出完整 14 章：
+- Part I：第1—7章，Positive Feeling and Positive Character 至 Happiness in the Present；
+- Part II：第8—9章，Renewing Strength and Virtue、Your Signature Strengths；
+- Part III：第10—14章，Work and Personal Satisfaction、Love、Raising Children、Reprise and Summary、Meaning and Purpose；
+- 附录：Terminology and Theory。
+
+因此，本库原有的 Chapter 9、10、11、12、13、14 锚点与2002年版目录相符；本轮压缩后保留的 Chapter 14: Meaning and Purpose、Chapter 10: Work and Personal Satisfaction 等章节锚点不应误判为后续版本独有。目录与版权页已通过PDF文本层核对，尚未逐页比对扫描图像以排除OCR误差。
+
+核对入口：Simon & Schuster 2002年版书目页、Google Books 2002年版记录、第三方托管的2002年版PDF（版权页及目录）。
