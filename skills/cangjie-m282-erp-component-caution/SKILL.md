@@ -2,7 +2,7 @@
 name: cangjie-m282-erp-component-caution
 description: |
   看到"婴儿某个 ERP 成分证明了他有天生的 X 能力"时使用：ERP 成分解释谨慎——成分的时程只能说明某一时段出现了差异，从成分差异到"存在先天特异机制"之间隔着多重竞争假设；把成人成分模板套在婴儿数据上，结论尤其不可靠，纵向研究显示婴儿视觉 ERP 成分结构本身随龄剧变。四步：问这个成分在原文献里被如何解释；问是否存在更基本的解释（注意、唤醒、视觉成熟）；问是否用了成人模板跨龄套用；把结论限定为"该时段有差异"。适用于评估婴儿研究新闻、早教产品背书、论文引用、特殊儿童评估。不适用于用"成分解释不确定"否定全部 ERP 研究。语言信号：「脑电显示婴儿……」。英文触发：ERP component caution.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 7.3 节（尼尔森、韦布等）；第 4.1 节
 tags: [psychology, johnson, erp, methods, infancy]
 related_skills: [cangjie-m282-method-question-pairing, cangjie-m282-top-heavy-debate, cangjie-m282-evidence-level-discipline]
