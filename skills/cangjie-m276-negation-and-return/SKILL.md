@@ -2,8 +2,8 @@
 name: cangjie-m276-negation-and-return
 description: |
   解释者从否定句直接推断被否定内容就是事实或隐藏记忆。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: 《文集 Écrits》 雅克·拉康（1966）
-source_chapter: 《对让·伊波利特关于弗洛伊德〈否认〉的评论导言》及《答复》（1954）
+source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_chapter: Introduction au commentaire de Jean Hyppolite sur la «Verneinung» de Freud (1954)；Réponse au commentaire de Jean Hyppolite sur la «Verneinung» de Freud (1954)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-science-truth-subject, cangjie-m276-phallus-signification-critical]
 ---
