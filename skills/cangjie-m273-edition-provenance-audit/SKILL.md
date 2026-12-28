@@ -2,8 +2,8 @@
 name: cangjie-m273-edition-provenance-audit
 description: |
   引用一本书却不确定"这是作者说的还是编者说的"时使用：选编本溯源审计——编译选本会重拟标题、删节学理段落、不标原始出处，导致"阿德勒说"与"编译者说"难以区分。四步：查版本信息（出版社、编译者、版次）；逐篇判断属原书章节、讲演记录还是编译综述；对关键论断标"待核"；引用时写"据某选编本表述"而非"作者说"。适用于引用中文编译本、写论文、讲课、以及识别"某某名著"类攒书本。不适用于已经核对过原书译本的引用。语言信号：「书上是这么写的」「据说阿德勒说过」。英文触发：compiled edition provenance.
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第 2.1 节成书情境；第 2.4 节第一步；第 2.7 节文献学批判
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 全书五编：选编本版本与篇目来源审查；本卡为蒸馏者自建文献学工具，无单一阿德勒原著章节
 tags: [psychology, method, citation, reading, critical-thinking]
 related_skills: [cangjie-m273-five-step-adler-reading, cangjie-m273-teleology-falsifiability-guard, cangjie-m273-gender-role-1920s-bias]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-five-step-adler-reading, cangjie-m273-teleology-fa
 # 先辨文本，再谈思想
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **成书情境**：**它不是阿德勒为某一著作写定的完整文本，而是中文编译者按主题重编的选本，因此篇章之间常有重复，概念口径亦有滑动**。（第 2.1 节）
 >
@@ -40,6 +42,8 @@ related_skills: [cangjie-m273-five-step-adler-reading, cangjie-m273-teleology-fa
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：把选编本当原典引用（第 2.7 节误读一）
 - **问题**：读者以本书引证阿德勒。
