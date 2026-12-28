@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Preface；Chapter 13: Reprise；Chapter 14: Meaning and Purpose；外部后续来源：Seligman et al. (2005)；Seligman, Flourish (2011)；积极心理学干预系统综述
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m279-five-step-happiness-practice-synthesis]
+related_skills: [cangjie-m279-five-step-happiness-practice-synthesis]
 ---
 
 # 幸福科学审查：模型年代、证据强度与伦理边界
@@ -114,9 +114,9 @@ related_skills: [cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m27
 
 ## 相关 skills
 
-- composes-with: `cangjie-m279-descriptive-normative-ethics-boundary`
-- composes-with: `cangjie-m279-descriptive-normative-ethics-boundary`
 - composes-with: `cangjie-m279-five-step-happiness-practice-synthesis`
+
+
 
 ## 审计信息
 
