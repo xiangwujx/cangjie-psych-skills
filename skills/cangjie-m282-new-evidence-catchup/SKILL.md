@@ -2,7 +2,7 @@
 name: cangjie-m282-new-evidence-catchup
 description: |
   用一本旧教材或旧综述做专业依据，需要判断"哪些部分要补课"时使用：补课清单法——2005 版之后，发展认知神经科学新增了 fNIRS 常规化与婴儿脑数据库、脑网络科学、GWAS 与多基因评分、大规模纵向队列（如代际脑计划）、预注册与重复研究；方法章与遗传章须优先补，结论章视领域而定。四步：列出旧版依赖的方法；对照新方法是否改变了结论类型；优先补方法章与统计章；把"旧结论仍在"与"旧方法已废"分开处理。适用于咨询师与教师更新知识、写综述、课程更新、评估老教材、继续教育。不适用于把"有新方法"当"旧结论全错"。语言信号：「这本书是不是过时了」。英文触发：evidence catch-up.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 7.1 节；第 8.1 节
 tags: [psychology, johnson, update, methods, literature]
 related_skills: [cangjie-m282-textbook-edition-awareness, cangjie-m282-evidence-level-discipline, cangjie-m282-method-question-pairing]
