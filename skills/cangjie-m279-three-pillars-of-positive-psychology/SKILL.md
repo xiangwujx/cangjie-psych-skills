@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Preface；Chapter 1: Positive Feeling and Positive Character
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m279-circumstances-association-causality, cangjie-m279-past-satisfaction-gratitude-forgiveness]
+related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m279-past-satisfaction-gratitude-forgiveness]
 ---
 
 # 积极心理学三支柱：积极情绪、积极特质与积极制度
@@ -60,7 +60,7 @@ related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m2
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：本卡处理“积极心理学三支柱：积极情绪、积极特质与积极制度”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-circumstances-association-causality` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
+- 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-past-satisfaction-gratitude-forgiveness` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
@@ -105,7 +105,7 @@ related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m2
 ## 相关 skills
 
 - composes-with: `cangjie-m279-happiness-formula-set-range-adaptation`
-- composes-with: `cangjie-m279-circumstances-association-causality`
+- composes-with: `cangjie-m279-happiness-formula-set-range-adaptation`
 - composes-with: `cangjie-m279-past-satisfaction-gratitude-forgiveness`
 
 ## 审计信息
