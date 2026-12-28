@@ -3,7 +3,7 @@ name: cangjie-m271-arousal-reinterpretation
 description: |
   有人（或自己）把"心跳快、手抖、出汗"直接读成"我不行"时使用：唤醒重释——生理唤醒本身是中性信息，被读成"危险/无能"还是"已准备"才决定行为。四步：识别当下身体信号；问"你现在把它解释成什么"；给出两种以上的合理解释（准备/兴奋/正常疲劳）；用一次小暴露检验"这个信号真会导致失败吗"。适用于演讲前紧张、考试焦虑、慢病运动恐惧、公开表达、以及"越紧张越糟"的恶性循环。不适用于真实危险信号（胸痛、晕厥先就医），也不能用"重释"掩盖确实的能力不足。语言信号：「我一紧张就不行」「心跳一快我就慌」「身体先垮了」。英文触发：arousal reappraisal。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 3 节表 2；第 6 节论点五；第 4 节二操作五
+source_chapter: Chapter 3: Sources of Self-Efficacy（Physiological and Affective States）；Chapter 4: Mediating Processes；Chapter 7: Health Functioning（应用背景）
 tags: [psychology, emotion, health, self-management, intervention]
 related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-five-channel-performance-diagnosis, cangjie-m271-guided-mastery-scaffold]
 ---
