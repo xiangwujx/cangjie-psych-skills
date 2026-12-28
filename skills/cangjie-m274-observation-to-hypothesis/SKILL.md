@@ -2,8 +2,8 @@
 name: cangjie-m274-observation-to-hypothesis
 description: |
   当你准备解释某人的性格或动机，却缺少可复核事实，或担心把个人印象当证据时使用。语言信号：「我觉得他就是」「这是不是说明他……」「还有没有别的解释」。适用于自我观察、教育记录、关系复盘和个案初步概念化；不适用于紧急危险事件的延迟处置。英文触发：observation to competing hypotheses.
-source_book: 《理解人性》 阿尔弗雷德·阿德勒
-source_chapter: 引言；第一编第一章 The Soul
+source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_chapter: Einleitung
 tags: [adlerian, observation, evidence, hypothesis, critical-thinking]
 related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-whole-pattern-synthesis, cangjie-m274-social-context-reading]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-who
 
 ## R — 原文 (Reading)
 > 阿德勒要求理解者先掌握整体脉络，并提醒解释者不要仓促向他人宣布自己的性格判断；理解人性需要实践、耐心和谦逊。【转述·推断】
-— 原著锚点：引言，英文译本页12–16；德文原文未核读。
+— 原著锚点：Einleitung；依据1929年第三版德文全文（初版1927），章节锚点按德文原版。
 
 ## I — 方法论骨架 (Interpretation)
 原著将理解人性视为一种需要训练的实践，并警告解释者不要把零散观察当作确定知识。由此蒸馏出一套证据纪律：先记录行为，再提出解释；每个解释都必须有竞争假设；最后用新的观察区分假设。
@@ -92,5 +92,5 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-who
 
 ## 审计信息
 - **三重验证**：V1 ✓（引言页12–16）／V2 ✓（教育记录、关系复盘、自我观察）／V3 ✓（判断必须可修订，证据不足时明确保留未知）
-- **来源文件**：Alfred Adler, Understanding Human Nature, trans. W. Beran Wolfe, Greenberg, 1927。
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
 - **蒸馏时间**：2026-12-28
