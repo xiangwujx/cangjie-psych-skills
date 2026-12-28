@@ -3,7 +3,7 @@ name: cangjie-m271-guided-mastery-scaffold
 description: |
   要带一个人跨越"不敢做"的门槛时使用：引导式掌握脚手架——分级任务＋示范＋最小协助＋逐步撤除，四件事同时设计。关键在"撤除"：协助不撤，人永远依赖；撤得太早，人会崩。四步：定四级难度阶梯；每级给最小必要协助（示范一次/口头提示/并肩同做）；每级成功后撤一步；最后一级独立完成。适用于恐惧症训练、带新人、教孩子游泳骑车、康复训练、演讲训练。不适用于症状严重需药物治疗的情形（须并行就医），也不能把"撤协助"做成"突然放手"。语言信号：「我陪着才行」「一没人就不敢」「放手就塌」。英文触发：guided mastery, scaffolding fading。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 5 节表 6 引导式掌握；第 4 节二操作四；第 5 节四
+source_chapter: Chapter 3: Sources of Self-Efficacy（Enactive Mastery Experience）；Chapter 8: Clinical Functioning
 tags: [psychology, intervention, teaching, management, therapy]
 related_skills: [cangjie-m271-mastery-first-intervention, cangjie-m271-believable-success-threshold, cangjie-m271-arousal-reinterpretation]
 ---
