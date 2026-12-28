@@ -2,8 +2,8 @@
 name: cangjie-m273-mind-body-one-process
 description: |
   有人身体反复不适但查不出器质问题、或"话不多但身体很诚实"时使用：身心同一过程——姿态、语调、疲劳、疾病常与心理目的同向；身体不是心理的容器，而是同一生命过程的另一面。四步：观察四个身体线索（姿态、语速、疲劳节律、回避动作）；把它们翻译成一句"身体在说什么"；用生活史核对是否同向；先排器质性疾病再作心理假设。适用于慢性疲劳、躯体化倾向、识人看状态、面试与谈判中的观察、以及自我觉察。不适用于器质性疾病（须医学优先），也不能把一切身体症状解释为心理逃避。语言信号：「查不出毛病但就是难受」「他不说话，但整个人都在拒绝」。英文触发：mind-body unity。
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第一编"心灵与肉体"；模型二；论点二
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第一编：自卑与超越—（二）心灵与肉体；候选原作：What Life Should Mean to You, Chapter II — Mind and Body；Menschenkenntnis, Allgemeiner Teil, I. Kapitel — Die Seele des Menschen；The Science of Living, Chapter VI — Attitudes and Movements（主题对应，未逐段确认）
 tags: [psychology, adlerian, observation, health, method]
 related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-emotion-as-purpose-probe, cangjie-m273-teleology-falsifiability-guard]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-emotion
 # 身体常比嘴更诚实
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **核心命题二**：**心灵与肉体是同一生命过程的两个面。身体姿态、疾病、疲劳都在表达心理目的；器官的缺陷会引发补偿，而补偿的方向由生活计划决定**〔锚点：第一编"心灵与肉体"〕。
 >
@@ -40,6 +42,8 @@ related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-emotion
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：以病退避（第 2.3 节模型二适用场景）
 - **问题**：一遇难事就"身体不行"。
