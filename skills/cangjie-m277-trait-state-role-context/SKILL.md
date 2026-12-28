@@ -10,7 +10,7 @@ related_skills: [cangjie-m277-trait-taxonomy, cangjie-m277-heritability-environm
 
 # 人格判断：区分特质、心境与社会角色
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
 
 第二章指出行为受特质、暂时心境和社会角色共同影响；忽略情境会误判人格。
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m277-trait-taxonomy, cangjie-m277-heritability-environm
 
 区分相对稳定的特质、某一时点的状态／心境，以及社会位置和职责带来的角色效应；同时记录刺激情境。
 
-## A1 — 原著中的问题与应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
 
 原著以办公室失火时员工在电话中大声说话，以及父亲、访客和警察角色差异说明归因风险。
 
-## A2 — 触发场景 (Future Trigger)
+## A2 — 触发场景 (Future Trigger) ★
 
 - 一个人因一次情绪波动或角色行为被评价为性格改变。
 - 出现人格标签、单次行为定性、测验分数直接决策或遗传决定论时，先检查本卡适用范围。
@@ -41,13 +41,13 @@ related_skills: [cangjie-m277-trait-taxonomy, cangjie-m277-heritability-environm
 
 **完成标准：** 形成区分事实、假设、证据、边界与决策用途的记录；关键证据缺失时降低结论强度。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 特质与角色边界存在定义争议；此法用于防止草率归因，不提供临床诊断。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m277-trait-taxonomy
 - composes-with: cangjie-m277-heritability-environment-boundary
