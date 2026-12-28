@@ -2,8 +2,8 @@
 name: cangjie-m283-organization-vs-structure
 description: |
   当有人说"这本质上是同一件事，只是做法不同"，或反过来"形式不同就是两回事"时使用：组织—结构之分——组织是"要成为这一类事物必须满足的组分关系"（抽象常项），结构是"这一刻具体由什么组分、以什么关系实现"（具体实现）。同一组织可以有无数结构；结构换材料而不失组织，事物仍是"同一个"。用法：先写组织（必须关系清单），再写结构（当前实现清单），最后问"哪些变动属于结构层，哪些会破坏组织层"。适用于版本迭代判断、文化比较（同一制度不同实现）、临床判断（同一功能不同表现）、产品架构评审、传统与现代化的争论。不适用于把"组织"当成本质、把"结构"当成表象。语言信号：「换汤不换药」。英文触发：organization vs structure.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 2 章〈Organization and Structure〉框
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapter II: La organización de lo vivo (English auxiliary mapping: Chapter 2, The Organization of Living Things).
 tags: [psychology, maturana, distinction, identity, change]
 related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-trigger-not-instruct, cangjie-m283-three-misreadings]
 ---
