@@ -3,7 +3,7 @@ name: cangjie-m270-three-controversy-sorting
 description: |
   一场争论越吵越糊涂时使用：三类争议分流——经验争议（可用新实验裁决，如"几个月出现"）、框架争议（阶段 vs 连续，是方法论与本体论约定）、价值争议（该等待还是该提前教，是立场之争）。三类混在一起，永远吵不清。四步：把争论拆成条目；逐条归类；经验类去找能裁决的证据；框架类先定义术语再比解释力；价值类落到具体对象与目标。适用于教育改革争论、团队方法论之争、育儿群里的对立、以及学术争论评审。不适用于需要立刻拍板的紧急决策（可先拍板再分流），也不能用"这是价值争议"回避事实问题。语言信号：「到底谁对」「这争不出结果」「各说各话」。英文触发：sorting empirical from conceptual disputes。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 7 节（五）三类争议分流；表 7
+source_chapter: 全书（经验／框架／价值三类争议分流为蒸馏者自建分类）
 tags: [method, argumentation, critique, education, decision]
 related_skills: [cangjie-m270-capability-vs-performance, cangjie-m270-stage-is-structure-not-calendar, cangjie-m270-lonely-constructivist-critique]
 ---
