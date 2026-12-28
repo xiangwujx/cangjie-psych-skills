@@ -2,8 +2,8 @@
 name: cangjie-m273-cooperation-not-unilateral-yielding
 description: |
   有人被劝"多包容、要合作"、实际却一直在退让时使用：合作≠单方忍让——合作的成立前提是基本权力对称与共同决策；没有对称，"合作"只是服从的礼貌说法。四步：把最近三次"我让了"写成清单；查是谁定的决定（决策权在谁手上）；查退出成本（走开要付什么）；若不是对称关系，先谈条件与边界，再谈合作。适用于婚姻中的隐形服从、职场"配合文化"、家庭照护分工、以及劝人"忍一忍"的场景。不适用于把边界当武器（边界是为了可持续）。语言信号：「我一直在让」「他说了算」「忍忍就过去了」。英文触发：cooperation is not compliance.
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第 2.3 节模型六；第 2.6 节"合作"辨析；第 2.7 节误读五
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第二编：战胜自卑—（三）爱情、婚姻；候选原作：What Life Should Mean to You, Chapter XII — Love and Marriage；Menschenkenntnis, Allgemeiner Teil, VII. Kapitel — Das Verhältnis der Geschlechter；The Science of Living, Chapter XI — Love and Marriage（主题对应，未逐段确认）
 tags: [psychology, adlerian, boundary, relationship, ethics]
 related_skills: [cangjie-m273-cooperation-three-conditions, cangjie-m273-emotion-tool-but-real, cangjie-m273-common-vs-private-meaning]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-cooperation-three-conditions, cangjie-m273-emotion
 # "合作"不是一个人一直让
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **概念辨析**：**"合作"指以平等身份共同承担任务、并把对方发展纳入目标的能力。它与"配合"不同：配合是服从安排，合作含共同决策。边界是：合作以基本权力对称为前提**。（第 2.6 节）
 >
@@ -40,6 +42,8 @@ related_skills: [cangjie-m273-cooperation-three-conditions, cangjie-m273-emotion
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：家务争吵中的"我在配合"（第 2.3 节迁移演示二）
 - **问题**：一方以为在合作，实际在服从。
