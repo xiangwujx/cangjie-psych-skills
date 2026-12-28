@@ -1,14 +1,14 @@
 ---
 name: cangjie-m271-proxy-control-audit
 description: |
-  有人在"靠别人"和"自己来"之间反复时使用：代理控制审计——通过他人（专家、领导、家人、AI）达成目标是一种合法策略，但长期依赖会侵蚀自身效能并把控制感外包。四步：识别当前靠谁完成；问"这件事我需要自己会吗"；设计"部分自持"（关键环节自己上手，其余委外）；定期回收一项控制权。适用于外包管理、家长代劳、下属依赖上级、患者依赖医生、以及对 AI 工具的依赖自查。不适用于确应完全委托的专业事务（如手术），也不能把"必须自己来"当道德要求。语言信号：「没有他我就不行」「等领导定」「我离了工具就废」。英文触发：proxy control。
+  分析自己或组织如何借助他人完成目标时使用：代理能动性（proxy agency）审查——借助专业人员、领导、家人或组织资源本身可以是合理的行动方式；关键在于是否保留必要的知情、判断和参与。四步：明确委托目标；识别代理者的能力与权限；划分本人需要参与的决策与行动；检查是否形成不必要的长期依赖。适用于外包管理、家长代劳、医疗共同决策和AI工具使用。不适用于必须由专业人员独立完成的任务，也不能把所有委托视为效能受损。语言信号：「没有他我就不行」「这部分是否需要我自己掌握」。英文触发：proxy agency.
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
 source_chapter: Chapter 1: Theoretical Perspectives（The Nature of Human Agency；Human Agency in Triadic Reciprocal Causation）；Chapter 2: The Nature and Structure of Self-Efficacy
 tags: [psychology, autonomy, management, self-management, diagnosis]
 related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-structural-blindness-check, cangjie-m271-self-regulation-loop]
 ---
 
-# 借力可以，别把控制感也借出去
+# 代理能动性：借助他人，同时保留必要参与
 
 ## R — 原著概念与术语校正（转述；正文页码待核）
 
@@ -91,14 +91,14 @@ related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-s
 - 忽略资源差异强行自持。
 - 一次回收太多导致崩盘。
 
-### 作者在书中警告的失败模式
+### 本卡需要防止的误读
 
 - **借他人之力，长期依赖削弱自身效能**（第 2 节表 6）。
 - **结构盲：假设机会与资源可得**（第 5 节表 5）。
 - **忽视社会支持与经济资源**（第 7 节（一）其四）。
 - **能力信念被误当自信/自尊**（第 2 节表 2）。
 
-### 作者的盲点 / 时代局限
+### 理论边界与后续讨论
 
 - 1997 年前无平台化外包与 AI 代理的讨论（第 7 节时代边界①③）。
 - 委托与依赖的边界缺实证研究。
