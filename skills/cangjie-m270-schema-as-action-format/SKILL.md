@@ -3,7 +3,7 @@ name: cangjie-m270-schema-as-action-format
 description: |
   要判断一个人"到底会不会"某件事时使用：图式作为分析单位——不看他说什么、知道什么，看他"能重复、能迁移、能组合"的动作格式。四步：让他做一次（不只听他讲）；看能否重复（第二次还成吗）；看能否迁移（换对象、换场景还成吗）；看能否组合（与别的动作接起来吗）。三项都成立才算"真会"；只成立一项说明只是"背过"。适用于招聘面试实操、带新人、评估培训效果、判断"这人是不是真懂"。不适用于态度与价值观评估，也不能把"动作格式"当唯一标准（有些能力确实以言语为主）。语言信号：「他说得头头是道」「道理我都懂就是不会做」「培训完好像会了」。英文触发：schema, transfer test。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 3 节表 3；第 5 节方法 6
+source_chapter: 前言与导论；第一至第六章（“动作格式”为教学化转译，不是原著术语定义）
 tags: [cognition, assessment, learning, method, management]
 related_skills: [cangjie-m270-assimilation-accommodation-three-beat, cangjie-m270-capability-vs-performance, cangjie-m270-repeat-then-vary]
 ---
