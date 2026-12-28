@@ -2,8 +2,8 @@
 name: cangjie-m273-early-recall-interview-five-questions
 description: |
   要做一次低成本的"了解一个人"的对话（招聘、带人、咨询开场、相亲观察）时使用：早期回忆访谈五问——用最早的记忆作入口，问场景、问角色、问情绪、问结局、问它说明了什么。五问：你最早记得的一件事是什么（越具体越好）？那时你在做什么？别人在做什么？你当时最强烈的感受是什么？如果这件事有结局，是什么？适用于咨询开场、团队一对一、招聘深聊、亲子沟通、以及自我探索。不适用于司法、取证或任何需要事实认定的场合，也不能凭一段记忆给人下人格结论。语言信号：「聊聊你小时候吧」「你最早记得什么」。英文触发：earliest memory interview.
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第二编"早期的回忆"；模型四；第 2.4 节第三、四步
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第二编：战胜自卑—（二）早期的回忆；候选原作：What Life Should Mean to You, Chapter IV — Early Memories；The Science of Living, Chapter V — Old Remembrances（主题对应，五问流程为蒸馏者操作化）
 tags: [psychology, adlerian, interview, method, hr]
 related_skills: [cangjie-m273-memory-as-index-not-evidence, cangjie-m273-emotion-as-purpose-probe, cangjie-m273-teleology-falsifiability-guard]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-memory-as-index-not-evidence, cangjie-m273-emotion
 # 五问读完一段早期记忆
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **模型四**：**早期回忆中的场景、角色与情绪，浓缩了"我是谁、世界如何、我该怎么办"的答案**。（第 2.3 节）
 >
@@ -41,6 +43,8 @@ related_skills: [cangjie-m273-memory-as-index-not-evidence, cangjie-m273-emotion
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：咨询开场建立假设（第 2.3 节模型四适用场景）
 - **问题**：如何在短时间了解对方模式。
