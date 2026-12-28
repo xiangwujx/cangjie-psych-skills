@@ -3,7 +3,7 @@ name: cangjie-m271-proxy-control-audit
 description: |
   有人在"靠别人"和"自己来"之间反复时使用：代理控制审计——通过他人（专家、领导、家人、AI）达成目标是一种合法策略，但长期依赖会侵蚀自身效能并把控制感外包。四步：识别当前靠谁完成；问"这件事我需要自己会吗"；设计"部分自持"（关键环节自己上手，其余委外）；定期回收一项控制权。适用于外包管理、家长代劳、下属依赖上级、患者依赖医生、以及对 AI 工具的依赖自查。不适用于确应完全委托的专业事务（如手术），也不能把"必须自己来"当道德要求。语言信号：「没有他我就不行」「等领导定」「我离了工具就废」。英文触发：proxy control。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 2 节表 6；第 7 节（一）；第 4 节二操作一
+source_chapter: Chapter 1: Theoretical Perspectives（The Nature of Human Agency；Human Agency in Triadic Reciprocal Causation）；Chapter 2: The Nature and Structure of Self-Efficacy
 tags: [psychology, autonomy, management, self-management, diagnosis]
 related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-structural-blindness-check, cangjie-m271-self-regulation-loop]
 ---
