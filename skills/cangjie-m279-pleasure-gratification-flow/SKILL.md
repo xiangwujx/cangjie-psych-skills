@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-pleasure-gratification-flow
 description: |
-  当你把幸福等同于即时快乐，或把高投入工作误判为缺乏愉悦，因为当事人当下没有明显正面情绪。时使用。语言信号：「“快乐就是舒服”」「“工作很投入但不觉得开心”」「“怎么安排愉悦和满足”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：pleasure gratification flow.
+  当你把幸福等同于即时快乐，或把高投入工作误判为缺乏愉悦，因为当事人当下没有明显正面情绪时使用。语言信号：「“快乐就是舒服”」「“工作很投入但不觉得开心”」「“怎么安排愉悦和满足”」。适用于活动设计、投入状态识别和休闲工作平衡。 不替代临床诊断或独立伦理判断。英文触发：pleasure gratification flow.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 7: Happiness in the Present
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -47,8 +47,8 @@ related_skills: [cangjie-m279-via-six-virtues-24-strengths, cangjie-m279-pleasan
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 需要理解幸福、积极情绪、优势和意义之间的关系。
-2. 需要把理论转成个人、家庭、教育或组织行动，并核对证据边界。
+1. 需要区分即时愉悦与需要投入、优势使用的满足活动时。
+2. 活动中出现高度专注、挑战与技能相匹配，想判断是否形成心流时。
 
 ### 语言信号（出现这些就应激活）
 
@@ -60,27 +60,19 @@ related_skills: [cangjie-m279-via-six-virtues-24-strengths, cangjie-m279-pleasan
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m279-via-six-virtues-24-strengths` 的区别：本卡处理“愉悦与满足：区分感官快乐、投入体验和心流”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-via-six-virtues-24-strengths` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
 
 1. **列出近期活动并区分愉悦、满足或两者兼有。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 2. **识别愉悦活动中的注意与品味条件。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 3. **识别满足活动所用的优势和挑战水平。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 4. **为休息、关系和深度投入安排现实时间。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 5. **检查是否出现过劳、回避或强迫性投入。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
-
-**完成标准**：留下可核对的事实、判断或行动记录；关键资料缺失或行动增加伤害时停止强结论。
 
 **完成标准**：形成可复核记录，能区分原著观点、外部证据、蒸馏者流程和实际结果。关键条件缺失时停止作强结论。
 
