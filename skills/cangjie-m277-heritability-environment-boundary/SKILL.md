@@ -2,8 +2,8 @@
 name: cangjie-m277-heritability-environment-boundary
 description: |
   把遗传率解释成某个人有多少比例由基因决定，或推断个体命运。 使用本技能：遗传与环境：群体方差估计的推断边界。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。
-source_book: The Scientific Analysis of Personality — Raymond B. Cattell (1965)
-source_chapter: 第2章 pp.32–51
+source_book: "The Scientific Analysis of Personality — Raymond B. Cattell (1965; English; 12 chapters; Penguin 1965 record: 395 p.; accessible Routledge/Transaction reprint sample: page anchors preserved, index to p.397)"
+source_chapter: Chapter 2 — The Formation of Personality by Environment and Heredity (pp.32–51)
 tags: [psychology, cattell, personality, measurement, methodology]
 related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-factor-analysis-inference, cangjie-m277-psychometric-source-triangulation]
 ---
