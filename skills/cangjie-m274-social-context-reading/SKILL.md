@@ -2,8 +2,8 @@
 name: cangjie-m274-social-context-reading
 description: |
   当试图理解一个人的想法、选择或冲突，却只分析其个人性格而忽略关系与社会条件时使用。语言信号：「换个环境他就不一样」「家庭和制度对他有什么影响」「人与人的关系改变了行为」。适用于关系分析、团队协作、家庭教育与社会心理观察；不适用于把情境解释当作免除个人责任的理由。英文触发：social context reading.
-source_book: 《理解人性》 阿尔弗雷德·阿德勒
-source_chapter: 第一编第二章 Social Aspects of the Psychic Life
+source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_chapter: II. Kapitel. Soziale Beschaffenheit des Seelenlebens
 tags: [adlerian, social-context, relationships, community, systems]
 related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-social-interest-practice, cangjie-m274-observation-to-hypothesis]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-soc
 
 ## R — 原文 (Reading)
 > 阿德勒认为，要理解一个人如何思考，必须考察他与他人的关系；若不同时理解社会关系，就无法充分理解心理活动。【转述·推断】
-— 原著锚点：第一编第二章“Social Aspects of the Psychic Life”，英文译本页24；德文原文未核读。
+— 原著锚点：第一编第二章“Social Aspects of the Psychic Life”，英文译本页24；德文原文已核读。
 
 ## I — 方法论骨架 (Interpretation)
 阿德勒强调心理活动与社会关系、制度和共同生活条件相互关联。分析一个人的行为，需要观察其所处关系网络、资源与权力位置、角色期待和共同体规则。
@@ -93,5 +93,5 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-soc
 
 ## 审计信息
 - **三重验证**：V1 ✓（第一编第二章，英文译本页24–25）／V2 ✓（家庭、团队、组织和社会关系分析）／V3 ✓（情境解释与责任判断分离）
-- **来源文件**：Alfred Adler, Understanding Human Nature, trans. W. Beran Wolfe, Greenberg, 1927。
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
 - **蒸馏时间**：2026-12-28
