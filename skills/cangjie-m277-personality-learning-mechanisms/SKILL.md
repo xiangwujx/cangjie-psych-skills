@@ -102,6 +102,10 @@ related_skills: [cangjie-m277-factor-analysis-inference, cangjie-m277-psychometr
 - composes-with: `cangjie-m277-psychometric-source-triangulation`
 
 ## 审计信息
+- **版本校正**：本卡对应 *The Scientific Analysis of Personality*（1965），不是1957年 *Personality and Motivation: Structure and Measurement*。
+- **页码依据**：章名与页码锚点依据1965年作品目录及可得重印样章；Penguin 1965书目记录395页，Routledge/Transaction重印样章页码延伸至397，引用时注明具体版本。
+- **正文范围**：样章不是全书；R/A1已区分正文片段已核、目录级锚点和蒸馏者构造步骤，不宣称完整逐页核读。
+
 
 - **三重验证**：V1 ✓（Chapter 2 — The Formation of Personality by Environment and Heredity (pp.28–32); Chapter 10 — The Development of Personality (pp.266–286)；目录和页码锚点核对）／V2 ✓（教师希望改变学生的回避行为，需要区分刺激联结、行为后果和多目标协调，而不是把所有改变都归为奖惩。）／V3 ✓（反直觉判据：不以单一测量或一次行为直接推断稳定人格）。
 - **来源文件**：Raymond B. Cattell, *The Scientific Analysis of Personality* (1965)；2017 Routledge 重印预览；M277 原有 Skill 仅作审计线索。
