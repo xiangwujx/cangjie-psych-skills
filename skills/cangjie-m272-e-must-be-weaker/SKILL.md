@@ -1,7 +1,7 @@
 ---
 name: cangjie-m272-e-must-be-weaker
 description: |
-  驳倒旧信念后不知道"换成什么"、或换完发现只是另一种自我施压时使用：E 环弱化规则——理性的替代信念必须比原信念"更弱"（偏好而非命令），"我一定会成功"不是理性信念，只是换了一个方向的"必须"。四步：写原 B；判定它是命令还是偏好（含不含必须/一定/绝不）；把命令降级为偏好（我很想…但不必…）；检查 E 是否仍在对自我或他人加码。适用于自助改写、咨询作业、给下属反馈、育儿语言纠正、以及"积极过头"的自我暗示。不适用于需要立硬底线的情境（安全、法律、道德红线），也不能把弱化读成"放弃争取"。语言信号：「我现在要更积极地想」「改成'我一定能行'」。英文触发：preference vs demand。
+  写出替代信念E时使用：把B中的僵化要求改成灵活、非绝对化的偏好。E应允许现实不如愿，仍保留目标和行动意愿；“更灵活”不等于“信念更弱”或“降低目标”。适用于ABCDE练习和REBT信念改写。不适用于把理性信念写成消极放弃。语言信号：「我一定要成功」「我必须被认可」「我做不到就完了」。英文触发：effective new belief, flexible preference.
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 3: Theory; Chapter 4: The Therapy Process: Primary Change Mechanisms; the “weaker E” formulation requires conceptual correction toward flexibility/non-absolutism
 tags: [psychology, cbt, language, self-management, method]
@@ -10,19 +10,11 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-disputat
 
 # 新信念要比旧信念"更弱"，不是更强
 
-## R — 原文 (Reading)
+## R — 原著理论依据与术语纠偏（章节级转述；页码待核）
 
-> **规则三**：**E 必须比 B 更弱，而不是更强。"我一定会成功"不是理性信念，它只是换了一个方向的"必须"**。（第 3 章三条使用规则）
->
-> **错误写法**：**"他认可我了。"——这是幻觉，不是新信念**。（表 2-1 E 行）
->
-> **核心观点**：**理性信念一定比非理性信念弱：它是偏好，不是换方向的命令**。（第 6 节）
->
-> **演示纪律**：**两个演示都遵守"E 比 B 弱"的规则**。（第 3 节）
+原著 **Chapter 3: Theory** 与 **Chapter 4: The Therapy Process** 强调把僵化、绝对化的要求转化为灵活、非绝对化的偏好。理性替代信念可以有很强的偏好和投入；改变的关键是放弃“必须如此，否则就彻底糟糕/我就毫无价值”的绝对要求。
 
-— 表 2-1；第 3、6 节
-
----
+因此，“E必须比B更弱”容易造成误解：它可能让人以为理性信念需要降低确信程度或变得消极。更准确的标准是：**E要比B更灵活、更符合事实、能容纳不如愿的结果**。本卡保留“E与B对照”作为练习工具，但纠正“更弱”的表述。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -40,15 +32,14 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-disputat
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 改写示例（构造练习，非原著案例）
 
-### 案例：孩子没交作业（第 3 节演示二）
-- **问题**："他必须自觉"。
-- **方法论的使用**：E 写成"我希望他自觉；他这次没做到"。
-- **结论**：保留期待，去掉命令。
-- **结果**：处理对象回到作业。
-
----
+### 示例：他人必须认可我
+- **B**：他必须认可我；否则我就是失败者。
+- **不合格的E**：我一定会得到他的认可。
+- **较合理的E**：我很希望得到认可，也会努力改进；但他不认可我，并不能证明我整个人失败。
+- **检验**：E保留目标与偏好，同时允许现实不按期待发生。
+- **归属**：此例用于说明“灵活而非绝对化”，不是原著逐字案例。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
