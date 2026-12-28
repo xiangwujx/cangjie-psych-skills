@@ -31,14 +31,10 @@ related_skills: [cangjie-m279-pleasure-gratification-flow, cangjie-m279-via-six-
 
 ### 案例 1：考试失败（2002年原著材料）
 - **问题**：把一次考试失败解释为“我永远学不会”是永久性解释；解释为“这次复习策略不合适”更局部、可调整。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例 2：工作成功（2002年原著材料）
 - **问题**：把一次成功只归于偶然会削弱可迁移经验；检查稳定能力、努力和可重复条件，可以形成更准确的积极预期。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例使用纪律
@@ -61,7 +57,7 @@ related_skills: [cangjie-m279-pleasure-gratification-flow, cangjie-m279-via-six-
 - “这次失败说明我永远不行”
 - “所有事情都会变糟”
 - “只要积极想就能成功”
-- 英文触发：optimistic explanatory style two dimensions；authentic happiness；positive psychology。
+- 英文触发：optimistic explanatory style two dimensions。
 
 - 「事情发生了，所以我一定失败」
 - 「怎么反驳悲观想法」
