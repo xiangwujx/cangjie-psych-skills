@@ -1,7 +1,7 @@
 ---
 name: cangjie-m273-gender-role-1920s-bias
 description: |
-  读到"女性天然适合照料""男人就该主导"这类论断、或要用老书讲现代家庭分工时使用：年代偏见识别与改造——本书成于1920年代，性别角色、婚姻分工、犯罪与性少数的断言带当时偏见；女性主义批评指出其以男性为常态，把女性处境下的策略读成对男性的羡慕。四步：标出文本中的角色断言；问"这是描述还是规定"；用当代证据检验（谁在承担、谁被限制）；把"天然分工"改写为"分工如何被制度与资源塑成"。适用于讲老经典、家教观念、婚姻分工协商、以及避免把偏见当心理学。语言信号：「女人本来就……」「男人不适合带孩子」。英文触发：gendered assumptions in classic texts.；不适用于据此否定原书全部洞见，也不适用于给当代个体贴性别气质标签。
+  阅读阿德勒早期关于婚姻、性别和家庭角色的文本时使用：历史语境与性别预设审查。区分阿德勒原作中的历史概念（如“男性抗议”）、石磊编译的中文表述和当代女性主义批评。适用于经典阅读、家教观念和婚姻分工讨论。不适用于因时代偏见而全盘否定原作，或把早期规范当作现代普遍标准。语言信号：「女性天然适合照料」「男人就该主导」。英文触发：gender assumptions in Adlerian texts.
 source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
 source_chapter: 第二编：战胜自卑—（三）爱情、婚姻；第三编：超越自卑从孩子抓起—（一）家庭对孩子的影响、（二）孩子在学校的教育；候选原作：What Life Should Mean to You, Chapters VI–VIII and XII；Menschenkenntnis, Allgemeiner Teil, VII. Kapitel；The Science of Living, Chapters VIII and XI（女性主义批评为外部后设视角）
 tags: [psychology, critique, gender, culture, critical-thinking]
