@@ -3,12 +3,12 @@ name: cangjie-m279-optimistic-explanatory-style-two-dimensions
 description: |
   当你遇到挫折后把一次失败解释成永久、全面的个人失败，或把乐观简化成无条件相信好事会发生。时使用。语言信号：「“这次失败说明我永远不行”」「“所有事情都会变糟”」「“只要积极想就能成功”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：optimistic explanatory style two dimensions.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
-source_chapter: Chapter 6: Optimism about the Future
+source_chapter: Chapter 6: Optimism about the Future；ABCDE model and disputation
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-abcde-belief-disputation, cangjie-m279-pleasure-gratification-flow, cangjie-m279-via-six-virtues-24-strengths]
+related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangjie-m279-pleasure-gratification-flow, cangjie-m279-via-six-virtues-24-strengths]
 ---
 
-# 乐观解释风格：区分坏事的持久性与普遍性
+# 乐观解释与ABCDE：从归因识别到证据性辩驳
 
 ## R — 原文 (Reading)
 
@@ -59,7 +59,7 @@ related_skills: [cangjie-m279-abcde-belief-disputation, cangjie-m279-pleasure-gr
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-abcde-belief-disputation` 的区别：本卡处理“乐观解释风格：区分坏事的持久性与普遍性”的具体问题；相邻卡处理相关但不同的幸福机制。
+- 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：本卡处理“乐观解释风格：区分坏事的持久性与普遍性”的具体问题；相邻卡处理相关但不同的幸福机制。
 - 与 `cangjie-m279-pleasure-gratification-flow` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-via-six-virtues-24-strengths` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
@@ -102,9 +102,15 @@ related_skills: [cangjie-m279-abcde-belief-disputation, cangjie-m279-pleasure-gr
 ### 容易混淆的邻近方法论
 - **积极思考**是态度或口号；积极心理学强调测量、理论和可检验研究。
 - **临床治疗与伦理学**不能由幸福指标替代。
+### ABCDE证据性辩驳补充
+
+解释风格用于识别归因模式：坏事的解释是否被扩大为持久、普遍；好事是否被不当地归为偶然。ABCDE把这一识别转为操作程序：A逆境事实、B自动信念、C情绪与行为后果、D证据性辩驳、E辩驳后的能量与行动变化。D必须检验事实、反例、替代解释和可控行动，不能用口号压制真实风险。
+
+**追加执行判据**：先写摄像机可记录的A，再逐字写B；分别记录C中的情绪和行为；D至少提出一项支持证据、一项反证和一个替代解释；E必须落到可检验的下一步行动。若逆境涉及现实危险或制度性伤害，先处理风险，不做认知重构替代现实解决。
+
 ## 相关 skills
 
-- composes-with: `cangjie-m279-abcde-belief-disputation`
+- composes-with: `cangjie-m279-optimistic-explanatory-style-two-dimensions`
 - composes-with: `cangjie-m279-pleasure-gratification-flow`
 - composes-with: `cangjie-m279-via-six-virtues-24-strengths`
 
