@@ -2,8 +2,8 @@
 name: cangjie-m277-clinical-assessment-boundary
 description: |
   用人格量表分数直接诊断心理障碍，或用一个临床案例概括一般人格规律。 使用本技能：临床人格测量：区分测量结果与诊断结论。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。
-source_book: The Scientific Analysis of Personality — Raymond B. Cattell (1965)
-source_chapter: 第8章 pp.205–237；第12章 pp.326–343
+source_book: "The Scientific Analysis of Personality — Raymond B. Cattell (1965; English; 12 chapters; Penguin 1965 record: 395 p.; accessible Routledge/Transaction reprint sample: page anchors preserved, index to p.397)"
+source_chapter: Chapter 8 — The Clinical Measurement of Conflict and Maladjustment (pp.205–237); Chapter 12 — Personality Measurement and the Solution of Some Social Problems (pp.326–343)
 tags: [psychology, cattell, personality, measurement, methodology]
 related_skills: [cangjie-m277-personality-integration-context, cangjie-m277-school-social-assessment-ethics, cangjie-m277-research-method-choice]
 ---
