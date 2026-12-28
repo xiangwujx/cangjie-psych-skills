@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-descriptive-normative-ethics-boundary
 description: |
-  当你把幸福、优势或意义感当作行为正当性的证明，或把积极心理学当成完整的道德理论。时使用。语言信号：「“他很幸福，所以做法是对的”」「“有使命感就一定有价值”」「“积极心理学能告诉我们什么是善”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：descriptive normative ethics boundary.
+  当你审查幸福科学主张的证据、模型年代和伦理边界，尤其需要区分2002年原著、后续干预与PERMA。语言信号：「真实的幸福提出PERMA吗」「2002年书里有Three Good Things吗」「积极思考一定有用吗」「幸福能证明行为正当吗」。适用于研究评估、课程引用和实践方案审查；不替代独立伦理论证。英文触发：positive psychology evidence audit; PERMA provenance; descriptive versus normative.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Preface；Chapter 13: Reprise；Chapter 14: Meaning and Purpose；外部后续来源：Seligman et al. (2005)；Seligman, Flourish (2011)；积极心理学干预系统综述
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -56,6 +56,10 @@ related_skills: [cangjie-m279-five-step-happiness-practice-synthesis]
 - “有使命感就一定有价值”
 - “积极心理学能告诉我们什么是善”
 - 英文触发：descriptive normative ethics boundary；authentic happiness；positive psychology。
+
+- 「2002年书里有Three Good Things吗」
+- 「积极心理学干预普遍有效吗」
+- 「幸福状态能证明行为正当吗」
 
 ### 与相邻 skill 的区分
 
