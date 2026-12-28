@@ -92,5 +92,5 @@ related_skills: [cangjie-m274-inferiority-compensation-path, cangjie-m274-whole-
 
 ## 审计信息
 - **三重验证**：V1 ✓（第二编第一章页115–117）／V2 ✓（教育反馈、团队管理、自我观察）／V3 ✓（性格标签必须还原为情境中的行为，且须与其他解释竞争）
-- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
