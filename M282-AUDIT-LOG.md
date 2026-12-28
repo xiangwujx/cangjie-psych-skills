@@ -41,7 +41,7 @@ catalog.json登记21张Skill：
 
 - M281已完成19/19张Skill重蒸馏，正式进入M282。
 - 首要任务：按第2版原著结构重新核验21张Skill的章节来源、方法归属和证据边界。
-- 已重蒸馏19/21张：
+- 已重蒸馏20/21张：
   1. adult-vs-infant-plasticity：对齐第2章与第10章，Bedny后续研究明确标注为外部证据。
   2. conspec-conlern-relay：依据Morton & Johnson 1991原始论文全文，细化追踪定向与静态注视任务差异、CONSPEC／CONLERN互动模型及约两个月时间假设的历史边界。
   3. cross-level-transfer：重建跨层推断证据桥梁，区分跨层解释、跨层推断和跨层因果主张；将旧卡所引教育学库M147/M136标注为本轮无法访问核验，不虚称调用。
@@ -61,6 +61,7 @@ catalog.json登记21张Skill：
   17. pruning-window：区分突触生成／修剪、髓鞘化与功能连接变化；明确神经发展曲线不能直接转化为心理敏感期或教学日历。
   18. sensitive-period-three-layer-gap：重建神经、心理行为和教育干预三层证据链，明确敏感期与关键期、学习效率与不可逆丧失的区别。
   19. textbook-edition-awareness：核对第1—5版作者、年份、ISBN和章节变化；纠正第3版Methods and Populations、第4版Educational Neuroscience及第5版跨文化章节的归属。
+  20. three-views-triage：以第2版第1章样章为依据，重建成熟、技能学习和交互式特异化三种观点的机制差异及可区分预测，明确三者并非互斥阵营。
 - 需严格区分Johnson 2005年第2版的作者理论、外部后续理论（如神经建构主义）、后续实证研究及蒸馏者自建工具。
 - 尤其检查是否把第3版（2011）、第4版（2015）或第5版（2023）的新增章节和概念倒写成第2版原文。
 - 检查跨层推断：基因、细胞、脑网络、行为和教育结果不可直接跨层替代。
