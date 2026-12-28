@@ -106,6 +106,10 @@ related_skills: [cangjie-m277-school-social-assessment-ethics, cangjie-m277-rese
 - composes-with: `cangjie-m277-research-method-choice`
 
 ## 审计信息
+- **版本校正**：本卡对应 *The Scientific Analysis of Personality*（1965），不是1957年 *Personality and Motivation: Structure and Measurement*。
+- **页码依据**：章名与页码锚点依据1965年作品目录及可得重印样章；Penguin 1965书目记录395页，Routledge/Transaction重印样章页码延伸至397，引用时注明具体版本。
+- **正文范围**：样章不是全书；R/A1已区分正文片段已核、目录级锚点和蒸馏者构造步骤，不宣称完整逐页核读。
+
 
 - **三重验证**：V1 ✓（Chapter 9 — Analysis of the Concept of Integration of Personality (pp.238–265)；目录和页码锚点核对）／V2 ✓（研究者发现员工在压力下表现出不同特质组合，需要分析人格维度、角色要求和情境之间的交互，而非只贴一个类型标签。）／V3 ✓（反直觉判据：不以单一测量或一次行为直接推断稳定人格）。
 - **来源文件**：Raymond B. Cattell, *The Scientific Analysis of Personality* (1965)；2017 Routledge 重印预览；M277 原有 Skill 仅作审计线索。
