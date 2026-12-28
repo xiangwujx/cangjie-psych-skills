@@ -2,8 +2,8 @@
 name: cangjie-m272-rebt-vs-ct-division
 description: |
   要在几种认知疗法之间选一个、或解释"它们有什么不一样"时使用：REBT 与 CT 的分工——两者几乎同时成形，是 CBT 的两条源头：REBT 主打"评价性信念"（必须、应该），CT 主打"推断性信念"（表层自动思维、预测、归因）。四步：判断问题属于哪一层（"我要求世界必须公平"还是"我推断他讨厌我"）；按层选技术；两层都有则先处理评价层再处理推断层；记录两类信念各自的触发场景。适用于选疗法、写比较文章、督导讨论、以及自查"我该改要求还是改推断"。不适用于把两者对立成门派之争。语言信号：「认知疗法都差不多吧」「REBT 和 CBT 什么关系」。英文触发：evaluative vs inferential beliefs。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 第 3 章五学术坐标；第 5 节审计；第 7 节一 Beck 批评
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 3: Theory; Chapter 5: Evaluation; Beck’s theoretical comparisons/criticisms are external sources and the division is not exclusive
 tags: [psychology, cbt, theory, comparison, method]
 related_skills: [cangjie-m272-three-disputations, cangjie-m272-find-the-must-sentence, cangjie-m272-claim-strength-audit]
 ---
