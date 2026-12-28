@@ -2,8 +2,8 @@
 name: cangjie-m272-separate-behavior-from-global-rating
 description: |
   一次失败就被读成"我是个没用的人"时使用：行为评价与整体评价分离 + 无条件自我接纳——USA 不是"我很棒"，而是"我是个会犯错的人，这一点不因这次表现而改变"；它取消的是"给人打总分"这个动作，不是把分数打高。四步：把评价句拆成行为层与人格层；只保留行为层的差在哪三处；删掉人格层的总评句；写一句"我讨厌这个行为，但不必否定整个我"。适用于自责、羞耻、被批评后的崩塌、育儿中的"你怎么这么笨"、以及绩效反馈语言的纠正。不适用于需要承担实际责任的场合（责任照担），也不能把 USA 读成自我吹捧。语言信号：「我就是个失败者」「我什么都做不好」「我真没用」。英文触发：unconditional self-acceptance。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 第 3 节模型四；P6；第 7 节四
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 3: Theory (global rating and unconditional self-acceptance); Chapter 4: The Therapy Process (application)
 tags: [psychology, self-esteem, cbt, feedback, method]
 related_skills: [cangjie-m272-four-pairs-emotion-grading, cangjie-m272-e-must-be-weaker, cangjie-m272-three-disputations]
 ---
