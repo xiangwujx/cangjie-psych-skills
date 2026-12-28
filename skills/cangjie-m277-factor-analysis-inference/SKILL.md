@@ -10,7 +10,7 @@ related_skills: [cangjie-m277-psychometric-source-triangulation, cangjie-m277-te
 
 # 因子分析：从相关结构提出人格维度假设
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
 
 第三章目录包括类型与特质、相关与因子分析、心理测量数据基础及人格因子示例；第四章讨论特质整合与测量。相关章节正文未完整取得。
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m277-psychometric-source-triangulation, cangjie-m277-te
 
 因子分析归纳变量间共变结构，可提出潜在维度假设；因子数、旋转、样本、指标选择和命名均影响结果。因子标签不是因果解释。
 
-## A1 — 原著中的问题与应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
 
 原著将相关与因子分析置于大型人格维度章节核心。
 
-## A2 — 触发场景 (Future Trigger)
+## A2 — 触发场景 (Future Trigger) ★
 
 - 从一组形容词或单项测验直接宣布发现了人格维度。
 - 出现人格标签、单次行为定性、测验分数直接决策或遗传决定论时，先检查本卡适用范围。
@@ -41,13 +41,13 @@ related_skills: [cangjie-m277-psychometric-source-triangulation, cangjie-m277-te
 
 **完成标准：** 形成区分事实、假设、证据、边界与决策用途的记录；关键证据缺失时降低结论强度。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 本卡依据目录锚点蒸馏，未逐段核验第三、四章正文；因子分析不证明潜在实体或因果机制。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m277-psychometric-source-triangulation
 - composes-with: cangjie-m277-test-validity-purpose-fit
