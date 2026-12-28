@@ -1,0 +1,79 @@
+# M274《理解人性》重新蒸馏记录
+
+## 一、书目身份与版本
+
+- 作者：Alfred Adler（阿尔弗雷德·阿德勒）。
+- 德文原题：*Menschenkenntnis*。
+- 德文初版：Hirzel，Leipzig，1927。
+- 本轮可直接核读文本：W. Beran Wolfe 英译本 *Understanding Human Nature*，Greenberg，New York，1927；数字文本另说明其扫描、OCR及重排过程。
+- 文本边界：本轮核读的是英文译本全文文本，不是德文原文。德文原文尚未逐页核读；涉及术语细节和译词争议时保留版本限制。
+- 页码体系：采用该英文译本印刷页码。数字文本前置页记载了原著德文题名、1927年德文初版和Wolfe英译出版信息。
+
+## 二、原著正式结构
+
+**Book I: Human Behavior**
+1. The Soul
+2. Social Aspects of the Psychic Life
+3. Child and Society
+4. The World We Live In
+5. The Feeling of Inferiority and the Striving for Recognition
+6. The Preparation for Life
+7. Sex
+8. The Family Constellation
+
+**Book II: The Science of Character**
+1. General Considerations
+2. Aggressive Character Traits
+3. Non-Aggressive Character Traits
+4. Other Expressions of Character
+5. Affects and Emotions
+
+Appendix：General Remarks on Education；Conclusion。
+
+以上章节名按本轮核读的1927年Wolfe英译版目录记录。不能把后续解析稿中的“模型一至六”“命题编号”“盲区编号”当作原著正式章节。
+
+## 三、本轮重建的Skill
+
+本轮新建10张技能，目录已由旧23张切换为以下10张：
+
+1. cangjie-m274-goal-directed-behavior-inference：目的论行为解释；提出目标假设并要求竞争证据。
+2. cangjie-m274-whole-pattern-synthesis：整体模式综合；将单一表现放入时间与情境脉络。
+3. cangjie-m274-social-context-reading：社会情境阅读；将关系、制度和资源结构纳入分析。
+4. cangjie-m274-social-interest-practice：社会兴趣实践检验；从合作行动而非社交频率判断。
+5. cangjie-m274-inferiority-compensation-path：自卑与补偿路径；分析不足感、主观评价和补偿策略。
+6. cangjie-m274-character-as-adaptation：性格作为适应方式；将特质标签还原为情境中的行为功能。
+7. cangjie-m274-observation-to-hypothesis：从观察到假设；建立事实、解释和竞争假设的证据纪律。
+8. cangjie-m274-family-constellation-context：家庭位置分析；调查关系经验，不用排行预测人格。
+9. cangjie-m274-emotion-as-directed-action：情绪的行动方向；分析情绪、情境、行动和互动后果。
+10. cangjie-m274-early-memory-context：早期记忆情境化；将记忆作为意义材料，不作事实证明。
+
+## 四、重建原则
+
+- 以原著真实目录和可读正文为来源锚点。
+- 阿德勒原文观点、英译措辞、后世研究和蒸馏者自建操作流程分层标注。
+- 旧解析稿只提供线索；内部“模型/命题/盲区”编号不再作为原著章节来源。
+- 每张Skill使用RIA++结构，执行部分写出步骤、完成标准和判停条件。
+- 将目的论解释降为可检验假设，避免读心式结论。
+- 将出生顺序降为背景线索；不作确定性人格预测。
+- 将社会兴趣与外向、社交频率和服从区分。
+- 将情绪的潜在功能与有意识操纵区分。
+- 对早期记忆明确区分记忆内容、当前解释和外部可核事实。
+- 采用心理学库FRAMEWORK的观察、解释、个体差异、关系情境、干预改变五层约束；特别强调先描述后解释、竞争解释和干预边界。
+
+## 五、原著阅读与证据边界
+
+本轮已取得并检索1927年Wolfe英译版数字文本，核对了前置书目信息、正式目录、引言及相关正文段落。数字文本显示其底本经过扫描、OCR和重新排版。英文译本可支持本轮Skill的章节定位和内容蒸馏，但不能替代德文原文核验。
+
+因此：
+- 本轮不宣称已核读德文原文。
+- 所有R段以精准转述为主，未把中文回译伪装成阿德勒原文。
+- 对现代出生顺序效应等问题，旧Skill中出现的“后世大规模研究”论断未在本轮逐项完成文献综述，因此新Skill只采用保守边界，不虚构效应量。
+- 本轮Skill属于以原著英译文本为依据的重建版本，后续若取得德文可靠版本，可再做术语校订。
+
+## 六、文件状态
+
+- catalog.json：M274由旧23张更新为新10张。
+- README.md：更新M274索引和全库Skill计数。
+- SKILL-INDEX.md：更新M274条目。
+- 旧23张M274技能文件已从skills目录删除，避免旧解析稿锚点继续被自动调用。
+- 新10张技能文件已写入skills目录。
