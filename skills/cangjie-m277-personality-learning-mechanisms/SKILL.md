@@ -28,9 +28,6 @@ related_skills: [cangjie-m277-factor-analysis-inference, cangjie-m277-psychometr
 4. **竞争解释**：至少列出一种可能产生相同表面现象的替代机制。
 5. **迁移条件**：只有当构念定义、样本与场景足够接近时，才将方法迁移到新问题。
 
-### 可迁移原则
-
-不把概念当作答案。把概念转成可观察变量、比较关系和可检验判断，并明确方法可以回答什么、不能回答什么。
 
 ## A1 — 书中的应用 (Past Application)
 
@@ -111,7 +108,6 @@ related_skills: [cangjie-m277-factor-analysis-inference, cangjie-m277-psychometr
 ### 容易混淆的邻近方法论
 - **相关分析与因果识别**：相关结构有助于提出假设，不能单独证明因果。
 - **测量与诊断**：量表分数是证据之一，不能替代完整专业评估。
-- **特质与状态**：稳定倾向和短期情境反应需要分别记录。
 
 ## 相关 skills
 
