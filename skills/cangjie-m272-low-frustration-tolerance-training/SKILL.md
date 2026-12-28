@@ -2,8 +2,8 @@
 name: cangjie-m272-low-frustration-tolerance-training
 description: |
   有人（或自己）对小事反应过激——排队暴躁、消息不回就慌、方案被改就崩——时使用：低挫折耐受（LFT）训练——问题不在"痛"，在"受不了"这个判断。四步：把"我受不了"改成"我不喜欢，但我能撑过接下来十分钟"；给不适设容器（限时、限量、有出口）；事后复盘"我以为撑不住，实际撑住了几次"；逐步延长容器时长。适用于脾气管理、冲动控制、拖延（逃避不适）、戒烟减重的戒断期、以及对不确定性的容忍训练。不适用于真实超负荷（该减负不是硬撑），也不能把耐受训练做成"忍到坏掉"。语言信号：「我受不了」「这不该发生」「等不了」「一刻都待不住」。英文触发：low frustration tolerance。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 第 3 节模型三；表 2-2 对世界行；术语声明 LFT
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 3: Theory (low frustration tolerance); Chapter 4: The Therapy Process; the 10/15-minute container and training steps are operational additions
 tags: [psychology, cbt, self-control, emotion, method]
 related_skills: [cangjie-m272-awfulizing-three-questions, cangjie-m272-four-pairs-emotion-grading, cangjie-m272-three-channels-cbt]
 ---
