@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-past-satisfaction-gratitude-forgiveness
 description: |
-  当你过去经历持续占据注意力，或把感恩、宽恕误解为否认伤害和强迫积极思考。时使用。语言信号：「“我无法放下过去”」「“感恩是不是要假装没受伤”」「“宽恕就等于和解吗”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：past satisfaction gratitude forgiveness.
+  当你过去经历持续占据注意力，或把感恩、宽恕误解为否认伤害和强迫积极思考时使用。语言信号：「“我无法放下过去”」「“感恩是不是要假装没受伤”」「“宽恕就等于和解吗”」。适用于过去情绪加工与关系边界澄清，不用于要求受伤者强行宽恕。 不替代临床诊断或独立伦理判断。英文触发：past satisfaction gratitude forgiveness.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 5: Satisfaction about the Past
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangj
 
 【转述·推断】第五章把对过去的积极情绪与满足感联系起来，重点讨论满足、骄傲、安宁，以及感恩和宽恕如何改变人对过去事件的理解。
 
-— 原著锚点：Chapter 5: Satisfaction about the Past；gratitude、forgiveness 与 past emotions 的讨论。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：Chapter 5: Satisfaction about the Past；gratitude、forgiveness 与 past emotions 的讨论。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -47,8 +47,8 @@ related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangj
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 需要理解幸福、积极情绪、优势和意义之间的关系。
-2. 需要把理论转成个人、家庭、教育或组织行动，并核对证据边界。
+1. 过去的伤害、遗憾或怨恨持续影响当前情绪，需要区分感恩、宽恕与否认伤害。
+2. 需要判断宽恕是否意味着和解、恢复信任或免除责任时。
 
 ### 语言信号（出现这些就应激活）
 
@@ -60,27 +60,19 @@ related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangj
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：本卡处理“过去的积极情绪：感恩、宽恕与记忆重评”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-pleasure-gratification-flow` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
 
 1. **选择一个具体过去事件，而非笼统评价人生。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 2. **区分事实、解释和当前情绪反应。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 3. **记录曾获得的真实支持或可感恩之处。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 4. **若涉及伤害，分开处理宽恕、责任、边界和是否和解。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 5. **复核练习后情绪是否改善，若恶化则停止并寻求支持。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
-
-**完成标准**：留下可核对的事实、判断或行动记录；关键资料缺失或行动增加伤害时停止强结论。
 
 **完成标准**：形成可复核记录，能区分原著观点、外部证据、蒸馏者流程和实际结果。关键条件缺失时停止作强结论。
 
