@@ -3,7 +3,7 @@ name: cangjie-m270-optimal-gap-inverted-u
 description: |
   设计任务、"给什么难度"拿不准时使用：落差倒 U 调节——落差太小则无聊，太大则放弃；有效学习在"跳一跳够得着"的区间。四步：估他现有水平（用他的做法，不用他的自我评价）；设计三档难度（明显能做/努力能做/做不了）；选"努力能做"那一档；做完立刻给可见差别。适用于布置任务、留作业、做课程分级、健身与技能训练计划、给孩子挑挑战。不适用于危险或不可逆的任务（不能拿真损失做试验），也不能用"跳一跳"当所有场合的借口（基础技能有时需要先练熟）。语言信号：「太简单了没意思」「这个我做不到」「不想学了」。英文触发：optimal challenge, zone of proximal development。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第五章：第五阶段（倒U形最优落差为外部假设，非皮亚杰原著命题）
+source_chapter: 无直接原著章节（倒U形最优落差为外部假设，非皮亚杰原著命题）
 tags: [learning, design, management, teaching, motivation]
 related_skills: [cangjie-m270-seven-element-gap-model, cangjie-m270-repeat-then-vary, cangjie-m270-assimilation-accommodation-three-beat]
 ---
