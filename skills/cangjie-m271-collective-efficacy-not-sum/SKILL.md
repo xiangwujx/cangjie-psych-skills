@@ -3,7 +3,7 @@ name: cangjie-m271-collective-efficacy-not-sum
 description: |
   判断一个团队"能不能成事"时使用：集体效能不等于个体效能之和——它是成员对"我们作为一个整体能否组织并执行所需行动"的共享信念，受群体互动质量、领导示范、共同成功经验塑造，也会被群体内的推诿与冲突侵蚀。四步：分别测成员对"我们"的判断（不是各自能力）；查共享成功经验有无；查互动质量（分工是否清、功劳是否分得对）；查领导是否示范承担。适用于团队评估、项目立项、班组建设、社区动员、球队状态。不适用于把它当作个体分数的算术平均，也不能用来给团队贴"士气低"的标签。语言信号：「我们这队不行」「一加一小于二」「没人愿意先上」。英文触发：collective efficacy。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 6 节论点五；第 2 节表 1；第 8 节论文题目三
+source_chapter: Chapter 6: Cognitive Functioning（Collective School Efficacy）；Chapter 9: Athletic Functioning（Collective Team Efficacy）；Chapter 10: Organizational Functioning（Collective Organizational Efficacy）；Chapter 11: Collective Efficacy
 tags: [psychology, team, management, organization, assessment]
 related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-four-sources-diagnosis, cangjie-m271-structural-blindness-check]
 ---
