@@ -2,7 +2,7 @@
 name: cangjie-m282-sensitive-period-three-layer-gap
 description: |
   有人拿"脑科学证明某年龄是敏感期，所以要赶在这之前"来推销课程或制定政策时使用：敏感期三层跨越审计——从组织学的突触密度曲线（尸检与小样本成像），跨到成像年龄表，再跨到行为与教学的敏感期建议，中间隔着三层推断；教材为求流畅把三层压成一层叙述，读者极易把"组织学曲线"误当"教学日历"。四步：把主张拆成组织学、成像、行为三层；核对每一层的证据来源与样本；找出断链点（哪一跳没有独立证据）；把结论降到有据的那一层。适用于早教与课程宣传核查、教育政策论证、家长沟通、书稿与报告引用。不适用于用"证据不足"否定一切早期干预。语言信号：「脑科学证明三岁前必须」。英文触发：three-layer gap.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 5.3 节；第 7 章
 tags: [psychology, johnson, sensitive-period, evidence, education]
 related_skills: [cangjie-m282-pruning-window, cangjie-m282-evidence-level-discipline, cangjie-m282-education-target-interaction]
