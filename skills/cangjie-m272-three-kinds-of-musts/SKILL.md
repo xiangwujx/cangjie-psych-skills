@@ -2,8 +2,8 @@
 name: cangjie-m272-three-kinds-of-musts
 description: |
   反复陷在同一类情绪里（焦虑、暴怒、抱怨）却查不出原因时使用：三类"必须"定位——对自己（我必须成功/被认可，常伴焦虑抑郁羞耻）、对他人（他必须公平/必须爱我，常伴暴怒怨恨）、对世界（生活必须顺利，常伴低挫折耐受与拖延）。四步：把必须句归类；对照常伴情绪校验（情绪类型是分类的旁证）；写该类的偏好式替代句；找出自己最常犯的一类，重点练。适用于自我盘点"我的雷区在哪"、带人分析冲突、团队文化诊断、亲子沟通。不适用于把三类当人格标签，也不能只改一类就以为万事大吉（三类常串联）。语言信号：「为什么我总是为这种事炸」「我就是受不了不公平」。英文触发：three demands。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 表 2-2 三类绝对化要求；第 3 章三
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 3: Theory (demands about self, others, and life); Chapter 4: The Therapy Process (disputation and change)
 tags: [psychology, cbt, emotion, diagnosis, method]
 related_skills: [cangjie-m272-find-the-must-sentence, cangjie-m272-four-pairs-emotion-grading, cangjie-m272-three-disputations]
 ---
