@@ -2,8 +2,8 @@
 name: cangjie-m273-same-spot-explosion-pattern
 description: |
   同一类冲突反复发生——每次都在同一个点上炸、每次都以同样的方式收场——时使用：重复点识别——情绪不是随机爆的，它会在固定场合、固定对象、固定议题上高强度出现，因为这一处承载了某个未被说出的目标（要控制、要被看见、要免除责任）。四步：记录三次同类事件的"场合—对象—议题"；找出三项中恒定不变的那一项；问"这一处若解决了，我会得到什么"；把诉求明说出来，换掉情绪这条通道。适用于伴侣反复争吵、亲子对抗、团队固定摩擦、以及自我复盘"我的雷区"。不适用于把明显的外部侵害说成"你的模式"。语言信号：「又是这件事」「每次都这样收场」。英文触发：recurring conflict pattern.
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第 2.3 节模型五；第 2.4 节第三步；第 2.6 节"情感的工具性"
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第四编：对人生的挑战—（三）性格的行为模式、（四）行动与情感；候选原作：Menschenkenntnis, Die Lehre vom Charakter, V. Kapitel — Die Affekte；The Science of Living, Chapter VI — Attitudes and Movements（主题对应，未逐段确认）
 tags: [psychology, adlerian, conflict, pattern, method]
 related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-emotion-tool-but-real, cangjie-m273-cooperation-three-conditions]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-emotion-too
 # 每次都在同一处炸，那不是巧合
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **模型五**：**情感有其使用场合与功能…情感强度与对象选择，暴露当事人想达成什么；情感亦可被习惯化，成为固定的人际策略**。适用场景：**识别家庭与职场中的情绪博弈、理解"每次都在同一处爆发"**。（第 2.3 节）
 >
@@ -39,6 +41,8 @@ related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-emotion-too
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：伴侣为家务争吵（第 2.3 节迁移演示二）
 - **问题**：反复争同一件事。
