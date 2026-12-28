@@ -1,9 +1,9 @@
 ---
 name: cangjie-m282-premise-audit-brain-development
 description: |
-  当你阅读脑发育研究或发展认知神经科学教材，并需要检查结论依赖哪些未明说的假设时使用。语言信号：「这个结论默认了什么」「脑激活能证明功能特化吗」「组织学时间表能代表心理窗口吗」。适用于论文审读、理论比较和教育应用审查。英文触发：assumption audit; developmental neuroscience; hidden premises.
-source_book: 蒸馏者前提审查工具，参照Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005)的脑发展与功能特化主题。
-source_chapter: Cross-chapter audit tool; related context in Chapters 1, 2, 10 and 11. The checklist is not an author-stated list.
+  当阅读脑发育研究或发展认知神经科学教材，需要检查结论依赖哪些未明说的测量、理论和外推假设时使用。语言信号：「这个结论默认了什么」「脑激活能证明功能特化吗」「组织学时间表能代表心理窗口吗」「年龄差异能说明发展机制吗」。适用于论文审读、理论比较和教育应用审查。英文触发：assumption audit; developmental neuroscience; hidden premises; reverse inference.
+source_book: Distiller-developed premise-audit tool informed by Mark H. Johnson, Developmental Cognitive Neuroscience: An Introduction, 2nd ed. (Blackwell, 2005), especially the developmental viewpoints and functional specialization themes.
+source_chapter: Cross-chapter audit tool; relevant context in Chapters 1, 2, 10 and 11. The checklist is not an author-stated list.
 tags: [assumption-audit, developmental-neuroscience, critical-reading, evidence]
 related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-cross-level-transfer, cangjie-m282-method-question-pairing, cangjie-m282-three-views-triage]
 ---
@@ -12,25 +12,27 @@ related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-cross-leve
 
 ## R — 方法依据 (Reading)
 
-脑发展研究经常从脑活动、结构变化、损伤表现或年龄差异推断功能机制。任何推断都依赖研究设计、测量方式和理论前提。
+脑发展研究经常从脑活动、结构变化、损伤表现、年龄差异或训练结果推断功能机制。每一步推断都依赖研究设计、测量方式、样本结构和理论前提。
 
-本卡整理五类常见隐含假设，供研究审读者逐项检查。**五类清单是蒸馏者的批判性阅读工具，不是Johnson在第2版中明确列出的五条前提，也不声称作者本人存在这些错误。**
+本卡整理六类常见隐含假设，供研究审读者检查。**六类清单是蒸馏者的批判性阅读工具，不是Johnson第2版明确列出的前提清单，也不声称作者本人犯有这些错误。**审计的目的在于校准结论，不是预设研究无效。
 
 ## I — 方法论骨架 (Interpretation)
 
-### 五类常见隐含假设
+### 六类常见隐含假设
 
-1. **激活即功能**：假设脑区活动足以证明其承担特定心理功能。
-2. **双分离即先天模块**：假设损伤或群体差异的双分离结果足以证明功能先天分离。
-3. **神经时程即心理窗口**：假设组织学或影像时间曲线能直接标示心理能力敏感期。
-4. **理论分类穷尽**：假设成熟、技能学习和交互式特异化等分类覆盖所有可能机制。
-5. **读者可自行补足证据**：假设教材压缩后的论证不需要回溯原始研究和不确定性。
+1. **激活即功能**：假设脑区在任务中激活，足以证明它承担特定心理功能。
+2. **反向推断成立**：假设某种脑活动出现，就能唯一反推出某个心理过程。
+3. **区域定位等于功能独占**：假设任务选择性或区域差异证明该区域独占该功能，或该功能只依赖该区域。
+4. **神经时程等于心理窗口**：假设组织学、结构影像或脑活动时间曲线能直接标示心理能力的敏感期。
+5. **年龄组差异等于发展机制**：假设横断年龄差异等于个体内部的发展过程，或能说明变化原因。
+6. **理论分类穷尽且证据链完整**：假设成熟、技能学习和交互式特异化等观点覆盖所有机制，或教材压缩后的叙述无需回溯原始研究。
 
 ### 可迁移原则
 
 - 隐含前提不等于错误；需要检查它是否成立。
 - 每个前提都要转化为可观察、可反驳的问题。
 - 前提未成立时，应降低结论强度，而不是自动否定整项研究。
+- 相关、选择性、必要性和因果是不同主张，需要不同证据。
 
 ## A1 — 应用示例 (Past Application)
 
@@ -38,9 +40,16 @@ related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-cross-leve
 
 - **问题**：某研究发现一个脑区在任务中激活，是否证明该区域专门负责该功能？
 - **隐含前提**：激活与功能之间存在特异且排他的对应关系。
-- **审查**：检查控制任务、其他任务中的激活、病损证据、连接证据和行为测量。
-- **结论**：激活结果只能支持与任务相关，不能单独证明功能独占或因果必要性。
+- **审查**：检查控制任务、其他任务中的激活、行为指标、网络连接、病损或扰动证据。
+- **结论**：激活结果最多支持该区域在当前任务条件下参与相关加工，不能单独证明功能独占或因果必要性。
 - **边界**：这是审查示例，不是Johnson原著中的逐字论证。
+
+### 案例：脑发育时间曲线与心理敏感期
+
+- **问题**：某脑结构或神经指标在某年龄段快速变化，是否意味着某项心理能力只能在该年龄学习？
+- **隐含前提**：神经指标与心理能力具有同一发展时间窗，并且时间变化具有因果意义。
+- **审查**：寻找同一人群的行为发展数据、纵向关系、训练干预和窗口前后比较。
+- **结论**：神经曲线可提出敏感期假设，不能独立规定心理能力或教学的截止年龄。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -48,80 +57,87 @@ related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-cross-leve
 2. 审查从脑成像到心理功能的推断。
 3. 评估敏感期或脑发育时间表。
 4. 比较理论框架是否把研究问题过度分类。
+5. 检查横断年龄差异是否被误写成个体发展机制。
 
 语言信号：
 - 「这个结论默认了什么」
 - 「脑激活能证明功能特化吗」
 - 「组织学时间表能代表心理窗口吗」
-- 英文：assumption audit; developmental neuroscience; hidden premises.
+- 「年龄差异能说明发展机制吗」
+- 英文：assumption audit; developmental neuroscience; hidden premises; reverse inference.
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m282-evidence-level-discipline`：证据纪律卡检查来源和证据强度；本卡检查结论依赖的前提。
-- 与 `cangjie-m282-cross-level-transfer`：跨层推断卡检查证据层级之间的桥梁；本卡检查桥梁背后的假设。
-- 与 `cangjie-m282-method-question-pairing`：方法配对卡检查测量是否适配问题；本卡检查测量结果被解释时的隐含前提。
+- cangjie-m282-evidence-level-discipline：检查来源和证据强度；本卡检查结论依赖的隐含前提。
+- cangjie-m282-cross-level-transfer：检查证据层级之间的桥梁；本卡检查桥梁背后的默认假设。
+- cangjie-m282-method-question-pairing：检查测量是否适配问题；本卡检查测量结果被解释时的前提。
+- cangjie-m282-three-views-triage：比较发展理论观点；本卡检查理论分类是否被当作穷尽解释。
 
 ## E — 可执行步骤 (Execution)
 
-1. **选定结论**
-   - 摘录要审查的具体结论，并标明来源。
-   - 完成标准：结论可被准确复述，不含额外解释。
+1. **锁定待审查主张**
+   - 摘录具体结论，记录来源、版次、研究对象和测量。
+   - 完成标准：结论可被准确复述，不夹带额外解释。
    - 判停条件：无法定位原文或研究来源时，不以二手摘要作为确定引文。
 
-2. **列出隐含前提**
-   - 从测量、样本、理论和推断步骤中列出默认假设。
+2. **列出必要前提**
+   - 从测量、样本、理论、时间顺序和外推步骤中列出默认假设。
    - 完成标准：至少列出一项会实质影响结论的前提。
-   - 判停条件：仅列抽象哲学问题而不影响该研究结论时，不扩大审查范围。
+   - 判停条件：只列与该结论无关的抽象哲学问题时，不扩大审查范围。
 
-3. **转化为可检验问题**
-   - 为每项前提写出需要什么数据或对照才能判断。
+3. **把前提转化为可检验问题**
+   - 为每项前提写出需要什么数据、控制条件或比较设计才能判断。
    - 完成标准：每项前提都对应具体证据需求。
    - 判停条件：无法操作化时，标记为理论不确定性，不伪装成实证结论。
 
 4. **评估前提状态**
-   - 标记为有证据支持、部分支持、存疑或不成立。
+   - 标记为有证据支持、部分支持、存疑、不支持或未知。
    - 完成标准：每项判断都附来源或理由。
    - 判停条件：证据缺失时标记“未知”，不把未知等同于错误。
 
-5. **调整结论**
-   - 按前提状态收窄因果、特异性和应用范围。
-   - 完成标准：修订后的结论能准确反映证据强度。
-   - 判停条件：前提未验证却仍保留强结论时，停止发布或应用。
+5. **修订结论和应用权限**
+   - 按前提状态收窄因果、特异性、时间窗口和应用范围。
+   - 完成标准：修订后的结论能准确反映证据强度，并说明尚缺证据。
+   - 判停条件：关键前提未验证却仍保留强结论或高风险处方时，停止发布或应用。
 
-**整卡完成标准**：完成“结论—前提—证据需求—前提状态—修订结论”的可复核记录。
+**最终交付物**：一份“主张—隐含前提—证据需求—前提状态—修订结论”审计表。
 
 ## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 
 - 把前提审计当作否定研究的修辞工具。
-- 假定所有研究都依赖同一组五项前提。
+- 假定所有研究都依赖同一组六项前提。
 - 将证据未知写成研究结论错误。
 - 以审计为由无限延迟低风险、可逆的探索性研究。
+- 把统计或方法学细节问题伪装成理论前提问题。
 
-### 本卡应防止的失败模式
+### 主要失败模式
 
-- 把推断步骤隐藏在流畅的教科书叙述中。
-- 把测量指标直接等同心理构念。
-- 把理论分类误当作穷尽性本体分类。
-- 把“未被证明”与“已被反驳”混为一谈。
+- **隐含推断**：把脑活动、行为指标和心理构念直接等同。
+- **反向推断**：从脑区活动唯一反推心理过程。
+- **时间混同**：把神经指标时间曲线直接当作心理敏感期。
+- **年龄横断替代发展**：把年龄组差异当作个体发展过程。
+- **理论穷尽假设**：把教材列出的理论观点误当作所有可能解释。
+- **未知即错误**：把证据不足当作反证。
 
 ### 容易混淆的邻近方法论
 
 - **前提与结论**：前提是结论成立所依赖的条件，不是结论本身。
 - **未知与错误**：缺乏证据不等于证据证明相反。
 - **批判性阅读与全面怀疑**：审计是为了校准结论，不是拒绝所有知识。
+- **相关与必要性**：任务相关不等于因果必要，更不等于功能独占。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m282-evidence-level-discipline`
-- composes-with: `cangjie-m282-cross-level-transfer`
-- uses-methods: `cangjie-m282-method-question-pairing`
-- related-to: `cangjie-m282-three-views-triage`
+- composes-with: cangjie-m282-evidence-level-discipline
+- composes-with: cangjie-m282-cross-level-transfer
+- uses-methods: cangjie-m282-method-question-pairing
+- related-to: cangjie-m282-three-views-triage
 
 ## 审计信息
 
-- **方法归属**：五类前提和五步审查均为蒸馏者工具，不是Johnson原著中的五条自我批评。
+- **方法归属**：六类前提和五步审查均为蒸馏者工具，不是Johnson原著中的自我批评清单。
 - **理论背景**：英文第2版Chapter 1、2、10、11相关主题。
-- **证据边界**：本卡不声称原著存在“第7.2节五条默认前提”；旧版解析稿编号不作为原著章节依据。
+- **证据边界**：本卡不声称原著存在“某节六条默认前提”；旧版解析稿编号不作为原著章节依据。
 - **修订时间**：2026-12-29
