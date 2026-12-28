@@ -2,8 +2,8 @@
 name: cangjie-m276-transference-structure
 description: |
   一方把另一方放在“知道我是谁”“能替我决定”或“必须给我保证”的位置上。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: 《文集 Écrits》 雅克·拉康（1966）
-source_chapter: 《关于移情的干预》（1951）；《治疗的方向及其权力原则》（1958）
+source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_chapter: Intervention sur le transfert (1951)；La direction de la cure et les principes de son pouvoir (1958)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-direction-of-treatment-ethics, cangjie-m276-subject-desire-graph]
 ---
