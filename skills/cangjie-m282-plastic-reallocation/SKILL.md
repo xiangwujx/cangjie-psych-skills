@@ -2,7 +2,7 @@
 name: cangjie-m282-plastic-reallocation
 description: |
   遇到"这部分脑区一辈子只干这件事""损伤了就永久失去"这类断言时使用：皮层功能可再谈判——先天失明者的视觉皮层会被触觉与语言任务征用（贝德尼等研究），既支持"特化由交互产生"，也提示特化窗口的弹性远超教材表述：功能分配不是一次签完的合同。四步：查"专用"说法的证据是成人结果还是发展结果；找该区在剥夺或损伤后的替代用途证据；判断可替代的边界（多大、多久、何种功能）；把干预预期从"补不回"改为"可部分重分配"。适用于康复预期沟通、感官障碍教育、脑损伤后训练、特殊教育方案。不适用于用"可塑性"承诺完全恢复。语言信号：「那块区域坏了就完了」。英文触发：cortical reallocation.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 7.3 节（贝德尼）；第 10 章
 tags: [psychology, johnson, plasticity, blindness, rehabilitation]
 related_skills: [cangjie-m282-interactive-specialization, cangjie-m282-emergent-modularity, cangjie-m282-adult-vs-infant-plasticity]
