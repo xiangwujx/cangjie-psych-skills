@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 5: Satisfaction about the Past
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangjie-m279-abcde-belief-disputation, cangjie-m279-pleasure-gratification-flow]
+related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangjie-m279-optimistic-explanatory-style-two-dimensions, cangjie-m279-pleasure-gratification-flow]
 ---
 
 # 过去的积极情绪：感恩、宽恕与记忆重评
@@ -60,7 +60,7 @@ related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangj
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：本卡处理“过去的积极情绪：感恩、宽恕与记忆重评”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-abcde-belief-disputation` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
+- 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-pleasure-gratification-flow` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
@@ -105,7 +105,7 @@ related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangj
 ## 相关 skills
 
 - composes-with: `cangjie-m279-optimistic-explanatory-style-two-dimensions`
-- composes-with: `cangjie-m279-abcde-belief-disputation`
+- composes-with: `cangjie-m279-optimistic-explanatory-style-two-dimensions`
 - composes-with: `cangjie-m279-pleasure-gratification-flow`
 
 ## 审计信息
