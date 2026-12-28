@@ -12,7 +12,7 @@ related_skills: [cangjie-m283-certainty-suspension, cangjie-m283-razor-edge, can
 
 ## R — 原文 (Reading)
 
-> 【自译】"Everything said is said by someone. Every reflection brings forth a world." 一切所说，皆为某人之言。每一次反思都带来一个世界。（第 1 章〈A CRYING SHAME〉）
+> 【据英译本转译；非西班牙语原文】"Everything said is said by someone. Every reflection brings forth a world." 一切所说，皆为某人之言。每一次反思都带来一个世界。（第 1 章〈A CRYING SHAME〉）
 >
 > **逻辑记账**：每说一句，都问"这句话是谁说的、在什么域中说的、其操作依何区分"。发现两个说法互相矛盾时，不裁判哪方为真，而是追问它们是否属于不同域。（第 5.1 节；第 6 章）
 >
@@ -125,7 +125,7 @@ related_skills: [cangjie-m283-certainty-suspension, cangjie-m283-razor-edge, can
 - composes-with: `cangjie-m283-three-misreadings`（读法纠偏）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 1 章金句 3 逐字核验；5.1 逻辑记账整段；第 6 章剃刀边缘；3.3 观察者条；7.1 第五条；4.6 采纳栏）／V2 ✓（可外推至部门争执、专家冲突、跨文化、评审、客观性定义）／V3 ✓（"抄原句＋记账 A＋记账 B＋比提问＋处置"，与"事实摆在这里"相比给格式）
+- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（第 1 章金句 3 英译本文字核验；西班牙语原文未核；5.1 逻辑记账整段；第 6 章剃刀边缘；3.3 观察者条；7.1 第五条；4.6 采纳栏）／V2 ✓（可外推至部门争执、专家冲突、跨文化、评审、客观性定义）／V3 ✓（"抄原句＋记账 A＋记账 B＋比提问＋处置"，与"事实摆在这里"相比给格式）
 - **证据边界说明**：中译为解析稿自译；四项记账栏为解析者据 5.1 整理
 - **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
 - **蒸馏时间**：2026-12-23
