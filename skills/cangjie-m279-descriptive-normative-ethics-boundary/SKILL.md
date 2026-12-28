@@ -63,7 +63,7 @@ related_skills: [cangjie-m279-five-step-happiness-practice-synthesis]
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：本卡处理“幸福科学的伦理边界：描述性幸福不等于道德正当”的具体问题；相邻卡处理相关但不同的幸福机制。
+- 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：本卡处理“幸福科学审查：模型年代、证据强度与伦理边界”的具体问题；相邻卡处理相关但不同的幸福机制。
 - 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-five-step-happiness-practice-synthesis` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
