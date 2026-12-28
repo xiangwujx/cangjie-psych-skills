@@ -61,3 +61,36 @@
 - Open Library第2版书目记录（2005年第2版与1997年第1版区分）：https://openlibrary.org/books/OL15597549M/Developmental_cognitive_neuroscience
 - 2007年中文译本书目信息（徐芬译、北京师范大学出版社、ISBN 9787303084333）：https://www.newton.com.tw/wiki/發展認知神經科學/795101
 - Wiley第3版作者与版次信息（仅用于版本比较）：https://cbcd.bbk.ac.uk/people/scientificstaff/mark-johnson/
+
+
+## 六、2026-12-29重蒸馏与质量验收续记
+
+### 1. 目标版本与章节误配纠正
+- M282目标为2007年徐芬译《发展认知神经科学》，与Mark H. Johnson英文第2版（Blackwell, 2005）内容高度匹配；中文版权页尚未取得，因此译本对应关系保留“高度匹配、待版权页最终确认”。
+- 明确第2版章节结构：第2章为Building a Brain；没有独立的Methods and Populations章节。该专章见于第3版（2011）及之后版本。
+- 重写 `cangjie-m282-method-question-pairing`，删除把第3版方法章节误归到第2版的表述。
+- 第5版（2023）由Michelle D. H. de Haan、Iroise Dumontheil、Mark H. Johnson三人合著，新增教育神经科学和全球／跨文化等主题；不能倒写为第2版内容。
+
+### 2. 原著归属与外部研究分离
+- 重写 `cangjie-m282-five-step-johnson-loop`：明确五步流程为蒸馏者工具，不是Johnson作者模型。
+- 重写 `cangjie-m282-conspec-conlern-relay`：双过程理论的原始来源确认为Morton & Johnson (1991)，并修正“先天机制结束后学习机制接棒”的过度简化；原论文讨论了多种可能的机制关系。
+- 重写 `cangjie-m282-top-heavy-debate`：把Turati et al. (2002)、Macchi Cassia et al. (2004)的上重偏向证据与Chien (2011)的反证并列，删除“论战至今未分胜负”的无来源概括。
+- 将神经建构主义标为外部理论补充，来源明确指向Karmiloff-Smith (1998, 2006)、Westermann et al. (2007)及Mareschal et al. (2007)；不将其作为Johnson 2005年第2版中已命名的模型。
+- 删除重复且把Karmiloff-Smith与Johnson关系描述为“同盟兼论敌”的旧卡，将其理论材料并入外部神经建构主义卡。
+
+### 3. 高风险应用卡重建
+- 将 `cangjie-m282-disorder-as-interrupted-specialization` 替换为 `cangjie-m282-atypical-developmental-trajectory`，明确“特化中断”只能是待检验假设，不是所有发展障碍的统一病因。
+- 将 `cangjie-m282-education-target-interaction` 替换为 `cangjie-m282-education-neuroscience-translation-boundary`，要求从神经机制到行为、教学干预和课堂结果逐层补证，删除“交互密度决定收益”的无充分证据处方。
+- 重建年龄依赖可塑性、跨模态重组、突触修剪、敏感期、ERP成分等卡片，区分原著理论背景与2005年后外部研究；不把神经活动、组织学曲线或群体年龄差异直接变成个体学习上限或教学时间表。
+
+### 4. 目录和卡片结构验收
+- M282目录从22张调整为21张：删除一张重复的Karmiloff-Smith比较卡；两张高风险旧卡以新责任边界卡替换。
+- 21/21张卡均具备R/I/A1/A2/E/B、相关Skills和审计信息。
+- 21/21张卡均具备五个执行步骤；共105个步骤，均有各自完成标准和判停条件。
+- 检查21张卡的M282内部引用，未发现悬空引用；已删除的三个旧slug不再出现在M282现行卡的关联链中。
+- `catalog.json`与`SKILL-INDEX.md`均登记21张M282 Skill；README总量已同步为99本／1096张Skill。
+
+### 5. 当前验收结论与证据限制
+M282的书目身份校准、旧卡重蒸馏、方法归属修正、外部研究拆分、应用边界重建、目录同步和结构关联检查已完成。当前可判定为“现有材料范围内的Skill体系重蒸馏与结构验收通过”。
+
+但英文第2版完整正文及中文版权页本轮均未取得；本轮直接可核材料限于出版社书目／目录、图书馆目录记录、有限预览及可取得的外部原始研究。故不宣称完成英文第2版逐章逐页全文核验，也不把无法核对的中译本节题或页码写成已逐字确认。
