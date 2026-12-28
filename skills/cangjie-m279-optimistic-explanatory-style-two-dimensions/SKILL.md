@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 6: Optimism about the Future；ABCDE model and disputation
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangjie-m279-pleasure-gratification-flow, cangjie-m279-via-six-virtues-24-strengths]
+related_skills: [cangjie-m279-pleasure-gratification-flow, cangjie-m279-via-six-virtues-24-strengths]
 ---
 
 # 乐观解释与ABCDE：从归因识别到证据性辩驳
@@ -110,9 +110,10 @@ related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangj
 
 ## 相关 skills
 
-- composes-with: `cangjie-m279-optimistic-explanatory-style-two-dimensions`
 - composes-with: `cangjie-m279-pleasure-gratification-flow`
 - composes-with: `cangjie-m279-via-six-virtues-24-strengths`
+
+
 
 ## 审计信息
 
