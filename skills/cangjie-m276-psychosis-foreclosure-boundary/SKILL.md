@@ -2,8 +2,8 @@
 name: cangjie-m276-psychosis-foreclosure-boundary
 description: |
   把“除权”当成日常缺席、拒绝、创伤或任何沟通困难的解释。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: 《文集 Écrits》 雅克·拉康（1966）
-source_chapter: 《论精神错乱的一切可能疗法的一个先决问题》（1957–1958）
+source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_chapter: D'une question préliminaire à tout traitement possible de la psychose (1957–1958)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-logical-time-decision, cangjie-m276-psychoanalytic-institution-training]
 ---
