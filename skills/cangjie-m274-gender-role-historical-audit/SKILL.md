@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-observation-t
 
 ## R — 原文 (Reading)
 > 阿德勒批判男性特权和女性能力低下的社会偏见，并讨论这些偏见如何影响女性的自信、训练机会和社会角色。【转述·推断】
-— 原著锚点：第一编第七章“Sex”，尤其“Dominance of the Male in the Culture of Today”与“The Alleged Inferiority of Women”，英文译本页87–96；德文原文已核读。
+— 原著锚点：VII. Kapitel. Das Verhältnis der Geschlechter — 2. Der Vorrang des Mannes in der heutigen Kultur; 3. Das Vorurteil von der Minderwertigkeit der Frau；依据1929年第三版德文全文（初版1927），章节锚点按德文原版。
 
 ## I — 方法论骨架 (Interpretation)
 本章一方面批判男性支配、女性能力低下的社会偏见，指出不平等的制度和期待会影响教育机会、自我评价和发展；另一方面，文本仍保留20世纪初的二元性别框架和部分本质化措辞。阅读时必须将作者的社会批判与其时代前提拆开。
