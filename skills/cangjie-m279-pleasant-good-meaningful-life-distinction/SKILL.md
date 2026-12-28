@@ -31,14 +31,10 @@ related_skills: [cangjie-m279-job-career-calling-work-recrafting, cangjie-m279-l
 
 ### 案例 1：愉悦生活（2002年原著材料）
 - **问题**：以品味积极情绪、回忆过去、乐观面向未来和当下愉悦为主，不必把每个活动都变成生产性任务。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例 2：良好与有意义生活（2002年原著材料）
 - **问题**：使用优势投入工作、关系和育儿构成良好生活；把优势服务于更大共同体或价值目标，则增加意义维度。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例使用纪律
@@ -61,7 +57,7 @@ related_skills: [cangjie-m279-job-career-calling-work-recrafting, cangjie-m279-l
 - “幸福是不是只有一种”
 - “有意义的生活一定比快乐更高级吗”
 - “三种生活是固定发展阶段吗”
-- 英文触发：pleasant good meaningful life distinction；authentic happiness；positive psychology。
+- 英文触发：pleasant good meaningful life distinction。
 
 - 「做得不错但没有意义」
 - 「怎样找到人生目的」
