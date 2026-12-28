@@ -2,8 +2,8 @@
 name: cangjie-m276-phallus-signification-critical
 description: |
   讨论拉康阳具概念时，把它误读为生理解剖器官，或把结构理论直接用于规定现实性别角色。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: 《文集 Écrits》 雅克·拉康（1966）
-source_chapter: 《阳具的意指》（1958）；《关于女性性欲的大会指导意见》（1960）
+source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_chapter: La signification du phallus (1958)；Propos directifs pour un congrès sur la sexualité féminine (1960)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-negation-and-return, cangjie-m276-purloined-letter-structure]
 ---
