@@ -3,7 +3,7 @@ name: cangjie-m271-believable-success-threshold
 description: |
   做了"让他成功一次"却没用时使用：成功可信性阈值——成功若来得太容易，会被本人判为"不算数"，信念反而不升；可信的成功要满足：有难度感、由自己促成、能说清"为什么这次成了"。四步：查他是否觉得"这次不算"；如果是，问三个理由（太简单/有人帮太多/运气）；把难度调回"费力但成功"；补一句策略归因。适用于教学、康复、带新人、以及自我怀疑"我这是不是碰巧"。不适用于需要快速建立最小信心的紧急场景（那时宁可先给易成功）。语言信号：「这次是运气」「太简单了说明不了什么」「换别人也能做」。英文触发：credible success。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 3 节表 2 失效信号；第 4 节五失败方式②；第 7 节（一）
+source_chapter: Chapter 3: Sources of Self-Efficacy（Enactive Mastery Experience）；Chapter 4: Mediating Processes；Chapter 8: Clinical Functioning（临床应用背景）
 tags: [psychology, intervention, teaching, assessment, method]
 related_skills: [cangjie-m271-mastery-first-intervention, cangjie-m271-guided-mastery-scaffold, cangjie-m271-attribution-to-strategy]
 ---
