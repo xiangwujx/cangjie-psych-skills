@@ -2,8 +2,8 @@
 name: cangjie-m283-love-normative-gap
 description: |
   当有人（包括你自己）用"从科学/生物/机制上必然如此"推出"所以我们应该这样"时使用：描述—规范缺口审计——凡"是"推"应当"的地方，都要标出跳过的那一步。以本书最著名的例子做样板：从"我们只拥有与他人共同带来的世界"推不出"应当接纳他人"，中间需要独立的价值论证；"爱"被说成"社会的生物学基础"，却没有操作定义。四步：拆出描述句；拆出规范句；标出缺口；补桥（话语伦理/承认/关怀）或降级为条件句。适用于用科学背书的价值主张、政策论证、管理理念宣讲、育儿主张、商业伦理。不适用于把一切规范主张都说成无根据。语言信号：「科学证明我们应该」。英文触发：is–ought gap.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 10 章；7.1；3.1 第三段
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Closing section of the Spanish original after Chapter IX; English revised edition labels the concluding section as Chapter 10, The Tree of Knowledge. The normative-gap analysis is the distiller's critique.
 tags: [psychology, maturana, ethics, critique, naturalistic-fallacy]
 related_skills: [cangjie-m283-knowledge-compels-ethics, cangjie-m283-three-misreadings, cangjie-m283-observer-logical-accounting]
 ---
