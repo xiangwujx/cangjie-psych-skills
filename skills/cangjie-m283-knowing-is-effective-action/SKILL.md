@@ -1,131 +1,126 @@
 ---
 name: cangjie-m283-knowing-is-effective-action
 description: |
-  当"知道"被当成"头脑里有一张正确的图"，而你要判断某人（或某个系统）究竟知不知道时使用：认知即有效行动——知道就是能在自己的存在域里把事做成；"一切作为皆是知道，一切知道皆是作为"；活着本身就是最低限度的知道。评估知识不看"他懂不懂原理"，看"他能不能在这个提问下做成"。四步：明确"在哪个域、回答哪个问题"；把知识断言换成可观测的有效行为；查这个有效是否只在窄条件下成立；标注它的域边界。适用于技能评估、面试、培训验收、专业判断的边界、AI"它到底会不会"的判断。不适用于用"有效"取消原理学习。语言信号：「他到底懂不懂」。英文触发：knowing is effective action.
-source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
-source_chapter: Spanish Chapters I: Conocer el conocer and VII: Sistema nervioso y conocimiento.
-tags: [psychology, maturana, knowing, assessment, action]
-related_skills: [cangjie-m283-operational-closure, cangjie-m283-certainty-suspension, cangjie-m283-education-as-perturbation]
+  当你需要判断“知道”是否应从一个具体行动域和问题来理解，而不是仅看头脑中是否有正确表象时使用。语言信号：「他到底懂不懂」「理论上懂但实操不行」「这个系统在什么条件下算知道」。适用于技能评估、教育、专业能力边界和AI能力分析；不把“有效行动”简化为有用即真。英文触发：knowing is effective action; domain of existence; cognition as action.
+source_book: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento* (Editorial Universitaria / OEA, 1984); English auxiliary translation: *The Tree of Knowledge* (Shambhala, 1987; revised 1992).
+source_chapter: Spanish Chapter I: Conocer el conocer; related neural account in Chapter VII: Sistema nervioso y conocimiento.
+tags: [knowing, effective-action, cognition, domain, assessment]
+related_skills: [cangjie-m283-operational-closure, cangjie-m283-certainty-suspension, cangjie-m283-education-as-perturbation, cangjie-m283-generative-explanation]
 ---
 
-# 知道＝在自己的世界里做得成
+# 认知即有效行动：知识必须绑定存在域与问题
 
-## R — 原文 (Reading)
+## R — 原著依据 (Reading)
 
-> 【据英译本转译；非西班牙语原文】"Knowing is effective action, that is, operating effectively in the domain of existence of living beings." 知道就是有效行动，即在生命体的存在域中有效地运作。（第 1 章〈EXPLANATION〉"Knowing"框）
->
-> 【据英译本转译；非西班牙语原文】"All doing is knowing, and all knowing is doing." 一切作为皆是知道，一切知道皆是作为。（第 1 章〈A CRYING SHAME〉）
->
-> 学生量塔高的笑话：他量出了塔高，却答错了老师问的那个问题——"有效"总是相对于一个提问；评价知识总相对于域与问题。（第 7 章〈KNOWLEDGE AND NERVOUS SYSTEM〉）
+Maturana与Varela在西班牙语第I章提出，认识应从生命体在其存在域中的有效行动来理解。英译本辅助表述为“knowing is effective action”，并以“all doing is knowing, and all knowing is doing”概括行动与认识的关系。
 
-— 第 1、7 章
-
----
+这里的“有效”必须绑定具体存在域、行动条件和所回答的问题。它不等于“只要有用就是真的”，也不意味着原理知识、解释能力或抽象思考没有价值。作者是在挑战把认识简化为内部表象复制外部世界的观点。
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**先问"回答哪个问题"，再问"做不做得成"。**
+### 评价知识时要明确四项
 
-| 表征式知识观 | 有效行动式知识观 |
-|---|---|
-| 脑中有正确图像 | 在这个域里做得成 |
-| 会说原理＝懂 | 有效＝懂（在给定提问下） |
-| 知识可脱离情境 | 知识总有域 |
-| 有效即客观正确 | 有效相对于提问 |
+1. **存在域**：行动者在哪类环境和条件中运作？
+2. **问题**：当前行动需要回答什么问题？
+3. **有效行动**：行动者能否在该域中实现相应行为？
+4. **边界**：该能力在哪些条件下失效，能否迁移到新情境？
 
-两条纪律：
-- **"有效"必须绑在提问上**。不写提问的"有效"是耍流氓。
-- **不取消原理**。原理是扩展行为域的一条路，不是知识的定义。
+### 可迁移原则
 
----
+- 不脱离存在域评价知识。
+- 一次偶然成功不足以证明稳定能力。
+- 操作有效性不等于理论解释充分。
+- 知识表现需要说明条件、任务和边界。
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著中的方法线索 (Past Application)
 
-### 案例：量塔高的学生（第 7 章）
-- **问题**：他算错了吗？
-- **方法论的使用**：区分"算得对不对"与"答的是不是被问的"。
-- **结论**：他的操作在自己那个提问下是有效的，只是提问不同。
-- **结果**：说明"知识评价永远相对于域与问题"，不能抽象地说"他知道/他不知道"。
+### 案例：测量塔高的学生（西班牙语Chapter I）
 
----
+- **问题**：学生用测量方法得到一个数值，但没有按教师预期的方式回答问题，能否简单判定其“不知道”？
+- **原著线索**：英译本第1章通过测量塔高的故事讨论行动有效性与提问域的关系。
+- **方法论意义**：评价知识前，先确定提问是什么、行动者在哪个域中操作，以及结果是否回应了该问题。
+- **边界**：故事用于说明作者的认识论观点，不应据此取消标准答案、事实核查或专业规范。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
-### 用户会在什么情境下需要此 skill？
+1. 面试或技能评估：笔试成绩与实际表现不一致。
+2. 培训验收：学习者能复述原理，却无法在真实任务中运用。
+3. 专业能力评估：专家在本领域有效，跨领域表现不同。
+4. AI能力判断：模型在哪类任务、上下文和工具条件下有效？
 
-1. 面试与技能评估：笔试高分但上手就废，或反之。
-2. 培训验收：考完证仍不敢做。
-3. 专业判断的边界：某专家在其领域内极准，出领域即失效。
-4. AI 能力判断："它会不会"要绑在任务与语境上。
-5. 自我评估：把"我读过"改成"我在什么条件下做得成"。
-
-### 语言信号（出现这些就应激活）
-
-- 「他到底懂不懂」「理论上懂，实操不行」
-- 「这个模型会做数学吗」
-- 英文：does he really know
+语言信号：
+- 「他到底懂不懂」
+- 「理论上懂但实操不行」
+- 「这个系统在什么条件下算知道」
+- 英文：knowing is effective action; domain of existence; cognition as action.
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-operational-closure` 的区别：那张给机制；这张给定义与评估。
-- 与 `cangjie-m283-certainty-suspension` 的区别：那张松开确定性；这张换掉知识的标准。
-- 与 `cangjie-m283-education-as-perturbation` 的区别：那张讲怎么教。
-
----
+- 与 `cangjie-m283-operational-closure`：操作闭合卡解释神经系统机制；本卡讨论认识的定义和评价。
+- 与 `cangjie-m283-certainty-suspension`：确定性卡处理认知态度；本卡处理知识与行动的关系。
+- 与 `cangjie-m283-education-as-perturbation`：教育扰动卡讨论教学互动；本卡帮助定义学习结果。
 
 ## E — 可执行步骤 (Execution)
 
-1. **写提问**：这次要判断的"知道"是回答哪个问题？
-   - 完成标准：一句可被答错的问题。
-2. **写域**：在什么条件下算数（工具、时限、协作、资源）？
-   - 完成标准：≥2 条条件。
-3. **换断言**：把"他懂 X"换成"他能在 Y 条件下做成 Z"。
-   - 完成标准：一句可观测断言。
-4. **查窄化**：这个有效只在极窄条件下成立吗？
-   - 完成标准：一句边界说明。
-5. **补原理（可选）**：若要扩展行为域，哪条原理值得补？
-   - 完成标准：一条。
-6. **复查**：是否用"有效"取消一切原理学习。
-   - 判停条件：出现"会做就行，别问为什么" → 停；若断言无法观测 → 回第 3 步。
+1. **写出待评价的知识主张**
+   - 明确行动者声称知道什么。
+   - 完成标准：主张具体到概念、技能或任务。
+   - 判停条件：只用“懂了”“会了”等笼统表述时，先具体化。
 
----
+2. **界定存在域和问题**
+   - 记录任务、环境、资源、时间限制和评价问题。
+   - 完成标准：评价条件可重复描述。
+   - 判停条件：评价者和行动者对任务理解不同却未澄清时，先统一问题。
+
+3. **观察有效行动**
+   - 设计能体现目标能力的实际任务或行为指标。
+   - 完成标准：结果可观察，并与目标问题对应。
+   - 判停条件：只凭口头复述或一次偶然成功判定能力时，补充证据。
+
+4. **检查边界和迁移**
+   - 在不同条件或新情境下复测，明确能力的适用范围。
+   - 完成标准：指出能力稳定区间和失效条件。
+   - 判停条件：窄情境成功被直接外推为普遍能力时，降低结论。
+
+5. **补充解释与原理**
+   - 检查行动者是否理解原理，能否解释、调整和迁移行动。
+   - 完成标准：区分操作表现、概念理解和迁移能力。
+   - 判停条件：把“能做”当作无需理解原理，或把“会说”当作已经能做时，分别修正。
+
+**整卡完成标准**：知识主张、存在域、问题、有效行动和能力边界均有清楚记录。
 
 ## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 
-- 用它为"经验主义、反理论"背书。
-- 用它把"偶然做成一次"判为"知道"。
-- 用它回避对错的实在论直觉（书里承认这一直觉仍需说明）。
-- 在需要标准化考核的场景直接替换考核标准。
+- 把“有效行动”简化为有用即真。
+- 把偶然成功或服从指令当作稳定知识。
+- 用实践表现取消理论理解和解释能力。
+- 将某一情境中的有效性直接外推到所有领域。
 
-### 作者在书中警告的失败模式
+### 本卡应防止的失败模式
 
-- **"关于'知道'的实在论直觉仍需说明"**（论点 3 反例与限制）。
-- **"单个行为的'有效'由观察者根据一个提问来判定，知识评价总是相对于域与问题"**（论点 3）。
-- **全称句"一切作为皆是知道"使其更难被反驳**（6.4 过度概括）。
-
-### 作者的盲点 / 时代局限
-
-- 未讨论"有效"的伦理维度：有效可能是有效地作恶。
-- 未给"有效"的操作化测量，难用于标准化评估。
+- 脱离存在域评价知识。
+- 把知识等同于头脑中的正确图像。
+- 把行动有效性误解为实用主义真理标准。
+- 忽略能力迁移、稳定性和失败边界。
 
 ### 容易混淆的邻近方法论
 
-- 与「程序性知识／陈述性知识」之分互补：那给分类，本 skill 给判定标准。
-- 与「能力本位教育（competency-based）」互补：那给课程设计，本 skill 给哲学依据。
-- 与「实用主义真理观」相近但不同：本书不主张"有用即真"，而主张"知即行"。
-
----
+- **有效行动与实用主义真理**：作者讨论认识与生命行动的关系，不等于“有用即真”。
+- **操作能力与概念理解**：两者相关但不完全相同。
+- **一次成功与稳定知识**：稳定能力需要在相应域和条件下反复表现。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m283-operational-closure`（神经机制）
-- composes-with: `cangjie-m283-certainty-suspension`（态度前提）
-- composes-with: `cangjie-m283-education-as-perturbation`（教学应用）
+- composes-with: `cangjie-m283-operational-closure`
+- related-to: `cangjie-m283-certainty-suspension`
+- applied-in: `cangjie-m283-education-as-perturbation`
+- uses-explanation-test: `cangjie-m283-generative-explanation`
 
 ## 审计信息
-- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（第 1 章"Knowing"框金句 1 与金句 2 英译本文字核验；西班牙语原文未核；第 7 章量塔高笑话与"知识"框；论点 3 限制；6.4 过度概括）／V2 ✓（可外推至面试、培训、专家边界、AI 判断、自我评估）／V3 ✓（"写提问＋写域＋换断言＋查窄化"，与"懂不懂"相比给判准）
-- **证据边界说明**：中译为解析稿自译；"四步"为解析者据论点 3 整理
-- **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **原著依据**：西班牙语Chapter I；神经系统层面的讨论见Chapter VII。
+- **方法归属**：存在域—问题—有效行动—边界的五步评估为蒸馏者操作化。
+- **证据边界**：1984年西班牙语全文未取得；“测量塔高”故事按英译本辅助定位在Chapter I，西班牙语原句待核。
+- **修订时间**：2026-12-29
