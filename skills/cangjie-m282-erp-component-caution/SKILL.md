@@ -1,131 +1,133 @@
 ---
 name: cangjie-m282-erp-component-caution
 description: |
-  看到"婴儿某个 ERP 成分证明了他有天生的 X 能力"时使用：ERP 成分解释谨慎——成分的时程只能说明某一时段出现了差异，从成分差异到"存在先天特异机制"之间隔着多重竞争假设；把成人成分模板套在婴儿数据上，结论尤其不可靠，纵向研究显示婴儿视觉 ERP 成分结构本身随龄剧变。四步：问这个成分在原文献里被如何解释；问是否存在更基本的解释（注意、唤醒、视觉成熟）；问是否用了成人模板跨龄套用；把结论限定为"该时段有差异"。适用于评估婴儿研究新闻、早教产品背书、论文引用、特殊儿童评估。不适用于用"成分解释不确定"否定全部 ERP 研究。语言信号：「脑电显示婴儿……」。英文触发：ERP component caution.
-source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
-source_chapter: 第 7.3 节（尼尔森、韦布等）；第 4.1 节
-tags: [psychology, johnson, erp, methods, infancy]
-related_skills: [cangjie-m282-method-question-pairing, cangjie-m282-top-heavy-debate, cangjie-m282-evidence-level-discipline]
+  当你解读婴儿ERP成分，尤其是Nc等成分，并需要判断其能否支持注意、记忆或面孔特异性机制时使用。语言信号：「Nc成分证明婴儿在认脸吗」「ERP能直接说明先天机制吗」「婴儿脑电成分随年龄变化意味着什么」。适用于研究审读与方法训练；不将单一ERP成分等同于心理机制。英文触发：infant ERP; Nc component; event-related potentials.
+source_book: 方法卡与Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005)相关主题对照；核心实证来源为Nelson & Monk (2001)综述、Webb, Long & Nelson (2005)纵向研究。
+source_chapter: Relevant context: Chapter 3: Vision, Orienting and Attention; Chapter 5: Perceiving and Acting on the Social World. The ERP studies cited here are external primary research, not assumed to be Johnson's original experiments.
+tags: [ERP, EEG, infant-research, measurement, evidence-boundary]
+related_skills: [cangjie-m282-method-question-pairing, cangjie-m282-evidence-level-discipline, cangjie-m282-cross-level-transfer, cangjie-m282-conspec-conlern-relay]
 ---
 
-# 有几个微伏的差异，不等于天生
+# 婴儿ERP成分解释：时间波形不等于单一心理机制
 
-## R — 原文 (Reading)
+## R — 研究依据 (Reading)
 
-> **尼尔森 Nelson（2001）及其阵营：婴儿 ERP 成分（如 Nc 负慢波）的解释是行为到机制之间隔着多重竞争假设——以成分时程断言先天特异有过度解释之嫌**。（7.3）
->
-> **韦布等 Webb, Long & Nelson（2005，ERP 纵向研究）：婴儿视觉 ERP 的成分结构随龄剧变——横断研究若以成人成分模板套婴儿数据，结论不可靠**。（7.3）
->
-> **婴儿 ERP（成分时程分析）**。（4.1）
+婴儿ERP研究常使用Nc（negative central）等成分考察注意和识别记忆。Nc通常被视为与注意投入有关，但它并非面孔特异性指标，也可能受刺激显著性、熟悉度、唤醒状态、任务结构和发展阶段影响。
 
-— 第 7.3 节；第 4.1 节
+Webb, Long与Nelson（2005）对婴儿第一年视觉ERP进行纵向研究，发现Pb、Nc和慢波成分的振幅或潜伏期随年龄变化，且不同年龄下刺激和记忆效应的模式并不相同。该研究说明，婴儿ERP波形本身具有发展变化，不能简单把成人成分模板套用于婴儿。
 
----
+— 外部实证来源：
+- Nelson, C. A., & Monk, C. S. (2001). The use of event-related potentials in the study of cognitive development.（婴儿ERP与注意解释的综述性来源）
+- Webb, S. J., Long, J. D., & Nelson, C. A. (2005). A longitudinal investigation of visual event-related potentials in the first year of life. *Developmental Science*, 8(6), 605–616. DOI: 10.1111/j.1467-7687.2005.00452.x.
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**时程有差异，机制没说定。**
+ERP成分是特定记录条件下的电位波形特征，不是心理过程的直接标签。对Nc等成分的解释至少需要区分：
 
-| 追问 | 内容 |
-|---|---|
-| 原文献怎么解释 | 看原文 |
-| 有无更基本解释 | 注意、唤醒、成熟 |
-| 是否跨龄套模板 | 是则降级 |
+1. **时间特征**：成分出现的时间窗、振幅和潜伏期。
+2. **头皮分布**：电极位置与空间分布。
+3. **任务操控**：新异／熟悉、目标／非目标、注意／不注意等条件。
+4. **发展变化**：不同年龄的波形形态和任务效应是否可比。
+5. **竞争解释**：注意投入、唤醒、刺激显著性、记忆加工等可能机制。
 
-两条纪律：
-- **只说到"该时段有差异"**。
-- **婴儿范式不做成人平移**。
+### 可迁移原则
 
----
+- 一个ERP成分可能与多种心理过程相关。
+- 任务条件和控制条件决定成分解释的特异性。
+- 婴儿ERP成分随年龄变化，成人成分命名不能自动迁移。
+- 相关波形不等于因果机制。
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 外部研究案例 (Past Application)
 
-### 案例：新生儿面孔反应的成分争议（第 5 章）
-- **问题**：成分差异被当特异机制。
-- **方法论的使用**：列竞争假设。
-- **结论**：过度解释之嫌。
-- **结果**：结论降级。
+### 案例：婴儿第一年视觉ERP纵向变化（Webb et al., 2005）
 
----
+- **问题**：Nc等成分在婴儿第一年是否保持稳定？
+- **方法**：对同一批婴儿从4至12个月进行纵向ERP测量，考察面孔和物体识别任务。
+- **发现**：Pb、Nc和慢波成分的振幅或潜伏期随年龄发生变化；记忆与刺激类别效应的模式也随年龄而变。
+- **结论**：婴儿ERP成分需要绑定年龄和任务解释。
+- **边界**：该研究不能单独证明某一ERP成分只对应某种心理功能。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
-### 用户会在什么情境下需要此 skill？
+1. 论文把Nc直接解释为面孔识别或先天社会注意。
+2. 研究者将婴儿ERP波形与成人成分直接比较。
+3. 需要判断ERP成分是否能区分注意、记忆或刺激偏好。
+4. 研究报告将某个成分变化解释为脑功能成熟。
 
-1. 读婴儿研究的新闻。
-2. 早教产品的"脑电背书"。
-3. 论文引用 ERP 结论。
-4. 特殊儿童评估与报告。
-5. 读书会讨论方法章。
-
-### 语言信号（出现这些就应激活）
-
-- 「脑电显示婴儿已经能……」「成分证明」
-- 「科学家测了婴儿的脑波」
-- 英文：EEG shows infants
+语言信号：
+- 「Nc成分证明婴儿在认脸吗」
+- 「ERP能直接说明先天机制吗」
+- 「婴儿脑电成分随年龄变化意味着什么」
+- 英文：infant ERP; Nc component; event-related potentials.
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m282-method-question-pairing` 的区别：那张给方法总表。
-- 与 `cangjie-m282-top-heavy-debate` 的区别：那张讲通用解释替代。
-- 与 `cangjie-m282-evidence-level-discipline` 的区别：那张给引用分级。
-
----
+- 与 `cangjie-m282-method-question-pairing`：方法配对卡选择方法；本卡专门审查婴儿ERP成分的解释边界。
+- 与 `cangjie-m282-evidence-level-discipline`：证据纪律卡评估证据强度；本卡识别ERP测量的多义性。
+- 与 `cangjie-m282-conspec-conlern-relay`：面孔发展模型卡讨论理论；本卡审查支持这些理论的电生理证据能否成立。
 
 ## E — 可执行步骤 (Execution)
 
-1. **查原文**：成分如何被解释。
-   - 完成标准：一句。
-2. **列替代**：注意、唤醒、视觉成熟。
-   - 完成标准：≥2 项。
-3. **查模板**：是否成人范式套婴儿。
-   - 完成标准：是／否。
-4. **写限定**：只说到该时段有差异。
-   - 完成标准：一句。
-5. **要纵向**：有无随龄数据。
-   - 完成标准：是／否。
-6. **复查**：是否否定全部 ERP。
-   - 判停条件：以"成分不确定"否定所有脑电研究 → 收窄；把成分直接等同机制 → 停。
+1. **确认成分定义**
+   - 记录成分名称、时间窗、头皮分布和测量方法。
+   - 完成标准：成分定义与论文方法部分一致。
+   - 判停条件：成分名称或时间窗不清时，不解释其心理意义。
 
----
+2. **检查任务操控**
+   - 记录刺激类型、熟悉度、概率、注意状态和控制条件。
+   - 完成标准：明确每个实验条件操控了什么。
+   - 判停条件：目标条件与控制条件同时改变多个因素时，降低特异性解释。
+
+3. **检查发展阶段**
+   - 比较年龄范围、成分振幅、潜伏期和波形形态。
+   - 完成标准：说明不同年龄数据是否可直接比较。
+   - 判停条件：年龄差异导致成分形态明显变化时，不套用成人模板。
+
+4. **列出竞争解释**
+   - 至少比较注意投入、唤醒、刺激显著性和记忆加工等解释。
+   - 完成标准：每个解释都对应可检验的任务或行为预测。
+   - 判停条件：没有独立行为指标时，不将某一心理机制写成已证实。
+
+5. **限定结论**
+   - 将结论限定为波形变化、任务条件差异或与行为指标的关联。
+   - 完成标准：区分“成分相关”“心理过程推断”和“因果机制”。
+   - 判停条件：仅凭Nc等成分直接推出面孔特异性或先天模块时，停止该推断。
+
+**整卡完成标准**：ERP解释能对应成分定义、任务条件、发展阶段、竞争解释和结论边界。
 
 ## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 
-- 否定全部 ERP 研究。
-- 用"不确定"拒绝必要的早期评估。
-- 把横向差异当发展轨迹。
-- 忽略范式与刺激参数。
+- 用单一ERP成分直接诊断儿童或认定先天特异性。
+- 将Nc等成分视为面孔识别的专属标记。
+- 忽略年龄对振幅、潜伏期和波形形态的影响。
+- 仅凭ERP结果推断脑区或细胞层机制。
 
-### 作者在书中警告的失败模式
+### 本卡应防止的失败模式
 
-- **以成分时程断言先天特异有过度解释之嫌**（7.3）。
-- **横断研究以成人成分模板套婴儿数据，结论不可靠**（7.3）。
-- **默认脑区激活模式变化可透射功能特化**（7.2）。
-- **方法章最需新版补胎**（7.3）。
-
-### 作者的盲点 / 时代局限
-
-- 2005 版后的高密度 ERP 与成分建模进步未纳入。
-- 未讨论多成分联合分析的规范。
+- 把波形名称等同于心理过程。
+- 把注意、唤醒和记忆加工混为一谈。
+- 用成人ERP模板解释婴儿数据。
+- 忽略纵向发展变化和任务差异。
 
 ### 容易混淆的邻近方法论
 
-- 与「事件相关电位的方法学」互补：那给技术细节，本 skill 给解释边界。
-- 与「发展性电生理」互补：那给年龄常模，本 skill 给推论纪律。
-- 与「神经影像的可重复性」互补：那给统计，本 skill 给表述。
-
----
+- **ERP时间分辨率与空间定位**：时间信息较精细不等于脑源定位明确。
+- **成分相关与功能特异**：成分与某任务相关不代表它只服务于该任务。
+- **年龄差异与成熟机制**：波形随年龄变化不自动揭示变化原因。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m282-method-question-pairing`（方法）
-- composes-with: `cangjie-m282-top-heavy-debate`（替代解释）
-- composes-with: `cangjie-m282-evidence-level-discipline`（分级）
+- composes-with: `cangjie-m282-method-question-pairing`
+- audited-by: `cangjie-m282-evidence-level-discipline`
+- audited-by: `cangjie-m282-cross-level-transfer`
+- related-to: `cangjie-m282-conspec-conlern-relay`
 
 ## 审计信息
-- **三重验证**：V1 ✓（7.3 尼尔森条与韦布条整段；4.1 婴儿 ERP 表述；7.2 前提一）／V2 ✓（可外推至新闻、产品、论文、评估、读书会）／V3 ✓（「查原文＋列替代＋查模板＋写限定」，与"脑电显示"相比给约束）
-- **证据边界说明**：中译本对应原著第二版（2005）；具体成分参数未核
-- **来源文件**：马克·H.约翰逊《发展认知神经科学》.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **外部原始研究**：Webb, S. J., Long, J. D., & Nelson, C. A. (2005). *Developmental Science*, 8(6), 605–616. DOI: 10.1111/j.1467-7687.2005.00452.x.
+- **综述来源**：Nelson & Monk (2001)关于婴儿ERP的综述性论述。
+- **方法归属**：五步审查流程为蒸馏者工具，不是Johnson原著模型。
+- **证据边界**：本卡为方法论专题卡；不声称上述ERP研究均由Johnson第2版原文逐项讨论。
+- **修订时间**：2026-12-29
