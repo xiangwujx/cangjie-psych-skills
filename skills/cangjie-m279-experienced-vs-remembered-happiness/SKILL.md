@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 1: Positive Feeling and Positive Character；Chapter 4: Can You Make Yourself Lastingly Happier?
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m279-perma-three-good-things-source-boundary, cangjie-m279-positive-psychology-evidence-critical-audit]
+related_skills: [cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m279-positive-psychology-evidence-critical-audit]
 ---
 
 # 体验与记忆：防止用单一回忆替代幸福测量
@@ -60,7 +60,7 @@ related_skills: [cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m27
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：本卡处理“体验与记忆：防止用单一回忆替代幸福测量”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-perma-three-good-things-source-boundary` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
+- 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-positive-psychology-evidence-critical-audit` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
 ## E — 可执行步骤 (Execution)
@@ -105,7 +105,7 @@ related_skills: [cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m27
 ## 相关 skills
 
 - composes-with: `cangjie-m279-descriptive-normative-ethics-boundary`
-- composes-with: `cangjie-m279-perma-three-good-things-source-boundary`
+- composes-with: `cangjie-m279-descriptive-normative-ethics-boundary`
 - composes-with: `cangjie-m279-positive-psychology-evidence-critical-audit`
 
 ## 审计信息
