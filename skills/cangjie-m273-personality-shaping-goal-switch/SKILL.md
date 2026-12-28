@@ -1,7 +1,7 @@
 ---
 name: cangjie-m273-personality-shaping-goal-switch
 description: |
-  有人说"我这脾气改不了"、或改了很久行为又弹回去时使用：个性塑造从目标入手——塑造不是改造性格特质，而是调整目标与态度：把"证明自己"换成"完成事情"，把"被认可"换成"有贡献"。四步：写清"你在向谁证明什么"；问"这件事本身要交付什么"；把目标句换成任务句；配环境与反馈（否则只是口号）。适用于脾气管理、完美主义、职场较劲、家长改教育目标、以及"我知道该改但总弹回去"。不适用于把人格改变当意志一决，也不能忽略环境与时间条件。语言信号：「我天生就这样」「我改不了了」。英文触发：change the goal not the temperament.
+  反复出现同一行为模式、又希望改变时使用：生活风格与目标假设检视。观察个体如何解释自己、他人和世界，以及目标、策略和环境如何共同维持行为；“从证明自己转向完成任务”只是一个练习方向，不是完整人格改变公式。适用于自我反思、教练和教育支持。不适用于把人格变化简化为意志决定或一句目标改写。语言信号：「我天生就这样」「我改不了了」。英文触发：Adlerian lifestyle, goal orientation.
 source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
 source_chapter: 第二编：战胜自卑—（一）塑造个性；候选原作：Menschenkenntnis, Allgemeiner Teil, VI. Kapitel — Die Vorbereitung auf das Leben；The Science of Living, Chapter IV — The Style of Life；What Life Should Mean to You, Chapter I（主题对应，未逐段确认）
 tags: [psychology, adlerian, change, coaching, method]
