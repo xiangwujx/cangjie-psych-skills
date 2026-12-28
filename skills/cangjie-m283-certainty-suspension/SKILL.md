@@ -2,8 +2,8 @@
 name: cangjie-m283-certainty-suspension
 description: |
   当一个人（或一个团队）对某个判断「确信无疑」，而这个确信正在妨碍他看见反例时使用：悬置确定性法——先找一件自己亲历可验的「我以为我看见、其实我没看见」的事（盲点、彩影、视错觉），让旧解释当场失效；再区分「我说的」与「我据以说的那个域」；把确定性从「真理的证明」降级为「一种态度的信号」。三步：找一个可亲历的反例；记录旧解释失效的那一刻；追问这句话是谁在说、在什么域中说。适用于专业判断复盘、争论僵持、诊断误判、投资决策前的自我检查、团队会议中的「我们肯定对」。不适用于把一切怀疑变成瘫痪。语言信号：「这还用说吗」「事实就是这样」。英文触发：suspend certainty.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 1 章〈THE GREAT TEMPTATION〉
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapter I: Conocer el conocer; the English revised edition's Chapter 10 conclusion is not assumed to be a Spanish Chapter 10.
 tags: [psychology, maturana, epistemology, certainty, self-check]
 related_skills: [cangjie-m283-razor-edge, cangjie-m283-observer-logical-accounting, cangjie-m283-three-misreadings]
 ---
