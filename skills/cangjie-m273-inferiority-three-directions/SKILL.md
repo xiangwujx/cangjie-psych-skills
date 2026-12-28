@@ -2,8 +2,8 @@
 name: cangjie-m273-inferiority-three-directions
 description: |
   面对"过度竞争、完美主义、拖延、社交回避"这些看似无关的表现时使用：自卑—优越—合作三向模型——不足感是普遍处境，补偿努力分三条路：能力型（把事做成）、支配型（把他人压下去）、退缩型（不做以免失败）；判断标准不是"有没有自卑"，而是社会感与合作程度。四步：确认他的不足感指向什么；看补偿行为属哪一向；用"是否把他人纳入目标"校验；按向定处方（加资源／改目标／降风险）。适用于带人、家教、团队冲突、自我诊断。不适用于临床抑郁与焦虑的单独解释，也不能把自卑当必须根除的缺陷。语言信号：「我一定不能输」「我不做就不会错」「他总想压人一头」。英文触发：inferiority compensation styles。
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第 2.3 节模型三；第一编"自卑感与优越感"；论点三
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第一编：自卑与超越—（三）自卑感与优越感；候选原作：What Life Should Mean to You, Chapter III — Feelings of Inferiority and Superiority；Menschenkenntnis, Allgemeiner Teil, V. Kapitel — Minderwertigkeitsgefühl und Geltungsstreben；The Science of Living, Chapters II–III（主题对应，未逐段确认）
 tags: [psychology, adlerian, motivation, diagnosis, management]
 related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-personality-shaping-goal-switch, cangjie-m273-cooperation-three-conditions]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-persona
 # 自卑有三条出路：做成、压人、退场
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **模型三**：**不足感→补偿努力→分三向：能力型（把事做成）、支配型（把他人压下去）、退缩型（不做以免失败）；判断标准是社会感与合作程度**。适用场景：**分析过度竞争、完美主义、拖延与社交回避**。失效条件：**抑郁、焦虑障碍需专业评估，不能仅作动力解释**。常见误用：**把自卑当作必须消灭的缺陷，忽略其动力功能**。（第 2.3 节）
 >
@@ -39,6 +41,8 @@ related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-persona
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：过度竞争与拖延同源（第 2.3 节适用场景）
 - **问题**：一个拼命抢，一个死活不动。
