@@ -2,8 +2,8 @@
 name: cangjie-m276-signifier-chain-reading
 description: |
   文本或谈话中某些词反复出现、替换、双关、断裂，重复形式比主题摘要更能揭示话语组织。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: 《文集 Écrits》 雅克·拉康（1966）
-source_chapter: 《无意识中文字的动因或理性》（1957）；《精神分析中的言语和语言》（1953）
+source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_chapter: L'instance de la lettre dans l'inconscient ou la raison depuis Freud (1957)；Fonction et champ de la parole et du langage en psychanalyse (1953)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-unconscious-signifier-structure, cangjie-m276-speech-language-field]
 ---
