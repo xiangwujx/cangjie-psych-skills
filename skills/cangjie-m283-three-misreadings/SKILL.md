@@ -2,8 +2,8 @@
 name: cangjie-m283-three-misreadings
 description: |
   当有人把Maturana与Varela的生成性认识论简化为相对主义、语言无用或否认自然选择时，使用本卡检查是否遗漏了关键限定。语言信号：「这不就是相对主义」「按你说法语言没用」「自然漂变就是否认选择吗」。适用于读书会、学术辩论、论文写作和二手转述审查；不把合理批评一概归为误读。英文触发：common misreadings; enactivism; autopoiesis.
-source_book: Distiller's cross-chapter synthesis based on Maturana & Varela, *El árbol del conocimiento* (1984); English auxiliary translation: *The Tree of Knowledge* (1987; revised 1992).
-source_chapter: Cross-chapter synthesis: Spanish Chapters I, V, VIII and IX; the three-misreading list is not an author-authored list.
+source_book: Distiller's cross-chapter synthesis based on Maturana & Varela, *El árbol del conocimiento* (1984); Spanish text checked against Lumen / Editorial Universitaria 2003 edition, ©1984.
+source_chapter: Cross-chapter synthesis: Spanish Chapters I, V, VI, VIII, IX and X; the three-misreading list is not an author-authored list.
 tags: [maturana, critical-reading, common-misreadings, epistemology, debate]
 related_skills: [cangjie-m283-razor-edge, cangjie-m283-communication-no-transmission, cangjie-m283-natural-drift, cangjie-m283-love-normative-gap]
 ---
@@ -14,48 +14,50 @@ related_skills: [cangjie-m283-razor-edge, cangjie-m283-communication-no-transmis
 
 《知识之树》中的“带来世界”、沟通中的行为协调和自然漂变等概念，常被二手转述压缩成过度简单的口号。本卡整理三类常见误读，帮助读者恢复原著论证中的限定条件。
 
-**三类误读是蒸馏者根据原著主题整理的阅读检查表，不是Maturana与Varela在原著中列出的“三种误读”。** 引文以英译本辅助对照；西班牙语原文尚未取得，不能声称逐字核验。
+**三类误读是蒸馏者根据原著主题整理的阅读检查表，不是Maturana与Varela在原著中列出的“三种误读”。** 本轮已用完整西班牙语2003年版核对相关正文；该版本版权页标注©1984，未取得1984年首版扫描。
 
 ## I — 方法论骨架 (Interpretation)
 
 | 常见误读 | 需要补回的限定 |
 |---|---|
-| “认知带来世界”＝世界可任意构造 | 认识活动受生物结构、互动历史和语言共同体等条件约束 |
-| “沟通不是信息传递”＝语言和信息无用 | 信号与符号仍然存在；沟通重点是互动中行为协调如何形成 |
-| “自然漂变”＝否认选择和演化 | 自然漂变反对把演化解释为预定目标或设计过程；不能据此推断作者否认所有选择机制 |
+| “认知带来世界”＝世界可任意构造 | 认识活动受生物结构、结构耦合历史、行动条件和语言共同体等条件约束 |
+| “沟通不是信息传递”＝语言和信息无用 | 信号与符号仍然存在；作者质疑的是把意义实体当作完整内容从发送者搬运到接收者，沟通重点是行为协调如何形成 |
+| “自然漂变”＝否认选择和演化 | 自然漂变反对预定目标和环境指令性设计；作者特别批评将自然选择理解为环境主动指令变化，不能据此把其立场简化为否认所有差异性繁殖过程 |
 
 ### 使用纪律
 
 - 先复述对方的最强批评，再判断是否确实误读。
 - 补回限定条件后，仍要保留对原著的真实批评。
 - 不把“解释更复杂”当作自动正确；每个限定都需要文本和理论支持。
+- 不把三类清单当作穷尽全部争论的分类。
 
 ## A1 — 原著主题的对照 (Past Application)
 
-### 案例 1：“带来世界”与相对主义
+### 案例 1：“带来世界”与相对主义（Chapter I、VI、IX）
 
 - **原著主题**：认识者参与其所认识世界的生成，但认识活动并非任意创造。
-- **纠偏**：需要同时考虑系统结构、结构耦合历史和观察者所在的语言域。
-- **边界**：承认认识者参与，不等于否认外部约束或事实错误。
+- **纠偏**：需要同时考虑系统结构、结构耦合历史、观察者区分和语言共同体。
+- **边界**：承认认识者参与，不等于否认外部约束或事实错误；也不意味着任何解释都同样有效。
 
-### 案例 2：“沟通非传递”与语言无用
+### 案例 2：“沟通非传递”与语言无用（Chapter VIII、IX）
 
-- **原著主题**：沟通通过行为协调和结构耦合实现。
-- **纠偏**：作者质疑的是把意义当作物品搬运的解释，不是否认语言、符号和媒介。
-- **边界**：行为协调不等于双方拥有完全相同的意义体验。
+- **原著主题**：沟通通过行为协调和结构耦合实现，语言域在互动历史中形成。
+- **纠偏**：作者质疑的是把意义当作物品搬运的解释，不是否认语言、符号、媒介或约定。
+- **边界**：行为协调不等于双方拥有完全相同的意义体验，也不意味着语言内容无关紧要。
 
-### 案例 3：“自然漂变”与否认选择
+### 案例 3：“自然漂变”与否认选择（Chapter V）
 
-- **原著主题**：演化被放在自然漂变、结构变化和适应关系中理解。
-- **纠偏**：不能把“自然漂变”简化成随机无方向，也不能把它直接等同于否认自然选择。
-- **边界**：具体演化机制的关系需回到原著相应章节和现代进化生物学文献核对。
+- **原著主题**：演化被放在自创生和适应维持条件下的自然漂变中理解。
+- **纠偏**：作者反对把演化解释成朝向预定最优的设计过程，并警告不要把自然选择理解为环境主动指令生物结构变化。
+- **边界**：这不等于简单否认现代演化生物学中的差异性繁殖成功；具体机制需结合现代演化研究另行比较。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
 1. 读书会或辩论中出现“相对主义”“唯心论”等标签。
 2. 二手文章把“沟通非传递”简化为语言无效。
-3. 将自然漂变误解为否认演化或选择。
+3. 将自然漂变误解为否认演化或所有选择机制。
 4. 写作时需要区分原著主张与批评者的弱化版本。
+5. 审查“爱／接纳”是否被误解为浪漫情绪或无条件顺从。
 
 语言信号：
 - 「这不就是相对主义」
@@ -65,10 +67,10 @@ related_skills: [cangjie-m283-razor-edge, cangjie-m283-communication-no-transmis
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m283-razor-edge`：剃刀边缘卡分析表征主义与唯我论之间的理论位置；本卡整理常见误读。
-- 与 `cangjie-m283-communication-no-transmission`：沟通卡细化沟通机制；本卡只纠正“语言无用”的误读。
-- 与 `cangjie-m283-natural-drift`：自然漂变卡细化演化论证；本卡只恢复其基本限定。
-- 与 `cangjie-m283-love-normative-gap`：规范缺口卡保留对原著伦理论证的真实批评。
+- cangjie-m283-razor-edge：剃刀边缘卡分析表征主义与唯我论之间的理论位置；本卡整理常见误读。
+- cangjie-m283-communication-no-transmission：沟通卡细化沟通机制；本卡只纠正“语言无用”的误读。
+- cangjie-m283-natural-drift：自然漂变卡细化演化论证；本卡只恢复其基本限定。
+- cangjie-m283-love-normative-gap：规范缺口卡保留对原著伦理论证的真实批评。
 
 ## E — 可执行步骤 (Execution)
 
@@ -83,8 +85,8 @@ related_skills: [cangjie-m283-razor-edge, cangjie-m283-communication-no-transmis
    - 判停条件：无法准确复述时，不急于反驳。
 
 3. **检查是否遗漏限定**
-   - 对照原著上下文，查找被省略的结构、耦合、观察者或演化限定。
-   - 完成标准：指出具体遗漏内容和文本位置。
+   - 对照西班牙语原著上下文，查找被省略的结构、耦合、观察者或演化限定。
+   - 完成标准：指出具体遗漏内容和章节位置。
    - 判停条件：找不到原著依据时，不把批评直接归为误读。
 
 4. **区分误读与真实问题**
@@ -97,16 +99,17 @@ related_skills: [cangjie-m283-razor-edge, cangjie-m283-communication-no-transmis
    - 完成标准：回应能区分原著主张、蒸馏者解释和外部批评。
    - 判停条件：若需要依赖后续理论才能回应，明确标记为外部补充。
 
-**整卡完成标准**：批评被准确复述，原著限定得到恢复，误读与真实问题被分别处理。
+**最终交付物**：一份误读审查记录，包含批评原句、原著限定、纠偏结果、仍成立的问题和回应边界。
 
 ## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 
 - 把所有批评都归为误读。
-- 用英译本章节号冒充西班牙语原著章号。
 - 将蒸馏者整理的三类误读写成作者自己的分类。
 - 仅凭概念澄清就宣布理论问题已解决。
+- 用英译本章节号冒充西班牙语原著章号。
+- 将作者对自然选择指令性隐喻的批评简化为对现代演化机制的全盘否定。
 
 ### 本卡应防止的失败模式
 
@@ -119,19 +122,20 @@ related_skills: [cangjie-m283-razor-edge, cangjie-m283-communication-no-transmis
 ### 容易混淆的邻近方法论
 
 - **误读纠正与理论辩护**：纠正错误转述不等于证明原理论正确。
-- **自然漂变与随机性**：漂变不是简单的随机噪声概念。
+- **自然漂变与遗传漂变**：二者不是同义词。
 - **语言协调与意义一致**：协调成立不保证双方拥有同一意义。
+- **规范主张与生物学描述**：作者的伦理立场仍可接受规范性审查。
 
 ## 相关 skills
 
-- composes-with: `cangjie-m283-razor-edge`
-- composes-with: `cangjie-m283-communication-no-transmission`
-- composes-with: `cangjie-m283-natural-drift`
-- contrasts-with: `cangjie-m283-love-normative-gap`
+- composes-with: cangjie-m283-razor-edge
+- composes-with: cangjie-m283-communication-no-transmission
+- composes-with: cangjie-m283-natural-drift
+- contrasts-with: cangjie-m283-love-normative-gap
 
 ## 审计信息
 
-- **来源范围**：西班牙语原著Chapter I、V、VIII、IX主题；英译本辅助对照。
+- **来源范围**：西班牙语原著第I、V、VI、VIII、IX、X章主题；已用完整西班牙语2003年版核对相关正文。
 - **方法归属**：三类误读及五步纠偏流程为蒸馏者综合，不是作者列出的清单。
-- **证据边界**：未取得1984年西班牙语完整正文；具体句子与章节位置仍需回到西班牙语原文核验。
+- **证据边界**：完整核对本为Lumen／Editorial Universitaria 2003年版，版权页标注©1984；未取得1984年首版扫描。
 - **修订时间**：2026-12-29
