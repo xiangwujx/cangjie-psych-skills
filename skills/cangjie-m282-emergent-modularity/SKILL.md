@@ -2,7 +2,7 @@
 name: cangjie-m282-emergent-modularity
 description: |
   听到"他脑子里那块模块坏了""这孩子天生缺少某种能力模块"时使用：自然出现的模块化——模块化是发展的终点而非起点，功能分区由交互与修剪逐步长出；因此发展障碍更应被理解为"特化过程被中断"，而不是"先天模块损坏"；这直接改变干预目标：从"修零件"改为"重启特化"。四步：查"模块坏损"说法的证据基础；找该能力的粗加工起点是否仍在；找出中断点（感知输入、交互机会、练习密度）；把干预目标设为"重启分化过程"而非"补缺"。适用于学习困难、语言迟缓、社交障碍、康复与特殊教育、家长沟通。不适用于否认存在器质性损害。语言信号：「那块脑区不行」。英文触发：emergent modularity.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 10 章"区域化和自然出现的模块化"节；第 3 节
 tags: [psychology, johnson, modularity, disorder, intervention]
 related_skills: [cangjie-m282-disorder-as-interrupted-specialization, cangjie-m282-interactive-specialization, cangjie-m282-karmiloff-crack]
