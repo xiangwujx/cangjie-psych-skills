@@ -3,7 +3,7 @@ name: cangjie-m270-three-level-circular-reaction
 description: |
   看一个人（或自己）反复做同一件事，判断它"停留在哪一级"时使用：三级循环辨识——初级循环围绕自己的身体（自己吸自己、自己摇自己）；次级循环围绕外界结果（踢一下玩具让它响）；三级循环开始变着花样（换角度、换东西、加条件）。规律：一级是为确认"我的身体会这样"，二级为确认"世界会这样回应"，三级才进入"试探"。四步：看重复的对象（自己/外界/变式）；看是否有变式；判断层级；给出"往上一级"的一个动作。适用于观察儿童发展、判断新人学习阶段、分析成人的重复性行为、内容套路的层级判断。不适用于给成人贴发展标签，也不能把三级当固定阶梯（成年人常在各层间来回）。语言信号：「他就是反复做同一件事」「怎么老在原地」。英文触发：circular reaction levels。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 3 节一；第 6 节章组表；第 9 节自检三
+source_chapter: 第二章：第二阶段——初级循环反应；第三章：第三阶段——次级循环反应；第五章：第五阶段——三级循环反应
 tags: [cognition, development, observation, learning, method]
 related_skills: [cangjie-m270-repeat-then-vary, cangjie-m270-assimilation-accommodation-three-beat, cangjie-m270-stage-is-structure-not-calendar]
 ---
