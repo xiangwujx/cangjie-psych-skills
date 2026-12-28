@@ -1,9 +1,9 @@
 ---
 name: cangjie-m282-plastic-reallocation
 description: |
-  当你分析感觉剥夺、跨模态可塑性或脑区功能重组时使用。语言信号：「视觉皮层能处理语言吗」「感觉剥夺后脑区会重新分工吗」「功能重组能否恢复原功能」。适用于神经科学研究解读和康复证据审查；不把个别研究直接外推为一般训练方案。英文触发：cross-modal plasticity; cortical reorganization; functional repurposing.
-source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
-source_chapter: Conceptual basis: Chapter 10: Interactive Specialization. Bedny et al. (2012, 2018, 2020) are later external studies and not original textbook evidence.
+  当分析感觉剥夺、跨模态可塑性或脑区功能重组时使用。语言信号：「视觉皮层能处理语言吗」「感觉剥夺后脑区会重新分工吗」「功能重组能否恢复原功能」。适用于神经科学研究解读和康复证据审查；不把个别研究直接外推为一般训练方案。英文触发：cross-modal plasticity; cortical reorganization; functional repurposing.
+source_book: Mark H. Johnson, Developmental Cognitive Neuroscience: An Introduction, 2nd ed. (Blackwell, 2005, ISBN 9781405126298), Chapter 10 as theoretical context. Bedny et al. (2012, 2018, 2020) are later external studies, not original textbook evidence.
+source_chapter: Chapter 10: Interactive Specialization. External research examples are post-2005.
 tags: [cross-modal-plasticity, cortical-reorganization, blindness, developmental-neuroscience]
 related_skills: [cangjie-m282-adult-vs-infant-plasticity, cangjie-m282-interactive-specialization, cangjie-m282-cross-level-transfer, cangjie-m282-evidence-level-discipline]
 ---
@@ -12,15 +12,15 @@ related_skills: [cangjie-m282-adult-vs-infant-plasticity, cangjie-m282-interacti
 
 ## R — 原著理论与后续证据 (Reading)
 
-Johnson第2版第10章以交互式特异化为核心主题，提供分析脑功能发展与专门化的理论框架。先天失明者视觉皮层参与语言加工的研究，属于原著之后的外部研究，可用于检验功能重组的可能性，但不能归为Johnson第2版原文案例。
+Johnson第2版第10章以交互式特异化为核心主题，提供分析脑功能发展与专门化的理论框架。先天失明者视觉皮层参与语言加工的研究属于原著之后的外部研究，可用于检验功能重组的可能性，但不能归为Johnson第2版原文案例。
 
-Bedny等人2012年的研究比较先天失明、后天失明和视力正常成人的语言任务反应；2018年的研究进一步比较不同失明起始年龄群体在静息态和任务态中的视觉皮层功能。2020年研究继续检验语言相关视觉皮层功能的敏感期。研究总体提示，跨模态功能参与存在，但其功能选择性和发展时序受经验发生年龄影响。
+Bedny等人2012年的研究比较先天失明、后天失明和视力正常成人的语言任务反应；2018年的研究进一步比较不同失明起始年龄群体的静息态和任务态视觉皮层功能；2020年研究继续检验语言相关视觉皮层功能的敏感期。研究提示跨模态功能参与可能发生，但其功能选择性和发展时序受经验发生年龄影响。
 
 ## I — 方法论骨架 (Interpretation)
 
-跨模态重组是指原本主要参与某类感觉处理的脑区，在特定经验条件下参与其他信息加工。它不意味着脑区可以无限制地重新分配，也不意味着神经活动出现就证明新功能已完整建立。
+跨模态重组是指原本主要参与某类感觉处理的脑区，在特定经验条件下参与其他信息加工。它不意味着脑区可以无限制重新分配，也不意味着神经活动出现就证明新功能已完整建立。
 
-### 需要区分的四种结果
+### 必须区分的四种结果
 
 1. **活动参与**：某脑区在任务中出现活动。
 2. **功能选择性**：该脑区对目标任务的反应高于适当控制任务。
@@ -41,7 +41,7 @@ Bedny等人2012年的研究比较先天失明、后天失明和视力正常成�
 - **问题**：失明者的视觉皮层是否参与语言加工，这种参与是否受失明起始年龄影响？
 - **方法**：使用fMRI比较先天失明、后天失明和视力正常成人在句子理解及控制任务中的脑反应。
 - **发现**：先天失明者视觉皮层出现更明确的语言选择性反应；后天失明者也显示部分活动，但模式不同。
-- **结论**：功能重组存在发展时序限制。
+- **结论**：功能重组存在发展时序差异。
 - **边界**：fMRI是间接测量，不能单独证明视觉皮层对语言加工的因果必要性。
 
 ### 案例 2：认知功能重组的敏感期（Bedny et al., 2018）
@@ -67,9 +67,9 @@ Bedny等人2012年的研究比较先天失明、后天失明和视力正常成�
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m282-adult-vs-infant-plasticity`：年龄依赖卡讨论可塑性的总体年龄差异；本卡聚焦感觉剥夺后的跨模态重组。
-- 与 `cangjie-m282-interactive-specialization`：交互式特异化卡说明原著理论框架；本卡用后续失明研究作为外部案例。
-- 与 `cangjie-m282-cross-level-transfer`：跨层推断卡检查从脑活动到行为结论的推断桥梁。
+- cangjie-m282-adult-vs-infant-plasticity：讨论可塑性的总体年龄差异；本卡聚焦感觉剥夺后的跨模态重组。
+- cangjie-m282-interactive-specialization：说明原著理论框架；本卡用后续失明研究作为外部案例。
+- cangjie-m282-cross-level-transfer：检查从脑活动到行为结论的推断桥梁。
 
 ## E — 可执行步骤 (Execution)
 
@@ -98,7 +98,7 @@ Bedny等人2012年的研究比较先天失明、后天失明和视力正常成�
    - 完成标准：结论说明重组的功能类型、条件和未知部分。
    - 判停条件：神经活动被直接解释为完全恢复时，停止该推断。
 
-**整卡完成标准**：明确感觉条件、发展时序、功能证据层级、控制条件和外推边界。
+**最终交付物**：一份跨模态重组审查记录，包含感觉条件、发展时序、功能证据层级、控制条件和外推边界。
 
 ## B — 边界 (Boundary) ★
 
@@ -109,7 +109,7 @@ Bedny等人2012年的研究比较先天失明、后天失明和视力正常成�
 - 把单个脑区的任务响应视为完整认知功能。
 - 用跨模态重组研究替代个体康复评估。
 
-### 本卡应防止的失败模式
+### 主要失败模式
 
 - 将神经活动参与误写成功能专门化。
 - 将功能选择性误写成因果必要性。
@@ -129,15 +129,15 @@ Bedny等人2012年的研究比较先天失明、后天失明和视力正常成�
 
 ## 相关 skills
 
-- composes-with: `cangjie-m282-adult-vs-infant-plasticity`
-- uses-theory: `cangjie-m282-interactive-specialization`
-- audited-by: `cangjie-m282-cross-level-transfer`
-- audited-by: `cangjie-m282-evidence-level-discipline`
+- composes-with: cangjie-m282-adult-vs-infant-plasticity
+- uses-theory: cangjie-m282-interactive-specialization
+- audited-by: cangjie-m282-cross-level-transfer
+- audited-by: cangjie-m282-evidence-level-discipline
 
 ## 审计信息
 
 - **原著依据**：英文第2版Chapter 10交互式特异化理论主题。
-- **后续研究**：Bedny et al. (2012), DOI 10.1016/j.bandl.2011.10.005；Bedny et al. (2018), PMID 30418533；Pant et al. (2020), DOI 10.1016/j.dcn.2019.100744。
+- **后续研究**：Bedny et al. (2012), DOI: 10.1016/j.bandl.2011.10.005；Bedny et al. (2018), PMID 30418533；Pant et al. (2020), DOI: 10.1016/j.dcn.2019.100744.
 - **方法归属**：四层功能证据和五步审查为蒸馏者工具。
 - **证据边界**：上述Bedny等研究均非Johnson第2版原著内容；英文第2版完整正文未取得。
 - **修订时间**：2026-12-29
