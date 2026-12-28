@@ -2,8 +2,8 @@
 name: cangjie-m283-natural-drift
 description: |
   当有人把现状解释成"演化的最优结果""历史必然如此""更先进的胜出"时使用：自然漂变——演化不是一个朝最优图纸施工的工程师，而是一个"带着流浪癖的雕刻家"，走到哪捡到哪，用随手拾来的东西拼出能活下去的样子；环境不选择更优者，只是在结构耦合中保留可行的历史；适应是守恒，不是程度。三步：把"为什么它最优"改问"它怎么被保留下来的"；找出路径依赖的偶然事件；把进步叙事换成历史叙事。适用于战略复盘、产品演化史、组织制度溯源、生物与文化的比较、破除"存在即合理"与"先进必然胜出"。不适用于否认选择机制存在。语言信号：「这是市场选择的结果」。英文触发：natural drift.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 5 章〈PHYLOGENY AND EVOLUTION〉〈NATURAL DRIFT〉
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: Spanish Chapter V: La deriva natural de los seres vivos (English auxiliary mapping: Chapter 5, The Natural Drift of Living Beings).
 tags: [psychology, maturana, evolution, path-dependence, critique]
 related_skills: [cangjie-m283-structural-coupling, cangjie-m283-trigger-not-instruct, cangjie-m283-three-misreadings]
 ---
