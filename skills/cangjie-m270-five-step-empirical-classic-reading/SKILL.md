@@ -101,7 +101,7 @@ related_skills: [cangjie-m270-six-step-observation-to-conclusion, cangjie-m270-t
 - **阶段实体化**（第 6 节谬误四）。
 - **哲学越界**（第 6 节谬误五）。
 
-### 作者的盲点 / 时代局限
+### 理论边界与后续讨论
 
 - 五步为解析稿据本书特点设计（第 5 节三）。
 - 时间建议按中文读者估算，因人而异。
