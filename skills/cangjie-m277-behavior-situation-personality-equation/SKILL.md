@@ -2,8 +2,8 @@
 name: cangjie-m277-behavior-situation-personality-equation
 description: |
   从一次行为直接推断人格，或预测行为时忽略具体情境。 使用本技能：行为预测：情境与人格共同建模。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。
-source_book: The Scientific Analysis of Personality — Raymond B. Cattell (1965)
-source_chapter: 第2章 pp.25–26
+source_book: "The Scientific Analysis of Personality — Raymond B. Cattell (1965; English; 12 chapters; Penguin 1965 record: 395 p.; accessible Routledge/Transaction reprint sample: page anchors preserved, index to p.397)"
+source_chapter: Chapter 2 — The Formation of Personality by Environment and Heredity (pp.25–26)
 tags: [psychology, cattell, personality, measurement, methodology]
 related_skills: [cangjie-m277-trait-state-role-context, cangjie-m277-trait-taxonomy, cangjie-m277-heritability-environment-boundary]
 ---
