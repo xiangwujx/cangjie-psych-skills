@@ -12,6 +12,8 @@ related_skills: [cangjie-m273-meaning-is-assigned-not-found, cangjie-m273-cooper
 
 ## R — 概念辨析与来源边界
 
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；source_chapter所列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
+
 本卡原名“共同意义与私人意义”容易混淆阿德勒不同概念。更准确的理论对照是**共同常识（common sense）与私人逻辑（private logic）**：私人逻辑指个体以自身假设组织判断，却可能与共享事实、社会关系和合作要求脱节；共同常识则强调判断能否在共同生活中成立。它与社会兴趣（Gemeinschaftsgefühl）有关，但不能简单等同。
 
 候选原作包括 *The Science of Living* Chapter X — “Social Feeling, Common Sense and the Inferiority Complex”，以及 *Menschenkenntnis* 的“社会生活中的心灵性质”相关章节；选编本第一编“生活的意义”也可能提供相关材料。由于编译本没有逐段标注出处，以上只是主题候选，尚未核实到具体段落。
@@ -35,6 +37,8 @@ related_skills: [cangjie-m273-meaning-is-assigned-not-found, cangjie-m273-cooper
 ---
 
 ## A1 — 迁移示例（构造案例，非原著案例）
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 示例：团队成员坚持“只有我的方案合理”
 - **私人逻辑假设**：只要不同意我的方案，就是不专业。
