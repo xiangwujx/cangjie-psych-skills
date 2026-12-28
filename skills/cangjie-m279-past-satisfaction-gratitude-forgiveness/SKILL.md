@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 5: Satisfaction about the Past
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangjie-m279-optimistic-explanatory-style-two-dimensions, cangjie-m279-pleasure-gratification-flow]
+related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangjie-m279-pleasure-gratification-flow]
 ---
 
 # 过去的积极情绪：感恩、宽恕与记忆重评
@@ -105,8 +105,9 @@ related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangj
 ## 相关 skills
 
 - composes-with: `cangjie-m279-optimistic-explanatory-style-two-dimensions`
-- composes-with: `cangjie-m279-optimistic-explanatory-style-two-dimensions`
 - composes-with: `cangjie-m279-pleasure-gratification-flow`
+
+
 
 ## 审计信息
 
