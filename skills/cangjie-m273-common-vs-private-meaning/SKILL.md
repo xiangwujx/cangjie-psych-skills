@@ -2,8 +2,8 @@
 name: cangjie-m273-common-vs-private-meaning
 description: |
   要判断某人（或自己）的生活方向站不站得住时使用：共同意义与私人意义之辨——私人意义只含自我（我要赢、我要被看得起），共同意义把他人纳入目标（我要把这件事做成，让别人也受益）；判据不是口号是否崇高，而是"撞墙时能不能继续"。四步：把他的意义句写出来；标"含他人"的部分有几句；问他上一次撞墙时改了什么；只含自我的，补一个"对他人的具体贡献"再试。适用于团队价值共识、育儿目标、职业动机诊断、公益与志愿动员。不适用于把"为他人"变成道德绑架，也不能用"你太自私"替代分析。语言信号：「我这么拼到底图谁」「我就是想赢」。英文触发：common vs private meaning。
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第一编"生活的意义"；论点一；概念辨析"生活的意义"
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第一编：自卑与超越—（一）生活的意义；候选原作：What Life Should Mean to You, Chapter I — The Meaning of Life；The Science of Living, Chapter I — The Science of Living（主题对应，未逐段确认）
 tags: [psychology, adlerian, values, team, diagnosis]
 related_skills: [cangjie-m273-meaning-is-assigned-not-found, cangjie-m273-cooperation-three-conditions, cangjie-m273-inferiority-three-directions]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-meaning-is-assigned-not-found, cangjie-m273-cooper
 # 只装得下自己的意义，迟早撞墙
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **论点一**：**生活的意义由人自己赋予，并由是否含他人而分高下。通俗解释：只顾自己的意义终会撞墙，能容下他人的意义才站得住。推理依据：共同意义与私人意义的对照。反例与限制：意义不能替代物质条件，贫困与失序须先解决**〔锚点：第一编"生活的意义"〕。
 >
@@ -39,6 +41,8 @@ related_skills: [cangjie-m273-meaning-is-assigned-not-found, cangjie-m273-cooper
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：家务争吵的伴侣（第 2.3 节迁移演示二〔假设案例〕）
 - **问题**：反复为家务争对错。
