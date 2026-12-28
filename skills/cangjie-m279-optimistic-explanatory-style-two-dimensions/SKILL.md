@@ -63,7 +63,7 @@ related_skills: [cangjie-m279-pleasure-gratification-flow, cangjie-m279-via-six-
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：本卡处理“乐观解释风格：区分坏事的持久性与普遍性”的具体问题；相邻卡处理相关但不同的幸福机制。
+- 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：本卡处理“乐观解释与ABCDE：从归因识别到证据性辩驳”的具体问题；相邻卡处理相关但不同的幸福机制。
 - 与 `cangjie-m279-pleasure-gratification-flow` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
 - 与 `cangjie-m279-via-six-virtues-24-strengths` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
 
