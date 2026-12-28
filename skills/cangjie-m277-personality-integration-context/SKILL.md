@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-personality-integration-context
 description: |
-  当你把人格看成互不相关的单项分数，或用单一类型标签概括所有行为。 使用本技能：人格整合：从维度剖面理解个体与情境交互。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“多个特质如何交互”」「“人格类型能概括个体吗”」「“同一个人在不同情境为何不同”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：personality integration context.
+  需要解释多个特质如何共同影响行为，而非用单一类型概括一个人时使用：人格维度整合分析。比较维度之间的协同、冲突及情境变化；不把统计结构直接等同后来的大五模型或固定人格本质。适用于人格剖面研究和测评解释。不适用于凭单一维度给人贴标签。语言信号：「几个特质如何共同作用」「为什么同一人在不同场景表现不同」。英文触发：personality integration.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 9 — Analysis of the Concept of Integration of Personality (pp.238–265)
 tags: [psychology, cattell, personality, measurement, methodology]
