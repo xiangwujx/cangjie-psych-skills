@@ -12,7 +12,7 @@ related_skills: [cangjie-m277-trait-state-role-context, cangjie-m277-trait-taxon
 
 ## R — 原文 (Reading)
 
-【转述·推断】卡特尔提出 R=f(S·P)：行为反应 R 是刺激情境 S 与人格 P 共同作用的函数；行为可反向用于推断人格，但受情境和测量限制。
+【转述·推断】卡特尔提出 R=f(S, P)：行为反应 R 可表示为刺激情境 S 与人格 P 的函数关系 R=f(S, P)。这里的逗号表示函数对多个变量的依赖，不是把S与P作算术乘法；行为可反向用于推断人格，但必须控制情境和测量限制。
 
 — 原著锚点：Chapter 2 — The Formation of Personality by Environment and Heredity (pp.25–26)。底本为 *The Scientific Analysis of Personality*, Penguin Books, 1965；正文片段可得范围见本卡审计信息。
 
@@ -99,7 +99,7 @@ related_skills: [cangjie-m277-trait-state-role-context, cangjie-m277-trait-taxon
 - 将统计关系写成因果关系，或把群体结论套用到个体。
 
 ### 作者在书中警告的失败模式
-- R=f(S·P)是研究纲领式表达，不是可直接套用的通用数值公式；单一事件不能诊断人格。
+- R=f(S, P)是研究纲领式表达，不是可直接套用的通用数值公式；单一事件不能诊断人格。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 - 将统计归纳、概念分类或测量分数当作心理机制本身。
