@@ -3,7 +3,7 @@ name: cangjie-m271-transfer-condition-check
 description: |
   想把"在 A 场景有效的做法"搬到 B 场景前使用：迁移条件核对——引导式掌握能成立要四个前提同时具备：任务可分级、成功可信、榜样相似、环境容许尝试。缺一条，搬过去就失效，甚至反噬。四步：逐条问"这条在新场景成立吗"；标出缺口；缺口可补则补（如降低难度、换榜样）；缺口不可补则换方法。适用于跨行业经验移植、教学法搬到新学段、外企制度落地本土、康复方案进家庭、以及"这套方法在我们这儿不行"的复盘。不适用于同场景内的微调，也不能因为条件不齐就放弃全部借鉴。语言信号：「人家那边行，我们这儿不行」「照搬就坏」。英文触发：conditions of transfer。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 3 节六末；第 6 节论点三；第 5 节表 5
+source_chapter: Chapter 1: Theoretical Perspectives；Chapter 3: Sources of Self-Efficacy；Chapter 4: Mediating Processes；Chapters 6–10: domain applications（跨域迁移检查为后设综合）
 tags: [psychology, method, transfer, management, diagnosis]
 related_skills: [cangjie-m271-six-step-efficacy-intervention, cangjie-m271-similar-model-matching, cangjie-m271-structural-blindness-check]
 ---
