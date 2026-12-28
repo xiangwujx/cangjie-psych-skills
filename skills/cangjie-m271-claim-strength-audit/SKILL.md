@@ -3,7 +3,7 @@ name: cangjie-m271-claim-strength-audit
 description: |
   读理论书或引用理论时，要给每条主张标一个"敢用多大力度"时使用：论点强度审计——同一个理论里各条主张的证据强度极不均匀，有的强（可作操作依据）、有的中（可作诊断假设）、有的弱（只能存疑）。四步：把理论拆成独立主张；给每条标强度（强/中强/中/弱）并写依据类型（实验/相关/推论）；把最强的一条与最弱的一条并列摆出，看整本书能承重多少；在引用时按强度配措辞。适用于读书笔记、课程讲义、方案论证、审稿式阅读。不适用于只求情节或金句的阅读。语言信号：「这本书说的都对吗」「哪些能用哪些别用」。英文触发：claim strength mapping。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 2 节表 1 五条核心论点；第 5 节五最强/最弱
+source_chapter: 全书：跨章节理论与应用主张审查；本卡为蒸馏者自建的证据强度审计工具，无单一原著章节
 tags: [psychology, reading, method, evidence, critical-thinking]
 related_skills: [cangjie-m271-causal-direction-check, cangjie-m271-term-clarity-audit, cangjie-m271-three-misreadings-guard]
 ---
