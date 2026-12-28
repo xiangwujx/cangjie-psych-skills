@@ -3,7 +3,7 @@ name: cangjie-m270-naturalistic-micro-experiment-method
 description: |
   在真实场景里"顺手做一次小实验"时使用：自然情境＋微小实验＋跨个案校验——不设实验室，改造日常场景（藏一下、挡一下、加个障碍），只改一个变量，然后在不同人身上找一致性。四步：选一个日常情境；只加一处变化；记录行为而非评价；在第二、第三人身上重复，看是否同现。适用于产品可用性、家庭观察、门店动线、教学现场小试验、以及"想验证一个猜测但没条件做实验"。不适用于需要统计显著性的结论，也不能把三例一致当普遍规律。语言信号：「我想试试看」「改一下看看会怎样」「有没有更简单的办法验证」。英文触发：naturalistic micro-experiment。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 5 节（一）1、4、5；第 5 节（二）
+source_chapter: 第一至第六章：三名儿童的观察记录与感觉运动实验行为（“微实验”为现代操作化命名）
 tags: [method, research, product, observation, experiment]
 related_skills: [cangjie-m270-failure-locates-structure, cangjie-m270-capability-vs-performance, cangjie-m270-six-step-observation-to-conclusion]
 ---
