@@ -3,7 +3,7 @@ name: cangjie-m271-efficacy-vs-outcome-expectation
 description: |
   有人"明明会也不做"或"做了也没用"时使用：效能预期与结果预期分流——效能问"我能不能做"，结果预期问"做了会不会有用"；两者可以错位，形成四种组合：能做且有用（会做）、能做但觉得无用（不做）、不能做但觉得有用（焦虑地拖）、不能做也觉得无用（彻底放弃）。四步：分别问两问；定位组合；按组合给不同干预（提效能／改激励与信息／降任务难度／重建可能性）。适用于健康行为（运动、戒烟）、员工不落地、学生不做作业、以及自我拖延分析。不适用于纯资源约束（缺钱缺时间不是信念问题），也不能把两者混成一个"动力不足"。语言信号：「我会但没用」「这不值得做」「我知道该做可做不到」。英文触发：efficacy vs outcome expectancy。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 5 节表 6；第 3 节（五）；第 2 节命题链 P2
+source_chapter: Chapter 2: The Nature and Structure of Self-Efficacy（Sources of Discordance Between Efficacy Judgment and Action）；Chapter 3: Sources of Self-Efficacy
 tags: [psychology, diagnosis, behavior, management, health]
 related_skills: [cangjie-m271-efficacy-not-confidence, cangjie-m271-five-channel-performance-diagnosis, cangjie-m271-skill-vs-belief-gate]
 ---
