@@ -3,7 +3,7 @@ name: cangjie-m271-efficacy-not-confidence
 description: |
   有人说"他就是缺自信"时使用：效能≠自信≠自尊——效能是"这件事我能不能做成"的领域化能力判断，自信常指泛化感受，自尊是"我这个人好不好"的自我评价。三者可背离：一个人可以自尊很高却在公开演讲上效能极低。四步：锁定具体任务；问"你有多确信能完成这一级难度"（0—100）；再问"你觉得自己这个人怎么样"（对照自尊）；若两者背离，说明是领域问题而非人格问题。适用于招聘测评、绩效面谈、亲子沟通、自我诊断"我是不是不行"。不适用于把低效能当病理，也不能用"这是领域问题"掩盖真实的能力缺口。语言信号：「我没自信」「我不行」「我这个人就是差」。英文触发：self-efficacy vs self-esteem。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 2 节论点一；第 3 节模型一；第 5 节表 6
+source_chapter: Chapter 1: Theoretical Perspectives（Related Views of Personal Efficacy）；Chapter 2: The Nature and Structure of Self-Efficacy
 tags: [psychology, assessment, management, self-management, concept]
 related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-skill-vs-belief-gate, cangjie-m271-efficacy-vs-outcome-expectation]
 ---
