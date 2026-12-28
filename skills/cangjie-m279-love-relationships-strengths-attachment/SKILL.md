@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-love-relationships-strengths-attachment
 description: |
-  当你讨论婚姻与幸福，或想改善亲密关系中的沟通、支持和优势欣赏。时使用。语言信号：「“关系中如何发挥彼此优势”」「“安全依恋和回避依恋有什么区别”」「“怎样减少关系中的批评和轻蔑”」。适用于幸福研究、个人发展、教育和组织分析；不替代临床诊断或伦理判断。英文触发：love relationships strengths attachment.
+  当你讨论婚姻与幸福，或想改善亲密关系中的沟通、支持和优势欣赏时使用。语言信号：「“关系中如何发挥彼此优势”」「“安全依恋和回避依恋有什么区别”」「“怎样减少关系中的批评和轻蔑”」。适用于关系沟通与互动改善，不用于替代暴力风险评估或伴侣治疗。 不替代临床诊断或独立伦理判断。英文触发：love relationships strengths attachment.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 11: Love
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -47,8 +47,8 @@ related_skills: [cangjie-m279-parenting-child-strengths-family-review, cangjie-m
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 需要理解幸福、积极情绪、优势和意义之间的关系。
-2. 需要把理论转成个人、家庭、教育或组织行动，并核对证据边界。
+1. 亲密关系中需要理解依恋模式、优势欣赏和回应式倾听时。
+2. 需要分析伴侣互动中的批评、轻蔑、防御或支持不足时。
 
 ### 语言信号（出现这些就应激活）
 
@@ -66,21 +66,14 @@ related_skills: [cangjie-m279-parenting-child-strengths-family-review, cangjie-m
 ## E — 可执行步骤 (Execution)
 
 1. **识别关系当前最需要改善的互动环节。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 2. **练习复述和确认对方感受。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 3. **指出伴侣的具体优势行为，而非空泛赞美。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 4. **建立可持续的日常连接时间。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
 
 5. **检查双方是否安全、自愿且都能表达不同意见。**
-   - 完成标准：留下可核对的事实、判断或行动记录。
-
-**完成标准**：留下可核对的事实、判断或行动记录；关键资料缺失或行动增加伤害时停止强结论。
 
 **完成标准**：形成可复核记录，能区分原著观点、外部证据、蒸馏者流程和实际结果。关键条件缺失时停止作强结论。
 
