@@ -2,7 +2,7 @@
 name: cangjie-m282-cross-level-transfer
 description: |
   要从神经或组织学发现推出教育、管理、政策建议时使用：跨层推断纪律——从突触密度曲线到成像年龄表、再到行为与教学建议，每一跳都需独立证据；允许的表述是"机制上存在支持/不矛盾"，不允许的是"因此应该这样做"；正确做法是把神经证据用作理由的一半，另一半必须来自行为或干预试验。四步：标出起点层与终点层；写出每一跳需要的桥接证据；查桥接证据是否存在；若缺，把建议改为"待验证方案"并设观测指标。适用于教育方案、康复计划、管理制度、公共政策、商业宣传。不适用于用"跨层不可推"否定一切循证设计。语言信号：「脑科学证明这样教更有效」。英文触发：cross-level inference.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 5.3 节；第 7.2 节
 tags: [psychology, johnson, inference, translation, education]
 related_skills: [cangjie-m282-sensitive-period-three-layer-gap, cangjie-m282-premise-audit-brain-development, cangjie-m282-education-target-interaction]
