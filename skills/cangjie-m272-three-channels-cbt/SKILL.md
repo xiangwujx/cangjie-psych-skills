@@ -2,8 +2,8 @@
 name: cangjie-m272-three-channels-cbt
 description: |
   只做认知练习、效果不持久时使用：认知—情绪—行为三通道同时开工——只改认知，新信念是"纸上的"；只做行为，旧信念仍在后台。认知通道：三种驳斥、写 ABC 表、读书听录音；情绪通道：理性情绪想象、羞耻攻击、无条件接纳陈述；行为通道：暴露作业、角色扮演、奖罚契约、技能训练、延迟满足。四步：判当前只用了哪一通道；补上缺失的两条；每通道各设一项具体作业；两周后看情绪是否真的变。适用于自助计划、咨询作业设计、教练与培训、戒断与习惯改变。不适用于把三通道做成三份作业压垮人，也不能用行为作业替代信念改写。语言信号：「我学了但没效果」「当时想通了，过后照旧」。英文触发：cognitive emotive behavioral.
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 表 4-1 技术清单；第 4 章三通道设计逻辑
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 4: The Therapy Process: Primary Change Mechanisms (cognitive, emotive, behavioral techniques); the three-channel checklist is a practical classification
 tags: [psychology, cbt, method, self-management, planning]
 related_skills: [cangjie-m272-rational-emotive-imagery-five-step, cangjie-m272-three-disputations, cangjie-m272-half-learned-rebt-risk]
 ---
