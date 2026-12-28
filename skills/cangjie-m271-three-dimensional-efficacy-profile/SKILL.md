@@ -1,7 +1,7 @@
 ---
 name: cangjie-m271-three-dimensional-efficacy-profile
 description: |
-  要评估"他到底能不能扛住这件事"时使用：效能三维剖面——层级（能到哪一级难度）、强度（遇挫是否动摇）、广度（能否迁移到相近任务）。只给一个总分，等于把三者压成一个失真数字，会出现"高分低能"。四步：把任务拆成难度递增的几级；逐级问"多确信能完成"（0—100）；再问"同类的另一件事你有几分"（广度）；追问"如果失败一次，分数会掉多少"（强度）。适用于招聘测评、学习诊断、康复目标设定、干部选拔、自我校准。不适用于任务无法分级或标准模糊的场合，也不能用剖面替代真实试做。语言信号：「他总体挺自信的」「打分挺高」「一到关键就掉链子」。英文触发：efficacy profile, level strength generality。
+  需要形成任务级效能画像时使用：效能信念三维结构——层级（level）、强度（strength）与普遍性/广泛性（generality）。分别记录任务难度、确信程度及效能判断在相关任务或情境中的推广范围。适用于教学、训练、康复和具体能力评估。不适用于用三维自陈分数替代实际技能测量或人格评价。语言信号：「他在哪一级能做」「换到相近情境还相信自己能完成吗」。英文触发：level, strength, generality of self-efficacy.
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
 source_chapter: Chapter 2: The Nature and Structure of Self-Efficacy（Multidimensionality of Self-Efficacy Belief Systems）；Chapter 3: Sources of Self-Efficacy
 tags: [assessment, psychology, management, measurement, method]
@@ -66,20 +66,18 @@ related_skills: [cangjie-m271-efficacy-not-confidence, cangjie-m271-skill-vs-bel
 
 ## E — 可执行步骤 (Execution)
 
-1. **拆层级**：三到五级难度。
-   - 完成标准：分级表。
-2. **逐级打分**：0—100。
-   - 完成标准：一组数。
-3. **测广度**：相近任务再问一次。
-   - 完成标准：一组数。
-4. **测强度**：设想失败一次后掉几分。
-   - 完成标准：一个掉幅。
-5. **画剖面**：三列表。
-   - 完成标准：一张图。
-6. **定短板**：哪一维最弱。
-   - 判停条件：任务无法分级 → 换框架；用剖面替代实做 → 补一次试做。
-
----
+1. **界定任务域**：明确目标行为和相关情境。
+   - 完成标准：一项任务域定义。
+2. **划分层级（level）**：按真实难度或复杂度设置任务。
+   - 完成标准：有行为依据的层级表。
+3. **测量强度（strength）**：记录对各级任务的确信程度。
+   - 完成标准：逐级记录。
+4. **测量普遍性（generality）**：比较相近任务或情境中的效能判断。
+   - 完成标准：至少一组相关情境比较。
+5. **形成三维画像**：分别报告三维结果。
+   - 完成标准：不压缩成单一总分。
+6. **结合实际表现复核**：观察真实任务完成情况。
+   - 判停条件：任务标准模糊或无行为校标 → 不用画像作选拔或诊断结论。
 
 ## B — 边界 (Boundary) ★
 
