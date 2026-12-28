@@ -2,8 +2,8 @@
 name: cangjie-m274-emotion-as-directed-action
 description: |
   当愤怒、悲伤、恐惧或焦虑反复出现，并可能影响互动或决策时使用。语言信号：「情绪在推动我做什么」「这次发火改变了什么」「我为什么用这种方式表达」。适用于情绪反思和沟通复盘；不适用于把情绪一律解释为操纵或有意识策略，也不替代心理健康评估。英文触发：emotion as goal-directed movement.
-source_book: 《理解人性》 阿尔弗雷德·阿德勒
-source_chapter: 第二编第五章 Affects and Emotions
+source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_chapter: Die Lehre vom Charakter — V. Kapitel. Die Affekte
 tags: [adlerian, emotion, behavior, self-regulation, relationships]
 related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-observation-to-hypothesis, cangjie-m274-social-interest-practice]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-obs
 
 ## R — 原文 (Reading)
 > 阿德勒把情绪理解为具有方向和目标的心理活动，并讨论情绪如何改变个体所处的互动情境。【转述·推断】
-— 原著锚点：第二编第五章“Affects and Emotions”，英文译本页183–191；德文原文未核读。
+— 原著锚点：Die Lehre vom Charakter — V. Kapitel. Die Affekte；依据1929年第三版德文全文（初版1927），章节锚点按德文原版。
 
 ## I — 方法论骨架 (Interpretation)
 阿德勒认为情绪不仅是内在感受，也可能推动行动、改变关系局面。愤怒可能用于压倒阻碍，悲伤或焦虑也可能影响他人的回应。但这种目的论解释不能被简化为“人故意发情绪来控制别人”。
@@ -92,5 +92,5 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-obs
 
 ## 审计信息
 - **三重验证**：V1 ✓（第二编第五章页183–191）／V2 ✓（情绪反思、关系复盘、亲子沟通）／V3 ✓（情绪功能不能直接等同有意识操纵，须与生理和情境解释竞争）
-- **来源文件**：Alfred Adler, Understanding Human Nature, trans. W. Beran Wolfe, Greenberg, 1927。
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
 - **蒸馏时间**：2026-12-28
