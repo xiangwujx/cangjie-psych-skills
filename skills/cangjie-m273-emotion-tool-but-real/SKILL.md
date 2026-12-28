@@ -2,8 +2,8 @@
 name: cangjie-m273-emotion-tool-but-real
 description: |
   一旦学会"情绪有功能"，就容易滑向"他哭是装的、她生气是操纵"时使用：工具性与真实性并存——情感可以被用来达成结果，同时它也是真实体验；两者不互斥。四步：先承认"他真的难受"；再问"这个难受此刻在做什么"；把解释与责任分开（理解其功能不等于免除对方行为后果）；说话时用"我注意到……同时我理解你确实很难受"的双句结构。适用于家庭冲突、亲密关系、上下级纠纷、以及自我检查"我是不是变得冷漠了"。不适用于需要立即制止伤害的场合（先处置行为）。语言信号：「他就是在演」「你的痛苦是 Manipulation」。英文触发：instrumental and genuine can coexist.
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第 2.3 节模型五；第 2.6 节概念辨析；第 2.7 节误读二
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第四编：对人生的挑战—（四）行动与情感；候选原作：Menschenkenntnis, Die Lehre vom Charakter, V. Kapitel — Die Affekte；The Science of Living, Chapter VI — Attitudes and Movements（主题对应，未逐段确认）
 tags: [psychology, adlerian, empathy, communication, ethics]
 related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-cooperation-not-unilateral-yielding, cangjie-m273-mind-body-one-process]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-cooperation
 # 有功能，不等于假的
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **概念辨析**：**情感（情绪）的工具性…它与"情感是纯生理反应"不同，也与"情感都是伪装"不同。边界是：工具性与真实性可以并存，不可据此否定他人感受**。（第 2.6 节）
 >
@@ -40,6 +42,8 @@ related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-cooperation
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：伴侣争吵中的眼泪（第 2.3 节迁移演示二）
 - **问题**：一方哭，一方说"你又来这套"。
