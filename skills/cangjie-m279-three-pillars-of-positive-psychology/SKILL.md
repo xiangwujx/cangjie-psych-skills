@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-three-pillars-of-positive-psychology
 description: |
-  当你讨论积极心理学的研究对象，或把积极心理学误解为只研究快乐和正面情绪时使用。语言信号：「“积极心理学就是让人开心”」「“积极心理学只研究个人性格”」「“制度和环境在幸福研究里不重要”」。适用于学科定位、研究框架与制度环境分析。 不替代临床诊断或独立伦理判断。英文触发：three pillars of positive psychology.
+  当你讨论积极心理学的研究对象，或把积极心理学误解为只研究快乐和正面情绪时使用。语言信号：「“积极心理学就是让人开心”」「“积极心理学只研究个人性格”」「“制度和环境在幸福研究里不重要”」。适用于学科定位、研究框架与制度环境分析；不替代临床诊断或独立伦理判断。英文触发：three pillars of positive psychology.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Preface；Chapter 1: Positive Feeling and Positive Character
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -31,14 +31,10 @@ related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m2
 
 ### 案例 1：三支柱的研究网络（2002年原著材料）
 - **问题**：序言说明作者组织的积极心理学网络分别关注积极情绪、积极性格和积极制度，并指出本书篇幅限制使制度研究未能充分展开。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例 2：Nikki的教育问题（2002年原著材料）
 - **问题**：第一章以女儿Nikki的成长经历引出积极心理学任务：研究儿童的积极动机、优势、美德，以及支持这些特质发展的家庭和制度。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例使用纪律
@@ -55,7 +51,7 @@ related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m2
 - “积极心理学就是让人开心”
 - “积极心理学只研究个人性格”
 - “制度和环境在幸福研究里不重要”
-- 英文触发：three pillars of positive psychology；authentic happiness；positive psychology。
+- 英文触发：three pillars of positive psychology。
 
 ### 与相邻 skill 的区分
 
