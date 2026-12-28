@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-school-social-assessment-ethics
 description: |
-  当你人格测量用于学校分流、招聘、临床管理或广告影响，却只关注预测准确率。 使用本技能：人格测量的学校与社会应用：用途和伦理审查。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“测验能决定分流吗”」「“预测准确是否代表可以使用”」「“学生测评结果如何保护”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：school social assessment ethics.
+  将人格测量用于学校分流、选拔或其他高风险社会决策时使用：测量应用伦理审查。检查目的正当性、效度、群体差异、误判成本、告知、隐私和申诉机制。适用于教育评估、招聘和公共项目。不适用于用测验分数单独决定个人机会。语言信号：「分数决定去留」「测评结果能否用于分班」。英文触发：personality testing ethics.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 1 — By What Methods Can Personality be Studied? (pp.11–24); Chapter 11 — Personality Testing and the School Child (pp.287–325); Chapter 12 — Personality Measurement and the Solution of Some Social Problems (pp.326–366)
 tags: [psychology, cattell, personality, measurement, methodology]
