@@ -31,14 +31,10 @@ related_skills: [cangjie-m279-five-step-happiness-practice-synthesis]
 
 ### 案例 1：积极特质与制度（2002年原著材料）
 - **问题**：本书把优势和美德视为积极性格的研究对象，但分类和测量并不能自动决定哪些行为在所有情境中都正当。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例 2：意义生活的伦理检验（2002年原著材料）
 - **问题**：将优势投入比自身更大的对象可以带来意义，但目标可能具有伤害性；需要独立审查目标、手段和受影响者。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例使用纪律
@@ -61,7 +57,7 @@ related_skills: [cangjie-m279-five-step-happiness-practice-synthesis]
 - “他很幸福，所以做法是对的”
 - “有使命感就一定有价值”
 - “积极心理学能告诉我们什么是善”
-- 英文触发：descriptive normative ethics boundary；authentic happiness；positive psychology。
+- 英文触发：descriptive normative ethics boundary。
 
 - 「2002年书里有Three Good Things吗」
 - 「积极心理学干预普遍有效吗」
