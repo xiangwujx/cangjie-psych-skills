@@ -5,7 +5,7 @@ description: |
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 1: Positive Feeling and Positive Character；Chapter 4: Can You Make Yourself Lastingly Happier?
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
-related_skills: [cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m279-descriptive-normative-ethics-boundary]
+related_skills: [cangjie-m279-descriptive-normative-ethics-boundary]
 ---
 
 # 体验与记忆：防止用单一回忆替代幸福测量
@@ -105,8 +105,8 @@ related_skills: [cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m27
 ## 相关 skills
 
 - composes-with: `cangjie-m279-descriptive-normative-ethics-boundary`
-- composes-with: `cangjie-m279-descriptive-normative-ethics-boundary`
-- composes-with: `cangjie-m279-descriptive-normative-ethics-boundary`
+
+
 
 ## 审计信息
 
