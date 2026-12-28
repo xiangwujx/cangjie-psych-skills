@@ -12,7 +12,7 @@ related_skills: [cangjie-m283-structural-coupling, cangjie-m283-trigger-not-inst
 
 ## R — 原文 (Reading)
 
-> 【自译】"To sum up: evolution is a natural drift, a product of the conservation of autopoiesis and adaptation." 总括言之：演化是自然漂变，是自创生与适应之守恒的产物。（第 5 章〈NATURAL DRIFT〉）
+> 【据英译本转译；非西班牙语原文】"To sum up: evolution is a natural drift, a product of the conservation of autopoiesis and adaptation." 总括言之：演化是自然漂变，是自创生与适应之守恒的产物。（第 5 章〈NATURAL DRIFT〉）
 >
 > 进化不像一个朝着最优图纸施工的工程师，而像一个**带着流浪癖的雕刻家**，走到哪捡到哪，用随手拾来的东西拼出能活下去的样子。（第 5 章，雕刻家之喻）
 >
@@ -126,7 +126,7 @@ related_skills: [cangjie-m283-structural-coupling, cangjie-m283-trigger-not-inst
 - composes-with: `cangjie-m283-three-misreadings`（漂变≠随机）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 5 章金句 6 逐字核验；雕刻家之喻；论点 5 限制；4.2 误用；6.4 选择性证据；7.1 第三条；7.2 时代边界；7.5 误读三）／V2 ✓（可外推至战略复盘、产品史、制度溯源、文化比较）／V3 ✓（"抓进步句＋改问法＋找路径＋标旧结构"，与"优胜劣汰"相比给历史叙事）
+- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（第 5 章金句 6 英译本文字核验；西班牙语原文未核；雕刻家之喻；论点 5 限制；4.2 误用；6.4 选择性证据；7.1 第三条；7.2 时代边界；7.5 误读三）／V2 ✓（可外推至战略复盘、产品史、制度溯源、文化比较）／V3 ✓（"抓进步句＋改问法＋找路径＋标旧结构"，与"优胜劣汰"相比给历史叙事）
 - **证据边界说明**：中译为解析稿自译；"三步改写"为解析者整理
 - **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
 - **蒸馏时间**：2026-12-23
