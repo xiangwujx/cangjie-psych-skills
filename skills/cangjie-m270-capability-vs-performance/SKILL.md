@@ -3,7 +3,7 @@ name: cangjie-m270-capability-vs-performance
 description: |
   因为"他没做出某行为"就断定"他不懂/他不会"之前使用：能力—表现分离——不会做，可能因为不知道，也可能因为手不够灵活、注意力被抢、记忆没保持、上次失败就放弃。四步：列出所有替代解释（动机、动作瓶颈、注意、记忆、情境）；为每条设计一个能排除它的变式；改测"看"而不是"做"（注视时长、表情、指向）；仍不能排除时，把结论降为"尚未确证"。适用于儿童发展判断、招聘考核、绩效评估、残障与老年评估、以及自我否定（"我做不到"）。不适用于不用测就得行动的安全判断，也不能用它无限期拖延结论。语言信号：「他从来不做」「连这个都不会」「我知道但做不出来」。英文触发：competence vs performance。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 5 节（二）第三步；第 6 节四；第 7 节局限一；第 6 节谬误一
+source_chapter: 第四章：第四阶段；第六章：第六阶段（能力—表现区分属于现代后设批判）
 tags: [method, assessment, critique, cognition, fairness]
 related_skills: [cangjie-m270-violation-of-expectation-check, cangjie-m270-stage-is-structure-not-calendar, cangjie-m270-schema-as-action-format]
 ---
