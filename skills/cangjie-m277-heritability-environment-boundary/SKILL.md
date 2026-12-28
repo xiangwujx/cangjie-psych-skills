@@ -110,7 +110,6 @@ related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-fact
 - **来源文件**：Cattell 1965本书第二章；Cattell 1960 MAVA论文；Loehlin 1965方法批评论文；M277原有卡片仅作审计线索。
 - **蒸馏时间**：2026-12-28
 
-- **三重验证**：V1 ✓（Chapter 2 — The Formation of Personality by Environment and Heredity (pp.32–51)；目录和页码锚点核对）／V2 ✓（研究者发现某一群体特质具有较高遗传率，随后有人据此断言个体能力无法改变；需要把群体方差解释和个体发展可能性分开。）／V3 ✓（反直觉判据：不以单一测量或一次行为直接推断稳定人格）。
 - **来源文件**：Raymond B. Cattell, *The Scientific Analysis of Personality* (1965)；2017 Routledge 重印预览；M277 原有 Skill 仅作审计线索。
 - **证据边界**：相关章节目前以正式目录和页码锚点为依据，未取得完整章节正文；不声称正文级核验。
 - **方法归属**：本卡E段操作流程为蒸馏者设计，不冒充卡特尔原文标准程序；第二个案例为蒸馏者构造。
