@@ -1,7 +1,7 @@
 ---
 name: cangjie-m277-dynamic-motivation-measurement
 description: |
-  当你用“缺乏动力”“很有野心”等词语代替动机证据。 使用本技能：动力特质：把动机研究落实到可观察测量。先区分观察事实、解释假设、测量证据和应用目的，再按步骤形成可复核结论。适用于心理学研究、人格测评及教育／组织场景的审慎分析；不替代专业诊断。时使用。语言信号：「“动机怎么测量”」「“表达愿望等于真实动机吗”」「“兴趣和动力如何区分”」。适用于心理学研究、人格测评和教育／组织分析；不适用于以单次观察替代临床诊断。英文触发：dynamic motivation measurement.
+  需要把抽象动机概念转化为可观察的选择、投入和持续行为时使用：动力特质测量。区分短期状态与较稳定动力倾向，并回到1965年本书第七章核对术语；不要未经核对就搬用1957年专著的完整动力系统。适用于人格研究和动机测量。不适用于把一次行为解释成唯一动机。语言信号：「他说有兴趣却不行动」「动机怎么测」。英文触发：dynamic traits, motivation measurement.
 source_book: 《人格的科学分析》 雷蒙德·B·卡特尔（Raymond B. Cattell，1965）
 source_chapter: Chapter 2 — The Formation of Personality by Environment and Heredity (pp.28–29); Chapter 7 — The Main Features of Our Dynamic Structure (pp.164–204)
 tags: [psychology, cattell, personality, measurement, methodology]
