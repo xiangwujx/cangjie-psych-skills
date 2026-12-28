@@ -45,7 +45,7 @@ catalog.json登记24张Skill，按目录顺序：
 
 ## 三、2026-12-29续接进度
 
-已重蒸馏11/24张：
+已重蒸馏12/24张：
 1. adaptivity-patch：依据Di Paolo（2005）全文重建自创生、稳健性和适应性的区别，明确适应性为后续外部理论，不归入1984年原著。
 2. ai-autonomy-ruler：修正“依赖外部资源即否定自创生”的逻辑错误；区分任务自主、结构耦合、自创生组织和道德地位，并要求明确系统边界。
 3. autopoiesis-judge：依据西班牙语第II章正文重建细胞代谢网络、组分整合、边界参与和统一体实现四项关系条件；补入第III章“繁殖非生命组织定义条件”的限定。
@@ -57,6 +57,7 @@ catalog.json登记24张Skill，按目录顺序：
 9. five-step-maturana-loop：依据西班牙语第I章四项科学解释条件，重建跨章五步审查工具；明确作者四项条件不要求线性顺序，五步为蒸馏者后设流程。
 10. generative-explanation：核对第I章“Explicación”西班牙语正文，补入观察者共同体共享验证标准、四项交织条件及“推出其他现象”的独立性要求。
 11. knowing-is-effective-action：校正“气压计测塔高”案例章节为第VII章；区分第I章生命存在域中的有效行动与第VII章观察者按问题域评价知识。
+12. knowledge-compels-ethics：纠正章节归属为西班牙语第X章“El árbol del conocimiento”，章内标题“Conocer y conocedor”；区分Maturana与Varela正文和Rolf Behncke序言，补足伦理推论的规范前提。
 
 ## 四、方法论与跨库调用
 
