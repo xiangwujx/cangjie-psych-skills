@@ -3,7 +3,7 @@ name: cangjie-m271-self-regulation-loop
 description: |
   一个人"定了目标却做不到"时使用：自我调节三环——目标设定（具体、分级、可自检）→ 自我监控（有反馈才有效，无反馈即无调节）→ 自我反应（达标的自我评价与调整策略）。断哪一环，问题就在哪。四步：查目标是否具体可分级；查有无可见反馈（记录/日志/仪表）；查反应是调整策略还是自我贬低；补上最弱一环再跑一个周期。适用于习惯养成、减重健身、学习计划、绩效改进、慢病自我管理。不适用于目标本身不可控或环境不允许的场合，也不能把"没有意志力"当结论。语言信号：「计划定了做两天就废」「不知道做得好不好」「一做不好就想放弃」。英文触发：self-regulation, feedback loop。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
-source_chapter: 第 2 节表 6；第 4 节二操作五；第 3 节三通道④
+source_chapter: Chapter 4: Mediating Processes（Cognitive and Motivational Processes）；Chapter 1: Theoretical Perspectives（Human Agency in Triadic Reciprocal Causation）
 tags: [psychology, self-management, habit, management, method]
 related_skills: [cangjie-m271-five-channel-performance-diagnosis, cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-attribution-to-strategy]
 ---
