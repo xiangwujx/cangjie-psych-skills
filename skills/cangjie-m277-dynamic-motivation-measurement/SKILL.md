@@ -10,7 +10,7 @@ related_skills: [cangjie-m277-clinical-assessment-boundary, cangjie-m277-persona
 
 # 动力特质：把动机研究落实到可观察测量
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
 
 第二章把动力特质界定为与动机和兴趣有关的特质；第七章目录涉及动机分析、动力结构测量、动机强度、客观测量装置和情感结构。第七章正文未取得。
 
@@ -20,11 +20,11 @@ related_skills: [cangjie-m277-clinical-assessment-boundary, cangjie-m277-persona
 
 动机判断应从行为、选择、投入和满足条件中寻找可复核指标。区分表达愿望、实际选择、持续投入和行为后果。
 
-## A1 — 原著中的问题与应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
 
 原著第二章以雄心、体育兴趣等说明动力特质；第七章目录显示作者进一步处理动机测量。
 
-## A2 — 触发场景 (Future Trigger)
+## A2 — 触发场景 (Future Trigger) ★
 
 - 用“缺乏动力”“很有野心”等词语代替动机证据。
 - 出现人格标签、单次行为定性、测验分数直接决策或遗传决定论时，先检查本卡适用范围。
@@ -41,13 +41,13 @@ related_skills: [cangjie-m277-clinical-assessment-boundary, cangjie-m277-persona
 
 **完成标准：** 形成区分事实、假设、证据、边界与决策用途的记录；关键证据缺失时降低结论强度。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 不要把1957年动机专著中的 erg、sentiment、subsidiation 或动力格结构直接倒灌为本书已核实内容。
 
 **通用停止条件：** 单一观察推断稳定人格；相关关系写成因果；群体统计套用个体；测验分数越权成为诊断或惩罚依据。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m277-clinical-assessment-boundary
 - composes-with: cangjie-m277-personality-integration-context
