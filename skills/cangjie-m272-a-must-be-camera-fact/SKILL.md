@@ -2,8 +2,8 @@
 name: cangjie-m272-a-must-be-camera-fact
 description: |
   写情绪记录第一行就卡住、或越写越气时使用：A 环剥离评价——触发事件只能写"摄像机可以拍到"的部分，凡是形容词、动机猜测、"他故意"这类内容都属于 B，必须先剥出去。四步：把原句抄下来；逐词问"镜头拍得到吗"；把拍不到的词移到 B 栏并写成一句要求；剩下的事实重写一遍。适用于情绪日记、冲突复盘、投诉与反馈的客观描述、以及向上汇报"去掉情绪"的训练。不适用于记录主观体验本身（那是 C 栏的事），也不能为了"客观"抹掉真实伤害。语言信号：「他侮辱我」「他就是看不起我」「这人故意刁难」。英文触发：observable event vs interpretation。
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 表 2-1；第 3 章三条使用规则；第 10 节模板问①
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapter 3: Theory; Chapter 4: The Therapy Process: Primary Change Mechanisms (application); “camera-observable A” is an operational simplification, not verified as an original rule
 tags: [psychology, cbt, communication, emotion, method]
 related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-find-the-must-sentence, cangjie-m272-separate-behavior-from-global-rating]
 ---
