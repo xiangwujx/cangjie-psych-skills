@@ -1,7 +1,7 @@
 ---
 name: cangjie-m279-love-relationships-strengths-attachment
 description: |
-  当你讨论婚姻与幸福，或想改善亲密关系中的沟通、支持和优势欣赏时使用。语言信号：「“关系中如何发挥彼此优势”」「“安全依恋和回避依恋有什么区别”」「“怎样减少关系中的批评和轻蔑”」。适用于关系沟通与互动改善，不用于替代暴力风险评估或伴侣治疗。 不替代临床诊断或独立伦理判断。英文触发：love relationships strengths attachment.
+  当你讨论婚姻与幸福，或想改善亲密关系中的沟通、支持和优势欣赏时使用。语言信号：「“关系中如何发挥彼此优势”」「“安全依恋和回避依恋有什么区别”」「“怎样减少关系中的批评和轻蔑”」。适用于关系沟通与互动改善，不用于替代暴力风险评估或伴侣治疗；不替代临床诊断或独立伦理判断。英文触发：love relationships strengths attachment.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
 source_chapter: Chapter 11: Love
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
@@ -31,14 +31,10 @@ related_skills: [cangjie-m279-parenting-child-strengths-family-review, cangjie-m
 
 ### 案例 1：安全与不安全依恋（2002年原著材料）
 - **问题**：原著援引海湾战争期间的夫妻研究，比较安全、焦虑和回避依恋者面对威胁时的求助和身心反应。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例 2：Gottman积极互动（2002年原著材料）
 - **问题**：第十一章介绍伴侣的日常告别、重聚、亲密、约会和欣赏等互动实践，并强调减少轻蔑、批评和防御。
-- **方法论的使用**：把案例放回本卡的概念层次，区分作者论述、实证材料和后续解释。
-- **结论**：案例支持有限的理论判断，不自动证明对所有文化和个体普遍有效。
 - **结果**：保留来源年份、适用范围和证据强度。
 
 ### 案例使用纪律
@@ -55,7 +51,7 @@ related_skills: [cangjie-m279-parenting-child-strengths-family-review, cangjie-m
 - “关系中如何发挥彼此优势”
 - “安全依恋和回避依恋有什么区别”
 - “怎样减少关系中的批评和轻蔑”
-- 英文触发：love relationships strengths attachment；authentic happiness；positive psychology。
+- 英文触发：love relationships strengths attachment。
 
 ### 与相邻 skill 的区分
 
