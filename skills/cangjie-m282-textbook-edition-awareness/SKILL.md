@@ -2,7 +2,7 @@
 name: cangjie-m282-textbook-edition-awareness
 description: |
   用一本教材或教科书类著作做依据，而它已是多年前的版本时使用：版次即证据截止日期——本书 2007 中译对应原著 2005 第二版，落后最新版（2023 第五版）近二十年；用前先核版次，方法章尤须以新文献补课。四步：查你手上的中译对应原著第几版；查原著最新版是哪一年；列出两版之间新增的方法与结论（fNIRS、脑网络、遗传学、纵向队列）；把"方法章"单独标为需补课区。适用于引用教材写论文、做培训、政策论证、家长科普、课程开发。不适用于把"版本旧"当否定经典结论的理由。语言信号：「书上写着」。英文触发：check the edition.
-source_book: 《发展认知神经科学》 马克·H.约翰逊
+source_book: Mark H. Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (Blackwell, 2005, ISBN 9781405126298); 中文版：徐芬译《发展认知神经科学》（北京师范大学出版社，2007，ISBN 9787303084333；与英文第2版内容高度匹配，待版权页最终确认）
 source_chapter: 第 0 节合规说明；第 7.1、7.5 节
 tags: [psychology, johnson, edition, obsolescence, citation]
 related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-new-evidence-catchup, cangjie-m282-method-question-pairing]
