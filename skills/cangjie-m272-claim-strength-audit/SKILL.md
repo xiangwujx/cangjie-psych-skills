@@ -2,8 +2,8 @@
 name: cangjie-m272-claim-strength-audit
 description: |
   引用或传播某个理论前，要判断"这条到底有多硬"时使用：七命题强度分级——同一个理论里每条命题的证据来源完全不同：事件不是情绪原因（有大量日常对照与实验，最硬）；"必须"是核心形态（临床归纳，辨识度高）；三种加剧形态（病理命题）；健康/不健康情绪二分（价值判断，最难证成）；三种驳斥（有元分析，效应中等）；无条件接纳（哲学立场）；跨诊断外推（应用证据，须谨慎）。四步：拆成命题；标证据来源（实验/相关/临床归纳/价值判断）；标强度；按强度配措辞。适用于读书笔记、讲课、方案引用、以及与"这研究证明"式说法打交道。不适用于只求实用技巧的阅读。语言信号：「这套理论成立吗」「哪些是科学哪些是立场」。英文触发：proposition strength.
-source_book: 《理性情绪行为疗法》 阿尔伯特·艾利斯
-source_chapter: 第 3 章二七个命题；第 5 节主论证五环
+source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
+source_chapter: Chapters 3: Theory and 5: Evaluation; the P1–P7 grading and five-link evidence audit are蒸馏者自建分析框架
 tags: [psychology, evidence, theory, critical-thinking, method]
 related_skills: [cangjie-m272-efficacy-evidence-reading, cangjie-m272-rational-word-audit, cangjie-m272-rebt-vs-ct-division]
 ---
