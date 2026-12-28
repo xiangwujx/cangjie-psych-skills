@@ -2,8 +2,8 @@
 name: cangjie-m276-cure-variants-boundary
 description: |
   读者把精神分析某种历史技术当成跨情境、跨时代的固定标准。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: 《文集 Écrits》 雅克·拉康（1966）
-source_chapter: 《典型疗法的变体》（1955）
+source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_chapter: Variantes de la cure-type (1955)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-mirror-stage-identification, cangjie-m276-direction-of-treatment-ethics]
 ---
