@@ -2,8 +2,8 @@
 name: cangjie-m273-teleology-falsifiability-guard
 description: |
   用"他这么做是为了……"解释人、且越解释越像真理时使用：目的论证伪纪律——目的论的解释弹性过大：几乎任何行为都能被赋予一个"目的"，因此不缺解释，缺的是反证。四步：写出你的目的假设；写"如果假设错了，我应该看到什么"；去找那个反例；给出至少一条替代解释（生理、习惯、创伤、情境）。适用于识人与带人、管理判断、咨询假设、以及自我分析。不适用于需要立即决策的紧急场合（先行动后复盘）。语言信号：「他就是想控制别人」「他一哭就是为了让你妥协」。英文触发：falsifiable teleology.
-source_book: 《灵魂与情感》 阿尔弗雷德·阿德勒
-source_chapter: 第 2.2 节限度；第 2.4 节第五步；第 2.7 节思维盲区
+source_book: "《阿德勒论灵魂与情感》（阿尔弗莱德·阿德勒著，石磊编译，中国商业出版社，2016，ISBN 978-7-5044-9253-1；中文选编本，非单一原著）"
+source_chapter: 第四编：对人生的挑战—（一）人性的本质、（二）人的心理现象；第五编：生命的科学—（二）个体的目标；候选原作：Menschenkenntnis, Allgemeiner Teil, I. Kapitel — Die Seele des Menschen and V. Kapitel — Minderwertigkeitsgefühl und Geltungsstreben；The Science of Living, Chapter IV — The Style of Life；What Life Should Mean to You, Chapter I（主题对应，未逐段确认）
 tags: [psychology, method, critical-thinking, diagnosis, ethics]
 related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-memory-as-index-not-evidence, cangjie-m273-five-step-adler-reading]
 ---
@@ -11,6 +11,8 @@ related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-memory-as-i
 # 目的论最大的毛病：怎么解释都通
 
 ## R — 原文 (Reading)
+
+> 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；下列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
 > **限度**：**目的论解释弹性过大，几乎任何情感都可被赋予一个"目的"，缺少证伪标准**。（第 2.2 节）
 >
@@ -40,6 +42,8 @@ related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-memory-as-i
 ---
 
 ## A1 — 书中的应用 (Past Application)
+
+> 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
 ### 案例：把眼泪读成操纵（第 2.3 节模型五误用）
 - **问题**：单一解释越用越顺。
