@@ -12,7 +12,7 @@ related_skills: [cangjie-m283-structural-coupling, cangjie-m283-education-as-per
 
 ## R — 原文 (Reading)
 
-> 【自译】"it is the structure of the living being that determines what change occurs in it. This interaction is not instructive, for it does not determine what its effects are going to be." 正是生命体的结构决定了它会发生什么变化。这种互动不是指令性的，因为它并不决定其效应将是什么。（第 5 章〈STRUCTURAL DETERMINATION AND COUPLING〉）
+> 【据英译本转译；非西班牙语原文】"it is the structure of the living being that determines what change occurs in it. This interaction is not instructive, for it does not determine what its effects are going to be." 正是生命体的结构决定了它会发生什么变化。这种互动不是指令性的，因为它并不决定其效应将是什么。（第 5 章〈STRUCTURAL DETERMINATION AND COUPLING〉）
 >
 > 你推一个站着的人，他倒向哪边取决于他的重心与姿势，而不是你推的"意思"。环境扰动生物，生物依自己的结构响应。（第 5 章；论点 2）
 >
@@ -130,7 +130,7 @@ related_skills: [cangjie-m283-structural-coupling, cangjie-m283-education-as-per
 - composes-with: `cangjie-m283-communication-no-transmission`（沟通）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 5 章金句 5 逐字核验；第 6 章蝌蚪眼球旋转与羔羊隔离；4.2 误用清单；5.3 检查点；7.1 第一条局限）／V2 ✓（可外推至教育、管理、产品、关系、政策）／V3 ✓（"改写动词＋查结构＋解释失配＋改结构＋设观测"，与"说过一百遍"相比给机制）
+- **三重验证**：V1 △（英译本辅助核对，西班牙语原文未核）（第 5 章金句 5 英译本文字核验；西班牙语原文未核；第 6 章蝌蚪眼球旋转与羔羊隔离；4.2 误用清单；5.3 检查点；7.1 第一条局限）／V2 ✓（可外推至教育、管理、产品、关系、政策）／V3 ✓（"改写动词＋查结构＋解释失配＋改结构＋设观测"，与"说过一百遍"相比给机制）
 - **证据边界说明**：中译为解析稿自译；"结构"指系统自身物质—经验构成，非社会结构
 - **来源文件**：马图拉纳、瓦雷拉《知识之树：人类理解的生物学根源》.md（解析稿）
 - **蒸馏时间**：2026-12-23
