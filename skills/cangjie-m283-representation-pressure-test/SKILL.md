@@ -2,8 +2,8 @@
 name: cangjie-m283-representation-pressure-test
 description: |
   当你站在"认知不是表征"一方，需要先替对手把最强反驳说出来时使用：表征反驳压力测试——福德与皮利辛主张思维的"系统性"与"组合性"只能由内部表征与计算架构解释；没有表征就无法说明学习、推理与语义生成。用法：先复述这条最强反驳；检查自己的方案能否解释系统性（能想从未想过的新组合）与组合性（整体意义由部分决定）；若解释不了，就明说此处是缺口，而不是绕过去。适用于理论自辩、论文写作、产品架构讨论（该不该有显式表示）、教学中的攻防演练。不适用于用一句"他们过时了"打发。语言信号：「不用表征也能解释」。英文触发：systematicity objection.
-source_book: 《知识之树》 马图拉纳、瓦雷拉
-source_chapter: 第 7.3 节（福德与皮利辛 1988）；8.3
+source_book: Target original: Humberto R. Maturana & Francisco J. Varela, *El árbol del conocimiento: las bases biológicas del entendimiento humano* (Santiago de Chile: Editorial Universitaria / Programa de Comunicación Transcultural, OEA, 1984, 171 pp.); English auxiliary translation: *The Tree of Knowledge*, trans. Robert Paolucci (Shambhala, 1987; revised 1992). This card's external sources or modern applications are separately identified; English chapter numbering is not Spanish-original chapter numbering.
+source_chapter: External debate: Fodor & Pylyshyn (1988), not a chapter or position attributed to the 1984 original; related comparison context: Spanish Chapters VII—IX.
 tags: [psychology, maturana, representation, objection, critique]
 related_skills: [cangjie-m283-operational-closure, cangjie-m283-razor-edge, cangjie-m283-experience-gap]
 ---
