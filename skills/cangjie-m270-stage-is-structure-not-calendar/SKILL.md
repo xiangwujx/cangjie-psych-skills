@@ -3,7 +3,7 @@ name: cangjie-m270-stage-is-structure-not-calendar
 description: |
   看到"几岁该会什么"的表格就想给孩子（或自己）判落后时使用：阶段即结构顺序，不是日历——后一阶段不是"做得更多"，而是"做得不一样"；顺序大体稳定，出现时间个体差异很大。四步：确认比较的是"结构差别"还是"数量多少"；查是否有过渡期（相邻阶段重叠）；把"年龄"换成"判据"（用什么行为表明他会了）；若仍疑落后，再走专业评估而不是自查表。适用于家长焦虑、幼儿园与小学衔接、成长记录、招聘中的"成熟度"判断。不适用于发育筛查的临床替代，也不能因为"阶段不是日历"就忽视真实的发展迟缓信号。语言信号：「别人家孩子都会了」「我们是不是落后了」「这表上说他该会了」。英文触发：stages are structures, not ages。
 source_book: 《儿童智力的起源》 让·皮亚杰
-source_chapter: 第 1 节表 1 提示；第 6 节谬误四；第 7 节误读一
+source_chapter: 第一至第六章：感觉运动智能的六个发展阶段；结论
 tags: [development, parenting, assessment, critique, education]
 related_skills: [cangjie-m270-capability-vs-performance, cangjie-m270-three-level-circular-reaction, cangjie-m270-object-permanence-means-end-coin]
 ---
