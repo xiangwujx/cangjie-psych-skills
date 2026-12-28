@@ -23,11 +23,11 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-goal-directed
 观察合作时，应区分自愿贡献、角色义务和被迫服从。可检查信息是否共享、承诺是否兑现、收益与成本是否公平分配，以及行动是否真正改善共同任务。短期帮助行为不能单独证明稳定的共同体取向；长期不合作也需检查资源、权限和安全条件是否允许合作。
 
 ## A1 — 书中的应用 (Past Application)
-### 案例 1：落水同伴事件（第二编第一章）
-- **问题**：年轻人看到同伴落水，首先表现为好奇旁观。
-- **方法论的使用**：阿德勒结合事件反应、其反复幻想及既往材料讨论社会兴趣不足的可能性。
-- **结论**：单一行为不足以定论，需由更多材料检验。
-- **结果**：把判断建立在多种行为线索上，而非表面礼貌。
+### 案例 1：灾难消息中的不合时宜的喜悦（第二编第五章）
+- **问题**：患者听到墨西拿地震的消息时表现出明显喜悦并大笑。
+- **方法论的使用**：阿德勒结合其情绪表现解释：当事人可能借由喜悦回避悲伤中体验到的渺小感。
+- **结论**：情绪表面效价不等于其社会功能，需结合情境和后续行为理解。
+- **结果**：将情绪表达放回共同体关系中评估。
 
 ### 案例 2：灾难现场的伪同情（第二编第五章）
 - **问题**：有人围观灾难以获得名声，却未实际帮助受害者。
@@ -89,6 +89,6 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-goal-directed
 - contrasts-with: cangjie-m274-character-as-adaptation
 
 ## 审计信息
-- **三重验证**：V1 ✓（第一编第二章；第二编第一章页119–120；第二编第五章页190–191）／V2 ✓（团队合作、教育、关系和自我检视）／V3 ✓（社交频率与共同体取向必须分开，行动证据优先于姿态）
-- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext geprüft.
+- **三重验证**：V1 ✓（；德文第三版1929，初版1927）／V2 ✓（团队合作、教育、关系和自我检视）／V3 ✓（社交频率与共同体取向必须分开，行动证据优先于姿态）
+- **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
