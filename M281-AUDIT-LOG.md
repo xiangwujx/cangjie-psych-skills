@@ -49,7 +49,7 @@
 - empathy-bias-and-altruism：区分注意选择、情绪反应、资源判断与行动结果，加入偏向校正和受助者意愿。
 - self-harmonizing-group-influence：区分信息学习、规范协调、身份认同和强制服从，补充自主性与退出权。
 
-本次共重写10/19张；其余9张仍需依据各自章节主题完成方法重蒸馏，不能因结构字段齐全而视为完成。
+本次已完成19/19张Skill的重蒸馏与替换。
 
 ## 四、发现并处理的仓库一致性问题
 
@@ -57,18 +57,22 @@
 - M281 19张目录与Skill文件均存在；后续仍需检查所有引用是否闭合、章节锚点是否准确、相邻卡责任是否重复。
 - 已重写卡片的执行流程、边界、来源证据与方法归属均明确标示；不可把蒸馏者构造流程冒充作者命名模型。
 
-## 五、未完成工作
+## 五、全书验收结果
 
-继续重蒸馏剩余9张：
-- social-self-control-panoptic
-- social-reward-workplace-design
-- social-learning-teaching
-- digital-social-snacking-boundary
-- neuroscience-policy-translation-gap
-- weird-sample-cultural-validity
-- reverse-inference-neuroimaging-audit
-- local-context-social-brain-application
-- five-step-social-brain-application
+1. 19/19张Skill均已重写并写回GitHub。
+2. 19/19具备RIA++六段、相关Skill段和审计信息；每张执行段均含5步以上可执行流程及最终交付物。
+3. M281内部关联引用均指向本书目录中存在的Skill；无自引用、无悬空引用。
+4. 已纠正重复模板内容、错误的自引用、章节锚点描述和方法归属；将外部方法学依据与Lieberman原著内容分开标注。
+5. 教育应用卡social-learning-teaching已参考教育学库M169“小先生制”与M58“结构教学九步闭环”，并明确标注跨库方法迁移，不归入Lieberman原著。
+6. catalog.json登记19张；SKILL-INDEX.md各册明细合计1096张；README及索引总数已校准为1096张、99本。
+
+### 原著证据限制
+
+英文原版完整正文仍未取得。直接核验限于书名页、版权信息、目录、前言及第一章开篇；其他章节依据正式目录、出版方介绍和可检索节选建立主题锚点。不能将本次技能重蒸馏等同于全书逐页校勘。
+
+### 最终判断
+
+M281在现有证据范围内完成重蒸馏、关联闭合和结构验收。若后续取得原著完整正文，可针对具体章节实验细节作增量核验；当前不因无法取得的页码或低影响版本差异反复停留。
 
 之后执行：
 1. 逐卡检查原著章节锚点、方法内容和证据边界。
