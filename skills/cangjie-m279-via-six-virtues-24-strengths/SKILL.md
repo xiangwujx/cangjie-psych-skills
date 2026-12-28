@@ -3,7 +3,7 @@ name: cangjie-m279-via-six-virtues-24-strengths
 description: |
   当你需要识别个人优势、理解VIA六类美德与二十四项优势，或把优势转成可观察的日常行动。语言信号：「我的优势是什么」「VIA的24项优势怎么分类」「标志性优势如何在工作中使用」。适用于个人发展、教育、工作设计与关系实践；不把测验结果当作固定人格诊断。英文触发：VIA classification; character strengths; signature strengths.
 source_book: 《真实的幸福》 马丁·E·P·塞利格曼（Martin E. P. Seligman，2002）
-source_chapter: Chapter 8: Renewing Strength and Virtue；Chapter 9: Your Signature Strengths；Appendix；Chapter 9: Work and Personal Satisfaction
+source_chapter: Chapter 8: Renewing Strength and Virtue；Chapter 9: Your Signature Strengths；Appendix
 tags: [psychology, positive-psychology, happiness, strengths, methodology]
 related_skills: [cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie-m279-job-career-calling-work-recrafting]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie
 
 【转述·推断】第八章提出六类美德及二十四项性格优势，试图建立积极性格的分类体系；第九章进一步讨论如何识别个人标志性优势并将其用于生活领域。作者以跨文化传统和心理学研究作为分类依据。
 
-— 原著锚点：Chapter 8: Renewing Strengths and Virtues；VIA classification criteria；Appendix。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：Chapter 8: Renewing Strength and Virtue；VIA classification criteria；Appendix。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -120,7 +120,7 @@ VIA分类提供共同语言，个人优势识别则需要回到具体行为。�
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 8: Renewing Strengths and Virtues；VIA classification criteria；Appendix。）／V2 ✓（用于教育和团队发展时，把分类当作观察提纲；结合自评、他评、长期行为和具体情境，避免将分类结果用于招聘淘汰或道德等级评定。）／V3 ✓（反直觉判据：2002年的跨文化整理是重要的分类尝试，但文献抽样、翻译和编码仍受研究者选择影响，不能据此证明所有文化对优势含义完全一致。优势过度使用的独立理论也不应冒充本书原始分类。）。
+- **三重验证**：V1 ✓（Chapter 8: Renewing Strength and Virtue；VIA classification criteria；Appendix。）／V2 ✓（用于教育和团队发展时，把分类当作观察提纲；结合自评、他评、长期行为和具体情境，避免将分类结果用于招聘淘汰或道德等级评定。）／V3 ✓（反直觉判据：2002年的跨文化整理是重要的分类尝试，但文献抽样、翻译和编码仍受研究者选择影响，不能据此证明所有文化对优势含义完全一致。优势过度使用的独立理论也不应冒充本书原始分类。）。
 - **来源文件**：2002年原著可检索PDF；Simon & Schuster／Google Books书目信息；外部来源按卡片逐项标注。
 - **证据边界**：已核对版权页、目录和相关章节全文转录；PDF来自第三方托管，OCR可能存在错误，本轮未逐页核验扫描图像。
 - **方法归属**：E段流程为蒸馏者设计；凡后续干预、PERMA、批评或整合流程均明确标为外部来源或后设方法。
