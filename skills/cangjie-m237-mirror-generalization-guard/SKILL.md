@@ -3,7 +3,7 @@ name: cangjie-m237-mirror-generalization-guard
 description: |
   当孩子总把 b 写成 d、p 和 q 分不清，或成人学新符号系统时反复出现方向/镜像类错误，需要判断"是粗心、是视力、还是系统性的旧习惯"时使用：认识镜像泛化——识别自然物体时"左右翻转仍是同一物"是旧优势，但文字里方向有别就成了必须抑制的错误来源；做法是把它当"旧偏好与新规则的竞争"，用成对辨析、口头命名、书写动作、词内语境联合练习，而不是贴"粗心"标签或罚抄。语言信号：「就是粗心」「左右老搞反」「说了多少遍还是错」「是不是眼睛有问题」。适用于低年级书写与认读问题、新符号系统（乐谱、电路图、化学式）学习、避免误诊；不适用于把 b/d 混淆当作阅读障碍诊断依据——它只能提示方向编码困难，需完整评估。英文触发：mirror generalization / mirror invariance。
 source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
-source_chapter: 第 7 章 pp.263 起；第 3.4 节
+source_chapter: Dehaene (2009)第7章pp.263起及第3.4节；后续回应：Dehaene (2014), “Reading in the Brain Revised and Extended: Response to Comments,” Mind & Language, 29(3), 320–335, DOI 10.1111/mila.12053
 tags: [reading, writing, error, development, teaching]
 related_skills: [cangjie-m237-recycling-not-blank-slate, cangjie-m237-letter-name-trap, cangjie-m237-decoding-vs-comprehension-split]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m237-recycling-not-blank-slate, cangjie-m237-letter-nam
 
 > 自然物体识别常需**忽略左右方向**：同一张脸、工具或动物从镜像方向看仍是同一对象。视觉系统因此具有**镜像泛化倾向**。但 b 与 d、p 与 q 在文字中代表不同符号，旧系统「把镜像视为同类」的优势，初学阅读时反而成为必须**抑制或重编码**的来源。〔锚点〕第 7 章 p.263 起
 >
-> 这一章是「**再利用受旧组织约束**」的微观证明。文化不能任意指定所有视觉区分都同样容易。
+> 这一章提供「**再利用受旧组织约束**」的一条重要证据线索，但不能单独证明所有方向混淆都来自同一机制。文化不能任意指定所有视觉区分都同样容易。
 >
 > 若直接贴上「粗心」或「视觉障碍」标签，既不能解释年龄变化，也不能指导干预。
 
@@ -52,10 +52,10 @@ related_skills: [cangjie-m237-recycling-not-blank-slate, cangjie-m237-letter-nam
 - **结论**：可用辨别、命名、书写、词内识别分别定位。
 - **结果**：干预有针对性，不做道德评判。
 
-### 案例 2：镜像章作为约束证据（第 5.1 节）
+### 外部更新：镜像不变性研究的后续证据（Dehaene, 2014）
 - **问题**：脑是否完全可塑。
 - **方法论的使用**：作者提出：阅读学习要求区分镜像字母，可能抑制视觉系统原有的镜像不变倾向；这一解释有比较与神经影像证据支持，但不是由b/d错误本身直接证明的唯一机制。
-- **结论**：结果：为镜像泛化假说提供解释框架；个体错误仍需结合其他原因评估。
+- **结论**：后续研究为镜像泛化假说提供补充证据；个体错误仍需结合其他原因评估。
 - **结果**：成为全书关键反证资源。
 
 ---
