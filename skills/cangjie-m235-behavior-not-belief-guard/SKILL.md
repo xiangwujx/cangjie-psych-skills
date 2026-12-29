@@ -2,7 +2,7 @@
 name: cangjie-m235-behavior-not-belief-guard
 description: |
   当你准备从服从行为推断被试信念，或把实验结果推广成普遍人性结论时使用：区分行为记录、当事人对实验真实性的信念、独立访谈与后续档案解释；再审查样本和情境外推。Milgram本人报告的问卷数据存在正文概述与表格合计不一致，外部研究也有争论。适用于研究引用、实验效度评估和论文讨论；不适用于把方法争议当作否定全部局部实验结果的理由。英文触发：behavior versus belief / believability / demand characteristics.
-source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 14 “Problems of Method,” pp.169–178; external critiques: Orne & Holland (1968), Perry (2013)
 tags: [method, inference, validity, evidence, critique]
 related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-explain-not-excuse, cangjie-m235-obedience-three-dimensions]
