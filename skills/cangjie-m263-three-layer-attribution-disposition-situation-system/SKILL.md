@@ -73,6 +73,7 @@ related_skills: [cangjie-m263-system-not-background-accomplice, cangjie-m263-sys
 - 与 `cangjie-m263-system-not-background-accomplice` 的区别：那张专讲系统如何运作。
 - 与 `cangjie-m263-systems-excuse-guard-layered-liability` 的区别：那张防免责。
 - 与 `cangjie-m263-institutional-evil-five-step-diagnosis` 的区别：那张给完整诊断流程。
+- 与跨书M232 `situation-first-attribution` 的区别：M232纠正把个体行为过度归因于人格、低估当时情境的偏差；本卡在个人与情境之外继续检查制度设计、合法性和监督责任，适用于需要系统层归因的事件。
 
 ---
 
