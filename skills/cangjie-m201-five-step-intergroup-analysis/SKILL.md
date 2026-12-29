@@ -115,7 +115,7 @@ related_skills: [cangjie-m201-categorization-accentuation-audit, cangjie-m201-co
 - composes-with: `cangjie-m201-categorization-accentuation-audit`（步骤 1—2）
 - composes-with: `cangjie-m201-comparison-dimension-remap`（步骤 3、5）
 - composes-with: `cangjie-m201-permeability-legitimacy-strategy-map`（步骤 4）
-- part-of: `cangjie-m201-superordinate-category-rebound-check`（步骤 5 的范畴分支）
+- composes-with: `cangjie-m201-superordinate-category-rebound-check`（五步流程第 5 步调用上位范畴反弹检验）
 
 ## 审计信息
 
