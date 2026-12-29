@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-five-step-johnson-loop, cangjie-m282-interactive-s
 
 # 三种脑功能发展观点：比较机制，不给人贴阵营标签
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 Johnson第2版第1章介绍人类功能性脑发展的三种观点：成熟取向（maturational perspective）、交互式特异化（interactive specialization）和技能学习观点（skill-learning viewpoint）。第10章集中讨论交互式特异化，第11章讨论整合性发展认知神经科学。
 
@@ -38,7 +40,9 @@ Johnson第2版第1章介绍人类功能性脑发展的三种观点：成熟取�
 
 让不同理论解释同一现象、面对同一证据，并预先说明什么结果会支持或削弱各自解释。
 
-## A1 — 原著中的理论组织 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著中的理论组织 (Past Application)
 
 ### 案例：从一般发展问题到三种解释（Chapter 1）
 
