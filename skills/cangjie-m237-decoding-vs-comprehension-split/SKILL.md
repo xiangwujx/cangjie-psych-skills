@@ -1,7 +1,7 @@
 ---
 name: cangjie-m237-decoding-vs-comprehension-split
 description: |
-  当学生朗读流畅却理解差，或口头理解好却读得慢时使用：把字词解码、口头语言理解、词汇背景知识和理解监控分别测量，定位真正瓶颈。Dehaene提供阅读路径与学习机制背景；Gough与Tunmer的Simple View of Reading是外部理论来源。四栏诊断表是本Skill的操作化工具，不是Dehaene原著提出的固定分类。适用于阅读评估和教学分流；不适用于用一次朗读或单篇理解测验作正式诊断。英文触发：decoding versus comprehension / Simple View of Reading / reading fluency.
+  当学生朗读流畅却理解差，或口头理解好却读得慢时使用：把字词解码、口头语言理解、词汇背景知识和理解监控分别测量，定位真正瓶颈。Dehaene提供阅读路径与学习机制背景；Gough与Tunmer的Simple View of Reading是外部理论来源。四栏诊断表是本Skill的操作化工具，不是Dehaene原著提出的固定分类。适用于阅读评估和教学分流；不适用于用一次朗读或单篇理解测验作正式诊断。语言信号：「朗读很流畅但读不懂」「口头理解好但阅读慢」「到底是解码还是理解困难」；英文触发：decoding versus comprehension / Simple View of Reading / reading fluency.
 source_book:
 source_book: Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 978-0-670-02110-9
 source_chapter: Chapter 1 “How Do We Read?”, pp.11–52; Chapter 5 “Learning to Read,” pp.195–234; external model: Gough & Tunmer (1986), Simple View of Reading
@@ -11,7 +11,9 @@ related_skills: [cangjie-m237-decode-meaning-loop, cangjie-m237-intervention-thr
 
 # 解码不等于理解：四栏诊断
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene第1章讨论视觉词识别、语音解码和语言理解之间的关系；第5章讨论儿童如何学习阅读（Chapter 1, pp.11–52; Chapter 5, pp.195–234）。
 >
@@ -44,7 +46,9 @@ related_skills: [cangjie-m237-decode-meaning-loop, cangjie-m237-intervention-thr
 
 ---
 
-## A1 — 原著背景与外部模型 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著背景与外部模型 (Source & Application)
 
 ### 原著背景：阅读路径与学习
 - **文本位置**：第1章，pp.11–52；第5章，pp.195–234。
