@@ -57,7 +57,7 @@ related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-
 ### 外部批评与再分析
 - Orne & Holland（1968）讨论实验欺骗与需求特征。
 - Perry（2013）使用档案和访谈提出对实验叙事及被试怀疑程度的质疑。
-- Perry et al.（2019）再分析Murata未发表数据，发现18/23条件中完全相信电击真实者的平均电击水平更低。
+- Perry, Brannigan, Wanner & Stam（2019 online；2020刊于Social Psychology Quarterly 83(1), 88–106）再分析Murata未发表数据，发现18/23条件中完全相信电击真实者的平均电击水平更低，并重建信念与服从的交叉表。
 - **性质**：后两项为外部研究，不是Milgram原著自身的数据。
 
 ---
