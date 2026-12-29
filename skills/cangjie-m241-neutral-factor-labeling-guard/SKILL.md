@@ -10,7 +10,9 @@ related_skills: [cangjie-m241-denotative-connotative-split, cangjie-m241-discove
 
 # 因子命名的中性化与可修订性
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据
 
 > **因素命名并非纯粹由数据决定**：作者指出，因素与既有心理学概念相似，并不意味着二者相同；若直接借用熟悉的精神医学术语，可能把尚未证实的理论含义带进统计因素。（Chapter II, §3, pp.45–49）
 >
@@ -46,7 +48,9 @@ related_skills: [cangjie-m241-denotative-connotative-split, cangjie-m241-discove
 
 ---
 
-## A1 — 原著中的应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的应用
 
 ### 案例 1：神经质因素的命名（Chapter II, §3, pp.45–50）
 - **问题**：从因素分析得到的统计因素，是否可以直接称为“神经质”。
