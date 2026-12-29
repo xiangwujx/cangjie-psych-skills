@@ -103,9 +103,9 @@ related_skills: [cangjie-m199-deficiency-growth-aftertaste, cangjie-m199-metapat
 ---
 
 ## 相关 skills
-- audited-by: `cangjie-m199-deficiency-growth-aftertaste`（判定五步流程适用条件）
+- composes-with: `cangjie-m199-deficiency-growth-aftertaste`（本卡先核验基本安全与选择余地，作为余味五步法的适用前提）
 - composes-with: `cangjie-m199-metapathology-value-naming`（先排除真实匮乏再命名）
-- audited-by: `cangjie-m199-jonah-complex-scan`（约拿情结的成立条件闸）
+- composes-with: `cangjie-m199-jonah-complex-scan`（本卡先核验资源与处境条件，约拿情结扫描再判断是否存在临门退避）
 - part-of: `cangjie-m199-healthy-sample-inference-audit`（证据资格检查的一例）
 
 ## 审计信息
