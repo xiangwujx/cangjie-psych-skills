@@ -12,6 +12,8 @@ related_skills: [cangjie-m284-criteria-and-scope-disputes, cangjie-m284-coupling
 
 ## R — 原文 (Reading)
 
+### 原文
+
 本卡是蒸馏者建立的文献溯源工具，不是1980年原著中的独立理论章节。首先区分作品与文本单元：
 
 - **1980年《Autopoiesis and Cognition: The Realization of the Living》**是汇编，不是两位作者在同一时间共同写成的一部单体专著。卷内“Biology of Cognition”是Maturana的1970年单著；“Autopoiesis: The Organization of the Living”是Maturana与Varela的合著文本。汇编还包含Maturana导言、Stafford Beer序言、编辑前言及附录；这些部分不能混作作者正文。
@@ -52,6 +54,8 @@ related_skills: [cangjie-m284-criteria-and-scope-disputes, cangjie-m284-coupling
 3. “在已核文本中未找到”不等于“作者从未提出”；否定性概念史结论必须限定检索版本、词形、语言和文本范围。
 
 ## A1 — 书中的应用 (Past Application)
+
+### 书中的应用
 
 ### 案例一：1980年汇编的作者与文本单元
 
@@ -152,7 +156,7 @@ related_skills: [cangjie-m284-criteria-and-scope-disputes, cangjie-m284-coupling
 - “没有出现”只能表述为“在所核版本和检索范围内未发现”。
 - 本卡的证据分级与六步流程是蒸馏者的操作化工具，不是作者原著提出的理论。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m284-criteria-and-scope-disputes（理论争论）
 - composes-with: cangjie-m284-coupling-higher-order（耦合概念）
@@ -165,4 +169,4 @@ related_skills: [cangjie-m284-criteria-and-scope-disputes, cangjie-m284-coupling
 - **核心书目**：Maturana, H. R. & Varela, F. J. (eds./authors as applicable), *Autopoiesis and Cognition: The Realization of the Living*, D. Reidel, 1980；Maturana & Varela, *El árbol del conocimiento*, 1984；英文版 *The Tree of Knowledge*, 1987。
 - **来源边界**：1980年卷内两篇主文作者不同；导言、序言、编辑前言和附录须分别标注。
 - **证据限制**：具体术语的首次出现及后期系统化位置，必须按所引用的语言版本逐项核对；本卡不以二手书目记录替代原文页码。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
