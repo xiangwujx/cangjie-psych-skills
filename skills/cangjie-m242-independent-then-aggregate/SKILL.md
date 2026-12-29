@@ -102,6 +102,7 @@ related_skills: [cangjie-m242-diversity-not-headcount, cangjie-m242-extremizing-
 - composes-with: `cangjie-m242-settle-able-proposition-card`（题目一致）
 
 ## 审计信息
+- **蒸馏/审计时间**：2026-12-29
 - **原著核验**：Chapter 3讨论独立估计聚合；Chapter 7讨论多视角综合；Chapter 9讨论超团队的信息分享、支持与建设性挑战。
 - **实质纠偏**：旧版将“先独立作答、禁止讨论、再加权”的完整流程冒充原著主张；现明确初始独立基线是蒸馏者流程化，讨论和信息分享仍是原著团队机制的重要部分。
 - **证据边界**：团队效果依赖成员构成与互动方式，不保证群体答案优于个人。
