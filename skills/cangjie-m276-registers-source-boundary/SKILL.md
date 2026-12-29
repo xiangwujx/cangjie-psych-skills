@@ -1,7 +1,7 @@
 ---
 name: cangjie-m276-registers-source-boundary
 description: |
-  使用拉康的想象界、象征界、实在界概念时，先检查具体文本年代和论述成熟度。此卡防止把后期研讨班中系统化的三界结构无标记地回投到《Écrits》早期文章。
+  当你使用拉康的想象界、象征界和实在界概念，需要核对文本年代与理论成熟度，避免把后期系统化框架回投到早期文章时使用。语言信号：「三界理论在这篇文章中是否已经成形」「能否用后期概念解释早期文本」。适用于拉康文献学与概念史审查；不把三界当作固定人格分类。英文触发：Imaginary Symbolic Real; Lacanian registers; conceptual chronology.
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: Propos sur la causalité psychique (1946)；Fonction et champ de la parole et du langage en psychanalyse (1953)；后期三界系统化不属于《Écrits》单篇可证范围
 tags: [psychology, lacan, chronology, concept-boundary, theory]
