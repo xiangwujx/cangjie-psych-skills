@@ -2,7 +2,7 @@
 name: cangjie-m237-intervention-three-layer-test
 description: |
   当你要评估一项干预、课程或训练"到底有没有用"，或设计一次试点验收时使用：同时测三层——①直接学习结果（是否学会所教内容）②理论中介（是否按预期机制改变）③远迁移（能否进入新词、新文本、真实任务并保持）；三层缺一，因果故事都可能被高估；只有近迁移提升就宣布"全面提升"，是最常见的过度承诺。语言信号：「孩子进步了」「课上效果很好」「成绩涨了所以方法对」「有几个孩子明显变好了」。适用于教学与培训项目验收、产品 A/B 评估、康复与训练方案评估、写结项报告；不适用于无法设对照的小规模课堂探索（那时只作形成性反馈），也不能因为远迁移难测就只测第①层——那是放弃判断。英文触发：near transfer vs far transfer / three-layer evaluation。
-source_book: 《脑与阅读》 斯坦尼斯拉斯·迪昂
+source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
 source_chapter: 第 4.6 节；表 4-1 教育干预行
 tags: [evaluation, intervention, evidence, training, design]
 related_skills: [cangjie-m237-brain-to-classroom-bridge, cangjie-m237-decoding-vs-comprehension-split, cangjie-m237-evidence-layer-tagging]
