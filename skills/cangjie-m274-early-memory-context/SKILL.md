@@ -50,6 +50,9 @@ related_skills: [cangjie-m274-whole-pattern-synthesis, cangjie-m274-observation-
 - 与 cangjie-m274-family-constellation-context 的区别：本技能关注回忆的意义和可靠性；后者调查家庭关系结构。
 - 与跨书M275 `early-memory-interpretation` 的区别：本卡优先区分记忆原话、当前解释与可核历史事实；若要在明确保留史实不确定性的前提下探索记忆的主观意义和生活风格假设，使用M275。
 
+### 跨书方法分工
+- 与跨书M275 `early-memory-interpretation` 的区别：本卡依据《理解人性》（Menschenkenntnis）相关章节，侧重早期记忆如何参与个体世界图景的形成，并要求把记忆内容、当下解释和可核实事实分开；M275依据《自卑与超越》第四章，进一步提供非诱导式访谈、原话记录和工作假设修正流程。理解记忆在阿德勒人格理论中的位置用本卡；实际开展自愿、非诱导探索时用M275。两者同属阿德勒早期记忆理论，但原著文本与方法交付物不同，不应合并来源。
+
 ## E — 可执行步骤 (Execution)
 1. **原样记录**：尽量保留叙述者原话和时间背景。
    - 完成标准：区分原话与整理者概述。
