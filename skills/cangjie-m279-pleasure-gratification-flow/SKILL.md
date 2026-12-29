@@ -58,6 +58,9 @@ related_skills: [cangjie-m279-via-six-virtues-24-strengths, cangjie-m279-pleasan
 - 与 `cangjie-m279-via-six-virtues-24-strengths` 的区别：VIA卡分类和识别性格优势；本卡区分愉悦、满足和心流体验，不把投入状态直接等同某项优势。
 - 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：三种生活路径卡讨论幸福生活的总体结构；本卡细分当下愉悦与优势投入的体验差异。
 
+### 跨书方法分工
+- 与跨书M203 `flow-band-design` 的区别：本卡解释愉悦、品味与满足／投入的概念差异，并识别优势投入不必伴随当下愉悦；M203把心流概念转为挑战—技能匹配、反馈和不间断时间的任务设计。需要辨别体验类型时用本卡；需要调整具体任务难度与反馈条件时用M203。不得以持续加班或主观兴奋直接判定心流。
+
 ## E — 可执行步骤 (Execution)
 
 1. **列出近期活动并区分愉悦、满足或两者兼有。**
