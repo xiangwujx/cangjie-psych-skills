@@ -68,6 +68,7 @@ related_skills: [cangjie-m271-causal-direction-check, cangjie-m271-term-clarity-
 - 与 `cangjie-m271-causal-direction-check` 的区别：那张专查因果一条。
 - 与 `cangjie-m271-term-clarity-audit` 的区别：那张查概念重叠。
 - 与 `cangjie-m271-three-misreadings-guard` 的区别：那张防大众误读。
+- 与跨书M272 `rebt-proposition-evidence-audit` 的区别：本卡是跨理论、跨用途的通用主张审计；M272将其落实到REBT的具体命题，区分机制、临床归纳、效果、价值立场和跨人群外推。审查一般理论书或方案时用本卡；审查REBT命题时先用M272拆清主张性质，再可用本卡核查证据来源、研究质量及当前用途边界。
 
 ---
 
