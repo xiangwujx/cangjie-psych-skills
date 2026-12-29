@@ -100,6 +100,10 @@ related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-namin
 
 ---
 
+### 最终交付
+
+形成一份外推审查记录：原研究与样本条件、目标场景差异、重复研究及其限制、程序伦理问题，以及「可直接参考／仅作假设／暂不外推」的结论与理由。
+
 ## B — 边界与应用风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
