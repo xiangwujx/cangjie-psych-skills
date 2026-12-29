@@ -1,7 +1,7 @@
 ---
 name: cangjie-m235-slippery-slope-breakpoint
 description: |
-  当一项授权或行为要求逐步升级，回头看却难以确定何时越界时使用：按时间还原连续行动，检查前一步如何为下一步建立情境义务和退出成本，并寻找可提前中断的节点。Milgram的电击发生器有30个等级、每级15伏，但这不意味着现实滑坡都由30个小步骤构成。适用于合规滑坡、产品降级、项目范围膨胀和渐进让步复盘；不适用于一次性重大越界。英文触发：sequential nature of action / binding factors / incremental commitment.
+  当一项授权或行为要求逐步升级，回头看却难以确定何时越界时使用：按时间还原连续行动，检查前一步如何为下一步建立情境义务和退出成本，并寻找可提前中断的节点。Milgram的电击发生器有30个等级、每级15伏，但这不意味着现实滑坡都由30个小步骤构成。适用于合规滑坡、产品降级、项目范围膨胀和渐进让步复盘；不适用于一次性重大越界。语言信号：「变量是否单独改变」「渐进升级从哪里开始」「如何比较服从条件」；英文触发：sequential nature of action / binding factors / incremental commitment.
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 1, pp.1–12; Chapter 2, pp.13–26; Chapter 11 “Sequential Nature of the Action,” pp.149–150
 tags: [escalation, commitment, compliance, risk, review]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-
 
 # 渐进承诺：找出那第一小步
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Milgram指出，服从过程具有连续性：一旦个体开始执行，前一步行动会为下一步建立情境义务；每次继续都使退出更困难，并形成维持既有行为的binding factors（第11章，pp.149–152）。
 >
@@ -39,7 +41,9 @@ related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-
 
 ---
 
-## A1 — 原著程序与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著程序与应用定位 (Source & Application)
 
 ### 原著程序：逐级增加电压
 - **文本位置**：第2章，pp.13–26。
@@ -98,7 +102,7 @@ related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-
 
 形成一份行动序列复盘表：时间线、每步增量、约束因素、退出成本、可中断节点和前置红线。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 把任何渐进变化都叫作滑坡。
@@ -116,6 +120,13 @@ related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-
 - exit-channel-design设计停止路径；本卡定位何时应启动该路径。
 
 ---
+
+
+## 相关 skills
+
+- composes-with: `cangjie-m235-exit-channel-design`（识别越界节点后，需要把它转成可执行的停止与升级通道。）
+- composes-with: `cangjie-m235-obedience-three-dimensions`（三领域框架帮助定位渐进升级中的权威、距离与同伴条件。）
+- composes-with: `cangjie-m235-just-following-orders-check`（个体自查可定位自己何时接受了下一步授权。）
 
 ## 审计信息
 
