@@ -96,6 +96,10 @@ related_skills: [cangjie-m233-central-trait-recheck, cangjie-m233-naming-is-not-
 
 ---
 
+### 最终交付
+
+形成一份来源审查记录：原始语义理解、去标识化后的事实命题评价、来源资质与利益关系、语义变化说明、评价差异及最终采纳决定。
+
 ## B — 边界与应用风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
