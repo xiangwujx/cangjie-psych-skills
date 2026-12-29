@@ -2,6 +2,7 @@
 name: cangjie-m240-split-all-good-all-bad
 description: |
   当自己对同一对象的评价在极端正负之间变化时，用于检查事实、情境和判断是否被遗漏。区分真实伤害与一般失望，允许复杂评价并保留现实边界。不得据此诊断他人存在“分裂”，也不得用整合练习劝人容忍欺骗、暴力或权力胁迫。适用于自我反思、团队评价与文本分析；临床概念仅作理论背景。英文触发：splitting good and bad.
+source_book: 《儿童精神分析》 梅兰妮·克莱因
 source_chapter: Chapter VIII, pp.193–209（早期客体关系与发展论述）；Chapter IX, pp.210–244（好／坏母亲意象分裂及超我关系）；later terminology: Klein 1935 and 1946 papers
 tags: [splitting, relationships, judgment, teams, observation]
 related_skills: [cangjie-m240-symbol-channel-check, cangjie-m240-harsh-inner-judge-trace, cangjie-m240-terminology-time-slice]
