@@ -1,7 +1,7 @@
 ---
 name: cangjie-m241-patient-to-population-guard
 description: |
-  当你要把一个在特定人群里得到的规律（病人、客户、志愿者、某个班的学生、某个地区的用户）用到更广的人群上时使用：先写清三件事——①原样本是谁、如何进入（自愿？被筛选？处于特殊时期？）②要外推到谁③两者"在待测特征上同质"这个假定凭什么成立；三件事缺一，就应做小规模验证再推广，或把结论限定在"同类人群"。语言信号：「病人身上有效，健康人也一样」「我们客户都这样，市场就这样」「这个班的孩子都吃这套」「试点成功了就全铺」。适用于方案推广、产品扩张、教育经验移植、临床与健康建议外推、组织制度复制；不适用于原样本与目标人群确有同质证据的场合，也不能因为样本特殊就完全否定其发现——特殊样本常能先揭示机制，只是需要再验证一步。英文触发：sample to population generalization。
+  当你要把一个在特定人群里得到的规律（病人、客户、志愿者、某个班的学生、某个地区的用户）用到更广的人群上时使用：先写清三件事——①原样本是谁、如何进入（自愿？被筛选？处于特殊时期？）②要外推到谁③两者"在待测特征上同质"这个假定凭什么成立；三件事缺一，就应做小规模验证再推广，或把结论限定在"同类人群"。语言信号：「病人身上有效，健康人也一样」「我们客户都这样，市场就这样」「这个班的孩子都吃这套」「试点成功了就全铺」。适用于方案推广、产品扩张、教育经验移植、临床与健康建议外推、组织制度复制；不适用于原样本与目标人群确有同质证据的场合，也不能因为样本特殊就完全否定其发现——特殊样本可以先暴露差异结构或待检验假设，但仍需独立验证，不能据此宣称已识别机制。英文触发：sample to population generalization。
 source_book: 《人格的维度》 汉斯·艾森克
 source_chapter: Chapter I, §2, pp.4–10 (experimental population and wartime sample); Chapter II, §1, pp.33–37 (700-patient factorial study); Chapter VII, pp.245–246 (limits on generalizing beyond neurotic service personnel)
 tags: [sampling, generalization, rollout, evaluation, method]
