@@ -10,7 +10,9 @@ related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-perturbati
 
 # 自创生与异创生：区分系统的组织不变量和产物
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据
 
 Maturana与Varela在1980年合著论文《Autopoiesis: The Organization of the Living》Chapter I中区分自创生机器与异创生机器：
 
@@ -41,7 +43,9 @@ Maturana与Varela在1980年合著论文《Autopoiesis: The Organization of the L
 - 把生命体放进输入／输出模型，不会改变生命体自身的组织；模型可能遗漏其结构决定和补偿变化。
 - 复合系统需要分层分析：某个子系统可能是自创生单位，外部装置和管理流程则可能是异创生结构。
 
-## A1 — 原著中的理论场景 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的理论场景
 
 ### 案例：汽车与自创生机器（Chapter I）
 
@@ -143,4 +147,4 @@ Maturana与Varela在1980年合著论文《Autopoiesis: The Organization of the L
 - **方法归属**：产物归属—组织—边界的五步审查为蒸馏者工具。
 - **纠错说明**：删除不存在的“定理二”；修正“异创生＝外部目标写入”的过度简化；删除“反抗”“停机报废”等未经原文支持的结果断言。
 - **证据边界**：已核对1980年D. Reidel英文全文扫描；本卡依据合著论文正文，不混入Stafford Beer序言或Maturana导言。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
