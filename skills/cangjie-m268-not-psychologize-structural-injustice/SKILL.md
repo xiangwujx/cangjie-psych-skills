@@ -71,6 +71,7 @@ related_skills: [cangjie-m268-triple-dependence-autonomy-audit, cangjie-m268-int
 - 与 `cangjie-m268-triple-dependence-autonomy-audit` 的区别：那张评估妥协，本 skill 管归因伦理。
 - 与 `cangjie-m268-internalized-authority-over-strict` 的区别：那张讲加码机制，本 skill 管使用边界。
 - 与 `cangjie-m268-six-step-inner-conflict-analysis` 的区别：那张第 5–6 步即本 skill 的落点。
+- 与跨书M245 `dont-psychologize-real-injustice` 的区别：M245专门防止用自体心理学词汇把真实伤害解释成个人心理问题；本卡覆盖更广的结构性不公、权力差和制度性处境，要求把心理层与伦理法律层分开。
 
 ---
 
