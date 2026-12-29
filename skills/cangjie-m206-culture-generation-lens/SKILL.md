@@ -5,7 +5,7 @@ description: |
 source_book: 《进化心理学》 勒达·科斯米德斯（科斯米德斯—托比纲领，非巴斯教材）
 source_chapter: 3. 认知迁移建构·模型 6：文化生成模型；5. 全书框架与论证结构审计·表 5-1 四份奠基文本的论证对照
 tags: [culture-generation, coevolution, cross-cultural, is-ought, ideology-critique]
-related_skills: [cangjie-m206-falsifiability-guard, cangjie-m206-mismatch-reformat, cangjie-m206-task-analysis-five-steps, cangjie-m206-social-contract-audit]
+related_skills: [cangjie-m206-evolutionary-just-so-story-guard, cangjie-m206-mismatch-reformat, cangjie-m206-task-analysis-five-steps, cangjie-m206-social-contract-audit]
 ---
 
 # 文化生成透镜：把「跨社会反复出现」与「本应当然」分开
@@ -59,7 +59,7 @@ related_skills: [cangjie-m206-falsifiability-guard, cangjie-m206-mismatch-reform
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m206-falsifiability-guard` 的区别：反故事化审计管一般可证伪性与六类谬误；本 skill 专管「普遍≠应当」「单层归因」与跨文化解释的制度、历史层。
+- 与 `cangjie-m206-evolutionary-just-so-story-guard` 的区别：反故事化审计管一般可证伪性与六类谬误；本 skill 专管「普遍≠应当」「单层归因」与跨文化解释的制度、历史层。
 - 与 `cangjie-m206-mismatch-reformat` 的区别：错配重排改呈现格式（频次／具体／熟人）；本 skill 不改呈现，只约束文化解释的外推范围。
 
 ---
@@ -103,7 +103,7 @@ related_skills: [cangjie-m206-falsifiability-guard, cangjie-m206-mismatch-reform
 
 ## 相关 skills
 
-- audited-by: `cangjie-m206-falsifiability-guard`（单层归因、稻草人与自然化检查）
+- audited-by: `cangjie-m206-evolutionary-just-so-story-guard`（单层归因、稻草人与自然化检查）
 - contrasts-with: `cangjie-m206-mismatch-reformat`（约束外推 vs 改造呈现）
 - composes-with: `cangjie-m206-task-analysis-five-steps`（把文化形式提示转成可检验假设时才交棒）
 
