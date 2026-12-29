@@ -112,6 +112,8 @@ related_skills: [cangjie-m200-need-hierarchy-audit, cangjie-m200-eupsychia-floor
 
 - composes-with: `cangjie-m200-need-hierarchy-audit`（先定证据等级，再用启发式）
 - contrasts-with: `cangjie-m200-eupsychia-floor-check`（证据与话术审计 vs 制度设计）
+- composes-with: `cangjie-m200-healthy-specimen-lens`（用健康样本检验金字塔模型的描述与规范边界）
+- related-to: `cangjie-m200-d-b-motivation-split`（匮乏／成长动机区分可作为检验层级模型的补充维度）
 
 ## 审计信息
 
