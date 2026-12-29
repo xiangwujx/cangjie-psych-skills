@@ -1,7 +1,7 @@
 ---
 name: cangjie-m199-jonah-complex-scan
 description: |
-  当有能力的人在晋升、投稿、公开发言、关系升级的「临门一脚」突然退开、生病或出岔时使用。语言信号：「我不合适」「差一步就算了」「被提名那天身体不适」「怕被期待／被孤立」。适用于职业辅导、创作卡点、咨询与亲密关系沟通；不适用于资源不足、存在排挤或歧视时的理性退出，也不用于诊断与打鸡血式鼓励。英文触发：Jonah complex / fear of one's own greatness / impostor phenomenon / last-step withdrawal.
+  当你作为教练、咨询者或观察者，需要分析他人在晋升、投稿、公开表达等「临门一脚」反复退开时使用。重点核查能力与机会是否真实具备、现实障碍是否已排除，再观察退开时机与预期代价。语言信号：「他每次临门一脚就退出」「明明具备条件却反复推迟」「一被提名就说身体不适」。适用于职业辅导、创作支持和关系沟通中的第三方观察；不用于本人第一人称自我盘点、临床诊断、资源不足或歧视环境下的合理退出，也不用于打鸡血式鼓励。英文触发：Jonah complex / fear of one's own greatness / last-step withdrawal.
 source_book: 《人性能达的境界》 亚伯拉罕·哈罗德·马斯洛
 source_chapter: 第2节「总纲与学术坐标」·四「约拿情结：怕的不是失败，是自己的伟大」；第3节「认知迁移建构」·模型 4「约拿情结模型」与迁移场景 1〔现实案例〕；表 5-1 八篇论证对照表·第六篇「病理」
 tags: [jonah-complex, avoidance, career, recognition, diagnosis, boundaries]
@@ -47,16 +47,16 @@ related_skills: [cangjie-m199-deficiency-growth-aftertaste, cangjie-m199-metapat
 ## A2 — 触发场景 (Future Trigger) ★
 
 ### 用户会在什么情境下需要这个 skill？
-1. 职业辅导：被提名晋升／合伙人时突然「身体不适」退出。
+1. 第三方职业辅导：当事人被提名晋升／合伙人时突然「身体不适」退出，先核查现实条件。
 2. 创作与学术：投稿、开展、答辩前夜「莫名生病或出岔」，反复「差一步」。
-3. 公开发言或竞聘：把「我不合适」说得很诚恳，但理由模糊。
+3. 观察反复退开：记录第三方在公开发言或竞聘前的模糊理由；不据此直接推断动机。
 
 ### 语言信号（出现这些就应激活）
-- 「我不合适」「差一步就算了」「这次让给别人吧」
-- 「提名那天身体就不舒服」／「成功前夜总出岔」／「被期待太累了」
+- 「他总说不合适」「每次差一步就退出」「这次让给别人吧」
+- 「提名那天他身体就不舒服」／「成功前夜总出岔」／「被期待太累了」
 - 英文：Jonah complex / fear of greatness / last-step withdrawal
 
-### 与相邻 skill 的区分
+### 与相邻 skill 的区分\n\n- 本卡用于第三方观察和辅导情境；本人第一人称自我盘点不在本卡触发范围，避免把观察者推断当成当事人自我理解。
 - 与 `cangjie-m199-deficiency-growth-aftertaste` 的区别：余味看**做完之后**更空还是更活；本 skill 看**做成之前**的退开。
 - 与 `cangjie-m199-safety-precondition-check` 的区别：本 skill 前提是「能力与机会确实具备」且无排挤歧视；资源不足时须先转预备条件判断。
 - 与 `cangjie-m199-metapathology-value-naming` 的区别：两者是并称「次强部分」的两个命名；共担「以命名代解释」风险。`cangjie-m199-healthy-sample-inference-audit` 审计命名的证据资格。
