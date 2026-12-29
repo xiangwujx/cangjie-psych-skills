@@ -16,11 +16,11 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 > **安静自我（quiet ego）**：知识库列为核心概念并写"爱是最小剂量的自我消融练习"，未标来源。核查结果：该概念由 **Jack J. Bauer 与 Heidi A. Wayment 于2008年作为概念线索提出**，用于连接超越自我利益的相关人格特征；四特征及Quiet Ego Scale的操作化来自 **Wayment、Bauer与Sylaska（2015）**，包括超脱觉察、包容性认同、观点采择与成长心态。考夫曼若在书中引用，属**转介**而非原创。（第三章 3.2 第 1 条）
 >
-> **心理熵（psychological entropy）**：知识库称"考夫曼引入的认知科学概念"。作者官网、BPS书评、两份学术书评与三个OPAC目录摘要中**均未核到该术语**；这不足以证明全书绝无该词，但当前没有证据支持将其归为考夫曼原创或本书核心概念。若要保留，须补出原书页码和术语来源，暂标【待核】。（第三章 3.2 第 2 条）
+> **心理熵（psychological entropy）**：旧审计称本书未出现该术语，判断错误。英文原著第1章“Safety”设有明确小节“Psychological Entropy”。理论来源应追溯至 Hirsh, Mar & Peterson（2012），其论文提出 Entropy Model of Uncertainty（EMU）并定义 psychological entropy；Kaufman 在本书中转介、概述和应用该框架，不能归为概念原创者，也不能标为“未出现”。（Chapter 1 “Safety”；Hirsh, Mar & Peterson, 2012）
 >
 > 知识库写"首次系统整理并公开发表马斯洛晚年未竟的超越理论……文献学奠基性"——**这个定位过强**。马斯洛的超越思想已于1969年在《Journal of Transpersonal Psychology》公开发表（“Various Meanings of Transcendence”及“Theory Z”），并收入1971年 *The Farther Reaches of Human Nature*；考夫曼的贡献应写为**普及、重构与整合**，材料归马斯洛，重构归考夫曼。（第二章 2.2；第八章 8.3）
 
-— 第三章 3.2；第二章 2.2；第八章 8.3
+— Chapter 1 “Safety”；Chapter 5 “Love”；Introduction；Chapter 8 “Theory Z”；Hirsh, Mar & Peterson (2012)
 
 ---
 
@@ -54,7 +54,7 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 - **结论**：属转介。
 - **结果**：不列入本书原创贡献。
 
-### 案例 2："文献学奠基性"的降级（第二章 2.2）
+### 案例 2：心理熵的来源归属（Chapter 1 “Safety”）
 - **问题**：本书是否首次公开马斯洛未刊理论。
 - **方法论的使用**：查生前出版物（1969年期刊论文及1971年《The Farther Reaches of Human Nature》）。
 - **结论**："湮没理论首次公开"无依据。
@@ -114,7 +114,7 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 ### 作者在书中警告的失败模式
 
-- 旧稿最重要的错误是把心理熵标成“本书未出现”：该术语确在第1章“Safety”出现，且其理论来源可追至 Hirsh, Mar & Peterson（2012）。另需区分作者自己的论述与外部金句；未核到逐字来源的句子继续标【待核】，不与原文引句并列。
+- 本书第1章“Safety”确有“Psychological Entropy”小节；该术语及EMU理论框架应归于 Hirsh, Mar & Peterson（2012），Kaufman在本书中作转介与应用。未核到逐字来源的句子继续标【待核】，不与原文引句并列。
 - 马斯洛“1970-03-28病中日记”原句本轮仍未核到逐字原件，应标【转述·推断·待核】，不作 A 级引文。
 - 附录I／II的材料归属仍须逐条回到马斯洛原始手稿、讲稿或已发表文本核对；不得把附录标题或二手目录当作作者归属证据。
 
