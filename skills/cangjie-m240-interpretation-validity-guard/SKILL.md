@@ -141,5 +141,5 @@ related_skills: [cangjie-m240-low-intensity-interpretation, cangjie-m240-repeat-
 
 ## 审计信息
 - **三重验证**：V1 ✓（Klein 1932, Chapter II pp.46–59；Chapter IV pp.115–117：临床过程指标与解释材料；独立验证要求为现代证据审查）／V2 ✓（咨询自评、动机判断、报告评审、解释自检）／V3 ✓（「反应不是答案」）
-- **来源文件**：梅兰妮·克莱因《儿童精神分析》LY.md（解析稿）
+- **来源文件**：Klein, *The Psycho-Analysis of Children* (1932), authorized English translation; German first-edition text not fully accessed in this audit.
 - **蒸馏时间**：2026-12-23
