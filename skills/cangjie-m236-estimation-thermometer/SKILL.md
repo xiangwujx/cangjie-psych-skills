@@ -1,7 +1,8 @@
 ---
 name: cangjie-m236-estimation-thermometer
 description: |
-  当你想快速评估一个人的数学底子、或想给日常练习找一个真实可用的测量工具时使用：把估算当数感的体温计——给一道没用过的估算题（"这一车大概有多少个""这顿饭大概多少钱""这段路大概多久"），看他能不能给出量级大致正确、且有依据的判断；估算对了说明数量直觉在，单次估算偏差可能来自背景知识、题目理解或任务熟悉度，须用多任务复测后再判断数感。语言信号：「算得挺快但答案差得离谱」「小数点老出错」「数字一多就没有概念」「不知道这数合不合理」。适用于数学能力快筛、招人时的数量感判断、儿童日常练习、培养"答案合不合理"的自检习惯、成人财务与数据分析；不适用于要求精确结果的任务（估算不能替代精算），也不能只测一次就定水平。英文触发：estimation as thermometer。
+  当你需要快速了解一个人是否保留数量级判断，却不能只看精确计算结果时使用：结合近似比较、数量估计和数轴定位，观察其对数量大小与距离的把握。Dehaene书中确实用标有1至100的垂直“温度计”数轴测试Mr. N，但这是病例中的实验任务，不是经过验证的临床量表。适用于教学观察和认知任务设计；不用于单独诊断计算障碍。英文触发：approximate number / mental number line / number estimation.
+source_book:
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
 source_chapter: Chapter 3 “The Adult Number Line,” pp.53–78; Chapter 7, pp.164–166 (Mr. N’s approximate number line presented as a thermometer)
 tags: [math, assessment, estimation, practice, everyday]
@@ -10,15 +11,15 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-intuition-be
 
 # 估算：数感的体温计
 
-## R — 原文 (Reading)
+## R — 原文依据 (Reading)
 
-> 实操：**估算能力是数感的体温计**——日常购物、做饭、出行皆可练。（第 3.3 节）
+> Dehaene在Mr. N病例中使用一条从1到100的垂直线，并将其呈现为温度计，让患者把两位数放到相应位置。Mr. N能够进行大致定位，但精确度明显不足（第7章，pp.164–166）。
 >
-> 数感是近似、比率敏感的表征系统：它能分辨 8 比 2 大得多，却不能精确表征「8」。
+> 同一病例显示，他能比较数字大小、判断某些加法结果是否明显过大，却无法完成精确加法；这说明近似数量表征可能在精确计算受损时仍然保留。
 >
-> 实操其一：先数量直觉（比大小、估多少、点感数），后符号算法——顺序颠倒会制造「会算不懂数」的一代。
+> “估算温度计”是本Skill对该病例任务的教学化转用，不是Dehaene提出的通用诊断量表。
 
-— 第 3.3 节；第一部分
+— 原始依据：Chapter 7 “Losing Number Sense,” pp.164–166; Chapter 3 “The Adult Number Line”
 
 ---
 
@@ -46,22 +47,18 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-intuition-be
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著病例与应用定位 (Source & Application)
 
-### 案例 1：N 先生的失守（第三部分）
-- **问题**：一位能背乘法表的病人，为何连"8 比 2 大得多"都判断不了。
-- **方法论的使用**：估算类任务暴露出数感缺损。
-- **结论**：精算能力与估算能力分离。
-- **结果**：估算被确认为独立指标。
+### 原著病例：Mr. N的数轴温度计任务
+- **文本位置**：第7章，pp.164–166。
+- **任务**：在标有1和100的垂直数轴上定位数字。
+- **表现**：能作粗略数量定位，但10和75等数字的位置明显不够精确。
+- **其他证据**：能迅速拒绝明显错误的加法结果，却无法可靠判断精确答案。
 
-### 案例 2：日常练习主张（第 3.3 节）
-- **问题**：数感怎么练。
-- **方法论的使用**：购物、做饭、出行皆可练估算。
-- **结论**：练习无需专门教具。
-- **结果**：数感训练落地到生活。
+### 应用迁移
+- 教学中可用数轴估计、数量比较和合理性判断作观察任务；结果只能作为线索，不能单独诊断神经或学习障碍。
 
 ---
-
 ## A2 — 触发场景 (Future Trigger) ★
 
 ### 用户会在什么情境下需要这个 skill？
