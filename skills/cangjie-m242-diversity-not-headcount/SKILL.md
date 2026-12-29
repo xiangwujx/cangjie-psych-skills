@@ -107,6 +107,7 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-extremizi
 - composes-with: `cangjie-m242-selection-effect-audit`（样本审计）
 
 ## 审计信息
+- **蒸馏/审计时间**：2026-12-29
 - **原著核验**：Chapter 3 Galton牛重估；Chapter 9超团队及视角多样性。
 - **实质纠偏**：旧版把多样性预测定理公式误写成原著定理，并把公式表达为“平均个体误差平方”；现改为准确恒等式，并标为Page相关研究的外部形式化。
 - **证据边界**：公式不证明“分歧越大越准”；个体误差、多样性和共同偏差必须联合审查。
