@@ -1,7 +1,8 @@
 ---
 name: cangjie-m236-intuition-before-symbol-order
 description: |
-  当你设计以符号表达数量、关系或规则的技能入门顺序，尤其是数学及部分编程、乐谱、会计教学时使用：先建立可理解的意义模型，再引入符号——三条顺序原则：直觉先于符号、意义先于口诀、估算先于精算；若学习者缺少意义模型就直接操练符号，可能增加机械记忆负担并削弱迁移；但不同技能、年龄与教学目标的顺序需要验证。语言信号：「先背下来再说」「公式记住就行」「这个要从小练熟」「不理解但会用也行」。适用于数学与理科启蒙、编程与乐器入门、职业培训课程设计、教材编排审查、给自己补一门新技能；不适用于必须靠肌肉记忆与程序熟练的技能环节（那确实需要反复练，但练的是已理解的步骤），也不能把"先直觉"读成"不要练熟"。英文触发：intuition before symbols。
+  当教学直接从符号规则和机械算法开始，学生却无法把数字与数量联系起来时使用：先检查学生已有的近似数感，再用具体材料、数轴和直观模型建立数量意义，随后引入符号规则和精确算法。Dehaene在第5章讨论数感教学和具体直观模型；本卡的教学顺序是蒸馏者建议，不是适用于所有年龄与内容的固定阶段律。适用于小学算术和教学设计；不适用于延迟必要的符号训练。英文触发：teaching number sense / intuitive models / concrete representations.
+source_book:
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
 source_chapter: Chapter 5 “Small Heads for Big Calculations,” pp.104–128, especially “Teaching Number Sense,” pp.120–128; Chapter 10, pp.237–278
 tags: [teaching, curriculum, sequence, learning, design]
@@ -10,15 +11,15 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-estimation-t
 
 # 直觉先于符号
 
-## R — 原文 (Reading)
+## R — 原文依据 (Reading)
 
-> 教学启示：**先建数感、后教算法**；机械记忆乘法表之前，先让孩子有数量的直觉。（核心立论 8；第二部分 05 章小节「教授数感」／原版 Teaching Number Sense）
+> Dehaene在第5章“Teaching Number Sense”中指出，学生若只机械执行符号程序，却不能把数字与数量意义联系起来，就容易形成缺乏理解的算术知识（第5章，pp.120–128）。
 >
-> 给教师与家长的第一性原理：**直觉先于符号，意义先于口诀，估算先于精算**——顺序错了，数学就变成了死记硬背的外语。（第 2.3 节）
+> 他介绍了强调具体、实践和直观心智模型的算术课程，例如RightStart项目使用温度计、棋盘游戏、数轴和物体排列，帮助儿童把数字与数量世界联系起来（第5章，pp.124–127）。
 >
-> 实操：数学启蒙顺序——先数量直觉（比大小、估多少、点感数），后符号算法；乘法表不要孤立背诵，把口诀挂回数量的直觉锚点。
+> 本卡的“直觉—具体表征—符号—精确算法”顺序，是蒸馏者对作者教学讨论的操作化，不是Dehaene提出的普遍发展阶段或固定教学处方。
 
-— 第二部分 05 章
+— 原始依据：Chapter 5 “Small Heads for Big Calculations,” especially “Teaching Number Sense,” pp.120–128
 
 ---
 
@@ -43,22 +44,17 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-estimation-t
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著教学讨论与应用定位 (Source & Application)
 
-### 案例 1：「教授数感」的教学主张（05 章）
-- **问题**：为什么孩子会算不会用。
-- **方法论的使用**：先建数感，后教算法。
-- **结论**：数感是算术的地基。
-- **结果**：成为数学教育神经科学的起点主张。
+### 原著案例：RightStart数感课程
+- **文本位置**：第5章，pp.124–127。
+- **方法**：通过温度计、棋盘游戏、数轴和成排物体等材料，帮助学生把数字与数量联系起来。
+- **目标**：让学生理解数字具有意义，可以用于预测、解释和理解现实世界。
 
-### 案例 2：乘法表挂回数量锚点（第 3.3 节）
-- **问题**：孤立背诵的乘法表易错易忘。
-- **方法论的使用**：把口诀挂回数量直觉。
-- **结论**：记忆获得意义支架。
-- **结果**：让口诀重新连接数量意义；该例是教学建议，不据此宣称错误率或遗忘已被实验验证降低。
+### 应用迁移
+- “先建立数量直觉，再连接符号与算法”是本Skill的教学组织建议；须根据学生年龄、先备知识和任务难度调整。
 
 ---
-
 ## A2 — 触发场景 (Future Trigger) ★
 
 ### 用户会在什么情境下需要这个 skill？
