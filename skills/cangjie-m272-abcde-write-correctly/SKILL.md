@@ -72,6 +72,9 @@ related_skills: [cangjie-m272-a-must-be-camera-fact, cangjie-m272-find-the-must-
 
 ---
 
+### 跨书方法分工
+- 与跨书M186 `abc-functional-analysis`、M202 `abc-consequence-audit` 的边界：本卡ABCDE属于REBT，分析触发情境、评价信念、情绪／行为／生理后果及对信念的质疑与替代；M186和M202的ABC属于斯金纳操作性行为分析，分析前因、可观察行为及其环境后果／强化关系。需要理解评价信念如何影响情绪反应时用本卡；需要定位环境后果如何维持某个行为时用M186／M202。两类分析可以互补，但不可共用同一张字母表或混写字段。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写 A**：记录触发事件，外部或内部均可；尽量区分事实与评价。
