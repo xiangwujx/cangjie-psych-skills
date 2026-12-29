@@ -100,6 +100,7 @@ related_skills: [cangjie-m277-factor-analysis-inference, cangjie-m277-psychometr
 
 - composes-with: `cangjie-m277-factor-analysis-inference`
 - composes-with: `cangjie-m277-psychometric-source-triangulation`
+- composes-with: `cangjie-m277-test-validity-purpose-fit`（学习机制研究需要确认测量工具确实对应目标构念）
 
 ## 审计信息
 - **版本校正**：本卡对应 *The Scientific Analysis of Personality*（1965），不是1957年 *Personality and Motivation: Structure and Measurement*。
