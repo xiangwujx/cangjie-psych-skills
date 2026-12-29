@@ -5,7 +5,7 @@ description: |
 
 
 source_book: 《超预测》 菲利普·泰特洛克 & 丹·加德纳
-source_chapter: Chapter 7 "Supernewsjunkies?"；Chapter 8 "Perpetual Beta"；Appendix, Commandment 4
+source_chapter: Chapter 3 "Keeping Score" (section "Dragonfly Eye")；Chapter 7 "Supernewsjunkies?"；Chapter 8 "Perpetual Beta"；Appendix, Commandment 4
 tags: [updating, bayes, tracking, bias, judgment]
 related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-decomposition, cangjie-m242-score-treadmill-guard]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 
 ## R — 原文 (Reading)
 
-> 作者把“dragonfly-eyed”定义为重视多种视角并将其综合成自己的判断；另把“thoughtful updaters”定义为事实变化时会改变看法。两者是不同特征，不应混为“蜻蜓式微调更新”。（Chapter 7, "Supernewsjunkies?"；Chapter 8, "Perpetual Beta"）
+> Chapter 3的“Dragonfly Eye”指整合多种视角；Chapter 7讨论事实变化时的小幅、渐进式更新及必要时大幅改判；Chapter 8以“Perpetual Beta”强调持续练习、反馈和修正。三者相关但不等同，不能把“蜻蜓眼”误写为更新步长。（Chapter 3、Chapter 7、Chapter 8）
 >
 > Chapter 7讨论持续跟踪新信息与更新判断，并指出优秀预测者常作小幅、渐进式更新；但当关键证据显示原有判断基础失效时，也应重新评估甚至大幅改判。Chapter 8强调持续练习、反馈和修正。（Chapter 7–8）
 >
@@ -103,6 +103,6 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 - composes-with: `cangjie-m242-score-treadmill-guard`（评分副作用）
 
 ## 审计信息
-- **原著核验**：Chapter 7讨论持续跟踪与更新；Chapter 8讨论“thoughtful updaters”、贝叶斯更新和Perpetual Beta；Appendix Commandment 4强调更新幅度需有判断。
+- **原著核验**：Chapter 3“Dragonfly Eye”讨论多视角整合；Chapter 7讨论渐进更新和例外；Chapter 8讨论持续练习与修正；Appendix Commandment 4强调更新幅度需有判断。
 - **实质纠偏**：旧版把“dragonfly-eyed”（多视角综合）误写为“蜻蜓式微调更新”，并添加原著没有的固定步长区间；现已拆分概念，删除固定步长。
 - **证据边界**：微调不是绝对规则；关键假设被推翻时可以大幅重估。
