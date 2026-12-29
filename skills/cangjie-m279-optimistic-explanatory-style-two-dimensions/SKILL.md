@@ -65,8 +65,8 @@ related_skills: [cangjie-m279-pleasure-gratification-flow, cangjie-m279-via-six-
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-pleasure-gratification-flow` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
-- 与 `cangjie-m279-via-six-virtues-24-strengths` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
+- 与 `cangjie-m279-pleasure-gratification-flow` 的区别：愉悦与满足卡区分感官快乐、优势投入和心流；本卡处理挫折归因的持久性、普遍性及ABCDE辩驳。
+- 与 `cangjie-m279-via-six-virtues-24-strengths` 的区别：VIA卡负责分类和识别优势；本卡负责检查失败解释是否过度扩大，并将可改变因素转成行动。
 
 ## E — 可执行步骤 (Execution)
 
