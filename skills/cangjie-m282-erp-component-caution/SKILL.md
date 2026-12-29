@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-method-question-pairing, cangjie-m282-evidence-lev
 
 # 婴儿ERP成分解释：时间波形不等于单一心理机制
 
-## R — 研究依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 研究依据 (Reading)
 
 婴儿ERP研究常使用Nc（negative central）等成分考察注意和识别记忆。Nc通常被视为与注意投入有关，但它不是面孔特异性指标；振幅和潜伏期也可能受刺激显著性、熟悉度、唤醒状态、任务结构和发展阶段影响。
 
@@ -38,7 +40,9 @@ ERP成分是特定记录条件下的电位波形特征，不是心理过程的�
 - 时间分辨率较高不等于空间定位明确。
 - 波形与行为相关不等于已识别因果机制。
 
-## A1 — 外部研究案例 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 外部研究案例 (Past Application)
 
 ### 案例：婴儿第一年视觉ERP纵向变化（Webb et al., 2005）
 
