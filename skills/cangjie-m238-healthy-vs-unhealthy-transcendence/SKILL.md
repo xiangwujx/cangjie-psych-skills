@@ -16,7 +16,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-love-vs-belongi
 
 > 超越＝超越个体成长，达致自身与世界内部的更高统一与和谐；**健康超越不能被直接追求**，是"整个自我和谐整合、服务于培育良善社会"的结果。（作者官网“帆船隐喻”节选；原著 Chapter 8 “Theory Z”相关主题）
 >
-> Kaufman在公开访谈中将不健康超越描述为觉得自己高于他人或整个人类，或认为自己拥有他人无法获得的特殊地位（作者访谈，非书内逐页引文）。知识库另列的成瘾性体验追求、灵性自恋、团体依附等迹象，仍属分析者扩展；**不能据此声称作者给出了鉴别程序或临床判据**。（Chapter 8 “Theory Z”；作者访谈：https://www.listennotes.com/podcasts/the-coaching-lab/dr-scott-barry-kaufman-fresh-pJnHeoidctf/）
+> Kaufman在Mindscape访谈中将不健康超越描述为匮乏动机驱动的超越：部分导师宣称高于人类并滥用权力，背后可能由自恋与安全需要驱动；健康超越则是融入人类整体、与他人保持深度联结（2020-04-06，约1:10:55–1:11:44）。Wholebeing Institute访谈也明确说，健康超越不在于高于他人，而在于成为人类整体的一部分。以上均为作者公开口述补充，不替代书内逐页核验。成瘾性体验追求、团体依附等指标仍属分析者扩展；**不能据此声称作者给出了正式鉴别程序或临床判据**。
 >
 > **跨文化边界（分析者补充）**：将帆船模型与东方“无我／空性”作比较，需要独立说明概念前提和理论语境；这不是 Kaufman 在本书中提出的等同或区分命题。
 
@@ -148,7 +148,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-love-vs-belongi
 ## 审计信息
 
 - **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020。
-- **原著依据**：Chapter 7 “Peak Experiences”、Chapter 8 “Theory Z”；作者官网“The Sailboat Metaphor”节选明确说明健康超越不能被直接追求，而是涌现现象。Kaufman另在公开访谈中把不健康超越描述为自我置于他人／人类之上或宣称特殊地位；该访谈是作者本人补充证据，不等于书内原文逐页核验。
+- **原著依据**：Chapter 7 “Peak Experiences”、Chapter 8 “Theory Z”；作者官网“The Sailboat Metaphor”节选支持健康超越是整体和谐整合后的涌现现象。作者在Mindscape访谈（2020-04-06，约1:10:55–1:11:44）明确区分匮乏动机驱动、宣称高于人类并可能滥用权力的不健康超越，与融入人类整体的健康超越。该访谈是作者口述补充，不等于书内逐页核验。四分水岭仍是分析者启发式，不是作者的正式鉴别程序。
 - **分析者扩展**：四分水岭、关系／责任变化观察、可停性测试及东方“无我／空性”比较均为本Skill的应用性框架，不是作者提供的临床工具或原著案例。
 - **安全边界**：不得据此给个人贴病理标签；涉及经济控制、隔离亲友、强迫依赖或健康受损时，按现实风险寻求独立支持。
 - **证据限制**：英文原著全文尚未取得逐页核验；不声称已验证作者提供了健康／不健康超越的正式诊断程序。
