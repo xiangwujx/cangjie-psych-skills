@@ -20,7 +20,7 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 >
 > 因此，“真正全新、完全没有参照类”不能作为轻易放弃外部视角的借口；但作者也没有授权分析者把低可比性的类比伪装成可靠基准。
 
-— 原著章节：Chapter 6；Appendix, Commandment 3。
+— 原著章节：Chapter 5；Appendix, Commandment 3。
 
 ## I — 方法论骨架 (Interpretation)
 
