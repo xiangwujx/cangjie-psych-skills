@@ -5750,6 +5750,6 @@ M243的12张Skill已完成当前可取得公开资料范围内的版本、目录
 - 根因已定位：该卡description虽有中文触发情境和英文触发词，但没有使用校验器识别的「中文信号」引号格式，导致静态校验误判。问题与本轮跨书A2路由修改无关。
 - 已在M244 description中补充明确语言信号：「玩是不是浪费时间」「游戏化教学」「孩子自己做主」，保留原触发条件、方法边界及其他字段。
 - 修复提交：`983c2c4ba562ce8a8d7220e5d3aa828dcf0f8450`；已回读确认。
-- 修复后的GitHub Actions run #1552当时仍处于queued，尚不能报告strict validation通过；待运行完成后复核。
+- 修复后的GitHub Actions run #1552（run id `52634688301`）已完成并通过；单元测试与Strict whole-library validation两步均为success。
 
-**本轮结论：** 已定位strict validation的唯一已见错误并修复M244触发描述；最终验收状态以修复后CI结果为准。
+**本轮结论：** 已定位并修复strict validation唯一错误；修复后全库单元测试与严格校验均通过，当前CI恢复为绿色。
