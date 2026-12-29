@@ -130,10 +130,10 @@ Maturana与Varela在西班牙语第VIII章“社会现象”中将沟通界定�
 
 ## 相关 skills
 
-- uses-mechanism: cangjie-m283-structural-coupling
+- uses-mechanism: `cangjie-m283-structural-coupling` （本卡使用目标卡说明的机制）
 - related-to: cangjie-m283-languaging-recursive
-- uses-perturbation-model: cangjie-m283-trigger-not-instruct
-- applied-in: cangjie-m283-education-as-perturbation
+- uses-perturbation-model: `cangjie-m283-trigger-not-instruct` （本卡采用目标卡说明的扰动机制）
+- applied-in: `cangjie-m283-education-as-perturbation` （目标卡提供本卡概念的应用场景）
 
 ## 审计信息
 
