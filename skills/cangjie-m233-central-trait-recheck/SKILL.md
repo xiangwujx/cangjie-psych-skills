@@ -3,7 +3,7 @@ name: cangjie-m233-central-trait-recheck
 description: |
   当你（或团队）用一句话把一个人定了性——「他不靠谱」「她情商低」「这人傲」——然后所有细节都开始「佐证」这个判断时使用：识别中心特质重组效应——某些特质（如热情/冷淡）处在印象结构的中心，会重组其余特质的解释方式；纠偏办法是把「中心标签」拆成独立维度分别打分，禁止用一个词概括人。语言信号：「他就是这样的人」「一看就不靠谱」「我早就看出来了」「细节都对得上」。适用于面试与绩效评价、人物评价与他人印象矫正、品牌人格设定、公关叙事、家长对孩子的定性；不适用于已经把评价维度化并多源取证的成熟评估体系（那时按流程走），也不能走向另一端——否认对人有任何整体判断的必要。英文触发：central trait / impression formation。注意：Asch的中心特质效应与Thorndike所讨论的halo effect相关但不等同；若问题专指光环效应，应调用对应概念与证据，不把两个术语互换。
 source_book: 外部原始论文：Solomon E. Asch (1946), “Forming Impressions of Personality”；1952年《社会心理学》仅作相关理论背景，不将该实验直接归入该书
-source_chapter: 《社会心理学》（1952）相关讨论；原始实验核验依据为 Asch, “Forming Impressions of Personality”（1946），Journal of Abnormal and Social Psychology, 41(3), 258–290
+source_chapter: 非《社会心理学》（1952）书内章节定位；原始研究为Asch, “Forming Impressions of Personality”（1946），Journal of Abnormal and Social Psychology, 41(3), 258–290
 tags: [impression, halo, evaluation, interview, judgment]
 related_skills: [cangjie-m233-social-field-reading, cangjie-m233-prestige-effect-check, cangjie-m233-lab-to-life-guard]
 ---
