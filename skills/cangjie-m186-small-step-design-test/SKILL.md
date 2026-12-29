@@ -5,7 +5,7 @@ description: |
 source_book: 《超越自由与尊严》 B.F.斯金纳
 source_chapter: 第3节「认知迁移建构」·模型五「把'文化设计'改成'小步试验'」；第7节 具名反方（波普尔）；第5节 张力五（科学与政治的混淆）；第8节 路线C
 tags: [cultural-design, incrementalism, popper, pilot, reversibility]
-related_skills: [cangjie-m186-countercontrol-preflight, cangjie-m186-freedom-exit-cost-map, cangjie-m186-claim-evidence-layering, cangjie-m186-abc-functional-analysis]
+related_skills: [cangjie-m186-countercontrol-preflight, cangjie-m186-freedom-exit-cost-map, cangjie-m186-claim-evidence-layering, cangjie-m186-abc-functional-analysis, cangjie-m186-punishment-redesign]
 ---
 
 # 小步试验：把任何「蓝图式改造」降级为可撤回的实验
