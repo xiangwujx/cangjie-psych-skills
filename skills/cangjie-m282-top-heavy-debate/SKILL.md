@@ -164,7 +164,7 @@ related_skills: [cangjie-m282-conspec-conlern-relay, cangjie-m282-method-questio
 
 - contrasts-with: cangjie-m282-conspec-conlern-relay
 - audited-by: cangjie-m282-evidence-level-discipline
-- uses-behavioral-methods: cangjie-m282-method-question-pairing
+- uses-behavioral-methods: cangjie-m282-method-question-pairing（用行为操控和注视测量区分面孔特异性与一般结构偏向）
 - related-to: cangjie-m282-erp-component-caution
 
 ## 审计信息
