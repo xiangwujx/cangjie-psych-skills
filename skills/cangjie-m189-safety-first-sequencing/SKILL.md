@@ -115,6 +115,8 @@ related_skills: [cangjie-m189-three-stage-recovery-compass, cangjie-m189-fragmen
 - composes-with: `cangjie-m189-three-stage-recovery-compass`（过关后做阶段定位）
 - contrasts-with: `cangjie-m189-fragmented-memory-narrative`（先决条件 vs 叙事技术）
 - contrasts-with: `cangjie-m189-vicarious-trauma-support-check`（幸存者安全 vs 助人者负荷）
+- composes-with: `cangjie-m189-disempowerment-disconnection-map`（先识别失权与失联，再确定安全优先级）
+- composes-with: `cangjie-m189-empowerment-author-check`（安全处置同时保护当事人的选择权与决定权）
 
 ## 审计信息
 
