@@ -104,6 +104,7 @@ related_skills: [cangjie-m277-behavior-situation-personality-equation, cangjie-m
 
 - composes-with: `cangjie-m277-behavior-situation-personality-equation`
 - composes-with: `cangjie-m277-trait-state-role-context`
+- composes-with: `cangjie-m277-trait-taxonomy`（研究设计选择需要先明确特质构念及其操作化层级）
 
 ## 审计信息
 - **版本校正**：本卡对应 *The Scientific Analysis of Personality*（1965），不是1957年 *Personality and Motivation: Structure and Measurement*。
