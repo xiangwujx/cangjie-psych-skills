@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-structural-couplin
 
 # 自创生的社会系统扩展：区分生物学原义、社会现象与理论迁移
 
-## R — 原著依据与外部争论 (Reading)
+## R — 原文 (Reading)
+
+> 本节定位：原著依据与外部争论
 
 Maturana与Varela在西班牙语第VIII章“社会现象”中讨论由生命体反复互动形成的社会耦合。社会现象的基础是参与者在互动网络中满足各自的个体生活过程，形成行为协调和第三阶单位（unidades de tercer orden）。这并不自动意味着社会本身就是一个新的分子自创生单位。
 
@@ -44,7 +46,9 @@ Maturana与Varela在西班牙语第VIII章“社会现象”中讨论由生命�
 
 概念迁移必须说明映射规则。词语相同不意味着组织机制相同；社会系统“再生产沟通”与细胞代谢“生产组分”需要分别论证，不能只凭都使用“自我再生产”一词就视为同一机制。
 
-## A1 — 外部理论案例 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+> 本节定位：外部理论案例
 
 ### 案例：Maturana与Varela的第三阶社会单位（1984, Chapter VIII）
 
