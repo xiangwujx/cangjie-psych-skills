@@ -3,7 +3,7 @@ name: cangjie-m240-terminology-time-slice
 description: |
   当你要引用一个理论概念、判断某个说法是否"回到了原意"、或发现有人把后期术语安在早期文本上时使用：先给概念做年代切片——①该词首次正式提出的年份与文本②本书成书时该词是否已存在③后世框架能否回溯使用；把每个术语标成"原书已有"／"同期他人已有"／"后期才成形"，引用时按年代写清"这是某年之后的框架"。语言信号：「他在这本书里就提出了偏执—分裂位」「这本书的核心就是容器—被容纳」「用现代术语解释古人就行」「反正意思差不多」。适用于学术引用与论文写作、教材与讲义编写、心理学与哲学史梳理、给概念建年代索引、评审"某人是首创"的断言；不适用于通俗科普的比喻性借用（那时注明"类比"即可），也不能因为术语后出就否定其解释价值——限制的是归属与年代，不是洞见。英文触发：terminology time slicing。
 source_book: 《儿童精神分析》 梅兰妮·克莱因
-source_chapter: 合规说明（术语时序）；第 3 节模型 3 括注；第 8 节线 1
+source_chapter: 1932 first-edition body text versus Preface to the Third Edition (1948), pp.11–13 in the 1960 English edition; Klein’s 1935 and 1946 papers for later position terminology
 tags: [terminology, history, citation, concepts, method]
 related_skills: [cangjie-m240-backward-inference-guard, cangjie-m240-split-all-good-all-bad, cangjie-m240-interpretation-validity-guard]
 ---
@@ -12,13 +12,13 @@ related_skills: [cangjie-m240-backward-inference-guard, cangjie-m240-split-all-g
 
 ## R — 原文 (Reading)
 
-> **术语时序：**凡涉及"位态"（position），一律标明为 **1935/1946 年后的框架，不回溯入 1932 年文本**。（合规说明）
+> **版本层次**：本轮可读的英文PDF为1960年Evergreen edition，包含Klein于1948年撰写的“Preface to the Third Edition”。该序言明确使用“paranoid position”和“depressive position”，并回顾其理论修订（pp.11–13）。
 >
-> 克莱因的"偏执—分裂位态/抑郁位态"术语是 1935、1946 年论文才正式提出的，**1932 年本书尚无"位态"一词**；本解析严格区分"书中已有的分裂与迫害焦虑"与"后来才有的位态框架"。（合规说明）
+> **1932年正文与后期序言必须区分**：不能笼统说“这本书完全没有位态术语”；准确说法是，1932年第一版正文早于后续位态理论，而1960年所据版本附有1948年第三版序言，已纳入后期术语。
 >
-> 线 1（理论内部）：克莱因《对精神分裂样机制的贡献》（1946）与《哀悼与抑郁位态》（1935/1940）→ 位态理论正式成形。（第 8 节）
+> **后续理论来源**：depressive position见Klein 1935年论文；paranoid-schizoid position的成熟表述见Klein 1946年论文。引用时分别标注文献年份，不把它们回溯成1932年正文的原始概念。
 
-— 合规说明；第 3 节；第 8 节
+— 1960 English edition, Preface to the Third Edition (1948), pp.11–13；Klein 1935, 1946
 
 ---
 
@@ -49,11 +49,11 @@ related_skills: [cangjie-m240-backward-inference-guard, cangjie-m240-split-all-g
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：位态的时序（合规说明）
-- **问题**：能否说本书提出"偏执—分裂位"。
-- **方法论的使用**：查该词正式提出年份（1935／1946）。
-- **结论**：1932 年本书无此词。
-- **结果**：全篇严格区分现象与框架。
+### 案例 1：位态术语的文本时序
+- **问题**：能否将“偏执—分裂位态／抑郁位态”归入1932年正文。
+- **方法论的使用**：分别核对1932年正文、1948年第三版序言及1935、1946年论文。
+- **结论**：1960年英文版含有1948年序言，因此版本中确实出现后期位态术语；不能把它误作1932年正文的原始表述。
+- **结果**：所有引用均标注文献年代与文本层次。
 
 ### 案例 2：延伸线的分层（第 8 节线 1）
 - **问题**："分裂"如何从描述升级为发展序列。
