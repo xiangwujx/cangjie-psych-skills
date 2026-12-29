@@ -2,7 +2,7 @@
 name: cangjie-m234-falsifiable-history-claim
 description: |
   当你写完历史解释、趋势判断或因果结论，准备提交前使用：把主张限定到对象、时段和材料范围，写出什么新史料或反例会迫使你改判。这里的“可反驳”是历史证据纪律，不等同于把Popper的科学理论标准机械套用于史学。适用于研究结论、综述、复盘和政策历史论证；不适用于纯描述记录，也不能把命题缩到毫无内容。英文触发：evidence-responsive historical claim / what would change my mind.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
 source_chapter: Chapter 1, “The Nature of Scientific Change,” pp.14–17 (Popper and falsification); historical-claim procedure is an application extension
 tags: [falsifiability, argument, writing, claim, rigor]
 related_skills: [cangjie-m234-mythical-revolution-test, cangjie-m234-attribution-matrix, cangjie-m234-historiography-four-questions]
@@ -122,7 +122,7 @@ related_skills: [cangjie-m234-mythical-revolution-test, cangjie-m234-attribution
 
 ## 审计信息
 
-- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2013（英文原版）。
+- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2012, ISBN 9780132438490（英文原版）；2013年西班牙语版为授权译本。
 - **本轮正文核验范围**：章节标题与页码以英文第7版为基准；具体段落定位使用同版授权西班牙语译本辅助核对。当前未取得英文原版全书正文，因此不宣称完成英文原文逐页核验。
 - **来源归属规则**：原著明确论述与本Skill的蒸馏者操作化已分开标注；本卡步骤和应用案例不得反向归为Leahey原文流程。
 - **原蒸馏来源记录**：此前记录为《心理学史》SY.md；本轮未独立回读该源文件，故不以其内部章节编号作为原著定位。
