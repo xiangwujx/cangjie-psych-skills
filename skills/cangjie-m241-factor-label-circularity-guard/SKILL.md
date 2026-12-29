@@ -139,6 +139,8 @@ related_skills: [cangjie-m241-extensional-intensional-split, cangjie-m241-discov
 - composes-with: `cangjie-m241-dimension-over-type`（表达结构）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 5.2 节弱点二原文；第 3.4 节因素与实体关系；第 7.4 节"区分发现与辩护"；第 7.1 节问卷版本）／V2 ✓（可外推至分群命名、因子报告、标签体系、复盘定性、诊断命名）／V3 ✓（「名字是你起的」，与"数据自己会说话"的分析直觉相反）
-- **来源文件**：汉斯·艾森克《人格的维度》LY.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **三重验证**：V1 ✓（Chapter II §3 pp.45–50：神经质命名风险、P中性符号及作者仍并用P与neuroticism；Chapter I §4 pp.17–18：概念性质）／V2 ✓（将原著方法迁移到数据审查、测量设计、指标治理或人群推广等明确场景，并标明迁移边界）／V3 ✓（保留原著中反直觉的限制：因素不是因果实体、样本外推有限、命名不能替代定义、概括层级越高具体预测越弱等；各卡按自身主题选取）
+- **来源文件**：H. J. Eysenck, *Dimensions of Personality* (London: Kegan Paul, Trench, Trübner, 1947). 核验文本：1998 Transaction Publishers再版全文PDF（含作者新增的Transaction Edition Introduction）；正文页码按原书印刷页码，1998年新增序言单独标识。<https://hanseysenck.com/wp-content/uploads/2019/12/1947_eysenck_-_dimensions_of_personality_transaction_pub.pdf>
+- **来源边界**：LY.md解析稿仅作旧版导航，不作为原著证据；1932/1947等原著主张与1998作者回顾、后期研究史及蒸馏者方法分别标注。
+- **蒸馏时间**：2026-12-29
