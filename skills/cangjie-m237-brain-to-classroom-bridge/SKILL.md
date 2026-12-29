@@ -3,7 +3,7 @@ name: cangjie-m237-brain-to-classroom-bridge
 description: |
   当有人用"脑科学证明应该这样教"来推一套课程、教具或政策，而你要判断这套论证有没有跳过环节时使用：检查五段桥是否齐全——①神经机制提出约束②行为模型给出可操作表征③教学干预比较方案④课堂实施检验可行性⑤学习与保持结果决定价值；任何跳过中间环节的"因为某脑区，所以某课程"，都算未完成论证。语言信号：「基于脑科学的学习法」「激活某个脑区所以要用这种方法」「脑科学研究表明孩子应该……」「有科学依据的课程」。适用于选购课程与教具、评审教育方案、回应家长与领导、写教育产品说明；不适用于纯机制研究（不需要教学结论），也不能反过来用"不能直接推"否定脑科学对教育的纠错价值——它能排除错误心智模型，只是不能独自决定课时与教材。英文触发：from brain to classroom。
 source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
-source_chapter: 第 7.6 节（Bowers 批评与迁移纪律）；第 4.6 节
+source_chapter: Dehaene (2009) Chapter 5 “Learning to Read”中“From Neuroscience to Education”及Conclusion “The Future of Reading”；外部批评：Bowers (2016), “The Practical and Principled Problems with Educational Neuroscience,” Psychological Review, 123(5), 600–612, DOI 10.1037/rev0000025
 tags: [education, inference, policy, critique, evidence]
 related_skills: [cangjie-m237-intervention-three-layer-test, cangjie-m237-evidence-layer-tagging, cangjie-m237-necessary-not-sufficient-node]
 ---
@@ -12,13 +12,13 @@ related_skills: [cangjie-m237-intervention-three-layer-test, cangjie-m237-eviden
 
 ## R — 原文 (Reading)
 
-> Bowers 指出教育神经科学面临实践与原则难题：**行为证据往往足以评价教学**，神经影像若不能产生不同的教育预测，就可能只增加「科学感」；从脑机制跨到课堂教学需要额外因果与实施证据。该批评不是反对神经科学，而是反对**推断捷径**。
+> Dehaene在第5章讨论阅读神经科学如何与教育发生联系，并强调神经科学不能直接替代教学设计。外部批评者Bowers（2016）进一步指出教育神经科学的实践与原则难题：**行为证据往往足以评价教学**，神经影像若不能产生不同的教育预测，就可能只增加「科学感」；从脑机制跨到课堂教学需要额外因果与实施证据。该批评不是反对神经科学，而是反对**推断捷径**。
 >
-> 迁移纪律：「**神经机制提出约束→行为模型给出可操作表征→教学干预比较方案→课堂实施检验可行性→学习与保持结果决定价值**」。这是本Skill将章节论点整理成的审查链，不是迪昂提出的固定五阶段教学模型。若教学方案已有直接、可靠的行为干预证据，不必为了证明它有效而强求脑机制；只有当宣传者用脑机制推导课程时，才要求补足相应推断环节。（第7.6节）
+> 迁移纪律：「**神经机制提出约束→行为模型给出可操作表征→教学干预比较方案→课堂实施检验可行性→学习与保持结果决定价值**」。这是本Skill综合Dehaene的教育讨论与Bowers（2016）批评整理出的审查链，不是迪昂或Bowers提出的固定五阶段教学模型。若教学方案已有直接、可靠的行为干预证据，不必为了证明它有效而强求脑机制；只有当宣传者用脑机制推导课程时，才要求补足相应推断环节。（Dehaene, 2009, Chapter 5及Conclusion；Bowers, 2016）
 >
 > 本书最适合改变教育者的**概念**，而非直接发教材。（第 7.6 节）
 
-— 第 7.6 节
+— Dehaene (2009), Chapter 5 and Conclusion; Bowers (2016)
 
 ---
 
@@ -52,7 +52,7 @@ related_skills: [cangjie-m237-intervention-three-layer-test, cangjie-m237-eviden
 - **结论**：脑变化无学习结果则不足以证明教育价值。
 - **结果**：审查清单成形。
 
-### 案例 2：本书的自我定位（第 7.6 节）
+### 案例 2：本书的自我定位（Conclusion, “The Future of Reading”）
 - **问题**：这本书该改变什么。
 - **方法论的使用**：区分概念纠错与教材处方。
 - **结论**：改变概念，不发教材。
