@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-three-channels-cbt, cangjie-m272-four-pairs-emotio
 
 # 半对的疗法，比错的更危险
 
-## R — 蒸馏者自建的误用风险清单
+## R — 原文 (Reading)
+
+**本节来源说明：** 蒸馏者自建的误用风险清单
 
 本卡把REBT实践中可能出现的片面使用方式归纳为检查项：只做认知质疑而忽略情绪和行为练习；只讲道理而不形成可执行的新信念；把健康负性情绪一概当作病态；将强硬辩论误作治疗本身。这些风险与原著 **Chapter 3: Theory**、**Chapter 4: The Therapy Process** 的理论和技术有关，但“半套REBT”不是已核实的原著正式分类。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m272-three-channels-cbt, cangjie-m272-four-pairs-emotio
 
 ---
 
-## A1 — 误用检查示例（后设综合，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 误用检查示例（后设综合，非原著案例）
 
 ### 示例：把驳斥当成与人争辩
 - **表现**：咨询者不断指出来访者哪里不合理，却没有帮助其形成可接受的新信念或尝试新行为。
