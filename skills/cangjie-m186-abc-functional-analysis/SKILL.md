@@ -119,6 +119,7 @@ related_skills: [cangjie-m186-punishment-redesign, cangjie-m186-countercontrol-p
 - audited-by: `cangjie-m186-countercontrol-preflight`（上线前做反控制扫描）
 - contrasts-with: `cangjie-m186-credit-dignity-check`（问题行为看条件 vs 赞扬看条件）
 - audited-by: `cangjie-m186-claim-evidence-layering`（查「行为即相倚」的证据层级）
+- composes-with: `cangjie-m186-small-step-design-test`（把行为功能分析所得的最小改动转成可撤回试验）
 
 ## 审计信息
 
