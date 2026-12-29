@@ -52,23 +52,23 @@ Dehaene强调数学热情与长期学习的关系，但不把热情视为天赋�
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 判断孩子是否有某方面"天赋"。
-2. 团队里有人说"这个人学不来"。
-3. 学习者自认数学没有天赋，或将数学成就完全归因于天赋。
-4. 设计高强度训练（竞赛、艺考、专业训练）。
-5. 分析数学高成就者的学习投入与策略。
+1. 孩子在数学上表现突出，家长想判断“天赋”来自哪里。
+2. 学生被评价为“数学不适合他”，但仍有兴趣。
+3. 学习者投入很多时间，进步却停滞。
+4. 设计数学竞赛或高阶数学训练。
+5. 分析数学天才与计算神童的成长经历。
 
 ### 语言信号（出现这些就应激活）
 
-- 「天生就是这块料」「我们学不来」「天才和普通人不一样」「这个没法教」
-- 「他就是脑子快」
-- 英文：when passion produces talent
+- 「天生就是数学这块料」「数学没有天赋」「练了很久还是没进步」
+- 「他对数字特别着迷」
+- 英文：passion for mathematics / mathematical talent
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m236-two-component-split` 的区别：那张判断成分古老与否，本 skill 拆"天才"这一标签。
-- 与 `cangjie-m236-intuition-before-symbol-order` 的区别：那张排教学顺序，本 skill 排投入与策略。
-- 与 `cangjie-m236-number-sense-foundation` 的区别：那张看底座，本 skill 看上层如何练成。
+- 与 `cangjie-m236-two-component-split` 的区别：那张分析近似数感与精确算术，本Skill分析兴趣、投入和策略如何支持数学发展。
+- 与 `cangjie-m236-intuition-before-symbol-order` 的区别：那张排教学组织，本Skill分析学习者的长期投入与动力。
+- 与 `cangjie-m236-number-sense-foundation` 的区别：那张看认知基础，本Skill看数学能力的发展条件。
 
 ---
 
