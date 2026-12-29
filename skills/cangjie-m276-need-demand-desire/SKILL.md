@@ -1,7 +1,7 @@
 ---
 name: cangjie-m276-need-demand-desire
 description: |
-  一项要求被满足后仍不断出现新的保证、承诺或确认，双方把所有问题都当成可直接满足的需求。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
+  当一项要求被满足后仍不断出现新的保证、承诺或确认，或双方把关系问题都当成可直接满足的需求时使用。语言信号：「为什么满足要求后仍不够」「需要、要求和欲望如何区分」。适用于拉康主体理论与关系沟通分析；不把理论区分直接当作对他人动机的诊断。英文触发：need demand desire; desire of the Other; Lacanian subject.
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: Subversion du sujet et dialectique du désir dans l'inconscient freudien (1960)；La direction de la cure et les principes de son pouvoir (1958)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
