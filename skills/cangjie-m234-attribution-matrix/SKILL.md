@@ -100,6 +100,10 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 
 ---
 
+### 最终交付
+
+形成一份归因矩阵：行动者理由、个人因素、社会条件、反事实测试、各项证据权重，以及什么新证据会改变当前归因。
+
 ## B — 边界与失效风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
