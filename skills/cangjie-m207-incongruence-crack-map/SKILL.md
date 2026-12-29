@@ -109,6 +109,8 @@ related_skills: [cangjie-m207-threat-lowering-five-steps, cangjie-m207-internal-
 
 - part-of: `cangjie-m207-threat-lowering-five-steps`（对应步骤 3 找裂缝）
 - composes-with: `cangjie-m207-internal-reference-check`（先还参照系，再定位裂缝）
+- composes-with: `cangjie-m207-verbatim-coding-audit`（用当事人原话定位自我概念与经验之间的裂缝）
+- composes-with: `cangjie-m207-relationship-sufficiency-boundary`（解释不一致时需检查关系条件是否足以支持表达）
 
 ## 审计信息
 
