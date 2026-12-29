@@ -31,7 +31,7 @@ related_skills: [cangjie-m273-memory-as-index-not-evidence, cangjie-m273-emotion
 | 结局是什么 | 策略 |
 
 两条纪律：
-- **不追问真假**。
+- **不把访谈当作事实取证，也不暗示回忆内容**。
 - **单一记忆不下结论**。
 
 ---
@@ -53,7 +53,7 @@ related_skills: [cangjie-m273-memory-as-index-not-evidence, cangjie-m273-emotion
 
 1. 咨询与教练开场。
 2. 团队一对一深聊。
-3. 招聘终面观察。
+3. 自我探索与写作中的非诊断性访谈。
 4. 亲子沟通"你小时候"。
 5. 自我探索与写作。
 
