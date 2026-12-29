@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-death-helplessness-speculation-boundary, cangjie-m
 
 【转述·推断】作者主张从动物和简单过程理解复杂人类现象，但同时需要检验行为、生理、病因、治疗和预防等多个层面的相似性。
 
-— 原著锚点：Preface；Chapter 3: Experimental Studies；Chapter 5: Ground rules。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：Preface；Chapter 3: Experimental Studies；Chapter 5: Ground rules；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m278-death-helplessness-speculation-boundary, cangjie-m
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Preface；Chapter 3: Experimental Studies；Chapter 5: Ground rules。；正文转述已对照1975年英文全文转录）／V2 ✓（阅读动物实验时，先写出物种、任务、刺激、反应和结果；再寻找人类实验、临床观察及干预研究的独立证据。缺少跨层证据时只说“提供模型线索”。）／V3 ✓（反直觉判据：作者的实验和临床桥接计划具有开创性，但部分结论在当代需要复核。物种间神经、生理、学习和社会环境差异可能使相似行为对应不同机制。）。
+- **三重验证**：V1 ✓（Preface；Chapter 3: Experimental Studies；Chapter 5: Ground rules；正文转述已对照1975年英文全文转录）／V2 ✓（阅读动物实验时，先写出物种、任务、刺激、反应和结果；再寻找人类实验、临床观察及干预研究的独立证据。缺少跨层证据时只说“提供模型线索”。）／V3 ✓（反直觉判据：作者的实验和临床桥接计划具有开创性，但部分结论在当代需要复核。物种间神经、生理、学习和社会环境差异可能使相似行为对应不同机制。）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
