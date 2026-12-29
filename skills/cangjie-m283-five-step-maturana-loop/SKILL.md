@@ -85,6 +85,7 @@ Maturana与Varela在《知识之树》中讨论认识者、生命组织、结构
 - cangjie-m283-organization-vs-structure：提供组织／结构概念区分；本卡在第2步调用。
 - cangjie-m283-trigger-not-instruct：解释扰动与变化的关系；本卡在第3步调用。
 - cangjie-m283-observer-logical-accounting：将观察者纳入描述；本卡在第1、5步调用。
+- 与跨书M284 `five-step-1980-loop` 的区别：本卡是跨主题的Maturana—Varela理论分析流程，涵盖观察者、结构耦合、扰动和生成性解释；若任务是对一个具体系统作严格自创生组织判定，优先用M284。
 
 ## E — 可执行步骤 (Execution)
 
