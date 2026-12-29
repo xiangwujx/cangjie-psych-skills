@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-razor-edge, cangjie-m283-communication-no-transmis
 
 # 三类常见误读：补回被省略的限定条件
 
-## R — 原著依据与方法归属 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据与方法归属 (Reading)
 
 《知识之树》中的“带来世界”、沟通中的行为协调和自然漂变等概念，常被二手转述压缩成过度简单的口号。本卡整理三类常见误读，帮助读者恢复原著论证中的限定条件。
 
@@ -31,7 +33,9 @@ related_skills: [cangjie-m283-razor-edge, cangjie-m283-communication-no-transmis
 - 不把“解释更复杂”当作自动正确；每个限定都需要文本和理论支持。
 - 不把三类清单当作穷尽全部争论的分类。
 
-## A1 — 原著主题的对照 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著主题的对照 (Past Application)
 
 ### 案例 1：“带来世界”与相对主义（Chapter I、VI、IX）
 
