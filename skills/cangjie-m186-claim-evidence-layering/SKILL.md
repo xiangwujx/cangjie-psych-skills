@@ -5,7 +5,7 @@ description: |
 source_book: 《超越自由与尊严》 B.F.斯金纳
 source_chapter: 第4节「解析本书方法论」·三层证据与两处技术性缺陷；第2节「总纲与学术坐标」·七个命题；第5节「全书框架与论证结构审计」；第7节「理性批判反思」
 tags: [critical-reading, evidence-audit, falsifiability, is-ought, rhetoric]
-related_skills: [cangjie-m186-small-step-design-test, cangjie-m186-credit-dignity-check, cangjie-m186-freedom-exit-cost-map]
+related_skills: [cangjie-m186-small-step-design-test, cangjie-m186-credit-dignity-check, cangjie-m186-freedom-exit-cost-map, cangjie-m186-abc-functional-analysis, cangjie-m186-punishment-redesign]
 ---
 
 # 命题分层：把「一句断言」拆回证据层级，不准跨层借力
