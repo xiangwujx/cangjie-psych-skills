@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-cross-leve
 
 # 脑发展研究前提审计：把隐含假设变成可检验问题
 
-## R — 方法依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 方法依据 (Reading)
 
 脑发展研究经常从脑活动、结构变化、损伤表现、年龄差异或训练结果推断功能机制。每一步推断都依赖研究设计、测量方式、样本结构和理论前提。
 
@@ -34,7 +36,9 @@ related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-cross-leve
 - 前提未成立时，应降低结论强度，而不是自动否定整项研究。
 - 相关、选择性、必要性和因果是不同主张，需要不同证据。
 
-## A1 — 应用示例 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 应用示例 (Past Application)
 
 ### 案例：脑区激活与功能特异性
 
