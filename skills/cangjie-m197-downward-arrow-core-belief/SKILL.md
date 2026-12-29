@@ -113,6 +113,8 @@ related_skills: [cangjie-m197-fact-interpretation-split, cangjie-m197-negative-t
 
 - contrasts-with: `cangjie-m197-negative-triad-location`（按深度 vs 按内容域定位）
 - audited-by: `cangjie-m197-adversity-first-triage`（挖根前预检真实逆境）
+- composes-with: `cangjie-m197-fact-interpretation-split`（向下追问时持续区分事实、解释与核心信念）
+- composes-with: `cangjie-m197-behavioral-experiment-design`（核心信念形成后，用行为实验检验其预测）
 
 ## 审计信息
 
