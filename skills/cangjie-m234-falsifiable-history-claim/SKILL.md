@@ -96,6 +96,10 @@ related_skills: [cangjie-m234-mythical-revolution-test, cangjie-m234-attribution
 
 ---
 
+### 最终交付
+
+形成一份历史主张审查单：限定后的主张、对象与时段、支持证据、可能反证、检索位置、改判条件及尚未解决的不确定性。
+
 ## B — 边界与失效风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
