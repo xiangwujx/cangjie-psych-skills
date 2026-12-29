@@ -154,16 +154,16 @@ related_skills: [cangjie-m282-cross-level-transfer, cangjie-m282-premise-audit-b
 - composes-with: cangjie-m282-premise-audit-brain-development
 - uses-methods: cangjie-m282-method-question-pairing（以研究问题和结论权限匹配证据设计）
 - updates-with: cangjie-m282-textbook-edition-awareness（用版次与时间边界追踪证据是否已更新）
-- audits: cangjie-m282-adult-vs-infant-plasticity
-- audits: cangjie-m282-conspec-conlern-relay
-- audits: cangjie-m282-atypical-developmental-trajectory
-- audits: cangjie-m282-education-neuroscience-translation-boundary
-- audits: cangjie-m282-erp-component-caution
-- audits: cangjie-m282-new-evidence-catchup
-- audits: cangjie-m282-neuroconstructivism-multi-level
-- audits: cangjie-m282-plastic-reallocation
-- audits: cangjie-m282-three-views-triage
-- audits: cangjie-m282-top-heavy-debate
+- audits: cangjie-m282-adult-vs-infant-plasticity（核查成人与婴儿可塑性结论的证据等级与年龄外推）
+- audits: cangjie-m282-conspec-conlern-relay（核查双过程模型的经验支持与理论推断是否分层）
+- audits: cangjie-m282-atypical-developmental-trajectory（核查非典型发展轨迹解释是否超出已有证据）
+- audits: cangjie-m282-education-neuroscience-translation-boundary（核查神经科学证据转为教育建议时是否跨越证据等级）
+- audits: cangjie-m282-erp-component-caution（核查ERP成分是否被直接当作心理机制证据）
+- audits: cangjie-m282-new-evidence-catchup（核查旧教材结论是否需要依据新研究更新）
+- audits: cangjie-m282-neuroconstructivism-multi-level（核查多层建构论是否有跨层证据支撑）
+- audits: cangjie-m282-plastic-reallocation（核查可塑性重分配的结论是否与实验证据相称）
+- audits: cangjie-m282-three-views-triage（核查不同理论观点的证据强度是否被混为一谈）
+- audits: cangjie-m282-top-heavy-debate（核查自上而下解释的证据是否被过度推广）
 
 ## 审计信息
 
