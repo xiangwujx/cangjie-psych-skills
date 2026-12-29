@@ -58,7 +58,7 @@ related_skills: [cangjie-m238-concept-attribution-audit, cangjie-m238-metaphor-a
 - **结论**：1957年Davis阶梯式直角三角图；1960年McDermid等边金字塔图。
 - **结果**：区分马斯洛的需要层次理论与后人制作、用于管理传播的几何图像。
 
-### 案例 2：双防的成立（Introduction；作者官网“帆船隐喻”节选）
+### 案例 2：区分图像与层级序列（Introduction；作者官网“帆船隐喻”节选）
 - **问题**：能否说"金字塔是骗局"。
 - **方法论的使用**：分开图像与层级序列。
 - **结论**：序列确为马斯洛所设。
