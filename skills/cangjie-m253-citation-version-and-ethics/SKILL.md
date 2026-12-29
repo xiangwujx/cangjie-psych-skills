@@ -71,6 +71,7 @@ related_skills: [cangjie-m253-universal-claim-bet-vs-evidence, cangjie-m253-decl
 - 与 `cangjie-m253-universal-claim-bet-vs-evidence` 的区别：那张审承诺强弱。
 - 与 `cangjie-m253-declaration-style-audit` 的区别：那张审文体。
 - 与 `cangjie-m253-reduction-skip-chain` 的区别：那张审论证缺口。
+- 与跨书M255 `citation-version-title-disambiguation` 的区别：M255先确认书名、原作身份、译名与版本对应；本卡在对象已定位后，进一步核查具体引文的版次页码、转述链和实验伦理。引用外国著作时可先用M255定书目，再用本卡核句与实验来源。
 
 ---
 
