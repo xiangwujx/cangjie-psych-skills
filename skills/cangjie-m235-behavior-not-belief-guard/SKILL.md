@@ -1,7 +1,7 @@
 ---
 name: cangjie-m235-behavior-not-belief-guard
 description: |
-  当你准备从服从行为推断被试信念，或把实验结果推广成普遍人性结论时使用：区分行为记录、当事人对实验真实性的信念、独立访谈与后续档案解释；再审查样本和情境外推。Milgram问卷表格的百分比方向容易误读，必须区分总体分布与服从者子样本；外部研究也对信念与服从关系提出再分析。适用于研究引用、实验效度评估和论文讨论；不适用于把方法争议当作否定全部局部实验结果的理由。英文触发：behavior versus belief / believability / demand characteristics.
+  当你准备从服从行为推断被试信念，或把实验结果推广成普遍人性结论时使用：区分行为记录、当事人对实验真实性的信念、独立访谈与后续档案解释；再审查样本和情境外推。Milgram问卷表格的百分比方向容易误读，必须区分总体分布与服从者子样本；外部研究也对信念与服从关系提出再分析。适用于研究引用、实验效度评估和论文讨论；不适用于把方法争议当作否定全部局部实验结果的理由。语言信号：「行为记录能否证明被试相信」「如何区分行为与信念」「实验结果能否推广」；英文触发：behavior versus belief / believability / demand characteristics.
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 14 “Problems of Method,” pp.169–178; external discussion: Orne & Holland (1968); Perry (2013); Perry, Brannigan, Wanner & Stam (2020), *Social Psychology Quarterly*, 83(1), 88–106, DOI: 10.1177/0190272519861952; Doris, Niemi & Machery (2024), *Philosophia Scientiae*, 28(2), 53–89, DOI: 10.4000/11pu1
 tags: [method, inference, validity, evidence, critique]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-
 
 # 行为不等于信念，场景不等于人性
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Milgram在第14章回应三类常见质疑：样本是否特殊、被试是否相信自己正在给学习者施加痛苦电击、实验室结果能否推广到更广泛的社会情境（pp.169–178）。
 >
@@ -43,7 +45,9 @@ related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-
 
 ---
 
-## A1 — 原著回应与外部争论 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著回应与外部争论 (Source & Application)
 
 ### 原著数据：Milgram的信念问卷
 - **文本位置**：第14章，pp.171–174，Table 7。
@@ -106,7 +110,7 @@ related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-
 
 形成一份行为—信念证据表：行为指标、信念测量、原著表7分母、外部研究分析口径、争议和有限结论。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 用“被试可能不相信”直接否定所有服从结果。
@@ -126,6 +130,13 @@ related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-
 - M233实验外推边界检查研究结果能否推广到现实情境；本卡检查服从行为是否代表被试相信实验真实。两者分别处理外部效度与信念测量。
 
 ---
+
+
+## 相关 skills
+
+- composes-with: `cangjie-m235-one-factor-variant-design`（实验条件比较需与被试信念测量分开，避免把设计变化当作信念证据。）
+- composes-with: `cangjie-m235-structure-explain-not-excuse`（解释实验行为时需区分行为记录、情境机制与责任判断。）
+- composes-with: `cangjie-m235-obedience-three-dimensions`（情境维度可解释行为差异，但不能单独证明被试相信实验情境真实。）
 
 ## 审计信息
 
