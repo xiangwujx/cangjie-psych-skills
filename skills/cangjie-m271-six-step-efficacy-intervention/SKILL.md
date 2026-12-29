@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-three-dimensi
 
 # 六步效能干预：任务—测量—来源—诊断—行动—复核
 
-## R — 蒸馏者自建的效能干预流程
+## R — 原文 (Reading)
+
+**本节来源说明：** 蒸馏者自建的效能干预流程
 
 本卡的“六步效能干预”是蒸馏者把Bandura关于效能信念结构、四类信息来源及中介过程综合后建立的操作流程，不是原著中可直接核实的六步或五步程序。
 
@@ -35,7 +37,9 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-three-dimensi
 
 ---
 
-## A1 — 自建干预示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 自建干预示例（非原著案例）
 
 ### 示例：帮助教师提高课堂管理效能
 - **定任务**：明确要执行的课堂管理行为。
