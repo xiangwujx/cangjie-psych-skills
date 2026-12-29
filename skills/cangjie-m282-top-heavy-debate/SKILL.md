@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-conspec-conlern-relay, cangjie-m282-method-questio
 
 # 新生儿面孔偏好与上重原则：检验特异线索和一般视觉偏向
 
-## R — 外部研究依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 外部研究依据 (Reading)
 
 “上重偏向”（top-heavy bias）提出，新生儿对某些面孔样刺激的偏好，可能部分来自一般视觉结构特征：刺激上半部的元素多于下半部。它是解释新生儿早期定向的一种竞争假说，不能直接等同于成熟的面孔识别机制。
 
@@ -51,7 +53,9 @@ related_skills: [cangjie-m282-conspec-conlern-relay, cangjie-m282-method-questio
 - 发展阶段、刺激类型和任务条件可能改变结果。
 - “偏好面孔样刺激”不等于已经具备成熟的面孔识别、个体身份识别或社会理解能力。
 
-## A1 — 外部研究案例 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 外部研究案例 (Past Application)
 
 ### 案例 1：上下元素分布操控（Turati et al., 2002）
 
