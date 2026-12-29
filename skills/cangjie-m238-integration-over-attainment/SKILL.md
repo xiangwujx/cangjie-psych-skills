@@ -88,6 +88,8 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-hull-leak-inspect
 
 ## E — 可执行步骤 (Execution)
 
+> 以下步骤是本Skill对原著思想的操作化整理，属于蒸馏者设计的执行流程；除非另有明确原著引文，不应表述为Kaufman规定的标准程序、量表或固定剂量。
+
 1. **列块**：列出要评估的组成部分（可从 6 个需要起步，也可按对象调整；数量不是认知容量阈值）。
    - 完成标准：一份清单。
 2. **只描述不打分**：每块一句现状。
