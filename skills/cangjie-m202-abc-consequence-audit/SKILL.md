@@ -114,7 +114,7 @@ related_skills: [cangjie-m202-reinforcer-audit, cangjie-m202-shaping-successive-
 ## 相关 skills
 
 - composes-with: `cangjie-m202-reinforcer-audit`（ABC 后果表为强化物识别提供输入，后者深化第③步）
-- part-of: `cangjie-m202-shaping-successive-approximation`（ABC 是五步流程第②步）
+- composes-with: `cangjie-m202-shaping-successive-approximation`（ABC 基线与塑造方案衔接，提供行为及后果基线）
 - composes-with: `cangjie-m202-extinction-discipline`（消退须先有 ABC 基线）
 ---
 
