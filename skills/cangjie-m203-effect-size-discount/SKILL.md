@@ -110,6 +110,7 @@ related_skills: [cangjie-m203-peterson-explanatory-style-three-dimensions, cangj
 - audited-by: `cangjie-m203-signature-strengths-use`（VIA 非定论）
 - audited-by: `cangjie-m203-peterson-explanatory-style-three-dimensions`（归因训练折扣）
 - composes-with: `cangjie-m203-enabling-institution-check`（制度层证据）
+- related-to: `cangjie-m203-pleasure-engagement-meaning`（解释幸福感效应量时，需说明测量对应愉悦、投入还是意义）
 
 ## 审计信息
 
