@@ -10,7 +10,9 @@ related_skills: [cangjie-m235-obedience-three-dimensions, cangjie-m235-just-foll
 
 # 距离效应：让后果落到一个人身上
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Milgram在第4章系统比较受害者距离的四个条件：Remote-Feedback（远程，学习者不可见、听不到其声音；但在300伏时会敲墙示意）、Voice-Feedback（可听见学习者的声音）、Proximity（学习者在同一房间）、Touch-Proximity（被试必须将学习者的手按在电击板上）（第4章，pp.32–35）。
 >
@@ -44,7 +46,9 @@ related_skills: [cangjie-m235-obedience-three-dimensions, cangjie-m235-just-foll
 
 ---
 
-## A1 — 原著实验与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著实验与应用定位 (Source & Application)
 
 ### 原著实验：受害者距离的四种条件
 - **文本位置**：第4章，pp.32–35。
@@ -103,7 +107,7 @@ related_skills: [cangjie-m235-obedience-three-dimensions, cangjie-m235-just-foll
 
 形成一份距离条件对照表：四种原著实验条件、服从率、现实情境对应项、信息缺口和可检验调整。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 把“增加接触”当作降低服从的充分条件。
@@ -121,6 +125,13 @@ related_skills: [cangjie-m235-obedience-three-dimensions, cangjie-m235-just-foll
 - 现场管理关注实际流程；本卡聚焦受影响者与决策者之间的信息距离。
 
 ---
+
+
+## 相关 skills
+
+- composes-with: `cangjie-m235-obedience-three-dimensions`（受害者距离是三领域服从框架中的一个细化维度。）
+- composes-with: `cangjie-m235-just-following-orders-check`（可见后果与距离条件可用于个人责任自查。）
+- composes-with: `cangjie-m235-agentic-state-audit`（距离条件与权威状态共同影响行动者的处境。）
 
 ## 审计信息
 
