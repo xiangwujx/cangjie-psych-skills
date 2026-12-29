@@ -2,7 +2,7 @@
 name: cangjie-m234-attribution-matrix
 description: |
   当你要解释“为什么这件事发生／为什么是他做成／为什么这个方案被接受”时使用：同时考察行动者的理由、个人因素与社会条件，再用两个反事实测试暴露因果假设——替代行动者具备哪些能力、资源与位置？改变哪项制度或知识条件会改变结果？反事实只用于明确权重假设，不能代替史料。适用于人事与业绩复盘、创新与失败归因、历史事件与行业变迁分析；不适用于纯自然事件与个体心理诊断。英文触发：reasons and causes / individual action and social conditions / attribution matrix.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
 source_chapter: Chapter 1, “Explanation,” p.11 ff. (reasons and causes); “Historiography of Psychology,” pp.26–30 (Great Man/zeitgeist); counterfactual tests are application extensions
 tags: [attribution, causation, history, analysis, counterfactual]
 related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-history, cangjie-m234-historiography-four-questions]
