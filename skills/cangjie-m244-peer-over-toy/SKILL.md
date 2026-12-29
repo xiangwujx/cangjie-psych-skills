@@ -8,7 +8,7 @@ tags: [peers, social, toys, allocation, parenting]
 related_skills: [cangjie-m244-play-as-core-subject, cangjie-m244-connection-compounding, cangjie-m244-sibling-love-allocation]
 ---
 
-# 最好的玩具是同龄的玩伴
+# 同伴提供玩具无法完全替代的社会练习
 
 ## R — 原文 (Reading)
 
