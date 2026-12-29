@@ -4994,3 +4994,28 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - **CI run #1180**：Unit tests通过；Strict whole-library validation失败。完整错误筛查中没有M242卡片级ERROR；当前可见的相关错误仍为M241的SKILL-INDEX旧slug mismatch（missing: denotative-connotative-split、neutral-factor-labeling-guard；extra: extensional-intensional-split、factor-label-circularity-guard）。全库严格校验仍未通过。
 - **来源等级限制**：原著逐句内容核验仍依赖非出版社托管英文文本副本。该副本前置书目信息与版权页指向2015 Crown版，但托管站点不是出版社；出版社正式页面只用于确认书目、版本、目录及试读入口。不得将本轮核验表述为取得了出版社授权全文。
 - M242仍保持进行中：尚需完成剩余卡片的逐项来源定位复核与全库关联触发回归，未启动M243。
+
+
+### M242十三张卡原著定位矩阵（2026-12-29）
+
+以下章节定位均已与可公开读取的英文文本副本逐项比对；本矩阵记录“章节定位相符”，不代表该副本已被出版社认证或授权。
+
+| Skill | 原著定位复核 |
+|---|---|
+| brier-two-sided-score | Chapter 3：Brier尺度、校准／分辨力、基准与可比性 |
+| diversity-not-headcount | Chapter 3：Galton牛估重；Chapter 9：团队多样性与能力的平衡 |
+| dragonfly-micro-update | Chapter 3：Dragonfly Eye；Chapter 7：信念更新；Chapter 8：Perpetual Beta；Appendix 4 |
+| extremizing-requires-diversity | Chapter 4：加权与极端化算法；Chapter 6注释6：行动阈值例子；Chapter 6注释19：波动性与极端化风险；Chapter 9：多样性条件 |
+| failed-to-settle-fallback | Chapter 12：不可评分的大问题、Bayesian question clustering；Appendix 1–2 |
+| fermi-decomposition | Chapter 5：“Fermi-ize”钢琴调律师估算；Appendix 2 |
+| hedgehog-fox-style-check | Chapter 3：阿基洛科斯—伯林隐喻及专家风格；Chapter 3后段：连续谱与情境变化；Chapter 4：超预测者特征 |
+| independent-then-aggregate | Chapter 3：Galton聚合；Chapter 7：多来源整合；Chapter 9：团队分享、建设性挑战与聚合 |
+| outside-view-base-rate | Chapter 5：“Outside First”Renzetti例题与参照类调整；Appendix 3 |
+| randomized-evidence-gate | Chapter 2：随机对照试验逻辑；Chapter 4：训练分配设计；Chapter 8：训练指南×实践交互、清晰及时反馈 |
+| score-treadmill-guard | Chapter 3：评分系统局限；Chapter 12：可评分小问题与重要大问题张力、问题聚类 |
+| selection-effect-audit | Chapter 4：GJP志愿招募；Chapter 5：约3,200人入组、约2,800人完成测试并预测及非随机样本限制 |
+| settle-able-proposition-card | Chapter 3–4：命题清晰、期限与结算；Chapter 12：不可直接评分的大问题及问题聚类 |
+
+- 本轮确认：13/13张卡的章节定位与可读取文本相符；其中部分卡引用的外部数学定理、统计扩展或操作化步骤，仍须按卡片中的来源归属与边界标记，不能算作Tetlock与Gardner的原著方法。
+- 来源等级仍为：出版社正式书目／试读入口用于书目与版本确认；非出版社托管英文文本副本用于章节内容核验；期刊出版社页面用于2014／2016训练研究核验。
+- CI run #1182：Unit tests通过；Strict whole-library validation失败。错误清单仍仅显示M241的两项索引slug不匹配；无M242卡片级ERROR。全库严格校验状态保持失败。
