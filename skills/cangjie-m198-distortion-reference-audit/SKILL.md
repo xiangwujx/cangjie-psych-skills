@@ -62,6 +62,7 @@ related_skills: [cangjie-m198-injustice-vs-distortion-redline, cangjie-m198-judg
 
 - 与 `cangjie-m198-injustice-vs-distortion-redline` 的区别：本 skill 审计判定标准是否可靠；红线卡直接给出「停止检验、转向取证与支持」的判停与分流。
 - 与 `cangjie-m198-judgment-fact-layering` 的区别：分栏处理「这是判断还是事实」，本卡处理「凭什么说它失真」；清单用在分栏之后，不能取代分栏。
+- 与跨书M197 `distortion-checklist-audit` 的区别：M197审标签的来源、证据绑定和使用纪律；本卡审判定标准、参照系、文化处境与评价者偏差。先确定标签是否有证据，再检查“准确”的标准是否可靠。
 
 ---
 
