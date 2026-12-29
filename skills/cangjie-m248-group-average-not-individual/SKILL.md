@@ -79,6 +79,7 @@ related_skills: [cangjie-m248-label-vs-distribution, cangjie-m248-neutral-task-c
 - 与 `cangjie-m248-label-vs-distribution` 的区别：那张专拆误读话术，本 skill 做效力换算。
 - 与 `cangjie-m248-neutral-task-cross-cultural` 的区别：那张管比较设计。
 - 与 `cangjie-m248-attribution-two-column` 的区别：那张管归因。
+- 与跨书M233 `group-not-sum` 的区别：本卡处理群体均值、分布重叠与个体推断；M233处理群体规模、意见一致性和团队互动结构。前者防止把统计差异贴到个人，后者分析群体如何影响判断与协作；需要时先作统计推断校正，再做群体结构分析。
 
 ---
 
