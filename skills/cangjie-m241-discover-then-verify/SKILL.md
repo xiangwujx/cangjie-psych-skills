@@ -5,7 +5,7 @@ description: |
 source_book: 《人格的维度》 汉斯·艾森克
 source_chapter: Chapter I, §5, pp.19–21 (arrangement of material); Chapter II, §1, pp.33–37 (initial factorial study); Chapters III–VI (subsequent operational tests); Chapter VII, pp.244–262 (synthesis and limits)
 tags: [method, validation, data, research, analysis]
-related_skills: [cangjie-m241-shallow-and-wide-coverage, cangjie-m241-correlation-mechanism-gap, cangjie-m241-factor-label-circularity-guard]
+related_skills: [cangjie-m241-shallow-and-wide-coverage, cangjie-m241-correlation-mechanism-gap, cangjie-m241-neutral-factor-labeling-guard]
 ---
 
 # 发现用一批，验证换一批
@@ -82,7 +82,7 @@ related_skills: [cangjie-m241-shallow-and-wide-coverage, cangjie-m241-correlatio
 
 - 与 `cangjie-m241-shallow-and-wide-coverage` 的区别：那张要求跨领域复现，本 skill 要求数据与方法独立。
 - 与 `cangjie-m241-correlation-mechanism-gap` 的区别：那张管因果，本 skill 管程序。
-- 与 `cangjie-m241-factor-label-circularity-guard` 的区别：那张管命名，本 skill 管验证。
+- 与 `cangjie-m241-neutral-factor-labeling-guard` 的区别：那张管命名，本 skill 管验证。
 
 ---
 
@@ -136,7 +136,7 @@ related_skills: [cangjie-m241-shallow-and-wide-coverage, cangjie-m241-correlatio
 
 - composes-with: `cangjie-m241-shallow-and-wide-coverage`（跨域复现）
 - composes-with: `cangjie-m241-correlation-mechanism-gap`（因果缺口）
-- composes-with: `cangjie-m241-factor-label-circularity-guard`（命名循环）
+- composes-with: `cangjie-m241-neutral-factor-labeling-guard`（命名循环）
 
 ## 审计信息
 
