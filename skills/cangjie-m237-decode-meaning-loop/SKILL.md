@@ -11,7 +11,9 @@ related_skills: [cangjie-m237-decoding-vs-comprehension-split, cangjie-m237-lett
 
 # 解码与意义：双向回流
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene第1章讨论熟悉词识别与字母—语音解码等阅读路径，说明熟练阅读并非只依赖单一过程（Chapter 1 “How Do We Read?”, pp.11–52）。
 >
@@ -47,7 +49,9 @@ related_skills: [cangjie-m237-decoding-vs-comprehension-split, cangjie-m237-lett
 
 ---
 
-## A1 — 原著依据与外部研究 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著依据与外部研究 (Source & Application)
 
 ### 原著依据：阅读的不同路径
 - **文本位置**：第1章，pp.11–52。
