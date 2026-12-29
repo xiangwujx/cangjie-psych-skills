@@ -2991,3 +2991,10 @@ M203其余关系分别表达三层框架的组成部分、体验三分与心流�
 - Moscovici, S. (1980). “Toward a Theory of Conversion Behavior”, *Advances in Experimental Social Psychology*, 13, 209–239.
 - Doms, M., & Van Avermaet, E. (1980). “Majority Influence, Minority Influence and Conversion Behavior: A Replication”, *Journal of Experimental Social Psychology*, 16(3), 283–292, DOI: 10.1016/0022-1031(80)90071-2.
 
+
+
+### M233跨理论来源补充与元数据收束（2026-12-29）
+
+- **social-field-reading**：补入Lewin两部原始理论著作作为明确来源：*Principles of Topological Psychology*（1936）；*Field Theory in Social Science: Selected Theoretical Papers*（1951），重点定位“Constructs in Field Theory”（起始页30）、“Defining the Field at a Given Time”（起始页43）及“Frontiers in Group Dynamics”（起始页188）。将「生活空间／场」与本卡的「位置—评价权—功能」应用编码区分，明确后者不是Lewin或Asch原著的标准流程。
+- **central-trait-recheck**：source_book仅保留Asch（1946）原始论文，避免将该论文误挂到1952年《社会心理学》。
+- 本轮后续回读需确认以上两项元数据与正文已写回。
