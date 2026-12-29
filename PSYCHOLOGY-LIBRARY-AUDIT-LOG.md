@@ -3172,3 +3172,5 @@ M234《心理学史》10张Skill完成当前范围内的版本、来源归属、
 
 下一本进入M235《服从权威》（Stanley Milgram, *Obedience to Authority: An Experimental View*, 1974）。
 
+
+- 进一步核对第7版目录后，将M234「归因矩阵」中reasons／causes的原文定位从历史学部分改到第1章“Explanation”（p.11 ff.）；内史／外史与Great Man／Zeitgeist仍定位于“Historiography of Psychology”（pp.26–30）。这两组材料分开引用，反事实权重测试继续明确标为蒸馏者应用工具。对应最新提交：8247c5c。
