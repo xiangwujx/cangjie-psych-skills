@@ -62,7 +62,7 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-diversity
 
 - 与 `cangjie-m242-independent-then-aggregate` 的区别：那张管前四步，本 skill 管最后一步推不推。
 - 与 `cangjie-m242-diversity-not-headcount` 的区别：那张管分歧量。
-- 与 `cangjie-m242-brier-two-sided-score` 的区别：那张提供校准数据来支撑本 skill 的三关。
+- 与 `cangjie-m242-brier-two-sided-score` 的区别：那张提供预测准确性与校准复盘；本 skill 决定是否对聚合均值作额外推移。
 
 ---
 
@@ -103,6 +103,6 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-diversity
 - composes-with: `cangjie-m242-brier-two-sided-score`（校准数据）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 3.2 节论点六原文与限制；第 4.3 节"需修正"条目原文；第 3.3 节表 2 极端化与极化之别；第 7.1 节聚合边界未定；第 8.3 节研究题目四）／V2 ✓（可外推至专家合成、目标设定、风险评级、团队输出）／V3 ✓（「先证明没推过头才敢推」，与"果断=报极端"的印象相反）
-- **来源文件**：泰特洛克、加德纳《超预测》.md（解析稿；推移幅度为原则性示意，标【待核实】）
-- **蒸馏时间**：2026-12-23
+- **原著核验**：Chapter 4描述IARPA算法的加权与极端化；Chapter 9明确将效果与团队多样性和信息分享程度联系；注释19警告盲目推移会损害Brier分数。
+- **实质纠偏**：旧版把“群体校准良好”当成极端化的核心门槛；现改为检查信息多样性、共享程度和样本外历史表现，校准作为结果检验而非唯一条件。
+- **证据边界**：原著给出算法案例和机制解释，没有给适用于所有团队的固定推移系数。
