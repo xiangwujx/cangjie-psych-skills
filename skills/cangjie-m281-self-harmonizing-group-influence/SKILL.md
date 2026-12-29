@@ -147,8 +147,6 @@ Lieberman在第八章“Trojan Horse Selves”讨论自我与社会环境之间�
 - composes-with: cangjie-m281-social-three-adaptations
 - composes-with: cangjie-m281-social-self-control-panoptic
 - composes-with: cangjie-m281-mentalizing-recursive-inference
-- composes-with: cangjie-m201-five-step-intergroup-analysis（群体层面的范畴与比较结构）
-- composes-with: cangjie-m232-conformity-dual-motive（信息性／规范性影响与公开顺从）
 
 ## 审计信息
 
