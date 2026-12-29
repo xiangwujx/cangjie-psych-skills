@@ -3792,3 +3792,59 @@ https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-th
 卡片判断：pyramid-provenance-check当前将Davis（1957）与McDermid（1960）标为“研究者追溯到的最早可核版本”，并保留“不是绝对无争议的全球第一”这一边界；metaphor-as-stance将图像作为教学装置的三问框架标为分析者提炼。两张卡在本轮外部史料核对中未发现需要撤销的核心结论。应持续区分：Maslow的需要理论、后来的图像化表达、Kaufman的帆船重构，以及Skill自行提出的图像审查方法。
 
 **本轮完成范围**：补强金字塔图像史的原始文献和作者档案检索证据；不重复结构与关联网络检查。M238仍未完成全部原著案例和逐页证据核验，不启动M239。
+
+
+## M238原著证据续审：成长练习、超越归属与船体满足阈值（2026-12-29）
+
+本轮继续限定在原著证据与方法归属，不重复结构字段检查，不启动M239。
+
+### 一、作者关于健康／不健康超越的直接口述
+
+- Sean Carroll, *Mindscape* #91，2020-04-06，Kaufman约1:10:55–1:11:44：将不健康超越描述为匮乏动机驱动的状态，举出宣称高于人类、滥用权力的导师，并指出其中可能有自恋与安全需要动机；健康超越则是融入人类整体、与人类保持深度联结。
+- Wholebeing Institute访谈中，Kaufman明确说健康超越不在于高于他人，而在于成为人类整体的一部分；同时谈到环境与社会障碍（资源缺失、歧视）会阻碍自我实现。
+- 证据用途：支持作者本人对健康／不健康超越的概念区分；不支持作者提供了正式诊断量表或四步鉴别程序。M238的四分水岭、关系／责任变化观察、可停性测试仍归为蒸馏者启发式。
+- 已修订：`cangjie-m238-healthy-vs-unhealthy-transcendence` 的作者口述证据描述及审计信息；已回读验证。
+
+来源：
+- https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-the-psychology-of-transcendence/
+- https://wholebeinginstitute.com/scott-barry-kaufman/
+
+### 二、成长挑战与“涌现不可直求”的关系
+
+- Mindscape访谈约1:14:23–1:15:14：Kaufman说明书中及网站提供具体行动项目，部分练习改编自其课程中学生所做的growth challenges；他称这些练习帮助学生成长与超越，并强调其目标偏向growth。
+- Kaufman与Jordyn Feingold编写的官方课程PDF目录列出28项Growth Challenges：Part 1为13项，Part 2为15项；PDF说明这些练习用于配合课程、提供实践和与他人互动的机会，并称成长与整合是终身过程。
+- 必须区分：该PDF是作者官方配套课程材料，不可直接等同于《Transcend》书中Appendix II的目录、项目数或逐字内容。作者访谈足以反驳“作者把练习与涌现的关系完全留给读者”的旧表述。
+- 方法解释修正：练习针对可练习的过程能力、关系与条件；健康超越作为整体整合后的涌现结果，不应成为保证达成的KPI。该解释是Skill的综合归纳，不伪称作者逐字给出“移除障碍”三步法。
+- 已修订：`cangjie-m238-emergence-discipline` 的原文证据段、案例2、边界段与审计信息；已回读验证。
+
+来源：
+- https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-the-psychology-of-transcendence/
+- https://scottbarrykaufman.com/wp-content/uploads/2020/12/Transcend-Course-Growth-Challenges.pdf
+
+### 三、幸福副产品引文的证据级别
+
+- “Happiness is an epiphenomenon. A by-product… an indirect reward for virtue.” 的二手追溯指向Maslow 1962年夏季日记；目前未取得录音或逐字稿，也未独立核验Kaufman原书中该完整引文及页码。
+- 因此不再将该句作为已核原文；保留Chapter 6关于幸福与目的的主题定位，但明确原句和页码待核。不得把后半句的其他出版线索反推为整段原文已获证实。
+
+### 四、船体三板与“100%满足”阈值
+
+- Wholebeing Institute访谈中，Kaufman明确说基本需要永远不会完全满足，并以自尊需求不可能达到100%为例；该口述支持不能把三块船体解释为“全部修满才能扬帆”。
+- BPS书评中的“some of these needs...”仍为二手引文，未取得原著上下文，不再以该短句建立量化阈值。
+- 已修订：`cangjie-m238-hull-leak-inspection`，将作者访谈作为主要补充证据，并将BPS引文降为辅助且未核；已回读验证。
+
+来源：
+- https://wholebeinginstitute.com/scott-barry-kaufman/
+- https://scottbarrykaufman.com/sailboat-metaphor/
+
+### 五、整合优先于达标卡的复核结论
+
+- `cangjie-m238-integration-over-attainment` 的核心引文“关键不在到达哪一层，而在内部的和谐整合”由作者官方帆船节选直接支持。
+- “硬撑／互拆／弃置”三类关系和四个整合问句已明确标注为Skill操作化，不冒充Kaufman的标准化工具；本轮未发现需要实质修改的来源归属错误。
+- 该卡仍保留原著全文逐页核验限制，不以作者官方节选替代全书证据。
+
+### 六、本轮修改清单与结论
+
+- 已修订并回读：`cangjie-m238-healthy-vs-unhealthy-transcendence`、`cangjie-m238-emergence-discipline`、`cangjie-m238-hull-leak-inspection`。
+- 已复核、无需实质修改：`cangjie-m238-integration-over-attainment`。
+- 本轮修复了两类实质性表述风险：把配套课程Growth Challenges误当作书中附录项目数量；把作者访谈已解释的练习用途误写成作者留下未解决的张力。
+- M238仍未完成：英文原著完整文本未取得合法逐页核验；Maslow幸福副产品引文原始记录未核；若干具体案例、研究细节与精确页码仍待核。不得据本轮结果宣告M238最终通过或进入M239。
