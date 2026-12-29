@@ -83,7 +83,7 @@ related_skills: [cangjie-m238-sail-three-check, cangjie-m238-hull-leak-inspectio
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m238-sail-three-check` 的区别：那张给三帆打分，本 skill 专解"爱"这一面的定义。
+- 与 `cangjie-m238-sail-three-check` 的区别：那张检查三帆状态，本Skill 专解"爱"这一面的定义。
 - 与 `cangjie-m238-hull-leak-inspection` 的区别：那张查联结漏在哪，本 skill 区分联结与爱。
 - 与 `cangjie-m238-healthy-vs-unhealthy-transcendence` 的区别：那张辨真假超越，本 skill 辨关系类型。
 
