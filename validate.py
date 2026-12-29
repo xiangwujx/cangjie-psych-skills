@@ -79,6 +79,12 @@ def relation_has_reason(line):
     return bool(re.search(r"[（(][^）)]{3,}[）)]", tail))
 
 
+def has_distillation_date(text):
+    return bool(re.search(
+        r"(?:蒸馏时间|蒸馏[/／]审计时间)\\**：\\s*20\\d{2}-\\d{2}-\\d{2}", text
+    ))
+
+
 def relation_section(text):
     m = re.search(r"(?ms)^## 相关 skills\s*\n(.*?)(?=^## 审计信息\s*$)", text)
     return m.group(1) if m else ""
