@@ -68,6 +68,9 @@ related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-s
 
 ---
 
+### 跨书方法分工
+- 与跨书M262 `confidence-not-evidence` 的区别：本卡测量行动者对特定任务的完成信念，并与技能证据、自尊分开；M262审查观察者是否把说话者的自信语气当成判断准确性。一个是行动者的任务效能信念，一个是听众对他人判断可信度的评估，不可互换。
+
 ## E — 可执行步骤 (Execution)
 
 1. **锁定任务**：明确要判断的具体行为。
