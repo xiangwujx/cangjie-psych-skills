@@ -4278,3 +4278,27 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 
 - M239：《黑猩猩有心理理论吗？》 David Premack & Guy Woodruff（1978）。
 - 按心理学库GEN_SPEC，先核对原始论文与相关作者后续材料，再决定对现有9张Skill的保留、修订或重蒸馏；原始论文短篇，优先从期刊原文或可合法公开的作者／机构存档入手。
+
+## M239原始文献核验启动与假信念判据来源纠错（2026-12-29）
+
+### 一、原始文献范围确认
+
+- M239的核心原始文献不是一本章节式专著，而是David Premack与Guy Woodruff发表于 *Behavioral and Brain Sciences*, 1(4), December 1978, pp.515–526的目标论文“Does the chimpanzee have a theory of mind?” DOI: 10.1017/S0140525X00076512。
+- Cambridge Core提供该目标论文的可读取正式PDF，本轮已核读全文文本（pp.515–526）。其真实小标题包括“Basic approach: problem comprehension, not problem-solving performance”“Three interpretations of chimpanzee comprehension of problem solving”“Experiments to decide among the alternate interpretations”“Problems not restricted to physical inaccessibility”“Modalities: ‘would,’ ‘should,’ and ‘would like’”“Agent-specific knowledge and belief”“The chimpanzee as learning theorist”“Epistemic states: a program for their experimental investigation”“‘Guess’ versus ‘know’”“‘Pretend’ versus ‘real’”“Self-knowledge”“Concluding remarks”。原文没有现有解析稿所用的第1.2、2.2、3.1、4.3、5.3、7.1等章节编号；这些只能作为解析稿内部定位，不得写成原著章节锚点。
+- Cambridge 1978年同期特刊目录区分目标论文、Open Peer Commentary与Author's Response。Harman的“Studying the chimpanzee's theory of mind”列于pp.576–577；Dennett的“Beliefs about beliefs”列于pp.568–570；作者后续回应/扩展文章另列于pp.616–629。必须把这些文本与P&W目标论文分层引用。
+- 可读取来源：Cambridge正式目标论文PDF：https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1E96B02CD9850016B7C93BC6D2FEF1D0/S0140525X00076512a.pdf；同期特刊目录：https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/issue/E7C03C97D42CE3CD7014BFD538402670
+
+### 二、已发现并修正的重大来源归属错误
+
+- `cangjie-m239-false-belief-gate`原将“香蕉移罐后，主体预测另一只黑猩猩仍会去原罐”的假信念范式归给Dennett，页码标为p.557。此归属不正确。
+- 该罐子范式实际出自Gilbert Harman同期评注“Studying the chimpanzee's theory of mind”, pp.576–577。Flavell（2000）将该段误标为Dennett, 1978, p.557；此二手引文错误不能继续沿用。
+- Dennett在“Beliefs about beliefs”, p.569提出另一项误信理解例子：Punch误以为Judy仍在盒中，而观众知道Judy已离开；并讨论如何构造具有新颖性、减少训练史替代解释的检验。
+- 已修订`skills/cangjie-m239-false-belief-gate/SKILL.md`：区分Harman罐子范式与Dennett Punch-and-Judy例子；明确两者均为同期评注而非P&W主实验；把P&W pp.521–523的embedded videotape方案与假信念位置任务分开；将2016年猿类研究标为外部后续研究，而非原文案例。
+- 修订提交：`d5f13b9ca26b1d03ccd68051ce62b2b44c0305c8`；文件回读验证通过。
+
+### 三、M239后续审计约束
+
+- 对现有9张Skill逐项核对原著真实标题与页码；解析稿的自建章节结构不能作为原著章节。
+- 任何同期评注、作者回应和后续研究均须标出作者、文章标题、年份与页码；不得把评论者观点写成P&W作者结论。
+- 1978年论文的实验结果、作者提出但尚未实施的实验方案、评论者提出的判据、1983年后儿童假信念任务及2016年猿类研究必须分别标注证据层级。
+- 原始目标论文全文公开可读；本书的主要证据障碍已显著低于M238。继续完成其余卡片的实质性来源和方法审计。
