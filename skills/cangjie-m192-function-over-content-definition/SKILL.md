@@ -113,6 +113,7 @@ related_skills: [cangjie-m192-selfish-gene-splitter, cangjie-m192-five-step-evol
 - contrasts-with: `cangjie-m192-function-to-duty-boundary-audit`（描述性功能 vs 规范证成）
 - composes-with: `cangjie-m192-motive-audit-of-moral-talk`（群体层秩序 × 互动层动机）
 - composes-with: `cangjie-m192-selfish-gene-splitter`（先拆动机层次，再问秩序功能）
+- composes-with: `cangjie-m192-situation-function-stage-reframe`（功能定义需同时限定情境与演化阶段，避免跨层套用）
 
 ## 审计信息
 
