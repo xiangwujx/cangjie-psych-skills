@@ -119,6 +119,8 @@ related_skills: [cangjie-m188-dual-origin-convergence-map, cangjie-m188-zeitgeis
 - composes-with: `cangjie-m188-zeitgeist-greatperson-attribution`（第 3 步模型）
 - contrasts-with: `cangjie-m188-sq3r-five-layer-recall`（产出 vs 输入）
 - audited-by: `cangjie-m188-presentism-misreading-check`（第 5 步纠偏清单）
+- composes-with: `cangjie-m188-eight-question-field-template`（五步叙事中的现场问题可由八问模板具体化）
+- composes-with: `cangjie-m188-framework-evidence-audit`（完成思想史叙事后，复核宏大框架与证据链）
 
 ## 审计信息
 
