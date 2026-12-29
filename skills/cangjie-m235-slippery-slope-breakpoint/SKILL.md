@@ -1,7 +1,7 @@
 ---
 name: cangjie-m235-slippery-slope-breakpoint
 description: |
-  当一件事「不知不觉就滑到了这一步」——合规红线被一点点突破、产品质量被一批批降级、关系里的退让一次次加深——时使用：用渐进承诺机制复盘——把授权时间线还原出来，量出每一步的增量，找出「越界第一步」，在那里设悬崖点（明确、与考核脱钩、且被事前写下的红线）。语言信号：「一开始只是个小调整」「慢慢就变成这样了」「回过头看不知道哪步错了」「和上一步差不多」。适用于合规滑坡与财务造假复盘、产品降级、项目范围膨胀、谈判让步、个人底线失守；不适用于一次性大幅越界的情形（那时人会立即拒绝，不需要渐进分析），也不能把渐进读成"被骗"——当事人每一步都在做判断，也都有机会停。英文触发：sequential commitment / slippery slope / boiling frog。
+  当一项授权或行为要求逐步升级，回头看却难以确定何时越界时使用：按时间还原连续行动，检查前一步如何为下一步建立情境义务和退出成本，并寻找可提前中断的节点。Milgram的电击发生器有30个等级、每级15伏，但这不意味着现实滑坡都由30个小步骤构成。适用于合规滑坡、产品降级、项目范围膨胀和渐进让步复盘；不适用于一次性重大越界。英文触发：sequential nature of action / binding factors / incremental commitment.
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
 source_chapter: Chapter 1, pp.1–12; Chapter 2, pp.13–26; Chapter 11 “Sequential Nature of the Action,” pp.149–150
 tags: [escalation, commitment, compliance, risk, review]
@@ -24,7 +24,7 @@ related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-
 
 ## I — 方法论骨架 (Interpretation)
 
-滑坡不是一次滑下去的，是**三十次"再加一点点"**。所以复盘的单位不是"最终那一刻"，而是"每一步的增量"。
+滑坡不是只看最终那一刻。Milgram的分析强调行动序列：前一步会为下一步建立情境义务和心理黏着。复盘单位因此应是每一步的变化及其退出成本；电击发生器的30级递增是实验程序，不是现实滑坡的通用次数。
 
 四件事：
 1. **还原时间线**：按时间列出每一次授权／每一次调整。日期、谁批的、改了什么。
