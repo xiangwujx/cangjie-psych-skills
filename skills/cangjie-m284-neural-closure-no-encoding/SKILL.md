@@ -12,6 +12,8 @@ related_skills: [cangjie-m284-perturbation-compensation, cangjie-m284-living-is-
 
 ## R — 原文 (Reading)
 
+### 原文
+
 > 【自译】“The nervous system is a closed network of interacting neurons such that any state of activity in it always leads to another state of activity in it.”（Maturana, “Biology of Cognition”, 1980年D. Reidel版重印，p. 48）
 
 Maturana在该文中强调，神经系统作为网络在操作上闭合：神经活动的转移由网络自身的活动关系实现。环境中的光、声音或触碰仍可通过感受器与系统发生结构耦合，并触发神经状态变化；但外部刺激不会像指令一样，直接指定系统内部必须出现哪一种状态。
@@ -40,6 +42,8 @@ Maturana在该文中强调，神经系统作为网络在操作上闭合：神经
 3. **不把哲学批评当成神经科学禁令**：编码、表征和信息论模型可以作为经验研究工具；需要审查的是它们的具体含义、证据和推论权限。
 
 ## A1 — 书中的应用 (Past Application)
+
+### 书中的应用
 
 ### 案例：神经系统的闭合网络（Maturana, pp. 45–50）
 
@@ -156,4 +160,4 @@ Maturana在该文中强调，神经系统作为网络在操作上闭合：神经
 - **来源归属**：“Biology of Cognition”为Maturana 1970年单著，1980年收入该卷重印；卷末附录与合著论文分开标注。
 - **方法归属**：操作闭合与结构耦合的理论区分来自原著；六步解释审查流程为蒸馏者操作化。
 - **来源文件**：马图拉纳、瓦雷拉《自创生与认知：生命的实现》解析稿；1980年D. Reidel版文本记录。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
