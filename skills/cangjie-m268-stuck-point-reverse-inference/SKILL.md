@@ -70,6 +70,7 @@ related_skills: [cangjie-m268-placement-argument-not-proof, cangjie-m268-metapho
 - 与 `cangjie-m268-placement-argument-not-proof` 的区别：那张讲论证性质，本 skill 讲从哪里起步。
 - 与 `cangjie-m268-metaphor-model-not-anatomy` 的区别：那张管实体化风险。
 - 与 `cangjie-m268-anxiety-as-signal-not-result` 的区别：那张讲焦虑功能。
+- 与跨书M281 `reverse-inference-neuroimaging-audit` 的区别：本卡从反复僵局反推解释模型可能缺少的功能或环节；M281审查从脑区激活反推心理过程的神经影像推断。两者都叫reverse inference，但证据逻辑和适用对象不同。
 
 ---
 
