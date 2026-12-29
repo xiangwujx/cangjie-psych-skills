@@ -8,7 +8,7 @@ tags: [psychology, adlerian, motivation, coaching, diagnosis]
 related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-mind-body-one-process, cangjie-m273-personality-shaping-goal-switch]
 ---
 
-# 短板会逼你补偿，但方向不一定对
+# 短板可能引发补偿，但方向不止一种
 
 ## R — 原著理论与后设分类边界
 
@@ -30,7 +30,7 @@ related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-mind-bo
 
 两条纪律：
 - **先看行为，不看宣言**。
-- **只给能力型加资源**。
+- **先补真实资源与支持，再讨论行为方向**。
 
 ---
 
