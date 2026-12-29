@@ -3689,3 +3689,43 @@ M236十一个Skill现统一标注原著英文版：Stanislas Dehaene, *The Numbe
 来源：https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-the-psychology-of-transcendence/
 
 证据边界：这是作者本人公开访谈的直接记录，可支持“作者确实区分健康与不健康超越”及上述例示；它仍不是《Transcend》书内逐页引文，不能据此为书中章节、案例和页码作精确定位。Skill中的四分水岭（宽容／排斥、日常承担／逃离、寻求见证、依赖体验或权威）仍是蒸馏者扩展，不能标为Kaufman给出的正式四项标准。
+
+
+### M238继续核验：Maslow幸福引文与Quiet Ego来源链（2026-12-29）
+
+#### 1. 幸福副产品引文：来源链进一步收窄
+
+本轮取得了比前一轮更可靠的出版史证据，但仍未取得Kaufman原书第193页的合法页面影像，也未取得Maslow该段录音的原始音频或逐字稿。
+
+- O’Reilly对Wiley版 *Maslow on Management*（1998）的目录及前言试读，明确说明Maslow在1962年夏季担任Non-Linear Systems访问研究员期间，以录音机口述日记；该书前言说明其内容来自那批1962年日记。它支持“1962年录音日记”这一来源背景，但当前开放试读没有展示“happiness is an epiphenomenon”这一整段原句。
+  - https://www.oreilly.com/library/view/maslow-on-management/9780471247807/Preface.html
+- Google Books确认另有Maslow署名、Non-Linear Systems于1962年出版的 *Summer Notes on Social Psychology of Industry and Management at Non-Linear Systems, Inc., Del Mar, California*（296页）。该书与1965年 *Eupsychian Management: A Journal* 的版本关系和该句所在位置，不能仅凭书名相近就推定相同；本轮Google Books目录和可见索引没有显示目标短语。
+  - https://books.google.com/books?id=EgwcAQAAMAAJ
+- “The only happy people I know are the ones who are working well at something they consider important”这句后半段，有公开教学材料明确标注Maslow（1965）, *Eupsychian Management*, p.6；其他学术与管理史资料也将其追溯至该书。该证据只支持这句已发表表述，不能自动证明前面的“happiness is an epiphenomenon...”也在同一页或同一出版文本中。
+  - https://www.psywww.com/intropsych/ch09-motivation/maslows-advice-on-self-actualization.html
+  - https://www.thenewatlantis.com/publications/abraham-maslow-and-the-all-american-self
+- Billy Oppenheimer（2025）也将“happiness is an epiphenomenon”追溯到Maslow 1962年夏季日记，但属于后出的二手转述，未提供可直接核对的日记页码或录音文件。
+  - https://billyoppenheimer.com/september-28-2025/
+
+**本项判断**：Kaufman在Chapter 6 “Purpose”引用Maslow的幸福副产品观点，内容归属有较强二手来源交叉支持；1962年录音日记的存在和背景得到出版者试读支持；但完整引文的原始录音／逐字稿与Kaufman原书p.193仍未直接核验。byproduct-relocation卡继续保留“原始载体待核”，不把p.193写成已核页码。
+
+#### 2. Quiet Ego：概念来源链已能独立核实
+
+本轮取得两组直接学术来源：
+
+- APA官方书目确认2008年 *Transcending Self-Interest: Psychological Explorations of the Quiet Ego* 由Heidi A. Wayment与Jack J. Bauer主编；第1章“The Psychology of the Quiet Ego”作者为Jack J. Bauer与Heidi A. Wayment，页码7–19。这支持Quiet Ego在2008年已形成明确的概念论述，不属于Kaufman原创。
+  - https://www.apa.org/pubs/books/4317153.html
+  - https://experts.azregents.edu/en/publications/the-psychology-of-quieting-the-ego-psychological-explorations-of-/
+- Wayment、Bauer与Sylaska（2015）《The Quiet Ego Scale: Measuring the Compassionate Self-Identity》正式发表并验证14题Quiet Ego Scale，四个维度为detached awareness、inclusive identity、perspective-taking、growth。该文可直接支持四维量表归属。
+  - https://link.springer.com/article/10.1007/s10902-014-9546-z
+- Wayment与Bauer（2017）进一步将Quiet Ego界定为兼顾自我与他人、平衡与成长的自我建构；研究使用1117名大学生样本，讨论其与价值取向、动机和幸福感的关系。
+  - https://library.scottbarrykaufman.com/uploads/2017/11/WaymentBauer_2017.pdf
+
+**本项判断**：Quiet Ego的概念原创、四维操作化和后续研究归属已得到原始学术来源支持；Kaufman在《Transcend》中属于介绍、整合和应用者。现有Google Books合法预览仍未开放足以核对《Transcend》该段的正文页面，因此卡片所列Chapter 5 “Love”暂保留为章节映射，精确页码不标为已核。不得把外部研究的四维量表直接写成Kaufman原创模型。
+
+#### 3. 本轮边界
+
+- 未使用未经授权的整本扫描或镜像作为证据。
+- 不重复结构检查和关联网络检查。
+- 本轮只更新证据链及归属判断；没有因证据不完整而伪造页码，也没有把二手摘要提升为原著直接证据。
+- **M238继续进行；原著全文与若干具体案例、页码尚未完成核验；不启动M239。**
