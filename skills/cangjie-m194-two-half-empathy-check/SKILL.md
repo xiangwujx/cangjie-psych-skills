@@ -5,7 +5,7 @@ description: |
 source_book: 《共情的力量》 亚瑟·乔拉米卡利、凯瑟琳·柯茜
 source_chapter: 第一章「共情的疗愈力量」节（共情定义）；第四章「表达共情」；第三节·模型 M1「两半定义卡」
 tags: [empathy, understanding, response, self-check, communication]
-related_skills: [cangjie-m194-position-switch-check, cangjie-m194-slow-down-four-beats, cangjie-m194-uniqueness-framing, cangjie-m194-empathy-stop-and-switch]
+related_skills: [cangjie-m194-position-switch-check, cangjie-m194-slow-down-four-beats, cangjie-m194-uniqueness-framing, cangjie-m194-empathy-stop-and-switch, cangjie-m194-dark-side-three-questions, cangjie-m194-virtue-micro-action-rotation]
 ---
 
 # 两半共情自检：判断一次交谈是在「共情」，还是在「自说自话」
