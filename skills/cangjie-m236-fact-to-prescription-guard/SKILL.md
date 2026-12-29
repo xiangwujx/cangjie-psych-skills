@@ -2,8 +2,8 @@
 name: cangjie-m236-fact-to-prescription-guard
 description: |
   当你准备从一条研究结论直接推出"所以我们应该这样做"，或在读一篇"科学证明应该……"的建议时使用：先搭事实与价值之间的桥——①这条结论是实验证明的，还是作者的事实启发？②从"是"到"应当"这一步的桥梁是什么（目标是谁定的、代价谁承担）？③若换成另一个目标，同一事实会不会推出相反建议？三问过不去，就把它降级为"一个值得考虑的假设"，不要写成"科学结论"。语言信号：「研究表明所以必须」「脑科学证明应该」「科学育儿都这么说」「有数据支持所以照做」。适用于教育政策与课程建议、管理与制度引用研究、健康与育儿建议、产品与研究结论的落地、审别人的"科学建议"；不适用于纯事实陈述（不需要处方），也不能因此拒绝一切应用——要的是显式的桥，不是禁止过桥。英文触发：is-ought gap / fact to prescription。
-source_book: 《脑与数学》（中文译本）；原著：Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, revised and updated edition, Oxford University Press, 2011, ISBN 9780199753871
-source_chapter: 中文译本第4.3、7.1、7.2节；英文2011修订版Preface to the Second Edition, pp.ix–xi；Introduction, pp.xxii；Chapter 10, “The Number Sense, Fifteen Years Later,” p.237 ff.
+source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
+source_chapter: Preface to the Second Edition, pp.ix–x; Chapter 5, pp.104–128; Chapter 10, pp.237–278
 tags: [ethics, inference, evidence, policy, critique]
 related_skills: [cangjie-m236-brain-constraint-culture, cangjie-m236-intuition-before-symbol-order, cangjie-m236-estimation-thermometer]
 ---
