@@ -5,7 +5,7 @@ description: |
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 9 “Group Effects,” pp.113–122; Experiment 17 “Two Peers Rebel,” pp.116–121, Table 5
 tags: [dissent, group, influence, design, courage]
-related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-dimensions, cangjie-m235-just-following-orders-check]
+related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-dimensions, cangjie-m235-just-following-orders-check, cangjie-m233-meeting-dissent-design, cangjie-m233-minority-influence-route]
 ---
 
 # 第一个说"我不做"的人
