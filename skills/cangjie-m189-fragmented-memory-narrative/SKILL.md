@@ -116,6 +116,8 @@ related_skills: [cangjie-m189-safety-first-sequencing, cangjie-m189-three-stage-
 - composes-with: `cangjie-m189-three-stage-recovery-compass`（先定位到第二阶段再做）
 - audited-by: `cangjie-m189-trauma-evidence-boundary-audit`（记忆主张的证据层级）
 - composes-with: `cangjie-m189-empowerment-author-check`（讲不讲、讲到哪，由当事人定）
+- requires: `cangjie-m189-safety-first-sequencing`（安全与稳定化条件满足后，才考虑叙事整理）
+- related-to: `cangjie-m189-vicarious-trauma-support-check`（叙事工作也需要照护助人者的替代性创伤风险）
 
 ## 审计信息
 
