@@ -62,6 +62,7 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 - 与 `cangjie-m242-settle-able-proposition-card` 的区别：那张先把话变成可判定，本 skill 给它一个起点数值。
 - 与 `cangjie-m242-fermi-decomposition` 的区别：那张处理无参照类的量级问题。
 - 与 `cangjie-m242-selection-effect-audit` 的区别：那张审计样本自选，本 skill 建锚。
+- 与跨书M190 `outside-view-preflight` 的区别：本卡专注预测估计中的参照类、基准率与本案调整；M190面向项目计划审查，进一步加入公式、盲评、事前验尸和停损。预测概率先用本卡；需要审查计划执行风险时再接入M190。
 
 ---
 
