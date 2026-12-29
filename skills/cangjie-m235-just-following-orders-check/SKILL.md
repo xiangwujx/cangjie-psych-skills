@@ -2,7 +2,7 @@
 name: cangjie-m235-just-following-orders-check
 description: |
   当你听到或说出「我只是在执行」「上面定的」「按规定办」，而心里有一丝不对劲时使用：五步自查——①情境定义（我认为自己在参与什么，谁有权下这个指令）②责任分配（我把最终后果归给了谁，链条断在哪）③距离（后果在我这里是数据还是人）④渐进结构（授权是怎样分步下压的，越界第一步在哪）⑤退出通道（我叫停的代价有多大，谁保证我不担责）。语言信号：「不想那么多」「不差我一个」「反正最后不是我签字」「这是流程要求」。适用于个人处境自查、拒绝一件为难的事之前、辅导下属辨别越界、复盘自己曾经的"照办"；不适用于需要法律定性的判断，也不能把"结构"读成免责——找出结构是为了改结构，不是为了脱责。英文触发：just following orders。
-source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 1 “The Dilemma of Obedience,” pp.1–12; Chapters 10–12, pp.123–164
 tags: [self-check, responsibility, ethics, organization, decision]
 related_skills: [cangjie-m235-agentic-state-audit, cangjie-m235-exit-channel-design, cangjie-m235-distance-restore]
