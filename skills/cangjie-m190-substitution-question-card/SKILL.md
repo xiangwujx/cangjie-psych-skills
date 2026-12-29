@@ -117,6 +117,8 @@ related_skills: [cangjie-m190-heuristic-bias-scan, cangjie-m190-outside-view-pre
 - composes-with: `cangjie-m190-outside-view-preflight`（自省第一步 → 外置与预演失败）
 - contrasts-with: `cangjie-m190-fourfold-frame-switch`（问「题」 vs 问「参照点与框架」）
 - audited-by: `cangjie-m190-claim-repro-audit`（审计「替代」能否被否证）
+- composes-with: `cangjie-m190-intuition-credibility-test`（替代问题帮助检验直觉是否适用于当前环境）
+- related-to: `cangjie-m190-two-selves-ledger`（问题替代可能改变体验自我与记忆自我各自的权重）
 
 ## 审计信息
 
