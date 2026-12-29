@@ -112,6 +112,8 @@ F5「描述—规范隔离框架」：解释道德的机制不等于证成道德
 - audited-by: `cangjie-m196-six-receptor-tuning-map`（调音描述是否被当成等价证明）
 - contrasts-with: `cangjie-m196-hive-switch-double-edge`（功能解释 vs 神圣化读法）
 - audited-by: `cangjie-m196-five-step-divide-dialogue`（审计对话结论）
+- composes-with: `cangjie-m196-intuition-first-reasoning-audit`（描述与辩护分离后，再审查直觉如何被包装成理由）
+- composes-with: `cangjie-m196-moral-blindspot-four-questions`（分离事实描述与价值辩护后，定位道德盲点）
 
 ## 审计信息
 
