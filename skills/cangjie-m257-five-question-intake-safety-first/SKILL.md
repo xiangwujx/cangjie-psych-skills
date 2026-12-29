@@ -76,6 +76,9 @@ related_skills: [cangjie-m257-safety-gate-before-repair, cangjie-m257-six-elemen
 
 ---
 
+### 跨书方法分工
+- 与跨书M255 `seven-question-meaning-intake` 的区别：本卡用于亲密关系困境初谈，安全问题必须优先单独询问；M255探索意义来源和存在性困惑，不承担关系暴力风险筛查。任何安全疑点先停留在本卡的安全闸门与外部支持，不得跳转到意义探索。
+
 ## E — 可执行步骤 (Execution)
 
 1. **先问安全**：单独问，给时间答。
