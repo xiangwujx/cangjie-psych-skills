@@ -73,6 +73,7 @@ related_skills: [cangjie-m257-satisfaction-stability-two-scales, cangjie-m257-st
 - 与 `cangjie-m257-satisfaction-stability-two-scales` 的区别：那张量去留，本 skill 决定"能不能谈去留"。
 - 与 `cangjie-m257-structure-before-technique` 的区别：那张查经济与制度约束。
 - 与 `cangjie-m257-five-question-intake-safety-first` 的区别：那张是访谈顺序。
+- 与跨书M208 `safety-before-challenge` 的区别：本卡处理亲密关系中的现实人身威胁、控制与安全计划；M208处理团队／课堂的心理安全和学习挑战。存在暴力或恐惧时不得调用M208的心理安全或沟通练习替代安全计划。
 
 ---
 
