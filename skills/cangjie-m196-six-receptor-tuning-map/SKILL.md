@@ -108,6 +108,8 @@ related_skills: [cangjie-m196-intuition-first-reasoning-audit, cangjie-m196-symm
 - composes-with: `cangjie-m196-intuition-first-reasoning-audit`（共用六基础清单）
 - audited-by: `cangjie-m196-symmetry-evidence-audit`（审计等权假设、效应量与跨文化外推）
 - contrasts-with: `cangjie-m196-description-defense-separation`（调音描述 vs 等价判断的边界）
+- composes-with: `cangjie-m196-five-step-divide-dialogue`（六类道德直觉线索可作为分歧对话中的观察维度）
+- related-to: `cangjie-m196-hive-switch-double-edge`（群体协作与群体排斥可能同时由道德直觉触发）
 
 ## 审计信息
 
