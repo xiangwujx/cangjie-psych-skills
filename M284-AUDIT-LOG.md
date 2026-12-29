@@ -164,3 +164,10 @@ catalog.json登记26张Skill：
 
 - 本次完成：18/26张。
 - 文件已写回GitHub；commit：0e1ecee75f2e55822408ec48c953bcc2c7d57b3d。
+
+
+19. not-the-tree-of-knowledge：重建版本、作者和概念时间线。明确1980年《Autopoiesis and Cognition》由两篇不同署名、不同年代文本组成：“Biology of Cognition”为Maturana 1970年单著，“Autopoiesis: The Organization of the Living”为Maturana与Varela合著；《El árbol del conocimiento》西班牙语初版为1984年，英文《The Tree of Knowledge》为1987年译本。纠正“结构耦合在1980年完全没有”的过度说法：早书附录已有相关提及，后书系统展开；自然漂变与“languaging”的明确论述需按后书版本引用。把“开篇纠偏”这类解析稿标签从source_chapter中移除，改用真实文本单元。
+
+- 本次完成：19/26张。
+- 文件已写回GitHub；commit：927fc49ee8743e6289f5cf187541c58e75fdbf0c。
+- 版本书目核验：1984年西班牙语原版与1987年英文译本已交叉确认。
