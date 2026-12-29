@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-safety-signal-anxiety, cangjie-m278-developmental-
 
 【转述·推断】第六章区分可控性与可预测性：前者涉及自愿反应能否改变结果，后者涉及信号能否预测结果；事件可以不可控但可预测。
 
-— 原著锚点：Chapter 6: DEFINITION OF UNPREDICTABILITY；Perceived control；predictability and controllability relationship。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：Chapter 6: DEFINITION OF UNPREDICTABILITY；Perceived control；predictability and controllability relationship；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m278-safety-signal-anxiety, cangjie-m278-developmental-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 6: DEFINITION OF UNPREDICTABILITY；Perceived control；predictability and controllability relationship。；正文转述已对照1975年英文全文转录）／V2 ✓（适用于医疗告知、危机沟通、组织变革和风险管理。无法消除风险时，准确预告、稳定信号和准备程序可能降低不确定性，但不能夸大为真正控制风险。）／V3 ✓（反直觉判据：可预测性可能降低某些焦虑反应，却不代表事件变得安全或可控。信号必须可靠；错误预警和虚假保证可能增加伤害。）。
+- **三重验证**：V1 ✓（Chapter 6: DEFINITION OF UNPREDICTABILITY；Perceived control；predictability and controllability relationship；正文转述已对照1975年英文全文转录）／V2 ✓（适用于医疗告知、危机沟通、组织变革和风险管理。无法消除风险时，准确预告、稳定信号和准备程序可能降低不确定性，但不能夸大为真正控制风险。）／V3 ✓（反直觉判据：可预测性可能降低某些焦虑反应，却不代表事件变得安全或可控。信号必须可靠；错误预警和虚假保证可能增加伤害。）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
