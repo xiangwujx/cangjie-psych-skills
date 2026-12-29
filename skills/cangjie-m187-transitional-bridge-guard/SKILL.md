@@ -5,7 +5,7 @@ description: |
 source_book: 《游戏与现实》 D.W.温尼科特
 source_chapter: 第一章「过渡性客体与过渡性现象」（1953 年论文原文＋两个临床例）；第3节 认知迁移建构·模型2「过渡性客体模型」；第2节 命题 P2–P3
 tags: [transitional-object, separation, parenting, comfort, holding]
-related_skills: [cangjie-m187-middle-zone-liveness-check, cangjie-m187-paradox-holding-check, cangjie-m187-good-enough-failure-calibration, cangjie-m187-compliance-cost-screen]
+related_skills: [cangjie-m187-middle-zone-liveness-check, cangjie-m187-paradox-holding-check, cangjie-m187-good-enough-failure-calibration, cangjie-m187-compliance-cost-screen, cangjie-m187-object-survival-trust-test]
 ---
 
 # 过渡之桥守护：旧毯子不是坏习惯，是他在内外之间搭的第一座桥
