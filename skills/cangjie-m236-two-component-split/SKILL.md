@@ -52,23 +52,23 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-double-disso
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 争论某项能力是天赋还是训练。
-2. 招聘时判断"能不能教出来"。
-3. 设计训练方案，需要知道练哪一半。
-4. 分析技能为何在压力下崩溃。
-5. 评估自己该补哪一块。
+1. 学生能估算数量，却无法完成精确计算。
+2. 学生会背乘法表，却不理解数量和运算意义。
+3. 教师需要区分近似数感与符号算术的困难。
+4. 评估数学学习支持应针对哪一类能力。
+5. 阅读研究，判断近似与精确能力是否部分可分。
 
 ### 语言信号（出现这些就应激活）
 
-- 「天赋还是后天」「有的人天生就会」「这是不是练出来的」
-- 「说不清他为什么行」
+- 「能估不能算」「算得准但没有数量感」「会背不会理解」
+- 「数感和精确计算是一回事吗」
 - 英文：approximate versus exact number / symbolic arithmetic
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m236-double-dissociation-evidence` 的区别：那张给分离证据的判据，本 skill 给拆分动作。
-- 与 `cangjie-m236-number-sense-foundation` 的区别：那张是数学领域的三层，本Skill只在演化基础与文化学习可能并存时拆分，不是适用于所有能力的通用二分法。
-- 与 `cangjie-m236-passion-to-talent-pathway` 的区别：那张专查"天才"这一成分。
+- 与 `cangjie-m236-double-dissociation-evidence` 的区别：那张给分离证据的判据，本Skill解释近似与精确能力的部分区分。
+- 与 `cangjie-m236-number-sense-foundation` 的区别：那张给整体结构，本Skill聚焦近似与精确算术。
+- 与 `cangjie-m236-passion-to-talent-pathway` 的区别：那张分析数学才能发展中的投入和策略，本Skill分析能力成分。
 
 ---
 
