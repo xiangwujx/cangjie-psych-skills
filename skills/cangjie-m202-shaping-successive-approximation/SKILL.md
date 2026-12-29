@@ -114,6 +114,7 @@ related_skills: [cangjie-m202-abc-consequence-audit, cangjie-m202-reinforcer-aud
 - follows: `cangjie-m202-reinforcer-audit`（第③步识别强化物后才排时程）
 - contrasts-with: `cangjie-m202-extinction-discipline`（建立行为 vs 衰减行为）
 ---
+- related-to: `cangjie-m202-private-event-reframing`（塑造外显行为时，不把私人事件误当成无关变量）
 
 ## 审计信息
 
