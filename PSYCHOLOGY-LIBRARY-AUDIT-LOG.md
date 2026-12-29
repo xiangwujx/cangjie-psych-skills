@@ -4876,3 +4876,15 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 
 - `extreme-only-when-calibrated`：进一步复核发现，极端化与奥巴马顾问视角多样性的直接联系位于Chapter 6 "Superquants?"的注释6；波动期应调低推移的警告位于同章注释19。Chapter 9 "Superteams"只作为团队独立判断、信息分享和建设性挑战的背景，不再声称该章直接给出极端化规则。
 - 已修订source_chapter、R、A1和审计信息；原著没有提供通用极端化系数。
+
+
+## M242《超预测》首轮来源与方法审计（2026-12-29）
+
+- 书目：Philip E. Tetlock & Dan Gardner, *Superforecasting: The Art and Science of Prediction*, Crown, 2015（电子版 ISBN 9780804136709；平装版 ISBN 9780804136716）。出版社正式书目与试读页确认作者、出版信息及首章试读；正式页面并未开放全书逐章全文。
+- 来源分级：出版社书目／试读为一级出版方来源；公开可读取英文全文副本（非出版社托管）仅作辅助文本核验，不能标记为正式授权文本；二手摘要只作线索，不作为原著逐字证据。
+- 当前M242已有13张Skill，本轮按旧卡审计，不重复建同义卡。已读取13/13卡片的frontmatter、原文段、书中应用、边界与关联字段。
+- 首轮发现并修正2处明确的章节归属错误：
+  1. `hedgehog-fox-style-check`：刺猬／狐狸风格的原著主要论述位于Chapter 3 “Keeping Score”，原卡source_chapter与末尾来源说明误列Chapter 4／Chapter 2，现已统一为Chapter 3。
+  2. `outside-view-base-rate`：Renzetti家庭宠物基准率案例位于Chapter 5 “Supersmart?”的“Outside First”部分；原卡R段末尾误写Chapter 6，现已改为Chapter 5。
+- 已识别需继续检查的重点：极端化算法的触发条件与卡名是否一致；多样性预测定理的外部来源归属及公式排版；Brier分数0–2尺度与校准／分辨力的区分；GJP志愿样本选择与训练试验随机分配的边界；Chapter 12问题聚类与蒸馏者情景规划扩展的区分。
+- 本轮状态：首轮来源定位纠偏已写回；尚未完成全13张方法逻辑、原著证据细节、跨书重复及关系网络复核，不得结案。
