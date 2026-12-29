@@ -14,7 +14,7 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 
 ## R — 原文 (Reading)
 
-> 作者以Renzetti家庭是否养宠物为例，说明应先查美国普通家庭的养宠物基准率，再结合该家庭的具体信息作内部调整。外部视角提供初始锚点，内部视角解释本案为何可能偏离基准。（Chapter 5, "Supersmart?", section "Outside First"）
+> 作者构造Renzetti家庭是否养宠物的假设性例题，说明应先查美国普通家庭的养宠物基准率，再结合该家庭的具体信息作内部调整。Renzetti家庭是用于展示基准率思路的例题，不应当作真实追踪个案或实证样本。外部视角提供初始锚点，内部视角解释本案为何可能偏离基准。（Chapter 5, "Supersmart?", section "Outside First"）
 >
 > 附录第3条进一步强调，所谓独特性只是程度问题；即使看似独特的事件，也应创造性寻找比较类，再平衡外部视角与内部视角。（Appendix, Commandment 3）
 >
@@ -35,11 +35,11 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例：Renzetti家庭是否养宠物（Chapter 5, "Supersmart?", section "Outside First"）
+### 案例：Renzetti家庭是否养宠物的假设性例题（Chapter 5, "Supersmart?", section "Outside First"）
 - **问题**：仅凭家庭成员、姓名和生活细节，如何估计其养宠物的可能性？
 - **方法论的使用**：作者先查美国家庭养宠物的总体比例，再结合独栋住宅、家庭结构等具体信息调整初始估计。
 - **结论**：先使用外部基准，再引入本案细节，可减少被生动故事牵引的风险。
-- **边界**：若参照类本身选择不当，基准率也会误导；需解释参照类范围。
+- **边界**：这是用于演示外部视角的假设性例题，不是对真实家庭的经验研究；若参照类本身选择不当，基准率也会误导，需解释参照类范围。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
