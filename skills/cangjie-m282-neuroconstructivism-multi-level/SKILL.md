@@ -90,6 +90,9 @@ Karmiloff-Smith（1998）强调，理解发展障碍需要研究发展过程，�
 - cangjie-m282-cross-level-transfer：审查跨层主张是否有证据桥梁；本卡提供多层发展理论视角。
 - cangjie-m282-evidence-level-discipline：审查理论来源和证据权限。
 
+### 跨书方法分工
+- 与跨书M249 `multi-level-attribution-weights` 的区别：本卡解释认知发展中细胞、脑网络、身体行动、认知行为与环境的双向约束；M249用于具体行为问题的多层归因、因素权重和干预选择。不能把本卡的理论层级直接变成个人问题的归因清单，也不能用M249的权重排序替代发展机制研究。
+
 ## E — 可执行步骤 (Execution)
 
 1. **界定发展现象**
