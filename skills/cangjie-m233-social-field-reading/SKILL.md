@@ -5,7 +5,7 @@ description: |
 source_book: 跨理论应用模型；主要理论依据为Kurt Lewin, *Field Theory in Social Science: Selected Theoretical Papers*（1951），并参照*Principles of Topological Psychology*（1936）
 source_chapter: Lewin（1951）“Constructs in Field Theory”（起始页30）、“Defining the Field at a Given Time”（起始页43）、“Frontiers in Group Dynamics”（起始页188）；本卡「位置—评价权—功能」为应用性加工，非Lewin或Asch原著的现成流程
 tags: [situation, interpretation, group, organization, culture]
-related_skills: [cangjie-m233-group-not-sum, cangjie-m233-verifiability-consistency-ally, cangjie-m233-naming-is-not-explaining, cangjie-m232-situation-first-attribution]
+related_skills: [cangjie-m233-group-not-sum, cangjie-m233-verifiability-consistency-ally, cangjie-m233-naming-is-not-explaining]
 ---
 
 # 社会场：意义在结构里，不在动作里
