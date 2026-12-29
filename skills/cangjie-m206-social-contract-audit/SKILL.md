@@ -106,6 +106,7 @@ related_skills: [cangjie-m206-task-analysis-five-steps, cangjie-m206-mismatch-re
 - part-of: `cangjie-m206-task-analysis-five-steps`（合作问题上的专用四要素版本）
 - contrasts-with: `cangjie-m206-mismatch-reformat`（改规则流程 vs 改呈现格式）
 - audited-by: `cangjie-m206-evolutionary-just-so-story-guard`（以实验证本体、单层归因）
+- composes-with: `cangjie-m206-content-swap-test`（用内容替换检验社会契约解释是否过度依赖特定文化材料）
 
 ## 审计信息
 
