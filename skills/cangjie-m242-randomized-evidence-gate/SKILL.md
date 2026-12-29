@@ -18,7 +18,7 @@ related_skills: [cangjie-m242-selection-effect-audit, cangjie-m242-brier-two-sid
 >
 > Chapter 4用训练方案作例子说明：应把指南随机分配给一组预测者、另设对照组，再比较预测成绩；这段主要说明研究设计逻辑，不等于整个GJP样本是随机抽样。（Chapter 4, "Superforecasters"）
 >
-> Chapter 8回顾随机对照实验对训练指南效果的检验，并强调训练与实践、及时反馈之间的交互。（Chapter 8, "Perpetual Beta"）
+> Chapter 8明确区分两层关系：随机对照实验显示训练指南知识与实践存在交互——读过指南的人从实践中获益更多，实践较多的人也更能从指南中获益；作者随后另行指出，有效实践还必须配有清晰、及时的反馈。反馈是有效练习的必要条件，原文没有在此声称“训练×反馈”存在统计交互。（Chapter 8, "Perpetual Beta"）
 >
 > **关键区分：**随机分配处理与随机抽样招募解决不同问题。前者帮助识别样本内处理效应；后者关系到样本能否代表目标人群。原著没有提出本Skill的A/B/C/D四级证据表。
 
@@ -96,6 +96,7 @@ related_skills: [cangjie-m242-selection-effect-audit, cangjie-m242-brier-two-sid
 
 ### 原著边界
 - 作者用随机试验强调控制比较的重要性，同时承认实验设计并不完美。
+- Chapter 8所述训练指南×实践交互与及时反馈要求是两个相邻但不同的论点，不得混写为训练×反馈交互。
 - IARPA参与者是自愿报名者；项目中的随机分组不能消除招募样本的选择性。
 
 ### 来源归属
