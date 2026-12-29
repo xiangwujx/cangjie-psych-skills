@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-state-trait-assessment-separation, cangjie-m278-pr
 
 【转述·推断】作者提出，判断实验现象与自然临床现象是否相似，应比较症状、病因、治疗和预防四条证据线；仅在一两项上相似不足以确认模型。
 
-— 原著锚点：Chapter 5: Depression；Ground rules；Types of Depression；Cure and Prevention。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：Chapter 5: Depression；Ground rules；Types of Depression；Cure and Prevention；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m278-state-trait-assessment-separation, cangjie-m278-pr
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 5: Depression；Ground rules；Types of Depression；Cure and Prevention。；正文转述已对照1975年英文全文转录）／V2 ✓（用于研究评估时，制作四线证据表；临床实践中不凭动物模型诊断个体；政策或教育模型也应同时检查问题表现、生成机制、干预反应和预防条件。）／V3 ✓（反直觉判据：1975年书中关于抑郁的解释是历史模型，不等同于当代抑郁障碍的完整病因理论。不能以单一无助机制解释所有抑郁，也不能将当时药物或治疗建议当作现行标准。）。
+- **三重验证**：V1 ✓（Chapter 5: Depression；Ground rules；Types of Depression；Cure and Prevention；正文转述已对照1975年英文全文转录）／V2 ✓（用于研究评估时，制作四线证据表；临床实践中不凭动物模型诊断个体；政策或教育模型也应同时检查问题表现、生成机制、干预反应和预防条件。）／V3 ✓（反直觉判据：1975年书中关于抑郁的解释是历史模型，不等同于当代抑郁障碍的完整病因理论。不能以单一无助机制解释所有抑郁，也不能将当时药物或治疗建议当作现行标准。）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
