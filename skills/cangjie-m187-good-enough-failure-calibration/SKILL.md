@@ -5,7 +5,7 @@ description: |
 source_book: 《游戏与现实》 D.W.温尼科特
 source_chapter: 第2节 三「发生链：从『合一』到『中间地带』」；第4节 七法「以『管理』替代『解释』」「以『足够好』取代『完美』」；第5节 框架2 适应框架
 tags: [good-enough, de-adaptation, holding, environment, caregiving]
-related_skills: [cangjie-m187-middle-zone-liveness-check, cangjie-m187-compliance-cost-screen, cangjie-m187-object-survival-trust-test, cangjie-m187-transitional-bridge-guard]
+related_skills: [cangjie-m187-middle-zone-liveness-check, cangjie-m187-compliance-cost-screen, cangjie-m187-object-survival-trust-test, cangjie-m187-transitional-bridge-guard, cangjie-m187-paradox-holding-check, cangjie-m187-play-criterion-check]
 ---
 
 # 恰到好处的失败：先调环境再谈内心，「足够好」不是放任，是失败得刚刚好
