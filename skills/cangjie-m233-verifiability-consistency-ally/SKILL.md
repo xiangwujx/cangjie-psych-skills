@@ -44,7 +44,9 @@ related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-group-not-sum
 
 ---
 
-## A1 — 原始研究与方法化加工 (Source & Method Development)
+## A1 — 书中的应用 (Past Application)
+
+### 原始研究与方法化加工 (Source & Method Development)
 
 ### 原始研究：阿希从众实验
 - **文本依据**：Asch, *Social Psychology*（1952），第16章 “Group Forces in the Modification and Distortion of Judgments”, pp.450–501；Asch（1955）“Opinions and Social Pressure”；Asch（1956）“Studies of Independence and Conformity”。
@@ -104,7 +106,9 @@ related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-group-not-sum
 
 形成一份从众风险诊断：任务清晰度、多数规模与一致性、支持者条件、公开表达风险、屈从类型及证据、干预措施和复查指标；不能确认的心理类型标记为未知。
 
-## B — 边界与应用风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与应用风险
 
 ### 不要在以下情况使用此 skill
 
