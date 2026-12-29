@@ -95,6 +95,10 @@ related_skills: [cangjie-m235-just-following-orders-check, cangjie-m235-structur
 
 ---
 
+### 最终交付
+
+形成一份代理状态审计表：背景条件、四项即时先行条件、代理状态证据、binding factors、责任体验和可中断节点；未知项单独标注。
+
 ## B — 边界 (Boundary)
 
 ### 不要在以下情况使用此 skill
@@ -116,6 +120,7 @@ related_skills: [cangjie-m235-just-following-orders-check, cangjie-m235-structur
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（理论章代理状态与约束因素；六句核心命题第三、四句；第 3 节模型 1 含关键条件三条、失效条件、常见误用；第 2 节论证链前提一；第 4 节风险与失败方式；第 5 节最脆弱一环与谬误清单；第 7 节批评 4、5）／V2 ✓（可外推至责任真空排查、授权审计、合规报告、个人处境判断）／V3 ✓（「代理状态是责任再分配而非意识关机」，与「他只是工具所以无责」的直觉相反）
-- **来源文件**：斯坦利·米尔格拉姆《服从权威》LY.md
-- **蒸馏时间**：2026-12-23
+- **版本基准**：Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974（英国初版，ISBN 0-422-74580-4）；美国Harper & Row版同年出版。
+- **原文范围**：本轮已读取1974年英文Tavistock版全文；文中页码按该版原书页码定位。
+- **来源归属**：实验程序、数据和理论概念按Milgram原文标注；组织治理、审计表、退出通道和研究设计流程均明确作为Skill的应用加工。
+- **本轮复核**：2026-12-29；修正来源章节、数据解释、方法边界与执行输出。
