@@ -67,6 +67,9 @@ related_skills: [cangjie-m272-three-disputations, cangjie-m272-find-the-must-sen
 
 ---
 
+### 跨书方法分工
+- 与跨书M197 behavioral-experiment-design 的区别：本卡比较REBT与CT的理论焦点及技术交叉，防止将两派简化成“语言驳斥”与“行为实验”的排他二分；M197提供具体行为实验步骤，把可观察预测带入现实检验。讨论理论差异和治疗技术组合时用本卡；需要设计可证伪的小行动时用M197。REBT也可使用行为作业，CT也会使用认知质疑；技术选择取决于个案目标、证据、偏好与治疗者能力。
+
 ## E — 可执行步骤 (Execution)
 
 1. **界定问题**：写清个案或理论讨论的具体目标。
