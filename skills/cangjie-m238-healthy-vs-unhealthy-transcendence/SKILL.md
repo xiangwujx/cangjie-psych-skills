@@ -74,6 +74,45 @@ Yaden, Kaufman, Hyde, Chirico, Gaggioli, Zhang, & Keltner（2019）共同开发A
 
 — Yaden et al. (2019), *The Journal of Positive Psychology*, 14(4), 474–488, DOI: 10.1080/17439760.2018.1484940; external primary measurement study coauthored by Kaufman.
 
+## 第七章相关研究的原始证据核对：MacLean、Griffiths与Newberg
+
+### 1. MacLean et al.（2011）：开放性人格变化
+
+MacLean, Johnson, & Griffiths（2011）, “Mystical Experiences Occasioned by the Hallucinogen Psilocybin Lead to Increases in the Personality Domain of Openness,” *Journal of Psychopharmacology*, 25(11), 1453–1461, DOI 10.1177/0269881111420188。
+
+- 论文分析52名无迷幻剂使用史的参与者，数据来自Griffiths团队两项既有实验（2006与2011）；不是单一、独立的大样本试验。
+- 参与者完成NEO-PI人格测量，时间点包括基线、每次实验后1—2个月及最后一次实验约14个月后。
+- 52人中30人达到研究定义的“完整神秘体验”标准；这一组在高剂量体验后开放性显著上升，并在一年以上随访仍高于基线。未观察到其他四个大人格维度的相同显著变化。
+- 研究有双盲对照药物实验背景，但“是否出现完整神秘体验”不是随机分配条件；因此“神秘体验与开放性变化相关”不等于已证明神秘体验本身是人格变化的唯一原因。
+- 样本小、参与者高度筛选、受控支持性实验情境，结论不能直接推广至一般人群或非临床环境。
+
+### 2. Griffiths et al.（2008）：14个月后意义感与主观生活影响
+
+Griffiths et al.（2008）, “Mystical-Type Experiences Occasioned by Psilocybin Mediate the Attribution of Personal Meaning and Spiritual Significance 14 Months Later,” *Journal of Psychopharmacology*, 22(6), 621–632。
+
+- 14个月随访样本为36名无迷幻剂使用史、平时参与宗教／灵性活动的健康成人；其中97%为大学毕业生，56%有研究生学历。
+- 58%把体验列入一生中最有个人意义的五次经历，67%列入最有灵性意义的五次经历，64%报告体验增加了幸福感或生活满意度。
+- 这些比例主要反映参与者对体验意义及其主观影响的回顾评价；研究还报告，在所测人格、情感、生活质量和灵性指标中，只有神秘体验量表出现相对基线的差异。
+- 因此不能把“参与者14个月后仍认为体验意义重大”改写成“客观幸福感或人格在14个月持续改善”。
+
+### 3. Newberg et al.（2001）：冥想中的脑血流变化
+
+Newberg et al.（2001）, “The Measurement of Regional Cerebral Blood Flow During the Complex Cognitive Task of Meditation: A Preliminary SPECT Study,” *Psychiatry Research: Neuroimaging*, 106(2), 113–122, DOI 10.1016/S0925-4927(01)00074-9。
+
+- 样本为8名有15年以上经验的藏传佛教冥想者；研究比较基线与冥想过程中的区域脑血流。
+- 研究报告扣带回、额叶部分区域、背外侧前额叶及丘脑等区域脑血流变化，并将部分结果谨慎解释为注意集中、认知加工和空间感变化的可能相关。
+- 这是小样本、特定冥想技术、经验丰富实践者的初步SPECT研究。作者说明扫描只捕捉冥想中的一个时间点，且难以确定图像是否恰好对应所谓“高峰”阶段。
+- 脑血流变化不能单独证明神秘体验的真实性、超越体验的价值或长期人格改善；神经相关指标不等于体验的哲学解释。
+
+### 4. 跨研究结论与使用边界
+
+- **体验意义**：参与者可能长期认为某次体验意义重大。
+- **状态变化**：实验期间可能出现强烈的主观体验和生理／神经变化。
+- **人格变化**：MacLean等报告开放性变化，但样本有限，且完整神秘体验并非随机分配。
+- **因果与普遍性**：上述研究均不足以证明所有高峰体验都会带来持久人格改变，也不能推出非受控环境下的同类效果。
+
+这些研究用于说明不同证据层次，不构成对任何迷幻物质的使用建议或安全保证。研究条件中的医学筛查、准备、现场支持与随访是研究设计的一部分，不能从论文结果中删去。
+
 ## 敬畏（awe）实验效应的可重复性：2026年复现研究更新
 
 Graziosi et al.（2026）对敬畏诱发实验开展六项概念复现与直接复现，目标包括Valdesolo & Graham（2014）的能动性检测、Piff et al.（2015）的亲社会行为，以及Rudd et al.（2012）的时间感／生活满意度效应。前五项研究能够诱发敬畏，但未能稳定复现原研究所报告的多数结果；第六项故事诱发未能有效诱发敬畏。研究报告六项研究、33个结果中仅少数达到显著，直接复现中生活满意度和亲社会结果总体未复现；小自我感在其中一项复现中仍出现显著差异。
