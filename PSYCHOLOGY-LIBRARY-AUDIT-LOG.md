@@ -998,15 +998,15 @@ M280-AUDIT-LOG.md中曾记录全库1097张，这是当时的临时统计口径�
 
 ## 五十四、严格包含关系循环修复：M274（2026-12-29）
 
-- 对M198—M199、M274及M276—M284的已扫描关系行进一步提取严格方向类型（`part-of`、`requires`、`precedes`、`depends-on`），发现M274《理解人性》存在一组错误的`part-of`双向循环：
+- 对M198—M199及M270—M284的全部Skill关系行提取严格方向类型（`part-of`、`requires`、`precedes`、`depends-on`），发现M274《理解人性》存在一组错误的`part-of`双向循环：
   - `goal-directed-behavior-inference part-of whole-pattern-synthesis`：方向正确，具体目标分析属于整体模式综合的组成环节。
   - `whole-pattern-synthesis part-of goal-directed-behavior-inference`：方向错误，整体综合不可能反过来成为具体目标分析的组成部分。
 - 已将第二条改为`composes-with`，并补充语义说明：整体模式综合调用目标导向行为分析作为组成环节；具体分析卡属于整体流程。
 - 已回读两张卡，确认`part-of`只保留正确的单向包含关系，`composes-with`表达整体调用与协作。
 - M274其余`part-of`关系为角色适应／家庭星座／目标分析→整体模式综合，以及社会情境阅读→社会兴趣实践；当前未形成包含环。
 - M198的`part-of`关系为协作经验主义→事实／判断分层，无反向边；M199无严格包含／前置依赖边。
-- M276—M284逐卡扫描未发现`part-of`、`requires`、`precedes`或`depends-on`类型边。
-- **结论：发现并修复M274一处严格包含关系循环；已检查的M198、M199、M274及M276—M284严格方向关系子图无剩余循环。**
+- M270—M273、M275—M284逐卡扫描未发现`part-of`、`requires`、`precedes`或`depends-on`类型边；严格方向边仅出现在M274的`part-of`关系中。
+- **结论：发现并修复M274一处严格包含关系循环；已检查的M198、M199及M270—M284严格方向关系子图无剩余循环。**
 - **边界：M186—M197、M200—M269尚未完成全量严格方向类型抽取，不能将本次子集结论扩大为全库有向依赖环审计通过。**
 
 
