@@ -3,7 +3,7 @@ name: cangjie-m238-healthy-vs-unhealthy-transcendence
 description: |
   当有人（或你自己）在追求高峰体验、灵性成长、超越小我、投身宏大事业，而你需要判断这是"整合"还是"防御"时使用：看四个分水岭——①是否更宽容还是更排斥（把不信者视为低级）②是否更能承担日常还是逃离日常③是否更需要被见证（越修越需要崇拜）④是否越修越依赖某个人或某套体验（成瘾性追求）。整合型超越扩大关系与责任，防御型超越收缩关系并索取特殊地位。语言信号：「我开悟了你不懂」「只有我们这个圈子是真的」「必须每天打坐／刷高峰体验才活得像人」「为了大事业可以不管家里」。适用于灵性团体与课程甄别、加入组织前的判断、个人修行自查、对亲友状态变化的观察；不适用于把一切宗教与修行实践当病理，也不能仅凭外人观感给人贴"灵性自恋"的标签——须看长期行为与关系后果。英文触发：healthy vs unhealthy transcendence。
 source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
-source_chapter: "Chapter 7 “Peak Experiences”; Chapter 8 “Theory Z”; author’s official excerpt “The Sailboat Metaphor”. The four-part screening heuristic is an analyst extension, not an author-provided clinical instrument."
+source_chapter: "Chapter 7 “Peak Experiences”; Chapter 8 “Theory Z”; author’s official excerpt “The Sailboat Metaphor”; Kaufman’s public interview on unhealthy transcendence (corroborating author statement, not a substitute for book text). The four-part screening heuristic is an analyst extension, not an author-provided clinical instrument."
 tags: [transcendence, spirituality, discernment, risk, ethics]
 related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-love-vs-belonging-cut, cangjie-m238-byproduct-relocation]
 ---
@@ -16,7 +16,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-love-vs-belongi
 
 > 超越＝超越个体成长，达致自身与世界内部的更高统一与和谐；**健康超越不能被直接追求**，是"整个自我和谐整合、服务于培育良善社会"的结果。（作者官网“帆船隐喻”节选；原著 Chapter 8 “Theory Z”相关主题）
 >
-> 知识库列了不健康超越的迹象——成瘾性体验追求、灵性自恋、邪教式依附——但**未给出鉴别程序**；作者亦未在书中提供临床判据。（Chapter 8 “Theory Z”；“临床判据缺失”是对原著范围的审查结论）
+> Kaufman在公开访谈中将不健康超越描述为觉得自己高于他人或整个人类，或认为自己拥有他人无法获得的特殊地位（作者访谈，非书内逐页引文）。知识库另列的成瘾性体验追求、灵性自恋、团体依附等迹象，仍属分析者扩展；**不能据此声称作者给出了鉴别程序或临床判据**。（Chapter 8 “Theory Z”；作者访谈：https://www.listennotes.com/podcasts/the-coaching-lab/dr-scott-barry-kaufman-fresh-pJnHeoidctf/）
 >
 > **跨文化边界（分析者补充）**：将帆船模型与东方“无我／空性”作比较，需要独立说明概念前提和理论语境；这不是 Kaufman 在本书中提出的等同或区分命题。
 
@@ -144,7 +144,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-love-vs-belongi
 ## 审计信息
 
 - **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020。
-- **原著依据**：Chapter 7 “Peak Experiences”、Chapter 8 “Theory Z”；作者官网“The Sailboat Metaphor”节选明确说明健康超越不能被直接追求，而是涌现现象。
+- **原著依据**：Chapter 7 “Peak Experiences”、Chapter 8 “Theory Z”；作者官网“The Sailboat Metaphor”节选明确说明健康超越不能被直接追求，而是涌现现象。Kaufman另在公开访谈中把不健康超越描述为自我置于他人／人类之上或宣称特殊地位；该访谈是作者本人补充证据，不等于书内原文逐页核验。
 - **分析者扩展**：四分水岭、关系／责任变化观察、可停性测试及东方“无我／空性”比较均为本Skill的应用性框架，不是作者提供的临床工具或原著案例。
 - **安全边界**：不得据此给个人贴病理标签；涉及经济控制、隔离亲友、强迫依赖或健康受损时，按现实风险寻求独立支持。
 - **证据限制**：英文原著全文尚未取得逐页核验；不声称已验证作者提供了健康／不健康超越的正式诊断程序。
