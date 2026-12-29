@@ -72,7 +72,7 @@ related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m235-exit-channel-design` 的区别：那张建停止通道，本 skill 找该设卡的位置。
+- 与 `cangjie-m235-exit-channel-design` 的区别：那张建停止通道，本 skill 重建偏离轨迹，并为未来决策设停止标准。
 - 与 `cangjie-m235-obedience-three-dimensions` 的区别：那张看结构变量，本 skill 看时间序列。
 - 与 `cangjie-m235-just-following-orders-check` 的区别：那张查责任归属，本 skill 查过程轨迹。
 
