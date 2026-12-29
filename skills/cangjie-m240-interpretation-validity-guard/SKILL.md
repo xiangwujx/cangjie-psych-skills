@@ -58,23 +58,25 @@ related_skills: [cangjie-m240-low-intensity-interpretation, cangjie-m240-repeat-
 
 ### 用户会在什么情境下需要此 skill？
 
-1. 咨询、教练、带教后自评"我说得对不对"。
-2. 复盘某人的行为动机并据此决策。
-3. 读一份"心理分析式"报告。
-4. 团队里流行的"他其实是怕"式判断。
-5. 自己写完一篇解读想自检。
+1. 自己对他人的动机或情绪形成了明确解释。
+2. 教练、带教或管理复盘中出现“我知道他为什么这样”。
+3. 阅读心理分析报告，检查结论是否超过材料支持范围。
+4. 需要区分观察事实、当事人自述与分析者推测。
+5. 准备把某种心理解释用于评价或决策之前。
 
 ### 语言信号（出现这些就应激活）
 
-- 「我说完他就哭了，肯定说中了」「他点头说明我分析对」「解释完孩子就好了」
-- 「这还用证明吗」
-- 英文：interpretation validity check
+- “我说完他就哭了，肯定是说中了”
+- “他点头说明我分析对”
+- “这肯定是因为他害怕”
+- “我看得出来他真正想要什么”
+- 英文：interpretation validity / evidence check
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m240-low-intensity-interpretation` 的区别：那张教怎么说，本 skill 查说得对不对。
-- 与 `cangjie-m240-repeat-pattern-three-times` 的区别：那张给观察基础，本 skill 给判定标准。
-- 与 `cangjie-m240-analysis-not-education-role-split` 的区别：那张管角色边界，本 skill 管结论边界。
+- 与 `cangjie-m240-low-intensity-interpretation` 的区别：那张规范沟通方式，本卡检查解释是否有证据。
+- 与 `cangjie-m240-repeat-pattern-three-times` 的区别：那张整理重复事件，本卡检查由材料推出的结论。
+- 与 `cangjie-m240-analysis-not-education-role-split` 的区别：那张检查互动角色，本卡检查判断依据。
 
 ---
 
