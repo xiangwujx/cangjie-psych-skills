@@ -94,6 +94,10 @@ related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-
 
 ---
 
+### 最终交付
+
+形成一份行动序列复盘表：时间线、每步增量、约束因素、退出成本、可中断节点和前置红线。
+
 ## B — 边界 (Boundary)
 
 ### 不要在以下情况使用此 skill
@@ -115,6 +119,7 @@ related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（核心命题第五句；第 3 节模型 3 机制、可观察信号、失效条件、常见误用、迁移场景 1；第 4 节失败方式③④；第 4 节方法「渐进梯度 15 伏一档共 30 档」；第 6 节表 6-1「渐进承诺」行与可检验后果）／V2 ✓（可外推至合规复盘、产品降级、范围膨胀、谈判让步、个人底线）／V3 ✓（「红线必须事前且与考核脱钩」，与「事后追责」的常规做法相反）
-- **来源文件**：斯坦利·米尔格拉姆《服从权威》LY.md
-- **蒸馏时间**：2026-12-23
+- **版本基准**：Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974（英国初版，ISBN 0-422-74580-4）；美国Harper & Row版同年出版。
+- **原文范围**：本轮已读取1974年英文Tavistock版全文；文中页码按该版原书页码定位。
+- **来源归属**：实验程序、数据和理论概念按Milgram原文标注；组织治理、审计表、退出通道和研究设计流程均明确作为Skill的应用加工。
+- **本轮复核**：2026-12-29；修正来源章节、数据解释、方法边界与执行输出。
