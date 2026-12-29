@@ -124,7 +124,7 @@ related_skills: [cangjie-m209-collective-personal-triage, cangjie-m209-archetype
 - composes-with: `cangjie-m209-archetype-image-split`（概念先分清，证据审计才有意义）
 - composes-with: `cangjie-m209-collective-personal-triage`（自我归因 vs 公开主张审计）
 - contrasts-with: `cangjie-m209-individuation-check`（审理论 vs 审成长叙事）
-- audited-by: `cangjie-m209-five-step-archetype-analysis`（五步流程产出的结论应过此审计再对外说）
+- audits: `cangjie-m209-five-step-archetype-analysis`（本卡审查五步流程产出的原型解释结论，核验推理类型、竞争解释与证伪边界后再对外表达）
 
 ## 审计信息
 
