@@ -65,6 +65,7 @@ related_skills: [cangjie-m188-presentism-misreading-check, cangjie-m188-zeitgeis
 - 与 `cangjie-m188-presentism-misreading-check` 的区别：本 skill 审「论证结构内部」（框架、证据取舍、隐含前提）；后者审「时间立场」（现时主义与三种误读）。
 - 与 `cangjie-m188-zeitgeist-greatperson-attribution` 的区别：后者教你把双向归因写出来；本 skill 专查它何时滑成循环论证与单向归因。
 - 与 `cangjie-m188-thought-history-five-step` 的区别：后者是建一套思想史分析的五步；本 skill 是对成文体系做逆向拆解与质检。
+- 与跨书的 M196 `symmetry-evidence-audit` 的区别：本 skill 审整部理论或报告的框架、证据取舍与隐含前提；若对象是道德基础理论的样本、测量、效应量和跨文化外推，使用M196作领域专门核查。两者可串联，不互相替代。
 
 ---
 
