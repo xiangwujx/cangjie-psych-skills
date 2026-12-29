@@ -3,7 +3,7 @@ name: cangjie-m236-evidence-four-routes-converge
 description: |
   当你要判断一个说法靠不靠谱，或要为一份报告补足证据时使用：四路证据会师法——①行为数据（反应时、错误率：什么条件下更容易出错）②特殊个案（选择性受损或选择性保留的人）③生理与影像（在哪、什么时候活动）④跨物种与跨文化（别处有没有）。多路证据在不同方法限制下相互支持，会增强结论可信度；但四路不是普遍门槛，单一路径的高质量研究也可能支持范围明确的结论，只是缺少跨方法验证。语言信号：「这个说法有依据吗」「只有研究说，没别的证据」「大家都在引用同一个来源」「数据挺多但都在一个层面」。适用于评估研究结论与行业说法、写调研与论证材料、设计验证方案、识别"证据堆量的假扎实"；不适用于纯概念争论（无可测证据），也不能要求所有日常判断都凑齐四路——那是成本问题，不是原则问题。英文触发：converging evidence。
 source_book: 《脑与数学》（中文译本）；原著：Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, revised and updated edition, Oxford University Press, 2011, ISBN 9780199753871
-source_chapter: 第 4.1 节四路证据会师法；第 5.3 节推理引擎
+source_chapter: 中文译本第4.1、5.3节；英文2011修订版Preface to the Second Edition, pp.ix–xi；Introduction, pp.xvii–xxii；Chapter 4, “The Language of Numbers,” p.79 ff.；Chapter 5, “Small Heads for Big Calculations,” p.104 ff.；Chapter 7, “Losing Number Sense,” p.161 ff.
 tags: [evidence, method, research, triangulation, verification]
 related_skills: [cangjie-m236-double-dissociation-evidence, cangjie-m236-two-component-split, cangjie-m236-fact-to-prescription-guard]
 ---
