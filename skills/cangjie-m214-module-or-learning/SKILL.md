@@ -139,7 +139,7 @@ related_skills: [cangjie-m214-spandrel-check, cangjie-m214-compatible-vs-support
 - contrasts-with: `cangjie-m214-spandrel-check`（是否适应 vs 先天还是发展）
 - composes-with: `cangjie-m214-compatible-vs-supporting`（归属判断同样要分级证据）
 - composes-with: `cangjie-m214-two-level-explain`（机制层里的"专用装置"设定）
-- audited-by: `cangjie-m214-reverse-engineering-5step`（判断前先把现象描述干净）
+- composes-with: `cangjie-m214-reverse-engineering-5step`（四格来源判定嵌入五步逆向工程；先把现象描述干净，再判断领域特异性与先天／发展来源）
 
 ## 审计信息
 
