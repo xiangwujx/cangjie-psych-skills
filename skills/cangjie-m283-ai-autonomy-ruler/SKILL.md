@@ -135,9 +135,9 @@ Maturana与Varela的1984年原著讨论生命的自创生组织、结构决定�
 
 ## 相关 skills
 
-- uses-definition: cangjie-m283-autopoiesis-judge
-- uses-interaction-model: cangjie-m283-structural-coupling
-- uses-perturbation-model: cangjie-m283-trigger-not-instruct
+- uses-definition: `cangjie-m283-autopoiesis-judge` （本卡使用目标卡提供的定义）
+- uses-interaction-model: `cangjie-m283-structural-coupling` （本卡采用目标卡说明的互动模型）
+- uses-perturbation-model: `cangjie-m283-trigger-not-instruct` （本卡采用目标卡说明的扰动机制）
 - audited-by: cangjie-m283-autopoiesis-overreach
 - contrasts-with: cangjie-m283-adaptivity-patch
 
