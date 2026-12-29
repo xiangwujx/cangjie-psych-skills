@@ -88,6 +88,10 @@ related_skills: [cangjie-m284-purposeless-not-directionless, cangjie-m284-indivi
 - cangjie-m284-purposeless-not-directionless：审查无目的性与方向性；本卡审查描述命题与规范命题之间的桥梁。
 - cangjie-m284-three-misreadings-1980：整理全书的常见概念误读；本卡专门处理事实—规范推论。
 
+### 跨书方法分工
+- 与跨书M231 `is-ought-guard` 的区别：本卡提供一般三段式论证检查，要求分开描述前提、规范桥梁和规范结论，并审查桥梁能否独立辩护；M231专门处理生物学／进化事实被用来为现状或伤害开脱的自然主义跳跃。
+- 与跨书M255 `is-ought-from-meaning` 的区别：本卡审查各种经验事实到规范结论的完整推理结构；M255专门检查“人需要意义”到“人必须追求意义”的要求及其代价分配。通用事实—规范论证审查用本卡；涉及人生意义、使命要求时追加M255。
+
 ## E — 可执行步骤 (Execution)
 
 1. **拆分原句**
