@@ -134,7 +134,7 @@ Varela（1996）提出神经现象学，主张把经过严格训练的第一人�
 
 - composes-with: cangjie-m283-generative-explanation
 - related-to: cangjie-m283-mind-not-in-brain
-- uses-observer-framework: cangjie-m283-observer-logical-accounting
+- uses-observer-framework: `cangjie-m283-observer-logical-accounting` （本卡采用目标卡的观察者框架）
 - related-to: cangjie-m283-languaging-recursive
 
 ## 审计信息
