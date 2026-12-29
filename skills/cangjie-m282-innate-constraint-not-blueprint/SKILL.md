@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-three-views-triage, cangjie-m282-interactive-speci
 
 # 先天约束不等于功能蓝图：区分起始条件与发展结果
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 Johnson第2版将人类功能性脑发展置于成熟、经验和交互式特异化等理论视角下讨论。交互式特异化并不等于“白板论”：发展过程受到初始神经结构和生物条件约束，同时也受到经验、脑区互动和发展时序影响。
 
@@ -40,7 +42,9 @@ Johnson第2版将人类功能性脑发展置于成熟、经验和交互式特异
 - 先天与经验不是互斥原因，必须提出可检验的相互作用路径。
 - 若“先天约束”没有可观察变量和可区分预测，它仍只是概念标签。
 
-## A1 — 原著理论场景 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著理论场景 (Past Application)
 
 ### 案例：成熟取向与交互式特异化的比较（Chapter 1、10）
 
