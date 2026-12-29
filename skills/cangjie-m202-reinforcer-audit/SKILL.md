@@ -117,6 +117,7 @@ related_skills: [cangjie-m202-abc-consequence-audit, cangjie-m202-shaping-succes
 - composes-with: `cangjie-m202-shaping-successive-approximation`（强化物是时程与塑造步骤的输入）
 - contrasts-with: `cangjie-m202-countercontrol-exit-right`（技术正确性 vs 伦理正当性）
 ---
+- composes-with: `cangjie-m202-variable-ratio-alert`（强化物效果需结合强化时程与反应模式判断）
 
 ## 审计信息
 
