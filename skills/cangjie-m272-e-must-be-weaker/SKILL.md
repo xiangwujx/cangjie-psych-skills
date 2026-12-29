@@ -8,7 +8,7 @@ tags: [psychology, cbt, language, self-management, method]
 related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-disputations, cangjie-m272-separate-behavior-from-global-rating]
 ---
 
-# 新信念要比旧信念"更弱"，不是更强
+# 新信念要更灵活，不是更消极
 
 ## R — 原著理论依据与术语纠偏（章节级转述；页码待核）
 
@@ -27,7 +27,7 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-disputat
 | 生活必须公平 | 好人一定有好报 | 我希望公平，不公平时我能应对 |
 
 两条纪律：
-- **E 里不许再出现"必须/一定/绝不"**。
+- **E不能保留僵化的绝对要求；出现“必须”等字样时仍须结合语义判断**。
 - **弱化≠放弃争取**。
 
 ---
@@ -93,7 +93,7 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-disputat
 
 ### 本卡需要防止的误读
 
-- **E 必须比 B 更弱，'我一定会成功'只是换方向的'必须'**（第 3 章规则三）。
+- **E若只是把负向绝对要求换成正向绝对要求，仍未完成信念修正（第 3 章）。
 - **E 写成幻觉，不是新信念**（表 2-1）。
 - **反对"应该"，却给出"你应该无条件接纳"的新"应该"**（第 5 节张力二）。
 - **只做认知不改行为，新信念停在纸上**（第 7 节五）。
@@ -107,7 +107,7 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-disputat
 
 - 与「自我肯定（self-affirmation）」互补：那给价值确认，本 skill 给降级。
 - 与「ACT 的接纳」互补：那给不争，本 skill 给改写。
-- 与「非暴力沟通的请求」互补：那给请求式表达，本 skill 给信念降级。
+- 与「非暴力沟通的请求」互补：那给请求式表达，本 skill 给信念灵活化。
 
 ---
 
