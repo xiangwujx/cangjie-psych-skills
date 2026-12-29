@@ -4,7 +4,7 @@ description: |
   当有人引用“公司、社会或制度是自创生系统”时，需要核对论点来自作者正文、Stafford Beer序言，还是Luhmann等人的后续理论扩展时使用。语言信号：「Beer是不是说所有社会制度都是自创生」「Maturana和Varela是否认可社会自创生」「Luhmann的沟通自创生是原著观点吗」。适用于组织理论、社会系统论、管理咨询和学术引文审查；不把所有社会类比一概判为无效。英文触发：social autopoiesis; Stafford Beer; Luhmann; Mingers.
 source_book: Maturana & Varela, *Autopoiesis and Cognition* (1980), especially Stafford Beer’s preface to “Autopoiesis” (pp. 63–72) and Chapter V, section 2(iv) (pp. 118–119); external later debate by Luhmann and Mingers.
 source_chapter: Beer’s preface is external paratext; authorial discussion is in “Autopoiesis: The Organization of the Living”, Chapter V: Presence of Autopoiesis, section 2(iv).
-tags: [social-autopoiesis, Stafford-Beer, Luhmann, Mingers, source-attribution, systems-theory]
+tags: [social-autopoiesis, stafford-beer, luhmann, mingers, source-attribution, systems-theory]
 related_skills: [cangjie-m284-coupling-higher-order, cangjie-m284-criteria-and-scope-disputes, cangjie-m284-autopoiesis-three-clauses]
 ---
 
