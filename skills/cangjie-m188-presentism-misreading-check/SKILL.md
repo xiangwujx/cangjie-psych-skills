@@ -5,7 +5,7 @@ description: |
 source_book: 《实验心理学史》 E.G.波林
 source_chapter: 第7节「理性批判反思」·三种常见误读纠偏、具名反方（Danziger、Blumenthal）；表6-1 现时主义 Presentism
 tags: [presentism, textbook-authority, critical-reading, whig-history, source-layers]
-related_skills: [cangjie-m188-framework-evidence-audit, cangjie-m188-thought-history-five-step, cangjie-m188-eight-question-field-template, cangjie-m188-dual-origin-convergence-map]
+related_skills: [cangjie-m188-framework-evidence-audit, cangjie-m188-thought-history-five-step, cangjie-m188-eight-question-field-template, cangjie-m188-dual-origin-convergence-map, cangjie-m188-sq3r-five-layer-recall, cangjie-m188-zeitgeist-greatperson-attribution]
 ---
 
 # 现时主义纠偏：教科书不是中立档案，读权威叙事要防三种误读
