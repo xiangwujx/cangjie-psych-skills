@@ -2,8 +2,8 @@
 name: cangjie-m235-distance-restore
 description: |
   当一件事被"隔着屏幕、隔着层级、隔着报表"处理，做决定的人从没见过后果落在谁身上时使用：人为恢复距离维度——把数据还原成具体的人（影像、声音、姓名、现场轮转、回访反馈），并区分物理距离与信息距离（人就在隔壁但只看到系统提示，距离同样远）；目的不是让人更善良，而是让后果变得可见，因为可见性本身就会改变行为。语言信号：「我只看报表」「按指标考核」「系统自动判的」「客户就是一行数据」。适用于远程与外包业务设计、平台治理、审批与考核机制改造、客服与内容审核岗位管理、医患与师生等隔层关系；不适用于任务本身直接伤人的情形（那时应直接禁止，不靠距离调节），也不能只做一次性"下基层体验"而不改日常信息流。英文触发：distance effect / proximity / visibility of consequences。
-source_book: 《服从权威》 斯坦利·米尔格拉姆
-source_chapter: 距离各章；第 3 节模型 2；迁移场景 2
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_chapter: Chapter 4 “Closeness of the Victim,” pp.32–43; Experiments 1–4, pp.32–35
 tags: [design, distance, organization, empathy, feedback]
 related_skills: [cangjie-m235-obedience-three-dimensions, cangjie-m235-just-following-orders-check, cangjie-m235-agentic-state-audit]
 ---
