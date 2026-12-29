@@ -96,6 +96,7 @@ related_skills: [cangjie-m277-objective-test-method-effect, cangjie-m277-dynamic
 
 - composes-with: `cangjie-m277-objective-test-method-effect`
 - composes-with: `cangjie-m277-dynamic-motivation-measurement`
+- composes-with: `cangjie-m277-clinical-assessment-boundary`（测验用途审查需落实到筛查、描述或临床诊断的具体边界）
 
 ## 审计信息
 - **版本校正**：本卡对应 *The Scientific Analysis of Personality*（1965），不是1957年 *Personality and Motivation: Structure and Measurement*。
