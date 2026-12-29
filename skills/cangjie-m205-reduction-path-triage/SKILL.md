@@ -112,6 +112,7 @@ related_skills: [cangjie-m205-five-step-dissonance-workup, cangjie-m205-dissonan
 - part-of: `cangjie-m205-five-step-dissonance-workup`（对应步骤 3）
 - composes-with: `cangjie-m205-dissonance-magnitude-estimate`（强度与出口配对）
 - contrasts-with: `cangjie-m205-triple-lock-unlock`（解释机制 vs 拆锁动作）
+- composes-with: `cangjie-m205-selective-exposure-balance`（选择性接触是失调降低路径之一，需检查其信息偏向）
 
 ## 审计信息
 
