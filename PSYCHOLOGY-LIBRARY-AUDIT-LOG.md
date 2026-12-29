@@ -4896,3 +4896,7 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - 已同步更新新文件路径、frontmatter name、catalog.json、SKILL-INDEX.md、README.md及两张关联卡中的引用；旧路径已删除。
 - 修复 \`diversity-not-headcount\` 中平方误差恒等式的求和符号与数学块定界。外部定理不得归为《超预测》原文；其具体数学表述与来源仍保留为外部理论。
 - 本轮写回后仍需全书引用回归和方法内容复核；当前仅记录已完成的定向纠偏，不代表M242结案。
+
+
+- 补充核对：M242的Brier评分核心内容归于Chapter 3，原卡source_chapter多列Chapter 12，现已删除不必要章节锚点。
+- 多样性预测恒等式的外部来源说明已精确化：归于Scott E. Page的Diversity Prediction Theorem（*The Difference*，2007初版／2008修订版）；Hong & Page (2004)的多样化问题求解者群体研究与其主题相关，但不再将两者混写成同一命题。
