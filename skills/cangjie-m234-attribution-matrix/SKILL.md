@@ -18,7 +18,7 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 >
 > 本卡的“替代行动者测试、替代条件测试”和权重矩阵，是把上述区分转化为复盘工具；不是作者在书中给出的固定测试程序。
 
-— 主要依据：第1章“Understanding History / The History of Science”
+— 主要依据：第1章“Explanation”及“Historiography of Psychology”
 
 ---
 
