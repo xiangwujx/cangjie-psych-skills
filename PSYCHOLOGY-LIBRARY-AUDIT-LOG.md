@@ -6094,3 +6094,44 @@ M243的12张Skill已完成当前可取得公开资料范围内的版本、目录
 
 - 已在M203、M279六张Skill补充三组双向跨书方法分工；解释风格一组沿用既有双向说明。
 - 未合并或删除Skill；未修改来源字段、执行步骤和书内related_skills。
+
+
+## 二百二十二、归因理论、自我效能与因果推断边界审计（2026-12-30）
+
+本轮围绕M232、M260、M263、M215、M249、M271、M278相关Skill，检查行为归因、因果推断、自我效能、实际能力及结构条件之间的概念边界。重点依据当前Skill正文和其标注的来源范围审查；M271《自我效能：控制的实施》尚未取得可逐页核读的Bandura原著全文，因此不把章节级理论转述写成逐页原文验收。
+
+### 一、归因方法的分工
+
+1. M232 `situation-first-attribution` 聚焦基本归因错误，提供时间资源、信息、角色规则、在场他人与个体倾向五类直接处境因素清单。
+2. M260 `attribution-three-biases-calibration` 同时处理基本归因错误、行动者—观察者偏差和自利偏差，检查对他人与对自己的解释方向是否不对称。
+3. M263 `three-layer-attribution-disposition-situation-system` 面向严重事件和组织性问题，继续检查制度设计、合法性与监督责任。
+4. 三者存在概念交集，但输入场景和分析层级不同；保留独立Skill，不合并。已在M232与M260卡片增加双向分工说明；M232与M263既有分工继续有效。
+
+### 二、自我效能、能力与失败归因
+
+1. M271 `efficacy-not-confidence`、`efficacy-vs-outcome-expectation` 与 `skill-vs-belief-gate` 的区分成立：任务效能信念、结果预期、泛化自信／自尊与实际技能不能混为同一变量。
+2. M271 `attribution-to-strategy` 与M278 `attributional-reformulation-1978-boundary` 相关但不重复：前者关注失败解释如何影响后续效能判断及下一次策略调整；后者审查1978年归因修正的内在／外在、稳定／不稳定、全局／特定维度及理论年代，不能倒写为1975年原著内容。
+3. 已在两张卡补充双向跨书分工，明确不得把“策略归因”简化为一律外归因，也不得机械把三维归因改写为外部、不稳定、特定。能力缺口、资源障碍和策略问题均须按证据分别判断。
+4. M271 `structural-blindness-check` 与M215 `attribution-scope-audit` 互补：前者专查效能应用中机会、资源、制度与权力条件是否缺席；后者审查更广泛的成长叙事、个人困境和复盘报告是否将结构因素个体化。已补双向路由和触发边界。
+
+### 三、相关与因果
+
+1. M271 `causal-direction-check` 专审自我效能、实际能力、资源与表现之间的反向因果及共同原因；M249 `correlation-not-causation-flag` 提供跨主题的一般相关—因果筛查。已补双向路由。
+2. 发现M271原执行提示“纵向／干预／控制变量”容易被误读为纵向研究或统计控制足以证明因果。已修订为检查时间顺序、干预分配、混杂控制、识别假设和替代解释；明确纵向资料本身不能排除未测混杂，统计控制也不自动构成因果识别。
+3. 观察性证据、相关性证据与干预效果证据应分别陈述；不能仅凭效能与表现相关就推出提高效能必然提高表现，也不能因此否定所有效能干预。
+
+### 四、本轮写回
+
+已修改并逐文件回读以下8张Skill：
+- M271 `attribution-to-strategy`
+- M278 `attributional-reformulation-1978-boundary`
+- M271 `structural-blindness-check`
+- M215 `attribution-scope-audit`
+- M271 `causal-direction-check`
+- M249 `correlation-not-causation-flag`
+- M232 `situation-first-attribution`
+- M260 `attribution-three-biases-calibration`
+
+未新增、删除或合并Skill；未修改source_book、source_chapter和catalog登记。修订只增加跨书分工、触发边界与因果推断限定，并修正M271因果审查中对纵向证据和统计控制的宽泛表述。
+
+**本节结论：** 归因偏差校准、归因三维度理论年代、自我效能判断、实际技能和结构条件之间的职责边界已明确；本轮发现的因果证据表述风险已修正。M271原著逐页核验仍不在本轮通过范围内。
