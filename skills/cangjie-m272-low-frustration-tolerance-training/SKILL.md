@@ -22,9 +22,9 @@ related_skills: [cangjie-m272-awfulizing-three-questions, cangjie-m272-four-pair
 
 | 步 | 动作 |
 |---|---|
-| 改句 | 我撑得过十分钟 |
+| 改句 | 我可以在可承受范围内逐步应对 |
 | 设容器 | 限时/限量/出口 |
-| 复盘 | 撑住了几次 |
+| 复盘 | 记录实际反应与应对效果 |
 
 两条纪律：
 - **不是忍，是改判断**。
