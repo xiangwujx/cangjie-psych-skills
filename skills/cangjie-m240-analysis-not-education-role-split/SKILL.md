@@ -124,7 +124,7 @@ related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-interpretati
 
 ### 作者的盲点 / 时代局限
 
-- 克莱因的"纯分析"立场依赖高频长程设置，当代多不可行（第 7 节批评 7）。
+- Klein的原著立场针对精神分析设置；其高频长程治疗条件与当代实践差异，属于后设历史评价，不能据此推断她提出了通用的亲子分时规则。
 - 未讨论同一人兼任双角色时的现实约束（多数家长与主管无法分离人员）。
 - 无对"角色混用"的实证测量。
 
@@ -143,6 +143,6 @@ related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-interpretati
 - composes-with: `cangjie-m240-low-intensity-interpretation`（说话方式）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 4 节方法七原文与执行要点；第 1 节两派主张；第 7 节批评 1 评估；表 6-1"部分儿童确实需要环境调整"）／V2 ✓（可外推至亲子、带教、教练、家庭分工、朋友倾诉）／V3 ✓（「同一时段只能当一种人」，与"既要理解又要纠正"的陪伴直觉相反）
-- **来源文件**：梅兰妮·克莱因《儿童精神分析》LY.md（解析稿）
+- **三重验证**：V1 ✓（Klein 1932, Introduction pp.18–19；Chapter IV pp.117–119：分析中的非教育性措施、家长配合与保密边界；分时角色迁移为蒸馏者应用）／V2 ✓（亲子、带教、教练、家庭分工）／V3 ✓（「同一时段只能当一种人」为当代操作化）
+- **来源文件**：Klein, *The Psycho-Analysis of Children* (1932), authorized English translation. German first-edition text not fully accessed in this audit.
 - **蒸馏时间**：2026-12-23
