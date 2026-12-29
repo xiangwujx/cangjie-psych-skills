@@ -10,7 +10,9 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-subitizing-c
 
 # 计算障碍初筛：三维功能画像
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene在第二版序言中指出，数学认知研究已开始应用于教育，并提到有发展计算困难风险的儿童可能从简单游戏和软件中获益（Preface to the Second Edition, pp.ix–x）。
 >
@@ -41,7 +43,9 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-subitizing-c
 
 ---
 
-## A1 — 原著依据与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著依据与应用定位 (Source & Application)
 
 ### 原著提示：发展性数学困难
 - **文本位置**：第二版序言，pp.ix–x。
@@ -103,7 +107,7 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-subitizing-c
 
 形成一份教育初筛与转介记录：数量感、数词符号映射、精确算术、发展史、教学机会、功能影响和专业转介建议；不含诊断结论。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 用它做医学或心理诊断。
