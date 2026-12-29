@@ -84,6 +84,7 @@ related_skills: [cangjie-m239-low-cost-rival-check, cangjie-m239-beyond-reality-
 - 与 `cangjie-m239-low-cost-rival-check` 的区别：那张查解释层级，本 skill 查外推范围。
 - 与 `cangjie-m239-beyond-reality-match` 的区别：那张查证据残差，本 skill 查样本代表性与范式。
 - 与 `cangjie-m239-assumption-audit` 的区别：那张查默认前提，本 skill 查推广条件。
+- 与跨书M258 `single-case-to-general-audit` 的区别：本卡重点检验单一案例能否外推到目标总体（样本同质性、范式和情境稳定性）；若重点是案例材料的证据等级、来源可查性、知情同意和表述伦理，先用M258。
 
 ---
 
