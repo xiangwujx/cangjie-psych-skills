@@ -115,6 +115,7 @@ related_skills: [cangjie-m195-dashboard-emotion-readout, cangjie-m195-repertory-
 - composes-with: `cangjie-m195-repertory-grid-interview`（自省书写 → 结构化抽取）
 - contrasts-with: `cangjie-m195-elaborative-choice-fork`（查清分叉 vs 在分叉上选择）
 - audited-by: `cangjie-m195-research-assistant-stance`（把构念当假设而非答案）
+- composes-with: `cangjie-m195-cpc-decision-audit`（两极构念审查为个人构念决策分析提供输入）
 
 ## 审计信息
 
