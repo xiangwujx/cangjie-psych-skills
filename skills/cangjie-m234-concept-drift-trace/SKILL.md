@@ -2,7 +2,7 @@
 name: cangjie-m234-concept-drift-trace
 description: |
   当你和对方使用同一个词却在谈不同对象，或怀疑一个概念在不同时期发生变化时使用：追踪术语在具体作者、年代和问题中的实际用法，判断同名同实、同名不同实或旧瓶新酒；先固定当下所指，再回到原文。语言信号：「我们说的不是一回事」「这个概念很模糊」「心理学／教育／管理里都讲这个」「古人也讲过这个」。适用于跨学科对话、读经典、术语混用和概念界定；不适用于无需考据的日常口语。英文触发：concept drift / same word different referent.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
 source_chapter: Chapter 1, “Psychology in History” / “Was Mind Discovered, Invented, or Constructed?”, p.27 ff.; Leahey's discussion draws on Bruno Snell, *The Discovery of the Mind*; tracing steps are this Skill's application method
 tags: [concept, semantics, history, clarification, method]
 related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-history, cangjie-m234-anachronism-check]
