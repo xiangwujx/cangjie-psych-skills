@@ -19,12 +19,12 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-extremizi
 > Chapter 9进一步指出，团队效果取决于成员视角是否真正不同；相同视角重复叠加只会得到更多相同信息。作者讨论“diversity trumps ability”，同时提醒能力与多样性并非二选一。（Chapter 9, "Superteams"）
 >
 > **外部理论补充：**常被称为“多样性预测定理”的平方误差恒等式可写为：
-> [
-> (ar{x}-	heta)^2 =
-> rac{1}{n}sum_{i=1}^{n}(x_i-	heta)^2
+> \[
+> (\bar{x}-\theta)^2 =
+> \frac{1}{n}\sum_{i=1}^{n}(x_i-\theta)^2
 > -
-> rac{1}{n}sum_{i=1}^{n}(x_i-ar{x})^2
-> ]
+> \frac{1}{n}\sum_{i=1}^{n}(x_i-\bar{x})^2
+> \]
 > 其中左侧是群体均值误差，第一项是个体平均平方误差，第二项是预测多样性。该形式化应归于Hong与Page / Page的相关研究，不应写成《超预测》原文中的定理。
 
 — 原著章节：Chapter 3、Chapter 9；外部理论：Page (2008)。
