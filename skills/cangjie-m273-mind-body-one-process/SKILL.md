@@ -71,6 +71,7 @@ related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-emotion
 - 与 `cangjie-m273-organ-compensation-direction` 的区别：那张看缺陷与补偿方向。
 - 与 `cangjie-m273-emotion-as-purpose-probe` 的区别：那张处理情绪功能。
 - 与 `cangjie-m273-teleology-falsifiability-guard` 的区别：那张给证伪纪律。
+- 与跨书M275 `mind-body-goal-integration` 的区别：本卡先排健康风险并记录身体、情境与心理体验，不预设症状有心理目的；若医学风险已妥善处理，且需要探索行为目标假设及低风险情境实验，再使用M275。
 
 ---
 
