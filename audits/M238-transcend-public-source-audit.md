@@ -63,3 +63,23 @@
 - 健康超越的核心定义仍由作者官网公开节选支持；作者官网书籍页可确认全书结构。
 - byproduct-relocation的Maslow引语原始出处仍未闭合。
 - 11张卡继续逐项验收；本轮没有足够证据关闭M238。M239继续冻结。
+
+
+## 六、2026-12-29作者访谈补充与卡片纠偏
+
+本轮新增两项Kaufman本人公开访谈证据：
+
+1. Sean Carroll访谈《Scott Barry Kaufman on the Psychology of Transcendence》：https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-the-psychology-of-transcendence/ 。Kaufman直接讨论psychological entropy，并将其与面对未知时的强烈恐惧联系起来。该证据支持“作者本人讨论过该概念”，但不能代替书内逐页核验。现有目录/解析线索指向Chapter 1 “Safety”；精确页码仍待核。
+2. Kaufman在The Coaching Lab访谈的公开转录：https://www.listennotes.com/podcasts/the-coaching-lab/dr-scott-barry-kaufman-fresh-pJnHeoidctf/ 。访谈中他将unhealthy transcendence描述为认为自己高于他人／整个人类，或认为自己拥有他人无法获得的特殊地位。该证据可补强概念边界，但不是书内原文，也不是临床诊断标准。
+
+### 本轮对Skill正文的实质修订
+
+- `concept-attribution-audit`：将心理熵证据更新为“作者访谈直接讨论 + 章节线索指向Chapter 1；页码待核”，继续把理论来源归于Hirsh、Mar与Peterson（2012），不归为Kaufman原创。
+- `healthy-vs-unhealthy-transcendence`：补入作者访谈对不健康超越的明确描述；将成瘾性体验追求、灵性自恋、团体依附等项目清楚标为分析者扩展，不得冒充作者临床分类。
+- `byproduct-relocation`：下调Maslow幸福副产品引语的证据表述。Chapter 6／p.193目前仅作为待核定位线索；没有合法公开的逐页原著证据，不得声称本轮已直接核验逐字引文。
+
+### 当前验收边界
+
+作者本人访谈属于高价值的一手作者表述，可用于确认作者公开阐释过的概念；但访谈与书籍正文是不同文本载体。它们不能单独证明某句话出现在《Transcend》的特定章节或页码，也不能代替书内方法步骤核验。未经授权状态不明的第三方整书上传仍不纳入证据。
+
+本轮已将上述修订分别写入三张Skill卡。M238仍未关闭；11张卡仍需完成全卡方法步骤、触发条件、边界与原著归属的整体复核。M239继续冻结。
