@@ -2,7 +2,7 @@
 name: cangjie-m235-one-factor-variant-design
 description: |
   当你想判断一个情境因素是否影响服从行为时使用：先确定基线条件，再在可行且合乎伦理时设计可比较的变体；优先控制其他因素，但必须记录无法控制的差异。Milgram的实验系列包含多种系统变式，并非每个实验都严格只改变一个变量。适用于流程试点、对照测试和研究设计；不适用于无法隔离变量却强作单因果结论，或操纵会造成实际伤害的条件。英文触发：experimental variation / controlled comparison / one-factor design.
-source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 2 “Method of Inquiry,” pp.13–26; experimental variations in Chapters 4–9, pp.32–122
 tags: [method, experiment, comparison, design, evidence]
 related_skills: [cangjie-m235-behavior-not-belief-guard, cangjie-m235-obedience-three-dimensions, cangjie-m235-distance-restore]
