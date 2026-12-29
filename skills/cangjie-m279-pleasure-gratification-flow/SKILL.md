@@ -55,8 +55,8 @@ related_skills: [cangjie-m279-via-six-virtues-24-strengths, cangjie-m279-pleasan
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-via-six-virtues-24-strengths` 的区别：本卡处理“愉悦与满足：区分感官快乐、投入体验和心流”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
+- 与 `cangjie-m279-via-six-virtues-24-strengths` 的区别：VIA卡分类和识别性格优势；本卡区分愉悦、满足和心流体验，不把投入状态直接等同某项优势。
+- 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：三种生活路径卡讨论幸福生活的总体结构；本卡细分当下愉悦与优势投入的体验差异。
 
 ## E — 可执行步骤 (Execution)
 
