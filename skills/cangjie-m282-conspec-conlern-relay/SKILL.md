@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-top-heavy-debate, cangjie-m282-three-views-triage,
 
 # CONSPEC与CONLERN：婴儿面孔加工的双过程理论
 
-## R — 原始理论依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原始理论依据 (Reading)
 
 Morton与Johnson（1991）提出双过程理论，区分：
 - **CONSPEC**：对面孔结构具有初始信息的引导机制，能够使新生儿对具有面孔样结构的刺激产生定向偏好。
@@ -38,7 +40,9 @@ Morton与Johnson（1991）提出双过程理论，区分：
 - 两机制的相互关系在原论文中包含多个可能模型，不能只保留单一的“接力”说法。
 - 该理论是一个历史模型，后续研究可修正其机制、年龄假设和解释范围。
 
-## A1 — 原始论文中的应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原始论文中的应用 (Past Application)
 
 ### 案例：追踪定向与静态注视任务的结果差异（Morton & Johnson, 1991）
 
