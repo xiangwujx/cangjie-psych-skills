@@ -1,7 +1,7 @@
 ---
 name: cangjie-m276-kant-sade-paradox
 description: |
-  道德原则被表述为纯形式规则时，现实行动中的欲望、他者和权力关系被遮蔽。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
+  当你分析道德法则与欲望、享乐、权力之间的张力，发现纯形式规则遮蔽了现实行动关系时使用。语言信号：「道德规则是否忽略了欲望」「服从原则为何可能转化为压迫」。适用于康德—萨德悖论及拉康伦理文本阅读；不用于把复杂伦理冲突简化为单一精神分析解释。英文触发：Kant with Sade; moral law and desire; Lacanian ethics.
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: Kant avec Sade (septembre 1962)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
