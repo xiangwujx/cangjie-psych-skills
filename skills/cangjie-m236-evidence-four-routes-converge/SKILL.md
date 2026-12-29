@@ -10,7 +10,9 @@ related_skills: [cangjie-m236-double-dissociation-evidence, cangjie-m236-two-com
 
 # 四路证据会师
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene在第二版序言中回顾本书的研究来源：动物数量研究、婴儿数量知觉、学童算术学习、脑损伤患者研究和脑成像研究，共同推动了数学认知成为一个综合研究领域（pp.ix–x）。
 >
@@ -40,7 +42,9 @@ related_skills: [cangjie-m236-double-dissociation-evidence, cangjie-m236-two-com
 
 ---
 
-## A1 — 原著证据结构与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著证据结构与应用定位 (Source & Application)
 
 ### 原著中的多源证据
 - **动物研究**：第1章，比较不同物种对数量的表征。
@@ -97,7 +101,7 @@ related_skills: [cangjie-m236-double-dissociation-evidence, cangjie-m236-two-com
 
 形成一份多源证据矩阵：动物、发展、行为心理物理、神经证据，各自支持的主张、限制、数据独立性和替代解释。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 要求日常决策凑齐四类证据。
