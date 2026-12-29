@@ -140,6 +140,8 @@ related_skills: [cangjie-m241-dimension-over-type, cangjie-m241-score-is-not-dia
 - composes-with: `cangjie-m241-factor-label-circularity-guard`（命名）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 3.4 节外延／内涵区分原文；第 4.5 节第四条遗产；第 6.2 节"二者不可混用"；第 5.2 节弱点二、五；第 7.1 节问卷版本；质控说明中译本状况）／V2 ✓（可外推至 KPI 定义、跨部门沟通、课程目标、需求评审、家庭沟通）／V3 ✓（「一个词分两半用」，与"意思到了就行"的沟通习惯相反）
-- **来源文件**：汉斯·艾森克《人格的维度》LY.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **三重验证**：V1 ✓（Chapter I §4 pp.17–18：denotative/connotative概念区分；统计因素属于connotative概念）／V2 ✓（将原著方法迁移到数据审查、测量设计、指标治理或人群推广等明确场景，并标明迁移边界）／V3 ✓（保留原著中反直觉的限制：因素不是因果实体、样本外推有限、命名不能替代定义、概括层级越高具体预测越弱等；各卡按自身主题选取）
+- **来源文件**：H. J. Eysenck, *Dimensions of Personality* (London: Kegan Paul, Trench, Trübner, 1947). 核验文本：1998 Transaction Publishers再版全文PDF（含作者新增的Transaction Edition Introduction）；正文页码按原书印刷页码，1998年新增序言单独标识。<https://hanseysenck.com/wp-content/uploads/2019/12/1947_eysenck_-_dimensions_of_personality_transaction_pub.pdf>
+- **来源边界**：LY.md解析稿仅作旧版导航，不作为原著证据；1932/1947等原著主张与1998作者回顾、后期研究史及蒸馏者方法分别标注。
+- **蒸馏时间**：2026-12-29
