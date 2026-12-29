@@ -3287,3 +3287,10 @@ M234《心理学史》10张Skill完成当前范围内的版本、来源归属、
 - 十张卡均已补充可复核的最终交付要求。
 - 本轮完成原著来源和核心方法的第一轮修订；仍需进行十张卡完整回读、执行步骤一致性、触发重叠和跨书边界检查，尚不能宣布M235验收通过。
 
+
+
+### M235信念数据口径与跨书关系补充（2026-12-29）
+
+- **信念数据口径纠正**：Milgram第14章Table 7的56.1%与24.0%是全体问卷答复者比例；不可把它们与后续研究的服从组／违抗组子样本比例混为一谈。Perry, Brannigan, Wanner & Stam（2020，online first 2019）对Murata数据作再分析；Doris, Niemi & Machery（2024）进一步重构分组分布，报告前两类相信者在违抗组为85.1%、服从组为73.8%，并认为“不相信实验真实性”只能解释服从差异的一小部分。两篇研究分析口径和解释不同，卡片已分别标明。
+- **跨书关联**：peer-dissent-lever连接M233 meeting-dissent-design与minority-influence-route；exit-channel-design连接M233 meeting-dissent-design；behavior-not-belief-guard连接M233 lab-to-life-guard。明确区分同伴反抗、少数派影响、会议异议、信念测量和外部效度。
+- **关系网络回读**：M235内部关系32条，另有4条跨书关系；从agentic-state节点沿有向关系可达全部10张M235 Skill；所有关联目标均存在，无悬空引用。
