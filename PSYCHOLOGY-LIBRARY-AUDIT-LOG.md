@@ -4693,3 +4693,49 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 未完成且不作虚假声明的事项：本轮没有取得1932年德文初版全文进行逐页逐字校勘；正文页码锚点以可读取的1960年授权英译版为准，并明确区分其1948年第三版序言。外部研究也不构成对Klein理论整体的最终裁决。
 
 **M240结案；按书目顺序进入下一本M241。**
+
+
+## M241第一轮：原著证据重建与方法归属纠偏（2026-12-29）
+
+### 一、原著版本与文本边界
+
+- 书目确认：H. J. Eysenck, *Dimensions of Personality*, London: Kegan Paul, Trench, Trübner, 1947。
+- 找到可读取的1998 Transaction Publishers再版全文PDF。版权页明确说明正文原版于1947年出版；1998年版本另增作者回顾序言“Introduction to the Transaction Edition”，起于罗马页码ix，延续至xvii。
+- 本轮正文章节与页码均按该再版保留的原书印刷页码锚定；1998年新增回顾只在明确标注时使用，不与1947年正文混写。
+- 原著是英文作品，无需译本回译；1998年新增序言也不作为1947年原著证据。
+- 旧LY.md解析稿仅作导航，不再作为原著证据。
+
+### 二、审计方法
+
+- 使用心理学库M186 `claim-evidence-layering` 区分原著事实、作者理论主张、外部研究和蒸馏者操作化。
+- 使用M188 `framework-evidence-audit` 检查解释循环、单案例外推、框架超出原著支持范围及来源错置。
+- 本轮先修正原著归属、章节锚点和关键理论误读；不重复此前已通过的关系网络结构检查。
+
+### 三、十张Skill的实质纠偏
+
+1. `correlation-mechanism-gap`：纠正原著对因素本体地位的表述。艾森克借用Burt的立场，明确将因素视为分类原则，不视为实体或内在因果属性；生理指标研究提供相关与区分证据。A→B、B→A、共同原因C三方向分析明确标为蒸馏者方法。
+2. `dimension-over-type`：删除“四种古典气质对应四象限”的错误归属。原著讨论多种历史类型学、一般性与特殊性、特质与类型，以及神经质和内倾—外倾两个主要因素；坐标化表达是现代迁移。
+3. `discover-then-verify`：将原著研究顺序锚定为Chapter I §5、Chapter II §1及后续Chapter III–VI。现代意义上的独立样本、独立方法、预注册与留出集要求明确标为蒸馏者强化，不能说成原著已完成。
+4. `denotative-connotative-split`：原解析稿将术语误写为extensional/intensional；现已更正为原著实际使用的denotative/connotative（指称概念／内涵概念），并将文件ID、目录与关系索引同步改名。
+5. `neutral-factor-labeling-guard`：依据Chapter II §3 pp.45–50，恢复作者使用中性符号P、避免预先假定因素心理本质的做法；“命名循环”不再冒充作者原话，现改为中性命名与可修订性方法。
+6. `four-layer-structure`：锚定Chapter I §7 pp.28–31，准确区分specific responses、habitual responses、traits、types；删除“三次才算习惯”的任意阈值，类型层不再错误要求跨域复现。
+7. `measurement-power-ethics`：撤销“第7.2节伦理反思”等不存在的原著章节归属。1947年正文讨论操作定义、因素标签和样本适用边界，没有提出现代隐私、知情同意、申诉或算法治理制度；四道伦理闸门明确归为蒸馏者的现代补充。Eysenck后期部分人格—健康研究的争议与撤稿另行标注，不倒推为对1947年本书的审查。参考King’s College London 2019调查报告及其后期更新：<https://www.kcl.ac.uk/people/hans-eysenck>。
+8. `patient-to-population-guard`：以Chapter I §2 pp.4–10、Chapter II §1 pp.33–37和Chapter VII pp.245–246为依据，准确记录700名患者、39项评定及作者对推广到其他人群缺少确定证明的明确提醒；1998年作者回顾序言中的战时资源限制另行标注。
+9. `score-is-not-diagnosis`：依据Chapter II §§2–3 pp.37–50区分统计因素“neuroticism”与临床神经症，保留作者对正常变异／病理变异边界及方案暂定性的说明；不将历史因素分数转作当代诊断阈值。
+10. `shallow-and-wide-coverage`：依据Chapter I §5 pp.19–21，确认“shallow-broad”是作者明确使用的研究取向；同时保留各特质研究深度不均的原著说明。跨域复现不等于现代独立复现，也不能单独证明普遍人格本体。
+
+### 四、来源锚点与回归
+
+- 十张Skill均已改用正式原著章节、节次和印刷页码。
+- 十张Skill的R段与A1案例已区分原著内容、1998年新增回顾、外部研究和蒸馏者迁移。
+- 十张Skill的I段明确标注操作框架为蒸馏者方法化，不把执行步骤冒充作者原文流程。
+- 十张Skill的B段区分原著明确限制与蒸馏者的现代方法学／伦理审查。
+- 十张Skill来源字段完整；未再把LY.md解析稿作为证据来源。
+- 十张Skill frontmatter关系字段与正文typed relations一致，所有目标节点有效。
+- 两张Skill已按原著实际术语更名：`extensional-intensional-split` → `denotative-connotative-split`；`factor-label-circularity-guard` → `neutral-factor-labeling-guard`。catalog.json与SKILL-INDEX.md同步更新，旧路径已删除。
+
+### 五、阶段结论
+
+**M241第一轮原著证据与方法归属纠偏完成；本书尚未结案。**
+
+下一轮继续逐卡检查I、A2、E与B之间的逻辑一致性、现代迁移规则的证据等级，以及是否仍存在把1947年历史理论写成当代心理学共识的情况。M242不启动。
