@@ -95,6 +95,7 @@ related_skills: [cangjie-m277-research-method-choice, cangjie-m277-behavior-situ
 ## 相关 skills
 
 - composes-with: `cangjie-m277-research-method-choice`
+- composes-with: `cangjie-m277-trait-state-role-context`（学校评估必须区分稳定特质、短期状态和角色要求，避免把情境表现固化为人格标签）
 - composes-with: `cangjie-m277-behavior-situation-personality-equation`
 
 ## 审计信息
