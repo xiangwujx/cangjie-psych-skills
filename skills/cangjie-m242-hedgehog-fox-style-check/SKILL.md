@@ -5,7 +5,7 @@ description: |
 
 
 source_book: 《超预测》 菲利普·泰特洛克 & 丹·加德纳
-source_chapter: Chapter 3 "Keeping Score"；Chapter 4 "Superforecasters"
+source_chapter: Chapter 3 "Keeping Score"
 tags: [metacognition, style, bias, strategy, diagnosis]
 related_skills: [cangjie-m242-failed-to-settle-fallback, cangjie-m242-dragonfly-micro-update, cangjie-m242-selection-effect-audit]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-m242-failed-to-settle-fallback, cangjie-m242-dragonfly-
 >
 > 该比喻描述思考倾向，不是临床或人格诊断；原著没有规定“提出三个以上解释就属于狐狸”的数量阈值。
 
-— 原著章节：Chapter 2、Chapter 4。
+— 原著章节：Chapter 3。
 
 ## I — 方法论骨架 (Interpretation)
 
