@@ -3,7 +3,7 @@ name: cangjie-m233-minority-influence-route
 description: |
   当你在群体里是少数派——一个人坚持方案有问题、一个人反对惯例、一个人提出新做法——时使用：按少数派影响的三条件行动——保持一致（前后不摇摆）、保持自主（不为讨好而软化、不为对抗而极端）、保持灵活（在方法上可折中，在原则不让步）；同时给对方留退路、争取第二个同盟者、把主张落到可核验的证据上。语言信号：「就我一个人反对」「说了也没人听」「反正我改变不了」「算了，随他们」。适用于组织内的异议与改革推动、评审中的少数意见、团队规范改良、家庭中的长期说服；不适用于安全与合规必须立即制止的情形（那要直接上报而非影响策略），也不能把「少数派」当成道德优越的身份。英文触发：minority influence / consistent autonomy flexible。
 source_book: 外部理论补充：Serge Moscovici、E. Lage、M. Naffrechoux（1969）少数派影响研究；阿希《社会心理学》（1952）仅作为多数影响研究的对照背景
-source_chapter: Moscovici, Lage & Naffrechoux (1969), Sociometry, 32(4), 365–380, DOI: 10.2307/2786541
+source_chapter: Moscovici, Lage & Naffrechoux (1969), Sociometry, 32(4), 365–380, DOI: 10.2307/2786541；Moscovici (1980), “Toward a Theory of Conversion Behavior”, Advances in Experimental Social Psychology, 13, 209–239, DOI: 10.1016/S0065-2601(08)60133-1；Gardikiotis (2011)综述
 tags: [minority, influence, dissent, change, persuasion]
 related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-verifiability-consistency-ally, cangjie-m233-group-not-sum]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-verifiability
 
 > Moscovici、Lage 与 Naffrechoux 的实验研究了少数派的一致性：两名少数派成员持续将蓝色刺激报告为绿色；一致的少数派比不一致条件更能影响多数成员的口头判断及后续辨别表现（1969, Sociometry, 32(4), 365–380）。
 >
-> 「一致、自主、灵活」是后续少数派影响理论中逐步发展的行为风格概括；1969年这项研究直接支持的核心点是一致性，不能把三项完整条件都说成该实验一次性验证。
+> 1969年实验直接检验并支持的是少数派一致性。Moscovici（1980）进一步发展一致少数派与转化行为的理论；自主、灵活等行为风格属于更广的后续理论与综述，不是1969年该实验一次性验证的三项条件（Gardikiotis, 2011）。
 
 — 外部原始研究：Moscovici, Lage & Naffrechoux (1969), DOI: 10.2307/2786541
 
@@ -24,10 +24,10 @@ related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-verifiability
 
 阿希的从众研究主要考察多数影响；Moscovici 等人的后续研究补充了少数派影响：**少数也能改变多数，但要用对方式**。
 
-三项行为风格是后续理论综合，不应误读为1969年单项实验的三个独立操纵变量：
-1. **一致**：核心主张与证据标准保持连贯，同时允许新证据促使观点修正；一致不等于机械重复或拒绝更新。
+一致性是本卡最直接的实验证据基础；自主、灵活是后续理论中讨论的行为风格，其效果受冲突形式、议题、群体规范等条件调节，不能视作固定配方：
+1. **一致**：核心主张与证据标准保持连贯，同时允许新证据促使观点修正。研究中的一致性涉及立场在时间或反应维度上的稳定；现实组织中的重复表达不能替代证据质量。
 2. **自主**：避免把立场完全系于多数认可，也避免把反对本身当成目标；是否自主须结合实际行为判断。
-3. **灵活**：区分核心证据／原则与可调整的表达、路径和实施细节；哪些可让步须由问题本身决定，不能预设原则永远正确。
+3. **灵活**：区分核心证据／问题判断与可调整的表达、路径和实施细节；灵活不等于操纵或讨好，是否有效须结合冲突情境判断。
 
 四个加速器：
 - **争取第二个同盟者**：一个人是孤例，两个人是趋势。
@@ -46,7 +46,7 @@ related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-verifiability
 
 ### 案例 1：Moscovici 的补充（第 7 节批评 3）
 - **问题**：社会影响是否只有单向。
-- **方法论的使用**：引入少数派一致、自主、灵活的实验条件。
+- **方法论的使用**：引入Moscovici等人对少数派一致性影响的研究；自主、灵活是后续理论扩展，不是该1969实验的三项操纵条件。
 - **结论**：少数可改变多数。
 - **结果**：社会影响图景由单向变为双向。
 
