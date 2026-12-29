@@ -100,6 +100,10 @@ related_skills: [cangjie-m235-distance-restore, cangjie-m235-peer-dissent-lever,
 
 ---
 
+### 最终交付
+
+形成一份三领域定性矩阵：后果距离、权威关系、同伴行为及各自证据；不计算综合风险分数。
+
 ## B — 边界 (Boundary)
 
 ### 不要在以下情况使用此 skill
@@ -121,6 +125,7 @@ related_skills: [cangjie-m235-distance-restore, cangjie-m235-peer-dissent-lever,
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第 3 节模型 2 三维、规律、失效条件、常见误用；第 2 节核心命题第六句；表 5-1 距离／权威／同伴变体各行的适用边界；第 5 节谬误清单；第 7 节批评 5）／V2 ✓（可外推至流程设计、远程业务审查、事故复盘、权限设计）／V3 ✓（「加强权威提高服从而非审慎」，与「加强监管即降风险」的直觉相反）
-- **来源文件**：斯坦利·米尔格拉姆《服从权威》LY.md
-- **蒸馏时间**：2026-12-23
+- **版本基准**：Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974（英国初版，ISBN 0-422-74580-4）；美国Harper & Row版同年出版。
+- **原文范围**：本轮已读取1974年英文Tavistock版全文；文中页码按该版原书页码定位。
+- **来源归属**：实验程序、数据和理论概念按Milgram原文标注；组织治理、审计表、退出通道和研究设计流程均明确作为Skill的应用加工。
+- **本轮复核**：2026-12-29；修正来源章节、数据解释、方法边界与执行输出。
