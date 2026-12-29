@@ -107,6 +107,10 @@ related_skills: [cangjie-m234-falsifiable-history-claim, cangjie-m234-historiogr
 
 ---
 
+### 最终交付
+
+形成一份革命判定矩阵：革命主张、旧秩序与异常、Cohen四项证据、Porter四项判据、连续性证据及分级结论。
+
 ## B — 边界与失效风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
