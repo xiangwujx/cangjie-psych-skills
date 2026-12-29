@@ -2,11 +2,13 @@
 name: cangjie-m238-byproduct-relocation
 description: |
   当你发现某个好东西被写进了目标栏——幸福、快乐、松弛感、被认可、团队的幸福感——而越追越得不到时使用：把它从"目标栏"移到"结果栏"，然后问三类问题——①它通常由哪些可做的行为间接产生②这些行为现在缺哪一环③不看它、只盯行为的这段时间有多长；配套动作是把"我要更幸福"改写为"我要做三件已知会产生它的事，并且不为它打分"。语言信号：「我的目标是每天开心」「公司要提升员工幸福感」「我要变得更松弛」「今年一定要快乐一点」。适用于个人状态管理、企业管理与考核设计、教育与育儿期待、内容与社群运营；不适用于把幸福当唯一价值而回避问题（"别谈痛苦"式乐观），也不能把结构性困境说成"心态问题"——副产品律只管目标的摆放位置，不管现实的修复。英文触发：happiness as epiphenomenon。
-source_book: 《自我超越》 斯科特·巴里·考夫曼
-source_chapter: 第四章 4.1（幸福是副产品）；第十章 10.1 模型六
+source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
+source_chapter: "Chapter 6 “Purpose”; author’s official excerpt “The Sailboat Metaphor” (from *Transcend*, 2020)."
 tags: [goals, wellbeing, management, reframing, kpi]
 related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-check, cangjie-m238-healthy-vs-unhealthy-transcendence]
 ---
+
+> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
 
 # 幸福在结果栏，不在目标栏
 
@@ -18,7 +20,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 >
 > 知识库所谓"全书对毒性积极性的系统性解毒"属分析者评价，非作者自述；但把幸福从目标栏移到结果栏，是本书可核的操作含义。（第四章 4.1；第三章 3.2 第 3 条）
 
-— 第四章 4.1
+— Chapter 6 “Purpose”; author’s official “The Sailboat Metaphor” excerpt
 
 ---
 
@@ -44,13 +46,13 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：幸福是德性的间接报偿（第四章 4.1）
+### 案例 1：幸福是德性的间接报偿（Chapter 6 “Purpose”）
 - **问题**：把幸福当直接目标为何失效。
 - **方法论的使用**：改放在结果栏。
 - **结论**：它是"virtue 的间接报偿"。
 - **结果**：目标栏只剩可做的行为。
 
-### 案例 2：整合优先于达标（第十章 10.1 模型四）
+### 案例 2：整合优先于达标（作者官网“帆船隐喻”节选）
 - **问题**：怎样判断自己"到了第几层"。
 - **方法论的使用**：换问法——六需要是否和谐协作。
 - **结论**：达标问句本身制造焦虑。
@@ -90,12 +92,12 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
    - 完成标准：是／否 + 一例。
 3. **写三行为**：已知能间接产生它的具体动作。
    - 完成标准：三条，含时间与对象。
-4. **删指标**：把与该词相关的打分、打卡全部撤掉。
-   - 完成标准：一份删除清单。
-5. **定观察期**：8 周，只记行为完成率。
-   - 完成标准：一个日期。
+4. **撤销直接考核**：取消把幸福本身设为任务指标、绩效目标或排名依据；可以保留它作为结果性观察信号，用于发现支持需求。
+   - 完成标准：一份“直接考核／结果观察”区分清单。
+5. **定观察期**：例如 6–8 周，观察期只是执行者可调整的工作安排，不是原著规定或通用有效剂量。
+   - 完成标准：一个起止日期。
 6. **期末回看**：只问"行为做了几成""状态有无变化"，不评分。
-   - 判停条件：发现自己又在给状态打分 → 回第 4 步；行为做满而状态无改善 → 查船体检视，而非加码行为。
+   - 判停条件：发现自己把幸福分数变成新的绩效要求 → 回第 4 步；行为完成而状态无改善 → 查安全、联结、自尊及现实结构条件，不机械加码。
 
 ---
 
