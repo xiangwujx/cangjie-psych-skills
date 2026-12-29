@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-parenting-child-strengths-family-review, cangjie-m
 
 【转述·推断】第十一章把亲密关系视为优势发挥的重要领域，讨论安全依恋、伴侣优势欣赏、积极互动和回应式倾听，并引用Gottman等研究。
 
-— 原著锚点：Chapter 11: Love；attachment styles；signature strengths in marriage；Gottman interaction patterns；responsive listening。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：Chapter 11: Love；attachment styles；signature strengths in marriage；Gottman interaction patterns；responsive listening。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
