@@ -63,6 +63,7 @@ related_skills: [cangjie-m197-fact-interpretation-split, cangjie-m197-adversity-
 
 - 与 `cangjie-m197-fact-interpretation-split` 的区别：五栏产生证据，本 skill 审计标签是否与证据绑定。
 - 与 `cangjie-m197-adversity-first-triage` 的区别：本 skill 管标签纪律，「再看处境」由其兑现。
+- 与跨书M198 `distortion-reference-audit` 的区别：本卡核查认知歪曲标签的源流、证据绑定和是否滥用；若争议焦点是“准确／合理”由谁定义、参照群体和文化处境是否偏斜，转用M198。
 
 ---
 
