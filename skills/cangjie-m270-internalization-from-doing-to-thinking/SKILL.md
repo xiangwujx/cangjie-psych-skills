@@ -1,7 +1,7 @@
 ---
 name: cangjie-m270-internalization-from-doing-to-thinking
 description: |
-  判断某项感觉运动问题解决是否出现心理预演时使用：从外显动作图式到心理组合。第六阶段的核心是行动图式能够在外部执行前先行组合。观察时可参考新问题中的预演、减少实际试探及跨情境迁移；短暂停顿只是可能的线索，不是必要或充分判据。口头说不出理由也不能单独判为未掌握。适用于发展观察与技能学习复核；不适用于用单一停顿行为给人定级。
+  当你判断学习者是否能在实际操作前进行心理预演，并把外显动作逐步转化为内部表征时使用。语言信号：「他能否先在头脑中演练」「是否从试错转向心理组合」。适用于儿童认知发展观察与技能学习复核；不以短暂停顿或口头解释能力单独判断发展阶段。英文触发：internalization; mental representation; sensorimotor intelligence; stage six.
 source_book: 《儿童智力的起源》 让·皮亚杰
 source_chapter: 第六章：第六阶段；结论（“停顿”是观察解释，不是原著的独立指标）
 tags: [cognition, learning, assessment, teaching, method]
