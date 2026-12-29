@@ -130,7 +130,7 @@ related_skills: [cangjie-m283-razor-edge, cangjie-m283-communication-no-transmis
 - composes-with: cangjie-m283-razor-edge
 - composes-with: cangjie-m283-communication-no-transmission
 - composes-with: cangjie-m283-natural-drift
-- contrasts-with: cangjie-m283-love-normative-gap
+- clarified-by: `cangjie-m283-love-normative-gap` （爱与接纳的规范缺口为“生物学事实必然推出伦理义务”的误读提供具体边界）
 
 ## 审计信息
 
