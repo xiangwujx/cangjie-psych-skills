@@ -5,7 +5,7 @@ description: |
 source_book: 《积极心理学入门》（中译本《打开积极心理学之门》） 克里斯托弗·彼得森
 source_chapter: 第2节「总纲与学术坐标」·表 2-2 VIA 六美德与二十四优势（要目）；第3节「认知迁移建构」·模型 3 优势识别与运用模型；第6章「性格优势」（表 5-1）
 tags: [via, strengths, talents, taxonomy, career]
-related_skills: [cangjie-m203-three-layer-placement, cangjie-m203-explanatory-style-rewrite, cangjie-m203-flow-band-design, cangjie-m203-effect-size-discount]
+related_skills: [cangjie-m203-three-layer-placement, cangjie-m203-peterson-explanatory-style-three-dimensions, cangjie-m203-flow-band-design, cangjie-m203-effect-size-discount]
 ---
 
 # 标志性优势运用：把清单当词汇表，不当人设
@@ -61,7 +61,7 @@ VIA 分类是彼得森最深的印记，用意是给「好性格」做一份像 
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m203-three-layer-placement` 的区别：优势识别属特质层；若问题在制度层（规则只奖励分数），先做 VIA 自评就是错层。
-- 与 `cangjie-m203-explanatory-style-rewrite` 的区别：后者止损（坏事解释），本 skill 增量（优势运用）。
+- 与 `cangjie-m203-peterson-explanatory-style-three-dimensions` 的区别：后者止损（坏事解释），本 skill 增量（优势运用）。
 - 与 `cangjie-m203-flow-band-design` 的区别：心流调难度带（体验层），本 skill 调优势（特质层）。
 
 ---
@@ -109,7 +109,7 @@ VIA 分类是彼得森最深的印记，用意是给「好性格」做一份像 
 ## 相关 skills
 
 - part-of: `cangjie-m203-three-layer-placement`（优势识别属特质层）
-- contrasts-with: `cangjie-m203-explanatory-style-rewrite`（增量／止损）
+- contrasts-with: `cangjie-m203-peterson-explanatory-style-three-dimensions`（增量／止损）
 - composes-with: `cangjie-m203-flow-band-design`（搭配难度带）
 - audited-by: `cangjie-m203-effect-size-discount`（审计结构效度）
 
