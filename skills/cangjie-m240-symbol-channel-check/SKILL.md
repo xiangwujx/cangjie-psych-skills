@@ -7,7 +7,7 @@ tags: [symbol, learning, expression, children, trauma]
 related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-repeat-pattern-three-times, cangjie-m240-split-all-good-all-bad]
 ---
 
-# 学不进去，可能是通道堵了
+# 表达通道可及性检查
 
 ## R — 原文 (Reading)
 
