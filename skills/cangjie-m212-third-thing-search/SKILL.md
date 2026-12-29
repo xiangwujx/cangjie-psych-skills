@@ -125,11 +125,10 @@ related_skills: [cangjie-m212-image-then-explain, cangjie-m212-rhizome-filter, c
 ---
 
 ## 相关 skills
-
-- contrasts-with: `cangjie-m211-abraxas-binary-check`（道德二分 vs 动力对立）
 - composes-with: `cangjie-m212-image-then-explain`（先看清材料再找第三物）
 - composes-with: `cangjie-m212-rhizome-filter`（判断哪一端才是根茎层面的需要）
 - audited-by: `cangjie-m212-averages-guard`（"多数人意见"不能替代第三物的寻找）
+- composes-with: `cangjie-m212-fable-truth-switch`（寻找第三种解释后，再区分寓言性表达与事实主张）
 
 ## 审计信息
 
