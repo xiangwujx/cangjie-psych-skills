@@ -2,7 +2,7 @@
 name: cangjie-m236-brain-constraint-culture
 description: |
   当你设计一款新产品、一套制度或一门课程，想知道"为什么某些形式流行、某些形式活不下来"时使用：用"文化发明受脑约束"的视角——人的文化产物会受到神经与认知结构约束，但其流行还受制度、资源、权力、历史路径和传播网络影响；判断时先问"它借用了人脑哪套现成能力"，再检验这种解释是否比社会与制度解释更有证据。语言信号：「用户就是不习惯」「这个交互反人类」「为什么大家都用这种排版」「这个设计很优雅但没人用」。适用于产品与界面设计、信息编排（表格、报表、地图）、制度与流程设计、课程结构、传播形式的可接受性评估；不适用于违反基本生理限制的情形（那应直接改设计），也不能把"受脑约束"读成"文化无创新"——约束正是创新的筛选器。英文触发：culture under brain constraints。
-source_book: 《脑与数学》 斯坦尼斯拉斯·迪昂
+source_book: 《脑与数学》（中文译本）；原著：Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, revised and updated edition, Oxford University Press, 2011, ISBN 9780199753871
 source_chapter: 第 3.1 节文化发明受脑约束模型；核心立论 7
 tags: [design, culture, cognition, usability, framework]
 related_skills: [cangjie-m236-fact-to-prescription-guard, cangjie-m236-two-component-split, cangjie-m236-number-sense-foundation]
