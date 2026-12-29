@@ -8,7 +8,7 @@ tags: [psychology, cbt, method, self-management, planning]
 related_skills: [cangjie-m272-rational-emotive-imagery-five-step, cangjie-m272-three-disputations, cangjie-m272-half-learned-rebt-risk]
 ---
 
-# 三条通道一起开，才不是纸上功夫
+# 认知、情绪、行为三类技术，按需组合
 
 ## R — 原著治疗技术分类（章节级转述；页码待核）
 
@@ -18,7 +18,7 @@ related_skills: [cangjie-m272-rational-emotive-imagery-five-step, cangjie-m272-t
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**脑子改一句、情绪练一遍、行为做一次。**
+一句口诀：**按目标选通道，必要时组合，不设固定配额。**
 
 | 通道 | 一句作业 |
 |---|---|
@@ -27,7 +27,7 @@ related_skills: [cangjie-m272-rational-emotive-imagery-five-step, cangjie-m272-t
 | 行为 | 做一次暴露/演练 |
 
 两条纪律：
-- **三通道各一，不贪多**。
+- **不要求每次三类技术齐全**。
 - **行为要验证信念，不是走过场**。
 
 ---
