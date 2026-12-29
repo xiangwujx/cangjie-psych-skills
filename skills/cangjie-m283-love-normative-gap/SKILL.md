@@ -142,7 +142,7 @@ Maturana与Varela在西班牙语第X章“知识之树”中，将“知知”�
 
 ## 相关 skills
 
-- audits: cangjie-m283-knowledge-compels-ethics
+- audits: `cangjie-m283-knowledge-compels-ethics` （本卡负责审查目标卡的主张与外推边界）
 - related-to: cangjie-m283-observer-logical-accounting
 - composes-with: cangjie-m283-three-misreadings
 
