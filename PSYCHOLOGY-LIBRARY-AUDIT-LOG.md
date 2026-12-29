@@ -3953,3 +3953,36 @@ https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-th
 ### 四、当前结论
 
 M238的11张卡已进行多轮来源归属、章节定位与应用案例性质修订。剩余关键证据缺口仍是：英文原著完整合法文本未取得逐页核验；Maslow 1962年夏季日记原始录音／逐字稿未取得；部分具体研究案例、精确页码与原著论证上下文尚待直接核对。M238保持未完成，不进入M239。
+
+
+## M238研究证据续审：高峰体验与超越研究的证据边界（2026-12-29）
+
+### 一、逐卡研究主张盘点
+
+本轮针对11张M238卡片中涉及经验研究、研究案例与练习效果的表述进行抽查。重点区分：Kaufman原著是否直接引用、作者访谈补充、外部原始研究，以及Skill蒸馏者的应用性推论。
+
+- 当前四张重点卡（`emergence-discipline`、`healthy-vs-unhealthy-transcendence`、`integration-over-attainment`、`love-vs-belonging-cut`）没有保留可明确识别为“原著报告了某项实验的样本量、效应量或具体统计结果”的断言。
+- `emergence-discipline` 中Growth Challenges的28项数量来自作者与Jordyn Feingold编写的配套课程PDF，不可反推为原著Appendix II的项目数，也不能据此宣称练习已经获得效果验证。作者访谈仅支持部分练习改编自课程挑战及其设计意图。
+- `healthy-vs-unhealthy-transcendence` 对不健康超越的解释来自Kaufman本人公开访谈；四项观察维度仍是蒸馏者启发式，不是实验验证的诊断量表。
+- `love-vs-belonging-cut` 目前的证据支持概念区分（作者官方节选），不支持“爱”与“联结”已有判别效度或独立测量工具的结论。
+- `integration-over-attainment` 的核心依据是作者官方节选中的和谐整合命题；“硬撑／互拆／弃置”及协作图属于本Skill操作化，不是研究验证的测量结构。
+
+### 二、可读原始研究的边界性核对
+
+- Keltner, D., & Haidt, J. (2003). “Approaching Awe, a Moral, Spiritual, and Aesthetic Emotion.” *Cognition and Emotion*, 17(2), 297–314. DOI: 10.1080/02699930302297。该文提出敬畏的原型理论，核心评价维度为感知广阔性（perceived vastness）与需要认知调适（accommodation），属于概念框架论文，不是对Kaufman“健康超越”定义的验证。
+- Rudd, M., Vohs, K. D., & Aaker, J. (2012). “Awe Expands People's Perception of Time, Alters Decision Making, and Enhances Well-Being.” *Psychological Science*, 23(10), 1130–1136. DOI: 10.1177/0956797612438731。摘要报告三项实验；敬畏体验与主观时间感、耐心、志愿意愿、体验偏好及生活满意度相关。此研究支持特定敬畏操纵及结果变量，不足以证明健康超越、帆船模型或“整合后涌现”机制。
+- Kang et al. (2018). “Effects of self-transcendence on neural responses to persuasive messages and health behavior change.” *PNAS*, 115(40), 9974–9979. DOI: 10.1073/pnas.1805573115。研究对220名久坐成年人使用自我超越相关启动任务，考察健康信息接受与随后身体活动变化。该研究的操作定义是从自我利益转向他人福祉，研究情境是健康传播；不能与Kaufman的整体人格整合／健康超越概念直接等同，也不能在未核对原著参考文献前声称是《Transcend》引用的研究。
+- 上述研究仅作为外部概念邻近证据，不能替代Kaufman原著，也不能证明本书具体引用了这些论文。后续若取得原著参考文献页或正文相应段落，再逐项核对作者是否引用、是否准确转述及是否超出研究结论。
+
+### 三、本轮结论与后续限制
+
+- 本轮未发现四张重点卡中存在把外部研究结果冒充为Kaufman原著实验结论的明确表述；因此不为增加研究数量而改写卡片。
+- 已建立“敬畏研究／自我超越启动研究／健康超越理论”三者不可互相替代的证据边界。
+- M238仍未完成：英文原著完整合法文本及参考文献页尚未取得逐页核验；Maslow 1962年夏季日记原始录音／逐字稿未取得；Kaufman原著中具体研究引用与论证上下文仍待直接核对。保持未完成，不进入M239。
+
+来源：
+- Keltner & Haidt (2003): https://pubmed.ncbi.nlm.nih.gov/29715721/
+- Rudd, Vohs & Aaker (2012): https://pubmed.ncbi.nlm.nih.gov/22886132/
+- Kang et al. (2018): https://pmc.ncbi.nlm.nih.gov/articles/PMC6176572/
+- Kaufman / Mindscape interview (2020-04-06): https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-the-psychology-of-transcendence/
+- Official book description and contents: https://www.penguinrandomhouse.com/books/552566/transcend-by-scott-barry-kaufman-phd/9781524704988/
