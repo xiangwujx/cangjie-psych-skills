@@ -5,7 +5,7 @@ description: |
 source_book: 《个人构念心理学》 乔治·凯利
 source_chapter: 第 3 节 全书框架与论证结构审计·3.3 底层框架三：诊断作为取样；第 5 节 核心观点与金句·5.2 核心概念表；第 7 节 认知迁移建构·7.1 本书建构的思维模型
 tags: [decision-making, cpc-cycle, circumspection, preemption, diagnostic-tool]
-related_skills: [cangjie-m195-elaborative-choice-fork, cangjie-m195-dashboard-emotion-readout, cangjie-m195-repertory-grid-interview, cangjie-m195-bipolar-construct-audit]
+related_skills: [cangjie-m195-elaborative-choice-fork, cangjie-m195-dashboard-emotion-readout, cangjie-m195-repertory-grid-interview, cangjie-m195-bipolar-construct-audit, cangjie-m195-fixed-role-experiment, cangjie-m195-research-assistant-stance]
 ---
 
 # CPC 决策审计：环视够不够、先占早不早、控制有没有落地
