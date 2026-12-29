@@ -10,7 +10,9 @@ related_skills: [cangjie-m236-estimation-thermometer, cangjie-m236-dyscalculia-t
 
 # 数感：数学的地基器官
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene在第二版序言中指出，动物和婴儿共有一种处理近似数量的能力，这种数感为人类提供了数量直觉；文化发明如算盘和阿拉伯数字进一步发展出符号数学（Preface to the Second Edition, pp.ix–x）。
 >
@@ -39,7 +41,9 @@ related_skills: [cangjie-m236-estimation-thermometer, cangjie-m236-dyscalculia-t
 
 ---
 
-## A1 — 原著证据与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著证据与应用定位 (Source & Application)
 
 ### 原著证据一：跨物种与婴儿数量能力
 - **文本位置**：第1—2章，pp.3–52。
@@ -107,7 +111,7 @@ related_skills: [cangjie-m236-estimation-thermometer, cangjie-m236-dyscalculia-t
 
 形成一份数感结构图：近似数量感、心理数轴、符号数学，各自证据、相互联系、学习要求和解释边界。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 把三层模型当成完整数学能力分类。
@@ -131,6 +135,9 @@ related_skills: [cangjie-m236-estimation-thermometer, cangjie-m236-dyscalculia-t
 - composes-with: `cangjie-m236-estimation-thermometer`（怎么测）
 - composes-with: `cangjie-m236-dyscalculia-triage`（是否属障碍）
 - composes-with: `cangjie-m236-intuition-before-symbol-order`（教什么顺序）
+
+
+- composes-with: `cangjie-m236-evidence-four-routes-converge`（基础数感模型需要动物、婴儿、行为和神经心理证据互相约束；该卡汇总证据路线，不能替代理论区分。）
 
 ## 审计信息
 
