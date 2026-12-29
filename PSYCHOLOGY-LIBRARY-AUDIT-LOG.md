@@ -4739,3 +4739,11 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 **M241第一轮原著证据与方法归属纠偏完成；本书尚未结案。**
 
 下一轮继续逐卡检查I、A2、E与B之间的逻辑一致性、现代迁移规则的证据等级，以及是否仍存在把1947年历史理论写成当代心理学共识的情况。M242不启动。
+
+
+### M241补充：后期研究史的范围限定（2026-12-29）
+
+- 已补入King’s College London 2019年正式调查报告全文：<https://www.kcl.ac.uk/assets/news-statements/hans-eysenck-enquiry-final-may-2019.pdf>。
+- 该委员会审查范围为Eysenck与Ronald Grossarth-Maticek共同发表、涉及人格因素与身体健康结局的研究；委员会认为所审查结果不安全，并建议相关期刊撤稿。不能将调查范围扩大为Eysenck所有著作。
+- KCL于2025年更新说明：若其他论文使用了上述被认定不安全研究的数据，也应视为存在同类问题；但KCL无法确认并逐一审查所有相关出版物。更新页：<https://www.kcl.ac.uk/people/hans-eysenck>。
+- M241的`measurement-power-ethics`已明确区分1947年《Dimensions of Personality》与后期人格—健康研究计划。除非能证明1947年本书使用了被调查研究的数据，否则不得把后期调查结论倒推为本书数据的审查结果。
