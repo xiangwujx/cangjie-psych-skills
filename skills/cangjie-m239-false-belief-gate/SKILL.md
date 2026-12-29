@@ -81,6 +81,7 @@ related_skills: [cangjie-m239-beyond-reality-match, cangjie-m239-mind-reading-de
 - 与 `cangjie-m239-beyond-reality-match` 的区别：那张给通用残差算法，本 skill 给一个具体、最强的判据。
 - 与 `cangjie-m239-mind-reading-definition-test` 的区别：那张给入门定义，本 skill 给最高门槛。
 - 与 `cangjie-m239-deception-two-dimension` 的区别：那张看欺骗能力，本 skill 看信念归因。
+- 与跨书M271 `skill-vs-belief-gate` 的区别：本卡检验被试能否依据他人的错误信息预测其行为（他心／假信念）；M271检验行动者对自己完成具体任务的效能判断。不要把他人的错误信念与自己的低自我效能混为一谈。
 
 ---
 
