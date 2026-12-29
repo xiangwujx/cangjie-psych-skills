@@ -5,7 +5,7 @@ description: |
 source_book: Distiller-developed audit method informed by Mark H. Johnson, Developmental Cognitive Neuroscience: An Introduction, 2nd ed. (Blackwell, 2005), especially Chapters 1, 2 and 10. It is not a named Johnson model.
 source_chapter: Chapter 1: The Biology of Change; Chapter 2: Building a Brain; Chapter 10: Interactive Specialization. Five-step audit is curator-developed.
 tags: [cross-level-inference, developmental-neuroscience, evidence-translation, methodology]
-related_skills: [cangjie-m282-sensitive-period-three-layer-gap, cangjie-m282-evidence-level-discipline, cangjie-m282-method-question-pairing, cangjie-m282-education-neuroscience-translation-boundary, cangjie-m282-neuroconstructivism-multi-level]
+related_skills: [cangjie-m282-sensitive-period-three-layer-gap, cangjie-m282-evidence-level-discipline, cangjie-m282-method-question-pairing, cangjie-m282-education-neuroscience-translation-boundary, cangjie-m282-neuroconstructivism-multi-level, cangjie-m282-atypical-developmental-trajectory, cangjie-m282-erp-component-caution, cangjie-m282-plastic-reallocation, cangjie-m282-pruning-window, cangjie-m282-interactive-specialization]
 ---
 
 # 跨层推断审查：每次跨层都要补足证据桥梁
@@ -159,6 +159,13 @@ Westermann等人（2007）将神经建构主义描述为不同层级约束共同
 - uses-methods: cangjie-m282-method-question-pairing（先按研究问题选择与之匹配的方法，避免由设备倒推问题）
 - applied-in: cangjie-m282-education-neuroscience-translation-boundary（将跨层证据桥梁用于教育神经科学转译审查）
 - composes-with: cangjie-m282-neuroconstructivism-multi-level
+- audits: cangjie-m282-atypical-developmental-trajectory
+- audits: cangjie-m282-education-neuroscience-translation-boundary
+- audits: cangjie-m282-erp-component-caution
+- audits: cangjie-m282-neuroconstructivism-multi-level
+- audits: cangjie-m282-plastic-reallocation
+- audits: cangjie-m282-pruning-window
+- audits: cangjie-m282-interactive-specialization
 
 ## 审计信息
 
