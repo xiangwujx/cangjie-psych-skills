@@ -109,7 +109,7 @@ related_skills: [cangjie-m198-distortion-reference-audit, cangjie-m198-collabora
 
 - composes-with: `cangjie-m198-judgment-fact-layering`（先分层事实与判断，再识别外部不公）
 
-- audited-by: `cangjie-m198-distortion-reference-audit`（参照系审计的判停出口）
+- composes-with: `cangjie-m198-distortion-reference-audit`（本卡为参照系审计提供判停出口：达到真实不公或证据不足条件时，停止认知标签核查并转向取证与处境处理）
 - contrasts-with: `cangjie-m198-collaborative-empiricism`（外层开关 vs 关系内姿态）
 - related-to: `cangjie-m198-mediation-lens`（先判断问题属于外部不公还是认知中介，再选择改变对象）
 
