@@ -1,8 +1,7 @@
 ---
 name: cangjie-m240-repeat-pattern-three-times
 description: |
-  当你看到某人（孩子、伴侣、同事、用户）反复做同一件事、反复陷入同一种关系或同一个结局，而你想判断"这是不是有心理意义"时使用：先不要解释，先记录——同一情节、同一角色、同一结局各记三次以上，才算"模式"；再标出主导情绪（恐惧、愤怒、愧疚还是修复愿望）与最紧张的环节（情绪地图），最后才允许提出一句解释。语言信号：「他老是这样」「怎么每次都这样收场」「她总找同一类人」「这个用户每次都在同一步流失」。适用于儿童游戏与绘画观察、反复出现的亲密关系模式、职场重复失误、产品与用户行为分析、家庭互动循环；不适用于一次性事件（那只是事件），也不能因为"重复"就归因于深层心理——重复也可能只是习惯、流程或环境结构所致。英文触发：repetition as pattern。
-source_book: 《儿童精神分析》 梅兰妮·克莱因
+  当某种行为、事件或关系结果反复出现，而你需要避免过早归因时使用。记录事件、情境、差异与反例；重复出现只提示值得继续了解，不自动证明存在固定心理机制。三次记录仅是本卡曾采用的整理习惯，不是Klein原著阈值，也不是心理模式的科学判定标准。适用于行为复盘和非临床观察；不得据此诊断他人。英文触发：repetition as pattern.
 source_chapter: Chapter II, pp.45–52（Peter游戏中反复出现的材料、变式与情绪强度）；Chapter I, pp.29–31（游戏材料与整体情境）
 tags: [patterns, observation, children, relationships, analysis]
 related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-low-intensity-interpretation, cangjie-m240-symbol-channel-check]
@@ -115,7 +114,7 @@ related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-low-intensit
 - 只记支持假设的那次，丢掉反例。
 - 用"你在重复模式"作为指责。
 
-### 作者在书中警告的失败模式
+### 原著依据与蒸馏者风险（按来源区分）
 
 - 以反应证解释：儿童安静或顺从不能单独证明某一解释正确。
 - 循环论证：用同一段游戏材料提出解释，又把同一材料当作唯一验证依据。
