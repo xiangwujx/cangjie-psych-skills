@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie
 
 【转述·推断】第八章提出六类美德及二十四项性格优势，试图建立积极性格的分类体系；第九章进一步讨论如何识别个人标志性优势并将其用于生活领域。作者以跨文化传统和心理学研究作为分类依据。
 
-— 原著锚点：Chapter 8: Renewing Strength and Virtue；VIA classification criteria；Appendix。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：Chapter 8: Renewing Strength and Virtue；VIA classification criteria；Appendix。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
