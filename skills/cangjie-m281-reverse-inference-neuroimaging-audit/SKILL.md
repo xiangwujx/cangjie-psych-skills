@@ -144,10 +144,10 @@ Lieberman在书中多处引用神经影像研究解释社会认知、疼痛、�
 
 - audited-by: cangjie-m281-social-three-adaptations
 - composes-with: cangjie-m281-social-pain-neural-overlap-caution
-- audits: cangjie-m281-default-network-social-cognition-boundary
-- audits: cangjie-m281-social-pain-neural-overlap-caution
-- audits: cangjie-m281-fairness-reward-neural-analogy
-- audits: cangjie-m281-mirror-neuron-explanatory-boundary
+- audits: cangjie-m281-default-network-social-cognition-boundary（检查默认网络活动是否被反推为特定社会认知内容）
+- audits: cangjie-m281-social-pain-neural-overlap-caution（检查神经重叠是否被误当作心理过程同一）
+- audits: cangjie-m281-fairness-reward-neural-analogy（检查公平与奖赏相关脑区是否被过度解释为公平机制）
+- audits: cangjie-m281-mirror-neuron-explanatory-boundary（检查镜像神经元活动是否被直接推成理解他人的充分机制）
 - composes-with: cangjie-m281-weird-sample-cultural-validity
 
 ## 审计信息
