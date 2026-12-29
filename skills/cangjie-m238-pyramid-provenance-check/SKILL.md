@@ -20,7 +20,7 @@ related_skills: [cangjie-m238-concept-attribution-audit, cangjie-m238-metaphor-a
 >
 > 考夫曼批判的是图像背后的"闯关式成就意识形态"，而非马斯洛本人；Davis与McDermid把层级图用于管理教学、咨询和员工激励语境。不能把图像的管理用途反推为马斯洛本人理论的全部意图。（Bridgman, Cummings & Ballard, 2019；作者官网“帆船隐喻”节选）
 
-— 前言第 2 条；第五章 E1；第六章 6.1
+— 前言第 2 条；外部图像史考据（非原著章节）；外部图像史考据（非原著章节）
 
 ---
 
@@ -119,8 +119,8 @@ related_skills: [cangjie-m238-concept-attribution-audit, cangjie-m238-metaphor-a
 ### 作者在书中警告的失败模式
 
 - 批"金字塔"打成稻草人（把它当马斯洛原创来批）；但当成"纯粹骗局"也过火（前言第 2 条）。
-- 知识库把"未刊材料"升级为"湮没理论、首次公开"，未核到文献学依据（第二章 2.2）。
-- 书名 "New Science" 更多是出版语汇，尚无相应预测效度支撑（第五章 E3；第十章总评）。
+- 知识库把"未刊材料"升级为"湮没理论、首次公开"，未核到文献学依据（Introduction）。
+- 书名 "New Science" 更多是出版语汇，尚无相应预测效度支撑（外部图像史考据（非原著章节）；第十章总评）。
 
 ### 作者的盲点 / 时代局限
 
@@ -144,6 +144,8 @@ related_skills: [cangjie-m238-concept-attribution-audit, cangjie-m238-metaphor-a
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（前言第 2 条双防原文；第五章 E1 图像考据与批判对象；第六章 6.1 管理咨询传统；第二章 2.2 定位过强；第九章 9.1 考据传播）／V2 ✓（可外推至辟谣写作、讲义引用、知识库溯源、话术反驳）／V3 ✓（「图可能是后人的，话必须是他本人的」，与"流行即原意"的直觉相反）
-- **来源文件**：斯科特·巴里·考夫曼《自我超越》.md（解析稿，非全文；页码待核）
-- **蒸馏时间**：2026-12-23
+- **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020。
+- **作者本人材料**：作者官网“The Sailboat Metaphor”节选明确称Maslow并未制作需要层次金字塔，并说明帆船隐喻的提出。
+- **外部历史考据**：Bridgman, T., Cummings, S., & Ballard, J. (2019). “Who Built Maslow’s Pyramid? A History of the Creation of Management Studies’ Most Famous Symbol and Its Implications for Management Education.” *Academy of Management Learning & Education*, 18(1), 81–98. DOI: 10.5465/amle.2017.0351。
+- **边界**：1957年Davis图示为阶梯式直角三角图；1960年McDermid文章出现后来常见的金字塔式图示。宜表述为“研究者追溯到的最早可核版本”，不写成绝对无争议的全球第一。
+- **证据限制**：英文原著全文尚未取得逐页核验；图像史主要依据作者官网与Bridgman等人的外部研究。
