@@ -81,6 +81,7 @@ Maturana与Varela在1980年合著论文中，分别讨论机器与生命的组�
 - cangjie-m284-four-consequences：专门检查自创生理论的后果；本卡在第4步调用。
 - cangjie-m284-observer-is-product：讨论观察者与产品／描述域；本卡在第5步限定结论。
 - cangjie-m284-explanation-as-reconstruction：检查解释是否说明组件关系；本卡用于系统组织重构。
+- 与跨书M283 `five-step-maturana-loop` 的区别：本卡专门判定具体系统是否满足自创生组织条件；若问题涉及更广的观察者、认知、结构耦合或科学解释分析，使用M283的跨主题流程。
 
 ## E — 可执行步骤 (Execution)
 
