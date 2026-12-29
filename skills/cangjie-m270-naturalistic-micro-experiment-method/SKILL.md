@@ -10,7 +10,9 @@ related_skills: [cangjie-m270-failure-locates-structure, cangjie-m270-capability
 
 # 把厨房和婴儿床变成实验室
 
-## R — 原著方法基础与现代命名
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著方法基础与现代命名
 
 皮亚杰在本书中通过对自己三个孩子的长期、细致观察，并在日常情境中安排或改变条件，分析感觉运动行为的发生与变化。皮亚杰基金会的书目介绍明确说明，本书以对三个孩子大量自发或引发行为的系统观察为基础。[皮亚杰基金会本书书目介绍](https://www.fondationjeanpiaget.ch/fjp/site/textes/index.php?LANG=FR&MENU=3-2-1&NIV=3)
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m270-failure-locates-structure, cangjie-m270-capability
 
 ---
 
-## A1 — 原著研究设计示例（概括，不代替逐条观察记录）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著研究设计示例（概括，不代替逐条观察记录）
 
 ### 示例：追踪感觉运动行为的变化
 - **研究对象**：作者对三个孩子的长期观察。
