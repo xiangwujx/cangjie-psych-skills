@@ -2,7 +2,7 @@
 name: cangjie-m274-observation-to-hypothesis
 description: |
   当你准备解释某人的性格或动机，却缺少可复核事实，或担心把个人印象当证据时使用。语言信号：「我觉得他就是」「这是不是说明他……」「还有没有别的解释」。适用于自我观察、教育记录、关系复盘和个案初步概念化；不适用于紧急危险事件的延迟处置。英文触发：observation to competing hypotheses.
-source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_book: "Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage (Leipzig: S. Hirzel, 1929; Erstauflage 1927); 中文书名：《理解人性》"
 source_chapter: Einleitung
 tags: [adlerian, observation, evidence, hypothesis, critical-thinking]
 related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-whole-pattern-synthesis, cangjie-m274-social-context-reading]
@@ -91,6 +91,7 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-who
 - composes-with: cangjie-m274-social-context-reading
 
 ## 审计信息
-- **三重验证**：V1 ✓（引言页12–16）／V2 ✓（教育记录、关系复盘、自我观察）／V3 ✓（判断必须可修订，证据不足时明确保留未知）
+- **三重验证**：V1 ✓（Einleitung；德文第三版1929，初版1927）／V2 ✓（教育记录、关系复盘、自我观察）／V3 ✓（判断必须可修订，证据不足时明确保留未知）
+- **页码说明**：此前记录的中文页码未注明译本版次，不能作为1929年德文原版页码；本轮改用可核对的德文章节锚点。
 - **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
