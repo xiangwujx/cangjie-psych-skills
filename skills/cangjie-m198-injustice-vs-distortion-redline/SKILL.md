@@ -111,6 +111,7 @@ related_skills: [cangjie-m198-distortion-reference-audit, cangjie-m198-collabora
 
 - audited-by: `cangjie-m198-distortion-reference-audit`（参照系审计的判停出口）
 - contrasts-with: `cangjie-m198-collaborative-empiricism`（外层开关 vs 关系内姿态）
+- related-to: `cangjie-m198-mediation-lens`（先判断问题属于外部不公还是认知中介，再选择改变对象）
 
 ## 审计信息
 
