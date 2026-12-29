@@ -24,7 +24,7 @@ related_skills: [cangjie-m272-three-kinds-of-musts, cangjie-m272-three-disputati
 |---|---|
 | 找句 | 团队共享的必须 |
 | 列行为 | 掩盖/加班/甩锅 |
-| 三火力 | 谁定、谁做到、得什么 |
+| 组织追问 | 谁制定、谁承担、产生什么后果 |
 | 换句 | 尽量少…不说明我们烂 |
 
 两条纪律：
@@ -60,7 +60,7 @@ related_skills: [cangjie-m272-three-kinds-of-musts, cangjie-m272-three-disputati
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m272-three-kinds-of-musts` 的区别：那张分个体三类指向，本 skill 处理集体共享句。
-- 与 `cangjie-m272-three-disputations` 的区别：那张是三火力工具。
+- 与 `cangjie-m272-three-disputations` 的区别：那张按逻辑、证据和功能质疑具体信念；本卡核查组织规则、责任分配与共享要求。
 - 与 `cangjie-m272-half-learned-rebt-risk` 的区别：那张讲学半套的危害。
 
 ---
@@ -73,7 +73,7 @@ related_skills: [cangjie-m272-three-kinds-of-musts, cangjie-m272-three-disputati
    - 完成标准：≥3 条。
 3. **验共识**：多少人真信这条。
    - 完成标准：一个判断。
-4. **三火力驳**：谁定、谁做到、照它活得什么。
+4. **组织追问**：谁制定规则、谁承担执行成本、产生了什么后果。
    - 完成标准：三问。
 5. **换集体 E**：尽量少…不说明我们烂。
    - 完成标准：一句。
