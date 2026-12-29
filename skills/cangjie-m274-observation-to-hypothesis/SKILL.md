@@ -89,13 +89,13 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-who
 - composes-with: cangjie-m274-goal-directed-behavior-inference
 - composes-with: cangjie-m274-whole-pattern-synthesis
 - composes-with: cangjie-m274-social-context-reading
-- audits: cangjie-m274-goal-directed-behavior-inference
-- audits: cangjie-m274-social-context-reading
-- audits: cangjie-m274-inferiority-compensation-path
-- audits: cangjie-m274-family-constellation-context
-- audits: cangjie-m274-emotion-as-directed-action
-- audits: cangjie-m274-early-memory-context
-- audits: cangjie-m274-play-attention-development
+- audits: cangjie-m274-goal-directed-behavior-inference（检查目标推断是否从可观察行为跳到未经验证的意图）
+- audits: cangjie-m274-social-context-reading（检查行为解释是否遗漏关系与社会情境因素）
+- audits: cangjie-m274-inferiority-compensation-path（检查自卑补偿解释是否有观察证据而非事后归因）
+- audits: cangjie-m274-family-constellation-context（检查家庭位置解释是否超出可核实的家庭互动资料）
+- audits: cangjie-m274-emotion-as-directed-action（检查情绪是否被解释为目标导向行动时缺少行为依据）
+- audits: cangjie-m274-early-memory-context（检查早期记忆解释是否把回忆内容误当作客观历史事实）
+- audits: cangjie-m274-play-attention-development（检查游戏与注意发展解释是否从观察直接跃迁为发展结论）
 
 ## 审计信息
 - **三重验证**：V1 ✓（Einleitung；德文第三版1929，初版1927）／V2 ✓（教育记录、关系复盘、自我观察）／V3 ✓（判断必须可修订，证据不足时明确保留未知）
