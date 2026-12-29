@@ -16,7 +16,7 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-hull-leak-inspect
 
 > "the key is not which level you reach, but the harmonious ***integration*** that you have within yourself."（作者官网“帆船隐喻”节选，注明摘自 *Transcend*；不强行标注未核实的原著页码）
 >
-> 马斯洛强调需要是**整合式层级**，可共存、可回退（BPS 书评与《经理人》引文，B 级；Chapter 5 “Love”（旧稿子节号未核））。
+> Maslow的需要层次允许多种需要部分同时满足，优先次序也受个体与情境影响；Kaufman的六需要帆船模型是对Maslow思想的重组与扩展，不是Maslow原著中的六级固定层级。（Bridgman et al., 2019；Kaufman, 2020）
 >
 > 全书把自我实现说成 "has selfish connotations" 的同时又要求先有坚固船体——张力处提示："整合"不等于"逐项最优"，而是各部分的相互支撑（Chapter 8 “Theory Z” 第 3 条）。
 
