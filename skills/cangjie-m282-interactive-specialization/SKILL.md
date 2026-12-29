@@ -139,9 +139,9 @@ Johnson在其2000年论文“Functional Brain Development in Infants: Elements o
 
 ## 相关 skills
 
-- elaborates: cangjie-m282-three-views-triage
-- clarified-by: cangjie-m282-innate-constraint-not-blueprint
-- related-to: cangjie-m282-emergent-modularity
+- elaborates: cangjie-m282-three-views-triage（本卡把成熟、技能学习与交互式特异化三种观点具体化为可检验的机制链）
+- clarified-by: cangjie-m282-innate-constraint-not-blueprint（先天约束界定交互机制的初始条件，防止误读为无限制塑造）
+- elaborates: cangjie-m282-emergent-modularity（交互式特异化说明相对稳定的功能模块如何在发展中形成）
 - related-to: cangjie-m282-pruning-window
 - audited-by: cangjie-m282-cross-level-transfer
 - composes-with: cangjie-m282-atypical-developmental-trajectory
