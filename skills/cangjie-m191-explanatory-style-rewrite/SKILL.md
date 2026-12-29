@@ -5,7 +5,7 @@ description: |
 source_book: 《情商：为什么情商比智商更重要》 丹尼尔·戈尔曼
 source_chapter: 第四节「关键核心概念」·第六章「主导性才能」；第五节「问题与操作化」·五步闭环③「重评」；第八节「认知迁移体系」·模型④「解释风格改写」
 tags: [explanatory-style, optimism, reappraisal, resilience, self-motivation]
-related_skills: [cangjie-m191-emotion-naming-checkin, cangjie-m191-hijack-pause-alert, cangjie-m191-delay-gratification-ladder, cangjie-m191-eq-claim-audit]
+related_skills: [cangjie-m191-emotion-naming-checkin, cangjie-m191-hijack-pause-alert, cangjie-m191-delay-gratification-ladder, cangjie-m191-eq-claim-audit, cangjie-m191-relearning-rehearsal-loop]
 ---
 
 # 解释风格改写：把「永远、全都、都怪我」改写成「暂时、部分、可变」
