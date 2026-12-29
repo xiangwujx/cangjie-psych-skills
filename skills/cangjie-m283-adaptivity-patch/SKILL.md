@@ -141,7 +141,7 @@ Di Paolo的适应性概念不是Maturana与Varela 1984年原著提出的术语�
 
 ## 相关 skills
 
-- complements: cangjie-m283-autopoiesis-judge
+- complements: `cangjie-m283-autopoiesis-judge` （目标卡补充本卡未覆盖的分析维度）
 - contrasts-with: cangjie-m283-autopoiesis-overreach
 - related-to: cangjie-m283-natural-drift
 - composes-with: cangjie-m283-five-step-maturana-loop
