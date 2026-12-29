@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-observer-logical-accounting, cangjie-m283-generati
 
 # 暂缓确定性：把确信转化为可检验判断
 
-## R — 原著依据与方法归属 (Reading)
+## R — 原文 (Reading)
+
+> 本节定位：原著依据与方法归属
 
 Maturana与Varela在西班牙语第I章强调，观察者的行动、经验和区分参与“世界如何被带到手边”；“一切所说都是某人所说”要求认识者说明描述的位置和条件。第X章“Conocer y conocedor”进一步明确提出，对知识的认识要求人们持续警惕确定性的诱惑，并承认自己的确信并不构成真理的证明。
 
@@ -42,7 +44,9 @@ Maturana与Varela在西班牙语第I章强调，观察者的行动、经验和�
 - 暂缓是为了检验和更新，不是为了无限拖延。
 - 保持开放与承担行动责任可以同时成立。
 
-## A1 — 原著思想的实践转译 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+> 本节定位：原著思想的实践转译
 
 ### 案例：知识之知识与警惕确定性（Chapter X）
 
