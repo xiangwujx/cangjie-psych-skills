@@ -133,7 +133,7 @@ Maturana与Varela在西班牙语第VIII章区分沟通与沟通行为：观察�
 - composes-with: cangjie-m283-communication-no-transmission
 - related-to: cangjie-m283-mind-not-in-brain
 - related-to: cangjie-m283-observer-logical-accounting
-- applied-in: cangjie-m283-knowledge-compels-ethics
+- applied-in: `cangjie-m283-knowledge-compels-ethics` （目标卡提供本卡概念的应用场景）
 
 ## 审计信息
 
