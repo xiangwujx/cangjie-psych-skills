@@ -10,7 +10,9 @@ related_skills: [cangjie-m241-shallow-and-wide-coverage, cangjie-m241-score-is-n
 
 # 病人身上抽出来的，先别给全人类用
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据
 
 > **原始样本**：研究最初纳入1000名男性军人患者，排除若干器质性疾病等情况后，最终以700名主要患反应性精神疾病的患者作为核心因素分析样本；39项评定由负责治疗的精神科医生完成。（Chapter I, §2, pp.4–10；Chapter II, §1, pp.33–37）
 >
@@ -50,7 +52,9 @@ related_skills: [cangjie-m241-shallow-and-wide-coverage, cangjie-m241-score-is-n
 
 ---
 
-## A1 — 原著中的应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的应用
 
 ### 案例 1：核心样本的建立（Chapter I, §2, pp.4–10；Chapter II, §1, pp.33–37）
 - **问题**：人格因素分析使用了什么人群与数据。
