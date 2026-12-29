@@ -10,7 +10,7 @@ related_skills: [cangjie-m270-seven-element-gap-model, cangjie-m270-optimal-gap-
 
 # 没有卡住，就不会改
 
-## R — 原著依据与解释边界
+## R — 原文 (Reading)
 
 皮亚杰在导论及结论中以同化（assimilation）、顺应（accommodation）与平衡化（équilibration）解释有机体与环境的适应关系。新对象进入既有活动图式时涉及同化；既有图式因对象特征而调整时涉及顺应；两者的调节关系构成动态平衡。
 
@@ -31,7 +31,9 @@ related_skills: [cangjie-m270-seven-element-gap-model, cangjie-m270-optimal-gap-
 - **不把失衡当作所有学习的必要条件**。
 - **不人为制造挫败；优先利用真实、低风险的问题情境**。
 
-## A1 — 原著理论示例（机制说明，非原著教学程序）
+## A1 — 书中的应用 (Past Application)
+
+> 本节为原著理论机制示例及其教学化转译，不将其冒充原著教学程序。
 
 ### 示例：既有动作图式在新情境中的调整
 - **理论问题**：儿童如何在与环境互动中形成和调整感觉运动图式。
