@@ -142,5 +142,5 @@ related_skills: [cangjie-m240-symbol-channel-check, cangjie-m240-harsh-inner-jud
 
 ## 审计信息
 - **三重验证**：V1 ✓（Klein 1932, Chapter IX, pp.213–215：好／坏母亲意象、内摄与投射；“全好／全坏”量表为蒸馏者操作化；位态理论另属1935、1946年后续文本）／V2 ✓（亲密关系、团队评价、舆论与自我判断）／V3 ✓（「同一对象可同时具有不同面向」）
-- **来源文件**：梅兰妮·克莱因《儿童精神分析》LY.md（解析稿）
+- **来源文件**：Klein, *The Psycho-Analysis of Children* (1932), authorized English translation; German first-edition text not fully accessed in this audit.
 - **蒸馏时间**：2026-12-23
