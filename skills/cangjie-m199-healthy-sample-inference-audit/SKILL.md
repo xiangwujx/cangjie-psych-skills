@@ -102,7 +102,7 @@ related_skills: [cangjie-m199-metapathology-value-naming, cangjie-m199-synergy-i
 ---
 
 ## 相关 skills
-- audited-by: `cangjie-m199-metapathology-value-naming`（审清单）
+- audits: `cangjie-m199-metapathology-value-naming`（本卡核验价值清单及其命名方法的样本来源与证据资格；价值命名卡反向标记为 audited-by）
 - composes-with: `cangjie-m199-synergy-incentive-audit`（评估社会设计主张的样本与外推资格）
 - contrasts-with: `cangjie-m199-plateau-experience-anchor`（审计自陈 vs 使用底色）
 - composes-with: `cangjie-m199-safety-precondition-check`（一般审计法 → 命题修正）
