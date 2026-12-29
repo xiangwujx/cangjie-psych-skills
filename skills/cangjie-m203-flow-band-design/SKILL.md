@@ -115,7 +115,7 @@ related_skills: [cangjie-m203-pleasure-engagement-meaning, cangjie-m203-three-la
 - part-of: `cangjie-m203-pleasure-engagement-meaning`（先分辨缺哪种好）
 - part-of: `cangjie-m203-three-layer-placement`（不可单层）
 - composes-with: `cangjie-m203-signature-strengths-use`（搭配优势）
-- contrasted-by: `cangjie-m203-enabling-institution-check`（抵消）
+- contrasts-with: `cangjie-m203-enabling-institution-check`（任务难度带设计与制度层支持需区分）
 
 ## 审计信息
 
