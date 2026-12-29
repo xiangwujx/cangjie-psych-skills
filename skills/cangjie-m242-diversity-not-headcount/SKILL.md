@@ -5,7 +5,7 @@ description: |
 
 
 source_book: 《超预测》 菲利普·泰特洛克 & 丹·加德纳
-source_chapter: Chapter 3 "Keeping Score"；Chapter 9 "Superteams"；外部理论：Scott Page (2007), *The Difference*
+source_chapter: Chapter 3 "Keeping Score"；Chapter 9 "Superteams"；外部理论：Scott Page (2008), *The Difference*
 tags: [aggregation, diversity, group, decision, math]
 related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-extreme-only-when-calibrated, cangjie-m242-selection-effect-audit]
 ---
@@ -27,7 +27,7 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-extreme-o
 > ]
 > 其中左侧是群体均值误差，第一项是个体平均平方误差，第二项是预测多样性。该形式化应归于Hong与Page / Page的相关研究，不应写成《超预测》原文中的定理。
 
-— 原著章节：Chapter 3、Chapter 9；外部理论：Page (2007)。
+— 原著章节：Chapter 3、Chapter 9；外部理论：Page (2008)。
 
 ## I — 方法论骨架 (Interpretation)
 
