@@ -4,7 +4,7 @@ description: |
   当你判断“公司、社会、组织、城市或制度是否具有自创生性”时，需要区分生物学原义、Maturana与Varela对社会现象的解释，以及Luhmann等人的社会系统扩展时使用。语言信号：「社会系统能否自创生」「组织是不是生命体」「Luhmann把自创生用于社会是否合理」。适用于系统理论、组织研究和社会理论比较；不预设所有扩展都是错误或正确。英文触发：social autopoiesis; Luhmann; autopoiesis in organizations.
 source_book: External debate related to Maturana & Varela, *El árbol del conocimiento* (1984): Maturana (1980), “Man and Society”; Maturana (2002), “Autopoiesis, Structural Coupling and Cognition”; Mingers (2002), “Can Social Systems Be Autopoietic? Assessing Luhmann's Social Theory”.
 source_chapter: Original context: Spanish Chapter VIII: Los fenómenos sociales; the book describes social units as third-order units formed through recurrent structural coupling, not simply as new molecular autopoietic units.
-tags: [autopoiesis, social-systems, Luhmann, Maturana, systems-theory, concept-boundary]
+tags: [autopoiesis, social-systems, luhmann, maturana, systems-theory, concept-boundary]
 related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-structural-coupling, cangjie-m283-ai-autonomy-ruler, cangjie-m283-adaptivity-patch]
 ---
 
