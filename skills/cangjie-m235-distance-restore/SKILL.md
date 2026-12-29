@@ -12,7 +12,7 @@ related_skills: [cangjie-m235-obedience-three-dimensions, cangjie-m235-just-foll
 
 ## R — 原文依据 (Reading)
 
-> Milgram在第4章系统比较受害者距离的四个条件：Remote-Victim（远程，学习者不可见且不可听）、Voice-Feedback（只能听见声音）、Proximity（学习者在同一房间）、Touch-Proximity（被试必须将学习者的手按在电击板上）（第4章，pp.32–35）。
+> Milgram在第4章系统比较受害者距离的四个条件：Remote-Feedback（远程，学习者不可见、听不到其声音；但在300伏时会敲墙示意）、Voice-Feedback（可听见学习者的声音）、Proximity（学习者在同一房间）、Touch-Proximity（被试必须将学习者的手按在电击板上）（第4章，pp.32–35）。
 >
 > 四种条件下的完全服从率依次为65%、62.5%、40%和30%。远程与仅能听见声音的条件差异很小；显著下降主要出现在学习者进入同一房间及身体接触条件。
 >
@@ -25,7 +25,7 @@ related_skills: [cangjie-m235-obedience-three-dimensions, cangjie-m235-just-foll
 ## I — 方法论骨架 (Interpretation)
 
 ### 原著实验条件（不可混写）
-1. **Remote-Victim**：学习者不可见、不可听，按程序反馈答案。
+1. **Remote-Feedback**：学习者不可见、听不到其声音，答案以信号装置显示；到300伏时学习者敲墙抗议，315伏后停止回应。敲墙是含义不明确的反馈，不能写成完全没有任何声音。
 2. **Voice-Feedback**：可听见学习者的声音。
 3. **Proximity**：学习者与教师同处一室。
 4. **Touch-Proximity**：被试必须把学习者的手按在电击板上。
@@ -49,7 +49,7 @@ related_skills: [cangjie-m235-obedience-three-dimensions, cangjie-m235-just-foll
 ### 原著实验：受害者距离的四种条件
 - **文本位置**：第4章，pp.32–35。
 - **条件与服从率**：
-  - Remote-Victim：65%
+  - Remote-Feedback：65%
   - Voice-Feedback：62.5%
   - Proximity：40%
   - Touch-Proximity：30%
