@@ -1,7 +1,7 @@
 ---
 name: cangjie-m235-exit-channel-design
 description: |
-  当你想让「说不」变得可能——团队里没人敢叫停、一线发现问题却只能继续、员工都知道有问题但没人上报——时使用：设计退出通道，满足四个硬条件——①明确谁有权叫停②叫停是否免责（无免责条款的通道视为无效）③停止的代价是否低于继续的代价④是否有同类公开说不的先例；核心判断是：人不是不知对错，而是缺一条可执行的退出路径。语言信号：「说了也没用」「谁敢提啊」「提了就是我背锅」「大家心里都清楚」。适用于组织制度设计、合规与举报机制、安全生产、团队心理安全、项目复盘改进；不适用于当事人确无退出可能的情形（那须外部介入），也不能用"鼓励发声"的口号替代免责条款——仅提供意愿不够，须提供路径。英文触发：disobedience sequence / exit channel / safe to speak up。
+  当你想让「说不」变得可能——团队里没人敢叫停、一线发现问题却只能继续、员工都知道有问题但没人上报——时使用：设计退出通道，检查四个问题——①谁有权叫停②叫停后如何防止报复与不当追责③停止、继续和升级的成本由谁承担④是否有真实先例证明通道可用。这是组织治理的设计检查，不是四项缺一即无效的普遍定律；核心是把拒绝与升级变成可执行路径。语言信号：「说了也没用」「谁敢提啊」「提了就是我背锅」「大家心里都清楚」。适用于组织制度设计、合规与举报机制、安全生产、团队心理安全、项目复盘改进；不适用于当事人确无退出可能的情形（那须外部介入），也不能用"鼓励发声"的口号替代免责条款——仅提供意愿不够，须提供路径。英文触发：disobedience sequence / exit channel / safe to speak up。
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 11, pp.149–152; Chapter 12 “Strain and Disobedience,” pp.153–164
 tags: [design, organization, safety, dissent, institution]
