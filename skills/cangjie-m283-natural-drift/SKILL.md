@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-structural-coupling, cangjie-m283-trigger-not-inst
 
 # 自然漂变：从预定最优与环境指令转向历史生成
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 Maturana与Varela在西班牙语第V章“生命的自然漂变”中提出，演化是自创生与适应得以持续维持条件下的自然漂变（deriva natural）。作者强调，不需要一个外部方向或预定目标来解释生物多样性，也不意味着某种生物属性正被持续优化。
 
@@ -37,7 +39,9 @@ Maturana与Varela在西班牙语第V章“生命的自然漂变”中提出，�
 - “适应”是生物体—环境相容关系的维持，不是道德价值或绝对优越等级。
 - 不把原著对“自然选择”指令性隐喻的批评，误写成它否认所有现代自然选择机制。
 
-## A1 — 原著中的理论主题 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著中的理论主题 (Past Application)
 
 ### 案例：水滴类比与谱系分化（Chapter V）
 
