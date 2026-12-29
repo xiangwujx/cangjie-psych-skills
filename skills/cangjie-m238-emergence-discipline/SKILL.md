@@ -2,11 +2,13 @@
 name: cangjie-m238-emergence-discipline
 description: |
   当你（或他人）在追一个只能"发生"而不能"制造"的东西——超越、灵感、幸福、信任、团队默契、口碑、顿悟——时使用：把"追求 X"改写为"移除阻碍 X 的条件"，然后只对条件负责、不对结果发誓；三步：①写下 X ②列出使 X 更难出现与更易出现的条件③只承诺条件动作，并为结果设观察窗口而非考核指标。语言信号：「本月要搞出突破」「必须有灵感」「要让团队有归属感」「怎样三个月做到开悟／爆款」。适用于创新管理、文化建设、个人修行与心流安排、内容与产品爆款预期管理；不适用于有明确因果与可控输入的任务（那就直接做计划），也不能借"涌现"二字逃避任何可交付的条件建设——涌现纪律恰恰要求条件做得极实。英文触发：emergent phenomenon / remove obstacles instead of pursuing。
-source_book: 《自我超越》 斯科特·巴里·考夫曼
-source_chapter: 第三章 3.1（健康超越为涌现现象）；第八章 8.1 张力一；第十章 10.1 模型五
+source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
+source_chapter: "Chapter 6 “Purpose” (happiness as by-product); Chapter 8 “Theory Z” (transcendence); Appendix I “Seven Principles for Becoming a Whole Person”; Appendix II “Growth Challenges”; author’s official excerpt “The Sailboat Metaphor”."
 tags: [emergence, goals, design, management, discipline]
 related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-stance, cangjie-m238-healthy-vs-unhealthy-transcendence]
 ---
+
+> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
 
 # 只对条件负责，不对涌现发誓
 
