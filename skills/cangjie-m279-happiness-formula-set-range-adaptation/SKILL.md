@@ -65,8 +65,8 @@ related_skills: [cangjie-m279-past-satisfaction-gratitude-forgiveness, cangjie-m
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-past-satisfaction-gratitude-forgiveness` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
-- 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
+- 与 `cangjie-m279-past-satisfaction-gratitude-forgiveness` 的区别：过去情绪卡处理感恩、宽恕和记忆重评；本卡分析S/C/V影响来源及婚姻等生活境况的因果歧义。
+- 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：乐观解释卡处理坏事归因的持久性与普遍性，并使用ABCDE；本卡处理幸福来源结构，不把归因风格当作幸福公式中的固定比例。
 
 ## E — 可执行步骤 (Execution)
 
