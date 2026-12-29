@@ -5,7 +5,7 @@ description: |
 source_book: 《思考，快与慢》 丹尼尔·卡尼曼
 source_chapter: 第二节·A4 三种启发与两条统计病；第三节·三、两个迁移场景·场景一；表3-1 题目层
 tags: [heuristics, cognitive-bias, availability, anchoring, regression-to-mean]
-related_skills: [cangjie-m190-substitution-question-card, cangjie-m190-intuition-credibility-test, cangjie-m190-fourfold-frame-switch, cangjie-m190-claim-repro-audit]
+related_skills: [cangjie-m190-substitution-question-card, cangjie-m190-intuition-credibility-test, cangjie-m190-fourfold-frame-switch, cangjie-m190-claim-repro-audit, cangjie-m190-two-selves-ledger]
 ---
 
 # 启发式偏差扫描：可得、典型、锚定与两条统计病
