@@ -3848,3 +3848,32 @@ https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-th
 - 已复核、无需实质修改：`cangjie-m238-integration-over-attainment`。
 - 本轮修复了两类实质性表述风险：把配套课程Growth Challenges误当作书中附录项目数量；把作者访谈已解释的练习用途误写成作者留下未解决的张力。
 - M238仍未完成：英文原著完整文本未取得合法逐页核验；Maslow幸福副产品引文原始记录未核；若干具体案例、研究细节与精确页码仍待核。不得据本轮结果宣告M238最终通过或进入M239。
+
+
+## M238原著证据续审补充：Maslow 1943原始论文与幸福引文降级（2026-12-29）
+
+### 一、Maslow 1943原始论文直接支持的命题
+
+- York University Classics in the History of Psychology收录Maslow《A Theory of Human Motivation》（1943），并标明原刊 *Psychological Review*, 50, 370–396。
+- 原文pp.370–371：有动机的行为可同时表达或满足多项基本需要；通常一个行为具有多个动机；各需要不能视为孤立或离散。
+- 原文p.389：普通人通常同时部分满足、部分未满足各项基本需要；需要层次并非100%全有或全无。
+- 这是一手来源，足以支撑“需要重叠”和“部分满足”，比BPS书评中的“some”二手引文更可靠；但不能据此证明Kaufman六需要模型已被验证，也不能推出所有回退都健康。
+- 对“退到基本需要对有机体完整性绝对必要”一语，本轮未在可读的Maslow 1943原文中核到，已从回退卡删除，不再使用。
+- 已修订并回读：`cangjie-m238-hull-leak-inspection`、`cangjie-m238-regression-normalization`。
+
+来源：
+- https://psychclassics.yorku.ca/Maslow/motivation
+
+### 二、Maslow幸福副产品引文降级
+
+- 现有二手解析将幸福副产品观点定位于Kaufman《Transcend》Chapter 6 “Purpose”，并将相关话语追溯至Maslow 1962年夏季录音日记。
+- 后半句“我所知道的幸福者……”存在追溯至Maslow 1965年 *Eupsychian Management* p.6的独立出版线索；该线索不能反向证明前半句“happiness is an epiphenomenon...”也出自同一出版文本。
+- 目前未取得1962年录音／逐字稿，也未取得合法公开的Kaufman原书对应页；因此完整引文继续标为二手转述／原始载体待核，不作精确页码引用。
+- 已修订并回读：`cangjie-m238-byproduct-relocation`。
+
+### 三、本轮修订结果
+
+- 新增Maslow 1943一手文献支持，替换船体满足阈值与回退卡中部分过度依赖二手书评的表述。
+- 删除未核到原文的“退到基本需要对有机体完整性绝对必要”引文。
+- 将幸福副产品完整引文从较确定的转述降为待核，不影响保留Chapter 6主题定位与Skill的应用性流程。
+- 本轮仍不构成M238最终验收；英文原著完整逐页核验、Maslow 1962原始录音／逐字稿及部分具体案例页码仍有缺口。
