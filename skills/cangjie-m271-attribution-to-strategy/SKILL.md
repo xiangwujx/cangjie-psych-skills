@@ -68,6 +68,9 @@ related_skills: [cangjie-m271-believable-success-threshold, cangjie-m271-mastery
 
 ---
 
+### 跨书方法分工
+- 与跨书M278 `attributional-reformulation-1978-boundary` 的区别：本卡关注失败解释如何影响后续效能判断，并把复盘转成下一次可检验的策略调整；M278专门标注1978年归因修正的内在／外在、稳定／不稳定、全局／特定维度及其理论年代。两者可串联，但不能把“策略归因”简化成一律外归因，也不能把三维归因框架倒写成Bandura 1997年原著的固定流程。先核事实、能力和客观条件，再决定是否调整策略。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写事实**：发生了什么，不带评价。
