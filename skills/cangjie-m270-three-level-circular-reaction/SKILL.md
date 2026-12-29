@@ -10,7 +10,9 @@ related_skills: [cangjie-m270-repeat-then-vary, cangjie-m270-assimilation-accomm
 
 # 他在重复什么，就知道他在哪一级
 
-## R — 原著术语与阶段映射
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著术语与阶段映射
 
 本书区分三类循环反应，但它们并不对应前三个发展阶段：
 
@@ -38,7 +40,9 @@ related_skills: [cangjie-m270-repeat-then-vary, cangjie-m270-assimilation-accomm
 
 ---
 
-## A1 — 原著阶段映射示例
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著阶段映射示例
 
 ### 示例：区分踢悬挂玩具与主动改变动作条件
 - **踢悬挂玩具并重复获得有趣结果**：属于次级循环反应的典型观察类型，对应第三阶段。
