@@ -1,7 +1,7 @@
 ---
 name: cangjie-m235-one-factor-variant-design
 description: |
-  当你想判断一个情境因素是否影响服从行为时使用：先确定基线条件，再在可行且合乎伦理时设计可比较的变体；优先控制其他因素，但必须记录无法控制的差异。Milgram的实验系列包含多种系统变式，并非每个实验都严格只改变一个变量。适用于流程试点、对照测试和研究设计；不适用于无法隔离变量却强作单因果结论，或操纵会造成实际伤害的条件。英文触发：experimental variation / controlled comparison / one-factor design.
+  当你想判断一个情境因素是否影响服从行为时使用：先确定基线条件，再在可行且合乎伦理时设计可比较的变体；优先控制其他因素，但必须记录无法控制的差异。Milgram的实验系列包含多种系统变式，并非每个实验都严格只改变一个变量。适用于流程试点、对照测试和研究设计；不适用于无法隔离变量却强作单因果结论，或操纵会造成实际伤害的条件。语言信号：「变量是否单独改变」「渐进升级从哪里开始」「如何比较服从条件」；英文触发：experimental variation / controlled comparison / one-factor design.
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 2 “Method of Inquiry,” pp.13–26; experimental variations in Chapters 4–9, pp.32–122
 tags: [method, experiment, comparison, design, evidence]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m235-behavior-not-belief-guard, cangjie-m235-obedience-
 
 # 一次只改一个变量
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Milgram在第2章介绍实验方法与基本程序，说明如何通过不同条件观察服从行为；第4—9章进一步改变受害者距离、权威条件、角色安排和群体关系，比较服从率及行为过程（第2章，pp.13–26；第4—9章，pp.32–122）。
 >
@@ -44,7 +46,9 @@ related_skills: [cangjie-m235-behavior-not-belief-guard, cangjie-m235-obedience-
 
 ---
 
-## A1 — 原著研究设计与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著研究设计与应用定位 (Source & Application)
 
 ### 原著设计：实验程序与条件变式
 - **文本位置**：第2章，pp.13–26；第4—9章，pp.32–122。
@@ -100,7 +104,7 @@ related_skills: [cangjie-m235-behavior-not-belief-guard, cangjie-m235-obedience-
 
 形成一份实验变式方案：基线、操纵因素、无法控制的差异、行为指标、样本量依据、伦理审查和因果结论边界。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 在复杂系统中无法控制变量，却把观察差异说成单一因果效应。
@@ -119,6 +123,13 @@ related_skills: [cangjie-m235-behavior-not-belief-guard, cangjie-m235-obedience-
 - 析因设计用于检验变量交互；单因素设计不能替代它。
 
 ---
+
+
+## 相关 skills
+
+- composes-with: `cangjie-m235-behavior-not-belief-guard`（控制实验条件后仍需单独审查行为记录能否支持信念推断。）
+- composes-with: `cangjie-m235-obedience-three-dimensions`（用三领域框架说明比较实验中需要观察的情境维度。）
+- composes-with: `cangjie-m235-distance-restore`（将受害者距离作为一个具体变体，检验条件变化与行为差异。）
 
 ## 审计信息
 
