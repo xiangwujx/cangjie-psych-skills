@@ -5,7 +5,7 @@ description: |
 
 
 source_book: 《超预测》 菲利普·泰特洛克 & 丹·加德纳
-source_chapter: Chapter 6 "Superquants?" (section "Outside First")；Appendix, Commandment 3
+source_chapter: Chapter 5 "Supersmart?" (section "Outside First")；Appendix, Commandment 3
 tags: [forecasting, base-rate, estimation, planning, bias]
 related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-decomposition, cangjie-m242-selection-effect-audit]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 
 ## R — 原文 (Reading)
 
-> 作者以Renzetti家庭是否养宠物为例，说明应先查美国普通家庭的养宠物基准率，再结合该家庭的具体信息作内部调整。外部视角提供初始锚点，内部视角解释本案为何可能偏离基准。（Chapter 6, "Superquants?", section "Outside First"）
+> 作者以Renzetti家庭是否养宠物为例，说明应先查美国普通家庭的养宠物基准率，再结合该家庭的具体信息作内部调整。外部视角提供初始锚点，内部视角解释本案为何可能偏离基准。（Chapter 5, "Supersmart?", section "Outside First"）
 >
 > 附录第3条进一步强调，所谓独特性只是程度问题；即使看似独特的事件，也应创造性寻找比较类，再平衡外部视角与内部视角。（Appendix, Commandment 3）
 >
@@ -35,7 +35,7 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例：Renzetti家庭是否养宠物（Chapter 6, "Superquants?", section "Outside First"）
+### 案例：Renzetti家庭是否养宠物（Chapter 5, "Supersmart?", section "Outside First"）
 - **问题**：仅凭家庭成员、姓名和生活细节，如何估计其养宠物的可能性？
 - **方法论的使用**：作者先查美国家庭养宠物的总体比例，再结合独栋住宅、家庭结构等具体信息调整初始估计。
 - **结论**：先使用外部基准，再引入本案细节，可减少被生动故事牵引的风险。
@@ -102,6 +102,6 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 - composes-with: `cangjie-m242-selection-effect-audit`（样本审计）
 
 ## 审计信息
-- **原著核验**：Chapter 6 "Superquants?" 的“Outside First”先查基准率再用个案细节调整；Appendix Commandment 3要求对看似独特的事件也寻找比较类。
+- **原著核验**：Chapter 5 "Supersmart?" 的“Outside First”先查基准率再用个案细节调整；Appendix Commandment 3要求对看似独特的事件也寻找比较类。
 - **实质纠偏**：旧版把“真正新事物无参照类”列为直接失效条件；现改为寻找最近似比较类，同时标注低可比性、扩大不确定区间，禁止硬造参照类。
 - **证据边界**：外部视角是初始锚点，不替代内部证据。
