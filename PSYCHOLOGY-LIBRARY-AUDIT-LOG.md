@@ -2949,3 +2949,5 @@ M203其余关系分别表达三层框架的组成部分、体验三分与心流�
 
 - **central-trait-recheck**：纠正英文触发将Asch中心特质效应与halo effect并列近似同义的风险。两者相关但不等同；当前卡片改以central trait / impression formation为主触发，只有用户明确讨论halo effect时才提示相关概念，不作术语互换。
 - **social-field-reading**：source_book改为跨理论应用模型，明确社会场概念主要关联Lewin场论传统，避免将其未经核验地归入阿希1952年著作。
+
+- 回读复核后，进一步将central-trait-recheck的source_chapter明确标为「非《社会心理学》（1952）书内章节定位」，避免外部1946年论文被误认为该书章节内容。修订提交：fb6b894。
