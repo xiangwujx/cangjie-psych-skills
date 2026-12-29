@@ -20,7 +20,7 @@ related_skills: [cangjie-m238-concept-attribution-audit, cangjie-m238-metaphor-a
 >
 > 考夫曼批判的是图像背后的"闯关式成就意识形态"，而非马斯洛本人；Davis与McDermid把层级图用于管理教学、咨询和员工激励语境。不能把图像的管理用途反推为马斯洛本人理论的全部意图。（Bridgman, Cummings & Ballard, 2019；作者官网“帆船隐喻”节选）
 
-— 前言第 2 条；外部图像史考据（非原著章节）；外部图像史考据（非原著章节）
+— Maslow (1943), pp. 370–372, 386–389; author’s official “The Sailboat Metaphor” excerpt; Bridgman, Cummings & Ballard (2019) (external image history)
 
 ---
 
