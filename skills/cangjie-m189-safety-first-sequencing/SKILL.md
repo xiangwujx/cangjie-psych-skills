@@ -5,7 +5,7 @@ description: |
 source_book: 《创伤与复原》 朱迪斯·刘易斯·赫尔曼（Judith Lewis Herman）
 source_chapter: 三、哲学总论与核心观点·（二）八条核心论点「论点五」；六、全书框架与论证结构审计·（二）章节论证表「安全」行；七、理性批判反思·（四）前提审计
 tags: [trauma, safety, stabilization, sequencing, crisis]
-related_skills: [cangjie-m189-three-stage-recovery-compass, cangjie-m189-fragmented-memory-narrative, cangjie-m189-disempowerment-disconnection-map, cangjie-m189-vicarious-trauma-support-check]
+related_skills: [cangjie-m189-three-stage-recovery-compass, cangjie-m189-fragmented-memory-narrative, cangjie-m189-disempowerment-disconnection-map, cangjie-m189-vicarious-trauma-support-check, cangjie-m189-empowerment-author-check]
 ---
 
 # 安全优先闸门：没安全之前，不急着「把过去讲清楚」
