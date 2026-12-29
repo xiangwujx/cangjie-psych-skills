@@ -135,9 +135,9 @@ Maturana与Varela在西班牙语第X章“知识之树”（章内标题“Conoc
 
 ## 相关 skills
 
-- critically-audited-by: cangjie-m283-love-normative-gap
-- grounded-in: cangjie-m283-observer-logical-accounting
-- clarified-by: cangjie-m283-three-misreadings
+- critically-audited-by: `cangjie-m283-love-normative-gap` （目标卡对本卡进行批判性边界审查）
+- grounded-in: `cangjie-m283-observer-logical-accounting` （本卡的论证以目标卡提供的理论基础为支撑）
+- clarified-by: `cangjie-m283-three-misreadings` （目标卡进一步澄清本卡的关键论点）
 - related-to: cangjie-m283-communication-no-transmission
 
 ## 审计信息
