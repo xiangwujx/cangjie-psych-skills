@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-plastic-reallocation, cangjie-m282-pruning-window,
 
 # 年龄依赖的脑可塑性：区分发展窗口与终身变化
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 Johnson第2版第2章“Building a Brain”讨论脑发育与经验依赖变化，第10章“Interactive Specialization”讨论功能性脑组织如何在发展过程中形成。两章为分析年龄、经验和脑功能变化之间的关系提供理论基础。
 
@@ -46,7 +48,9 @@ Johnson第2版第2章“Building a Brain”讨论脑发育与经验依赖变化�
 
 Bedny等人（2012）比较先天失明、后天失明和视力正常成人，研究视觉皮层参与语言加工的差异；Bedny等人（2018）进一步讨论视觉皮层认知功能重组的敏感期。这些研究晚于2005年原著，只能作为后续外部证据，不能归入Johnson原著。
 
-## A1 — 后续研究对照 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 后续研究对照 (Past Application)
 
 ### 案例：先天与后天失明者的视觉皮层语言反应（Bedny et al., 2012）
 
