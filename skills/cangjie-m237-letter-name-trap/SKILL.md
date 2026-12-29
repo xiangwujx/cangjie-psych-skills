@@ -14,7 +14,7 @@ related_skills: [cangjie-m237-decode-meaning-loop, cangjie-m237-recycling-not-bl
 
 > Sometimes the child knows the names of letters (ay, bee, see, dee…). Unfortunately, this knowledge, far from being helpful, **may even delay the acquisition of reading**. To know that "s" is pronounced ess, "k" kay, and "i" eye is **useless** when we try to read the word "ski." **Letter names cannot be assembled during reading—the hookup only concerns phonemes.**
 >
-> 直译：有时儿童已经知道字母的名称。遗憾的是，这种知识非但没有帮助，甚至可能延迟阅读习得。读 ski 时，知道「s」读作 ess、「k」读作 kay、「i」读作 eye 并无用处。阅读时不能把字母名称拼合起来——真正需要连接的是**音素**。
+> 直译：有时儿童已经知道字母的名称。遗憾的是，这种知识在某些教学情境下非但没有帮助，甚至可能延迟阅读习得；原文使用的是可能性判断，不是对所有儿童的普遍结论。读 ski 时，知道「s」读作 ess、「k」读作 kay、「i」读作 eye 并无用处。在 ski 这样的拼读任务中，不能把字母名称逐个拼起来；需要连接的是字形对应的**音素**。字母名称仍可用于识别和命名字母，部分名称也含有可利用的音素线索。
 >
 > 〔锚点〕第 5 章，英文版 p.200
 
@@ -84,15 +84,15 @@ related_skills: [cangjie-m237-decode-meaning-loop, cangjie-m237-recycling-not-bl
 
 ## E — 可执行步骤 (Execution)
 
-1. **测名称**：让他说出 5 个符号的名称。
-   - 完成标准：结果记录。
-2. **测拆分**：给一个词，问"有几个音"。
-   - 完成标准：一个数。
-3. **测混合**：给三个音，问"合成什么词"。
-   - 完成标准：一次结果。
+1. **测名称**：让学习者说出多组字母名称，记录准确性。
+   - 完成标准：结果记录及错误类型。
+2. **测拆分**：用多个熟悉词与新词，问"有几个音"并要求分解。
+   - 完成标准：多项结果。
+3. **测混合**：给出多组音素，要求合成词；区分名称线索与音素线索。
+   - 完成标准：多项结果及策略记录。
 4. **判类型**：名称型／拆分型／混合型。
    - 完成标准：一个判定。
-5. **换练习**：把命名练习改为拆解—混合—真词三步。
+5. **换练习**：保留必要的字母命名，同时增加音素分解—合成—真词应用；不把名称教学整体取消。
    - 完成标准：一份练习清单。
 6. **回真词验证**：能否独立读出一个没教过的词？
    - 判停条件：拆分与混合都能做但词义不懂 → 转 `cangjie-m237-decoding-vs-comprehension-split`；发现自己在取消名称教学 → 保留名称，仅停止把它当原料。
