@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-trigger-not-instru
 
 # 组织与结构：区分系统身份条件和具体实现
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 Maturana与Varela在西班牙语第II章“生命的组织”中区分**组织（organización）**与**结构（estructura）**：
 
@@ -40,7 +42,9 @@ Maturana与Varela在西班牙语第II章“生命的组织”中区分**组织�
 - 组织关系必须通过具体结构实现，不能把组织说成脱离物质的抽象本质。
 - 在社会和技术领域应用时，必须重新定义“组分”和“组织关系”，不能照搬生物学判据。
 
-## A1 — 原著中的理论场景 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著中的理论场景 (Past Application)
 
 ### 案例：生命组织与具体结构（Chapter II）
 
