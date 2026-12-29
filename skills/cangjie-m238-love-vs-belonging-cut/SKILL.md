@@ -2,23 +2,25 @@
 name: cangjie-m238-love-vs-belonging-cut
 description: |
   当你把"关系不顺"和"我不够好"混在一起谈，或团队把"归属感"当成"有爱"来考核时使用：先把两个词切开——联结／归属属于安全域（依附、被看见、有位置），爱属于成长域（可以对没有强烈联结感的人、甚至从未谋面者给出）；切开后可分别诊断：缺联结可尝试建立稳定、可说真话的关系；爱可表现为超出熟人圈的关怀与行动。两者相关但不可简单互相替代，也不能用一个指标同时测量。语言信号：「我们团队很有爱但没人敢说真话」「我朋友很多但还是孤独」「我对家人很好，可对外面的人毫无感觉」「要有归属感才算有爱」。适用于团队文化建设、亲密关系与友谊议题、公益与志愿服务设计、组织指标设计；不适用于把"爱"道德化为必须对所有人好，也不能因为切开两词就否认二者会互相促进。英文触发：love is not belonging。
-source_book: 《自我超越》 斯科特·巴里·考夫曼
-source_chapter: 第三章 3.1（成长需要三帆）；第八章 8.2 第 1 问；第十章 10.1 模型八
+source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
+source_chapter: "Chapter 2 “Connection”; Chapter 5 “Love”; author’s official excerpt “The Sailboat Metaphor”."
 tags: [relationship, belonging, concepts, culture, diagnosis]
 related_skills: [cangjie-m238-sail-three-check, cangjie-m238-hull-leak-inspection, cangjie-m238-healthy-vs-unhealthy-transcendence]
 ---
+
+> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
 
 # 爱与联结不是一件事
 
 ## R — 原文 (Reading)
 
-> 联结＝归属、被看见、与他人有意义的依附（属**安全需要**，船体三板之一）；爱＝**不同于**联结，能爱没有强烈联结感的人、甚至从未谋面者（属**成长需要**，帆三面之一）。（第三章 3.1，作者官网 A 级）
+> 联结＝归属、被看见、与他人有意义的依附（属**安全需要**，船体三板之一）；爱＝**不同于**联结，能爱没有强烈联结感的人、甚至从未谋面者（属**成长需要**，帆三面之一）。（作者官网“帆船隐喻”节选，摘自 *Transcend*；分别对应 Chapter 2 “Connection” 与 Chapter 5 “Love”）
 >
-> "**爱≠联结**是本模型最容易被忽略的区分。"（第三章 3.1 表注；第十章 10.1 模型八）
+> "**爱≠联结**是本模型最容易被忽略的区分。"（作者官网“帆船隐喻”节选；模型编号为蒸馏者内部标签，非原著编号）
 >
-> 遗留问题：六需要的边界与判别效度如何操作化？"**爱**"与"**联结**"在量表上如何区分？（第八章 8.2 第 1 问）
+> 遗留问题：六需要的边界与判别效度如何操作化？"**爱**"与"**联结**"在量表上如何区分？（Chapter 8 “Theory Z”；量表区分问题为蒸馏者提出的待研究问题）
 
-— 第三章 3.1；第八章 8.2
+— Chapter 2 “Connection”；Chapter 5 “Love”；author’s official “The Sailboat Metaphor” excerpt
 
 ---
 
@@ -50,13 +52,13 @@ related_skills: [cangjie-m238-sail-three-check, cangjie-m238-hull-leak-inspectio
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：模型中最锋利的切割（第三章 3.1）
+### 案例 1：模型中最锋利的切割（Chapter 2 “Connection” 与 Chapter 5 “Love”）
 - **问题**：为何要把爱单列。
 - **方法论的使用**：指出爱可以无联结。
 - **结论**：两者分属不同域。
 - **结果**：六需要不是五加一，而是两域三三。
 
-### 案例 2：遗留的测量难题（第八章 8.2）
+### 案例 2：遗留的测量难题（蒸馏者提出的测量问题；非作者已验证结论）
 - **问题**：量表如何区分。
 - **方法论的使用**：列为未解问题。
 - **结论**：概念清晰但操作化未完成。
@@ -129,7 +131,7 @@ related_skills: [cangjie-m238-sail-three-check, cangjie-m238-hull-leak-inspectio
 
 - 与「依恋理论」互补：那讲联结机制，本 skill 讲两域分界。
 - 与「亲社会行为研究」互补：那讲助人条件，本 skill 讲其位置。
-- 与「佛教慈悲观」表面相似而机制不同（第十二章 12.2 第 4 题）。
+- 与「佛教慈悲观」表面相似而机制不同（跨文化比较属蒸馏者外部延伸，非原著章节）。
 
 ---
 
