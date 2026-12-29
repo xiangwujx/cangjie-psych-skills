@@ -186,3 +186,10 @@ catalog.json登记26张Skill：
 - 本次完成：20/26张。
 - 文件已写回GitHub；commit：b795809651b4c7918b7331e39cac93ffd1eb8c48。
 - 原文定位已通过1970年原始论文的1980年重印版分页文本复核。
+
+
+
+20. observer-is-product：重写观察者与描述方法卡。恢复准确原著锚点：Maturana 1970年单著《Biology of Cognition》Section III “The Observer” p.8及Section VI pp.48–53；明确“Anything said is said by an observer”不能推成对象由语言任意创造，也不能推成相对主义。删除将“客观性＝可复现性”直接归给原著的表述；区分观察者参与、区分动作、描述对象与合作检验。六步审查流程明确为蒸馏者操作化，并补充AI输出、数据指标和权力条件的现代应用边界。
+
+- 本次完成：20/26张。
+- 文件已写回GitHub；Skill commit：2a9cd74a990f407cedc0a92649f6ec3418b7b358。
