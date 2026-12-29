@@ -3,7 +3,7 @@ name: cangjie-m243-stress-chain-diagnosis
 description: |
   当有人把身心状态差归为"心态问题"或"抗压能力不行"——员工倦怠、学生考前崩溃、家人长期疲惫——时使用：按"源、评、应、果"四问定位——①应激源在哪里（工作负荷、评价压力、家庭冲突、还是结构性困境）②初级评估是什么（当成威胁还是挑战）③应对资源有多少（睡眠、社会支持、控制感）④健康结果是什么；最后再问一句"果是否反过来改变了评估"（循环），避免只给"深呼吸"这类只压末端的一招。语言信号：「就是心态问题」「你别想太多」「抗压能力差」「来，深呼吸放松一下」「多运动就好了」。适用于员工关怀与倦怠干预、学生压力管理、健康行为方案、家庭矛盾调解、自我状态自查；不适用于确有器质性疾病的诊断（须就医），也不能把"积极应对"当万能——慢性病与结构性贫困的"源"不在个体评估，硬讲心态等于把制度问题转成个人过错。英文触发：source, appraisal, coping, outcome。
 source_book: 《津巴多普通心理学》 菲利普·津巴多 & 罗伯特·约翰逊 & 薇薇安·麦卡恩
-source_chapter: 第 14 章“Stress, Health, and Well-Being”中应激、评估、应对与健康相关内容；M6链条为蒸馏者操作化
+source_chapter: 第14章14.1–14.10节（应激源、生理反应、应对与主观幸福感）；M6链条为蒸馏者操作化
 tags: [stress, health, coping, diagnosis, wellbeing]
 related_skills: [cangjie-m243-learning-three-layer-diagnosis, cangjie-m243-layer-locate-then-stitch, cangjie-m243-design-then-claim-strength]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-m243-learning-three-layer-diagnosis, cangjie-m243-layer
 >
 > 读到"乐观使人长寿"，先问"研究是纵向还是横断"，再问"是否控制了基线健康与 socioeconomic status"。（第 2 节 A8 结论）
 
-— 第 14 章；第 2、3 节
+— 第14章14.1–14.10节（第636–678页）；M6链条为蒸馏者操作化。
 
 ---
 
