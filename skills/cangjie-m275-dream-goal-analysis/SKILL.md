@@ -58,9 +58,9 @@ related_skills: [cangjie-m275-early-memory-interpretation, cangjie-m275-whole-st
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m275-early-memory-interpretation` 的区别：本卡聚焦“梦境的目标导向分析”所描述的特定任务；相邻卡处理其前置、后续或另一生活领域，不以同一流程重复执行。
-- 与 `cangjie-m275-whole-style-case-formulation` 的区别：本卡聚焦“梦境的目标导向分析”所描述的特定任务；相邻卡处理其前置、后续或另一生活领域，不以同一流程重复执行。
-- 与 `cangjie-m275-life-meaning-revision` 的区别：本卡聚焦“梦境的目标导向分析”所描述的特定任务；相邻卡处理其前置、后续或另一生活领域，不以同一流程重复执行。
+- 与 `cangjie-m275-early-memory-interpretation` 的区别：早期记忆意义访谈处理可回忆的生活事件及其记忆可靠性；本卡处理梦境叙述，并把梦的解释限制为待核假设。
+- 与 `cangjie-m275-whole-style-case-formulation` 的区别：整体生活风格个案建构整合多来源长期资料；本卡只把梦作为一类材料，不能由梦单独形成整体判断。
+- 与 `cangjie-m275-life-meaning-revision` 的区别：生活意义修正比较对现实经历的解释及行动后果；本卡从梦境线索出发，必须回到清醒生活中的证据检验。
 
 ## E — 可执行步骤 (Execution)
 
