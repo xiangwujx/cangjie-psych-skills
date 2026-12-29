@@ -3,7 +3,7 @@ name: cangjie-m243-counter-example-pressure-test
 description: |
   当你或别人提出一条"普遍成立"的判断——"人都怕失去""家长都愿意为教育花钱""这类项目在县里都能过"——并准备据此行动时使用：为它造三个反例并逐个试压，①边界个案（条件极端但仍属同类）②文化他者（另一群体、另一地区）③时间异代（十年前成立，今天还成立吗）；若命题是全称或绝对判断，真实同类反例足以推翻其无条件表述，并要求补限定；若命题是概率性或群体平均判断，单个反例不能推翻总体规律，须检查样本、基准率与效应分布。语言信号：「大家都这样」「一直都是这样」「肯定人人都……」「这么明显不用验证」。适用于规则与方案制定、市场与人群判断、经验推广、常识校验、方案风险预演；不适用于已有充分实证与明确边界的技术规范（那按标准执行），也不能把"能找到反例"当作否定一切的通词——先辨命题类型，反例的作用是检验适用范围，不是取消所有规律。英文触发：pressure-test with counter-examples。
 source_book: 《津巴多普通心理学》 菲利普·津巴多 & 罗伯特·约翰逊 & 薇薇安·麦卡恩
-source_chapter: 第 1 章批判性思维与伪心理学辨析主题；第8版具体小节号待核；三类反例流程为蒸馏者方法
+source_chapter: 第 1 章 1.2 节“对心理学与伪心理学的批判性思考”为主题背景；三类反例流程为蒸馏者方法
 tags: [falsification, reasoning, testing, policy, critique]
 related_skills: [cangjie-m243-six-perspective-toolbox, cangjie-m243-design-then-claim-strength, cangjie-m243-textbook-version-continuation]
 ---
