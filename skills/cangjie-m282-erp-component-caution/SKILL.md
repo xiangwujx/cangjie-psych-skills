@@ -4,7 +4,7 @@ description: |
   当解读婴儿ERP成分，尤其是Nc等成分，并需要判断其能否支持注意、记忆或面孔特异性机制时使用。语言信号：「Nc成分证明婴儿在认脸吗」「ERP能直接说明先天机制吗」「婴儿脑电成分随年龄变化意味着什么」。适用于研究审读与方法训练；不将单一ERP成分等同于心理机制。英文触发：infant ERP; Nc component; event-related potentials.
 source_book: Methodological card aligned with Mark H. Johnson, Developmental Cognitive Neuroscience: An Introduction, 2nd ed. (Blackwell, 2005); empirical basis is external infant ERP literature, including Nelson & Monk (2001) and Webb, Long & Nelson (2005).
 source_chapter: Related context: Chapter 3: Vision, Orienting and Attention; Chapter 5: Perceiving and Acting on the Social World. Cited ERP studies are external primary research, not assumed to be Johnson's original experiments.
-tags: [ERP, EEG, infant-research, measurement, evidence-boundary]
+tags: [erp, eeg, infant-research, measurement, evidence-boundary]
 related_skills: [cangjie-m282-method-question-pairing, cangjie-m282-evidence-level-discipline, cangjie-m282-cross-level-transfer, cangjie-m282-conspec-conlern-relay]
 ---
 
