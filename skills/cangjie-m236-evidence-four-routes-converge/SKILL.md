@@ -3,7 +3,7 @@ name: cangjie-m236-evidence-four-routes-converge
 description: |
   当你要判断一个认知理论是否有多源证据支持时使用：检查动物研究、婴儿研究、行为实验、神经心理学和脑成像等不同证据能否相互约束，并区分它们各自能证明什么。Dehaene全书整合了多类研究，但没有提出固定的“四路线验证法”；四路线是本Skill的整理框架。适用于跨方法研究综述和理论评估；不适用于把多种弱证据简单相加成确定结论。英文触发：converging evidence / multiple methods / numerical cognition.
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
-source_chapter: Preface to the Second Edition, pp.ix–x; Introduction, pp.xvii–xxii; Chapters 1–3, pp.3–78; Chapters 7–10, pp.161–278
+source_chapter: Preface to the Second Edition; Introduction; Chapters 1–9 (the added Chapter 10 is excluded pending full-text verification)
 tags: [evidence, method, research, triangulation, verification]
 related_skills: [cangjie-m236-double-dissociation-evidence, cangjie-m236-two-component-split, cangjie-m236-fact-to-prescription-guard]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m236-double-dissociation-evidence, cangjie-m236-two-com
 
 > Dehaene在第二版序言中回顾本书的研究来源：动物数量研究、婴儿数量知觉、学童算术学习、脑损伤患者研究和脑成像研究，共同推动了数学认知成为一个综合研究领域（pp.ix–x）。
 >
-> 全书第1—9章依次展示动物、婴儿、成人数轴、语言与数词、算术学习、数学天才、脑损伤、脑计算机制及数的哲学问题（pp.3–236）。第二版新增第10章的研究细节不纳入本卡当前证据依据。
+> 全书第1—9章依次展示动物、婴儿、成人数轴、语言与数词、算术学习、数学才能、脑损伤、脑计算机制及数的哲学问题。第二版新增第10章的研究细节不纳入本卡当前证据依据；本卡不把1997年版分页直接移植为2011年版页码。
 >
 > 本卡将这些证据来源整理成“四路线”检查框架，但这不是Dehaene在书中明列的四项验证程序；不同方法的证据强度和可回答的问题也不同。
 
