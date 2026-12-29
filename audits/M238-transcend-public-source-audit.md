@@ -122,3 +122,29 @@
 ### 4. 状态
 
 11张卡均已纳入本轮正文与关系字段复核，并完成上述归属纠偏。M238尚不能关闭：目前仍缺少足以覆盖所有细节的合法原著正文证据。后续优先处理可公开核验的章节与案例证据，再对11张卡做最终一致性检查。M239继续冻结。
+
+
+## 八、2026-12-29补充：Maslow引语拆分与Quiet Ego理论来源
+
+### Maslow幸福引语必须拆成两条证据链
+
+本轮公开检索发现，容易被合并的两句话实际上需要分开处理：
+
+1. “Happiness is an epiphenomenon … a by-product …”目前被转述为Maslow 1962年夏季日记／口述记录中的句子；本轮未取得Maslow日记原始手稿或可核验原始录音。公开转录文章只能作为二手线索，不能升格为原始来源。
+2. “The only happy people I know are the ones who are working well at something they consider important”这一相近但不同的表述，二手引文资料将其追溯至Maslow的 *Eupsychian Management*（1965，常见引文定位p.6），后来也见于 *The Maslow Business Reader*。PsycWWW教学页面给出该句及Maslow 1965的出处信息：https://www.psywww.com/intropsych/ch09-motivation/maslows-advice-on-self-actualization.html 。但该页面仍是二手教学资料，p.6尚未由1965年原书影印页独立核对。
+
+因此，`byproduct-relocation` 已修订：不得把两句话拼接成一条已完全核验的Maslow原始引文；1962日记线索与1965已发表的相近句分开记录。Kaufman书内Chapter 6及p.193仍待合法原著逐页核验。
+
+### Quiet Ego理论来源补强
+
+找到Wayment与Bauer的作者公开稿《The Quiet Ego: Motives for Self-Other Balance and Growth in Relation to Well-Being》：https://scottbarrykaufman.com/wp-content/uploads/2017/11/WaymentBauer_2017.pdf 。该文明确说明quiet ego概念最初由Bauer与Wayment（2008）提出，后续量表研究见Wayment等（2015）；四项特征为perspective-taking、inclusive identity、detached awareness、growth-mindedness，理论主轴为self-other balance与growth。
+
+这进一步支持Kaufman在《Transcend》中属于转介、整合和应用者，不应被写成Quiet Ego概念原创者。此来源补强概念史与构念内涵，但仍不能替代《Transcend》Chapter 5 “Love”的页码核验。
+
+本轮已将以上两项证据链分别写入 `byproduct-relocation` 与 `concept-attribution-audit`。
+
+### 当前证据等级更新
+
+- Maslow 1962年“epiphenomenon/by-product”完整句：二手转录线索，原始日记未核。
+- Maslow 1965年“only happy people…”相近句：有二手来源指向已发表作品，原书页码仍待核。
+- Quiet Ego理论来源与四特征：原始研究者／共同作者公开稿支持，构念归属较强；Kaufman书内定位仍待核。
