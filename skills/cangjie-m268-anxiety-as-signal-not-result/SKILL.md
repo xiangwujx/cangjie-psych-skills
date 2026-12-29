@@ -72,6 +72,7 @@ related_skills: [cangjie-m268-three-anxieties-locate, cangjie-m268-triple-depend
 - 与 `cangjie-m268-three-anxieties-locate` 的区别：那张分型，本 skill 讲功能与时序。
 - 与 `cangjie-m268-triple-dependence-autonomy-audit` 的区别：那张评自主程度。
 - 与 `cangjie-m268-stuck-point-reverse-inference` 的区别：那张从僵局反推结构。
+- 与跨书M278 `safety-signal-anxiety` 的区别：本卡是弗洛伊德的信号焦虑，指自我对危险的预警先于防御；M278讨论实验／学习情境中可辨识的外部安全或结束信号。不能因都含“信号”而把内在焦虑机制与环境安全线索混为一谈。
 
 ---
 
