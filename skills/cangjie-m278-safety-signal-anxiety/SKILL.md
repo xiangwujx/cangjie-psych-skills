@@ -63,6 +63,7 @@ related_skills: [cangjie-m278-developmental-mastery-synchrony, cangjie-m278-clas
 - 与 `cangjie-m278-developmental-mastery-synchrony` 的区别：本卡聚焦“安全信号：用可辨识的结束与安全信息降低不确定性”的具体方法边界；相邻卡处理其前后相连的另一理论环节。
 - 与 `cangjie-m278-classroom-helplessness-structural-analysis` 的区别：本卡不替代相邻卡的测量或实验设计；需要时两卡串联调用。
 - 与 `cangjie-m278-cross-species-translation-audit` 的区别：本卡输出的是本主题的判断；相邻卡用于检查相邻条件或外推风险。
+- 与跨书M268 `anxiety-as-signal-not-result` 的区别：本卡指学习／环境中可辨识的安全或结束线索及其与结果的稳定关系；M268指弗洛伊德理论中的内在信号焦虑，二者不是同一构念或同一干预机制。
 
 ## E — 可执行步骤 (Execution)
 
