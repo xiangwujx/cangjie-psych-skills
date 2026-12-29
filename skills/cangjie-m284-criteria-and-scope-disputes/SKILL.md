@@ -168,9 +168,9 @@ related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-living-is-
 - composes-with: cangjie-m284-living-is-cognition
 - composes-with: cangjie-m284-beer-and-luhmann-overreach
 - related-to: cangjie-m284-four-consequences
-- audits: cangjie-m284-autopoiesis-three-clauses
-- audits: cangjie-m284-living-is-cognition
-- audits: cangjie-m284-recursive-description-self
+- audits: cangjie-m284-autopoiesis-three-clauses（检查争论是否准确使用自创生的三个组织判据）
+- audits: cangjie-m284-living-is-cognition（检查认知与生命的关系是否被误解为一般信息处理）
+- audits: cangjie-m284-recursive-description-self（检查递归自我描述是否被误当作生命组织或自创生的充分条件）
 
 ## 审计信息
 
