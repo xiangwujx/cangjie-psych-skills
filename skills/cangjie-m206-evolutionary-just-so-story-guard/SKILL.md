@@ -61,6 +61,7 @@ related_skills: [cangjie-m206-task-analysis-five-steps, cangjie-m206-mismatch-re
 
 - 与 `cangjie-m206-task-analysis-five-steps` 的区别：五步程序生成可证伪假设；本 skill 是事后审计，查故事会、竞争假说与六类谬误。
 - 与 `cangjie-m206-content-swap-test` 的区别：后者针对具体实验落差设竞争解释并排除熟悉度等混淆；本 skill 针对整套叙事与归因链。
+- 与跨书M224 `falsifiability-guard` 的区别：M224用一般三问检查理论或复盘结论是否事先预测、是否有推翻条件、是否依赖可调整的中间项；本卡专门审进化心理解释，除可证伪性外，还强制配非适应替代解释，并检查适应主义过度、错配万能和模块宿命化。一般解释自保先用M224；当解释诉诸进化适应时，再用本卡做领域专审。不能用一般证伪三问替代进化理论的竞争假说审查。
 
 ---
 
