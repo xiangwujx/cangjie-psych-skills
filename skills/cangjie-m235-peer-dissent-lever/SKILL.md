@@ -72,7 +72,7 @@ Milgram的Experiment 17使用**两名同伴**先后公开拒绝；不是一个�
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m235-exit-channel-design` 的区别：那张建制度通道，本 skill 用人的先例。
-- 与 `cangjie-m235-obedience-three-dimensions` 的区别：那张给三维打分，本 skill 专攻第三维。
+- 与 `cangjie-m235-obedience-three-dimensions` 的区别：那张整合距离、权威与同伴三个观察领域，本 skill 专门分析两名同伴反抗的实验机制及现实应用边界。
 - 与 `cangjie-m235-just-following-orders-check` 的区别：那张是个人自查，本 skill 是群体干预。
 
 ---
