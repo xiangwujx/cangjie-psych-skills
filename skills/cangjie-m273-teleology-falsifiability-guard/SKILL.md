@@ -71,6 +71,7 @@ related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-memory-as-i
 - 与 `cangjie-m273-emotion-as-purpose-probe` 的区别：那张给三问，本 skill 给证伪。
 - 与 `cangjie-m273-memory-as-index-not-evidence` 的区别：那张管记忆。
 - 与 `cangjie-m273-five-step-adler-reading` 的区别：那张是读文本流程。
+- 与跨书M224 `falsifiability-guard` 的区别：M224审一般理论、专家判断和复盘框架的可证伪性；本skill专审把具体人的行为解释为某种目的时，是否提出可观察反例并保留替代解释。
 
 ---
 
