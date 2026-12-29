@@ -95,6 +95,10 @@ related_skills: [cangjie-m234-anachronism-check, cangjie-m234-attribution-matrix
 
 ---
 
+### 最终交付
+
+形成一份语境档案：作者面对的问题、回应的对手、当时可用工具、可知与不可知信息边界，以及语境内理解与论证评价的区分。
+
 ## B — 边界与失效风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
