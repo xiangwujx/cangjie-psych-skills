@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-immunization-boundary-conditions, cangjie-m278-res
 
 【转述·推断】作者要求一个充分理论解释动机、认知和情绪三个方面，能够被实验确认或否证，并能用于解释实验室以外的现实问题。
 
-— 原著锚点：Chapter 4 对 adequate theory 的要求；THE STATEMENT OF THE THEORY；ALTERNATIVE THEORIES。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：Chapter 4 对 adequate theory 的要求；THE STATEMENT OF THE THEORY；ALTERNATIVE THEORIES；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m278-immunization-boundary-conditions, cangjie-m278-res
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 4 对 adequate theory 的要求；THE STATEMENT OF THE THEORY；ALTERNATIVE THEORIES。；正文转述已对照1975年英文全文转录）／V2 ✓（用于论文评估、组织问题诊断和政策模型选择。先明确模型解释什么，再提出能区分模型的预测；不把“理论听起来合理”当作证据。）／V3 ✓（反直觉判据：1975年作者对竞争理论的评估处于当时研究背景，不能把其反驳视为现代学界已经终结争论。实验结果也可能受测量、样本和分析选择影响。）。
+- **三重验证**：V1 ✓（Chapter 4 对 adequate theory 的要求；THE STATEMENT OF THE THEORY；ALTERNATIVE THEORIES；正文转述已对照1975年英文全文转录）／V2 ✓（用于论文评估、组织问题诊断和政策模型选择。先明确模型解释什么，再提出能区分模型的预测；不把“理论听起来合理”当作证据。）／V3 ✓（反直觉判据：1975年作者对竞争理论的评估处于当时研究背景，不能把其反驳视为现代学界已经终结争论。实验结果也可能受测量、样本和分析选择影响。）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
