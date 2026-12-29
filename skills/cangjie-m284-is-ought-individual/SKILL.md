@@ -156,6 +156,7 @@ related_skills: [cangjie-m284-purposeless-not-directionless, cangjie-m284-indivi
 - composes-with: cangjie-m284-purposeless-not-directionless（描述命题与目的）
 - composes-with: cangjie-m284-individual-precedes-species（个体层级命题）
 - audited-by: cangjie-m284-three-misreadings-1980（全书概念误读审查）
+- audits: cangjie-m284-individual-precedes-species
 
 ## 审计信息
 
