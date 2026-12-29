@@ -1,7 +1,7 @@
 ---
 name: cangjie-m235-behavior-not-belief-guard
 description: |
-  当你准备从服从行为推断被试信念，或把实验结果推广成普遍人性结论时使用：区分行为记录、当事人对实验真实性的信念、独立访谈与后续档案解释；再审查样本和情境外推。Milgram本人报告的问卷数据存在正文概述与表格合计不一致，外部研究也有争论。适用于研究引用、实验效度评估和论文讨论；不适用于把方法争议当作否定全部局部实验结果的理由。英文触发：behavior versus belief / believability / demand characteristics.
+  当你准备从服从行为推断被试信念，或把实验结果推广成普遍人性结论时使用：区分行为记录、当事人对实验真实性的信念、独立访谈与后续档案解释；再审查样本和情境外推。Milgram问卷表格的百分比方向容易误读，必须区分总体分布与服从者子样本；外部研究也对信念与服从关系提出再分析。适用于研究引用、实验效度评估和论文讨论；不适用于把方法争议当作否定全部局部实验结果的理由。英文触发：behavior versus belief / believability / demand characteristics.
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 14 “Problems of Method,” pp.169–178; external discussion: Orne & Holland (1968); Perry (2013); Perry et al. (2019), DOI: 10.1177/0190272519861952; Doris, Niemi & Machery (2024), DOI: 10.4000/11pu1, Perry et al. (2019 online / 2020 issue), DOI 10.1177/0190272519861952
 tags: [method, inference, validity, evidence, critique]
