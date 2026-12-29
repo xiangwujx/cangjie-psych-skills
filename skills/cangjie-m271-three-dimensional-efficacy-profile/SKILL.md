@@ -36,7 +36,7 @@ related_skills: [cangjie-m271-efficacy-not-confidence, cangjie-m271-skill-vs-bel
 
 ### 示例：教师课堂管理效能画像
 - **层级（level）**：从常规开场到复杂冲突处理，标出可完成的任务难度。
-- **强度（strength）**：记录对各级任务的确信程度及遇挫后的稳定性。
+- **强度（strength）**：记录对各级任务的确信程度。
 - **普遍性（generality）**：比较信念能否推广到不同班级、学生群体或教学场景。
 - **归属**：该画像是基于三维概念构造的测量示例，不是Bandura原著中的标准化量表。
 
@@ -60,7 +60,7 @@ related_skills: [cangjie-m271-efficacy-not-confidence, cangjie-m271-skill-vs-bel
 
 - 与 `cangjie-m271-efficacy-not-confidence` 的区别：那张分概念，本 skill 给测量结构。
 - 与 `cangjie-m271-skill-vs-belief-gate` 的区别：那张分不会/不敢。
-- 与 `cangjie-m271-six-step-efficacy-intervention` 的区别：那张是完整五步。
+- 与 `cangjie-m271-six-step-efficacy-intervention` 的区别：那张是完整六步干预流程。
 
 ---
 
@@ -114,7 +114,7 @@ related_skills: [cangjie-m271-efficacy-not-confidence, cangjie-m271-skill-vs-bel
 
 - composes-with: `cangjie-m271-efficacy-not-confidence`（概念分层）
 - composes-with: `cangjie-m271-skill-vs-belief-gate`（不会与不敢）
-- composes-with: `cangjie-m271-six-step-efficacy-intervention`（五步流程）
+- composes-with: `cangjie-m271-six-step-efficacy-intervention`（六步流程）
 
 ## 审计信息
 - **原著证据状态**：已依据出版社正式目录校正source_chapter；尚未取得可逐页核读的全书正文，故本卡不宣称直接引文或页码已核。
