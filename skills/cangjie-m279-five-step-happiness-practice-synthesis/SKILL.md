@@ -55,8 +55,8 @@ related_skills: [cangjie-m279-three-pillars-of-positive-psychology, cangjie-m279
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-three-pillars-of-positive-psychology` 的区别：本卡处理“五步幸福实践整合：从测量、优势到意义的后设流程”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
+- 与 `cangjie-m279-three-pillars-of-positive-psychology` 的区别：三支柱卡提供积极情绪、积极特质和积极制度的研究地图；本卡把书中不同章节整合为行动流程，不重新定义学科对象。
+- 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：幸福公式卡分析设定范围、生活境况和自主活动的影响来源；本卡负责把测量、优势和意义串联成计划，不用公式替代行动复盘。
 
 ## E — 可执行步骤 (Execution)
 
