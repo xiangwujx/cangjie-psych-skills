@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-causal-direction-check, cangjie-m271-term-clarity-
 
 # 主张分层：按用途判断每条证据能承受什么
 
-## R — 蒸馏者自建的证据强度审计
+## R — 原文 (Reading)
+
+**本节来源说明：** 蒸馏者自建的证据强度审计
 
 本卡不是Bandura原著提出的审计流程，而是蒸馏者对全书理论主张、研究证据与实践建议进行分层的工具。审查时至少区分：概念定义是否清晰；理论机制是否有可检验推论；研究设计是否支持因果结论；应用案例能否迁移到其他人群与情境。
 
@@ -34,7 +36,9 @@ related_skills: [cangjie-m271-causal-direction-check, cangjie-m271-term-clarity-
 
 ---
 
-## A1 — 自建审计示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 自建审计示例（非原著案例）
 
 ### 示例：评估“自我效能提升会改善绩效”这一主张
 - **概念层**：明确效能信念与实际技能、结果预期的区别。
