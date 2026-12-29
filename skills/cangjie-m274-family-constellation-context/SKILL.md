@@ -2,7 +2,7 @@
 name: cangjie-m274-family-constellation-context
 description: |
   当家庭成员的差异被简单归因于“老大、老二、老小”或独生子女身份时使用。语言信号：「排行决定性格吗」「他在家里是什么位置」「父母对几个孩子有什么不同期待」。适用于家庭关系理解和教养反思；不适用于按出生顺序预测人格、婚配、录用或教育分流。英文触发：family constellation analysis.
-source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_book: "Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage (Leipzig: S. Hirzel, 1929; Erstauflage 1927); 中文书名：《理解人性》"
 source_chapter: VIII. Kapitel. Geschwister
 tags: [adlerian, family, birth-order, development, context]
 related_skills: [cangjie-m274-social-context-reading, cangjie-m274-observation-to-hypothesis, cangjie-m274-whole-pattern-synthesis]
@@ -89,6 +89,7 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-observation-t
 - part-of: cangjie-m274-whole-pattern-synthesis
 
 ## 审计信息
-- **三重验证**：V1 ✓（第一编第八章页107–114）／V2 ✓（家庭关系理解、教养反思、成人自我回顾）／V3 ✓（同一排行存在不同发展路径，家庭事实与主观解释必须区分）
+- **三重验证**：V1 ✓（VIII. Kapitel. Geschwister；德文第三版1929，初版1927）／V2 ✓（家庭关系理解、教养反思、成人自我回顾）／V3 ✓（同一排行存在不同发展路径，家庭事实与主观解释必须区分）
+- **页码说明**：此前记录的中文页码未注明译本版次，不能作为1929年德文原版页码；本轮改用可核对的德文章节锚点。
 - **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
