@@ -115,6 +115,7 @@ related_skills: [cangjie-m193-chunk-anchor-recoding, cangjie-m193-reconstructive
 - composes-with: `cangjie-m193-reconstructive-memory-freeze`（「恢复」环的固化与提取设计）
 - contrasts-with: `cangjie-m193-preattentive-conflict-hook`（全链完整性 vs 入口处注意）
 - audited-by: `cangjie-m193-ecological-validity-audit`（链齐全不等于情境真实）
+- composes-with: `cangjie-m193-schema-entry-diagnosis`（六动词流程需结合图式进入方式判断当前加工环节）
 
 ## 审计信息
 
