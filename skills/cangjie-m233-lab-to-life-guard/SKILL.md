@@ -42,7 +42,9 @@ related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-namin
 
 ---
 
-## A1 — 证据与应用定位 (Evidence & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 证据与应用定位 (Evidence & Application)
 
 ### 原始研究：Asch从众研究
 - **研究问题**：当多数意见与个体的知觉判断冲突时，个体何时保持独立、何时顺从。
@@ -104,7 +106,9 @@ related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-namin
 
 形成一份外推审查记录：原研究与样本条件、目标场景差异、重复研究及其限制、程序伦理问题，以及「有限参考／待检验假设／暂不外推」的结论与理由。
 
-## B — 边界与应用风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与应用风险
 
 ### 不要在以下情况使用此 skill
 
