@@ -103,6 +103,7 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 - composes-with: `cangjie-m242-score-treadmill-guard`（评分副作用）
 
 ## 审计信息
+- **蒸馏/审计时间**：2026-12-29
 - **原著核验**：Chapter 3“Dragonfly Eye”讨论多视角整合；Chapter 7讨论渐进更新和例外；Chapter 8讨论持续练习与修正；Appendix Commandment 4强调更新幅度需有判断。
 - **实质纠偏**：旧版把“dragonfly-eyed”（多视角综合）误写为“蜻蜓式微调更新”，并添加原著没有的固定步长区间；现已拆分概念，删除固定步长。
 - **证据边界**：微调不是绝对规则；关键假设被推翻时可以大幅重估。
