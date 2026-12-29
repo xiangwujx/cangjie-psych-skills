@@ -5,7 +5,7 @@ description: |
 source_book: Distiller-developed premise-audit tool informed by Mark H. Johnson, Developmental Cognitive Neuroscience: An Introduction, 2nd ed. (Blackwell, 2005), especially the developmental viewpoints and functional specialization themes.
 source_chapter: Cross-chapter audit tool; relevant context in Chapters 1, 2, 10 and 11. The checklist is not an author-stated list.
 tags: [assumption-audit, developmental-neuroscience, critical-reading, evidence]
-related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-cross-level-transfer, cangjie-m282-method-question-pairing, cangjie-m282-three-views-triage]
+related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-cross-level-transfer, cangjie-m282-method-question-pairing, cangjie-m282-three-views-triage, cangjie-m282-five-step-johnson-loop]
 ---
 
 # 脑发展研究前提审计：把隐含假设变成可检验问题
