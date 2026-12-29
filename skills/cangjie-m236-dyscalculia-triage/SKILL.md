@@ -2,7 +2,7 @@
 name: cangjie-m236-dyscalculia-triage
 description: |
   当孩子数学长期落后，家长或老师要判断"是懒、是教法不对、还是确有学习障碍"时使用：初筛三方面——①数量表征与算术是否持续、显著低于年龄／年级预期②困难是否影响学习或日常功能，且有足够教学机会③是否需要进一步排查语言、注意、工作记忆、焦虑、视听觉与共病因素；记忆或语言正常不是必要条件。迪昂书中的约5%是其时代估计，不是适用于所有人群与诊断标准的固定流行率。此卡只作初筛与转介提示，不作诊断。语言信号：「怎么练都不行」「背了忘、忘了背」「语文挺好数学就完蛋」「是不是有病」。适用于学习困难初步分诊、家校沟通、干预方案选择、转介前的判断；不适用于做正式诊断（须专业评估）、也不能把"数学差"直接当障碍——绝大多数落后并非障碍。英文触发：dyscalculia / developmental dyscalculia。
-source_book: 《脑与数学》 斯坦尼斯拉斯·迪昂
+source_book: 《脑与数学》（中文译本）；原著：Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, revised and updated edition, Oxford University Press, 2011, ISBN 9780199753871
 source_chapter: 第 2.3 节认知贡献；第 6.2 概念表
 tags: [dyscalculia, diagnosis, learning, education, referral]
 related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-subitizing-counting-triage, cangjie-m236-intuition-before-symbol-order]
