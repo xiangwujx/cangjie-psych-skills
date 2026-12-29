@@ -4550,3 +4550,34 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - 1930年Dick个案论文与1932年书正文的来源边界继续保持明确。
 - **M240仍未结案。** 尚需进行第三轮回归：逐卡检查A1案例与原著页码是否完全对应、A2触发条件是否与修订后的安全用途一致、B段是否仍残留作者归属错误，并回读本轮全部提交。
 - 本轮不启动M241，不重复已通过的结构与关系网络检查。
+
+
+## M240第三轮回归：触发条件、案例归属与警告归属（2026-12-29）
+
+### 一、A2触发场景与用途一致性
+
+- 对八张迁移性较强的卡片重写A2：`backward-inference-guard`、`harsh-inner-judge-trace`、`interpretation-validity-guard`、`low-intensity-interpretation`、`play-setting-discipline`、`repeat-pattern-three-times`、`split-all-good-all-bad`、`symbol-channel-check`。
+- 删除或改写容易诱发非专业临床解释的触发条件，例如把儿童发脾气直接当作恐惧信号、把重复游戏直接当作心理模式、把学习困难直接当作象征能力受阻。
+- A2现聚焦证据审查、开放倾听、表达可及性、事实记录和自我评价核查，与修订后的description及E步骤一致。
+
+### 二、原著锚点回归
+
+- 重新打开宾夕法尼亚大学公开的1960年Evergreen英文版PDF，核对版权页、译者说明、目录、正文与第三版序言。
+- 确认该版标明Alix Strachey授权英译、First Evergreen Edition 1960；译者说明指出德文原著《Die Psychoanalyse des Kindes》于1932年出版。
+- 确认1948年第三版序言位于该版pp.11–13，明确提出paranoid position与depressive position；该术语层次不能与1932年正文混为一谈。
+- 核对Chapter XI pp.286–287关于儿童个人材料抽屉的正文与脚注：每名儿童有自己的抽屉，存放分析时使用的玩具、纸张、铅笔及从家中带来的物品。该锚点成立；固定时段、成人言语占比等并非原著规定。
+- 再次确认Dick个案论文书目信息：Klein, “The Importance of Symbol-Formation in the Development of the Ego”, *International Journal of Psycho-Analysis*, 11 (1930), pp.24–39。1932年书中有对该论文的引用，但Dick个案的详细报告应引用1930年论文。
+
+### 三、案例与警告归属
+
+- 修订低强度解释、游戏设置、重复模式、象征通道、分裂观察、严厉自我批评及解释有效性等卡片的I与A1，区分原著临床材料和蒸馏者构造的日常应用。
+- 十张卡的B段统一增加来源声明：带原著锚点的条目说明作者立场或材料；其余为蒸馏者的现代证据审查、迁移边界或安全限制，不得误引为Klein原话。
+- “三次阈值”“四周观察”“成人言语占比”“好坏整合练习”等均明确为蒸馏者操作化或取消其判定效力。
+
+### 四、回归结果
+
+- 十张卡逐一回读；A2触发条件已与当前用途对齐。
+- 十张卡的source_chapter与来源文件字段仍存在；未发现重新把LY解析稿当作原著来源的情况。
+- 十张卡frontmatter related_skills与正文typed relations仍逐卡一致，关系目标有效；本轮没有改动关系网络。
+- 本轮未重做已经通过的结构字段审计。
+- **M240尚未结案。** 下一轮只处理残留的A1细节与B段内容准确性，并抽查description、I、E之间是否还有术语或用途冲突。M241不启动。
