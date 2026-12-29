@@ -79,7 +79,7 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-double-disso
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m236-double-dissociation-evidence` 的区别：那张给分离证据的判据，本 skill 给拆分动作。
-- 与 `cangjie-m236-number-sense-foundation` 的区别：那张是数学领域的三层，本 skill 是通用拆分法。
+- 与 `cangjie-m236-number-sense-foundation` 的区别：那张是数学领域的三层，本Skill只在演化基础与文化学习可能并存时拆分，不是适用于所有能力的通用二分法。
 - 与 `cangjie-m236-passion-to-talent-pathway` 的区别：那张专查"天才"这一成分。
 
 ---
