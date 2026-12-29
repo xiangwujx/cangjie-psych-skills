@@ -98,6 +98,10 @@ related_skills: [cangjie-m233-social-field-reading, cangjie-m233-verifiability-c
 
 ---
 
+### 最终交付
+
+形成一份团队诊断表：问题类型、四变量评分及证据、NA项、拟调整的一个结构变量、观察指标和复测日期。另注明本工具是工作性评分，不是经验证量表。
+
 ## B — 边界与应用风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
