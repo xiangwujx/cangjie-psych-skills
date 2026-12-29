@@ -55,9 +55,9 @@ related_skills: [cangjie-m279-parenting-child-strengths-family-review, cangjie-m
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-parenting-child-strengths-family-review` 的区别：本卡处理“亲密关系：安全依恋、优势欣赏与积极沟通”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
-- 与 `cangjie-m279-experienced-vs-remembered-happiness` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
+- 与 `cangjie-m279-parenting-child-strengths-family-review` 的区别：养育卡处理儿童优势观察、家庭支持和亲子互动；本卡处理成年伴侣之间的依恋、安全感、优势欣赏与回应式沟通。
+- 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：三种生活路径卡区分愉悦、优势投入和意义贡献；本卡聚焦亲密关系这一具体生活领域。
+- 与 `cangjie-m279-experienced-vs-remembered-happiness` 的区别：体验与记忆卡处理幸福测量的时间维度和回顾偏差；本卡处理伴侣关系中的互动质量与支持方式。
 
 ## E — 可执行步骤 (Execution)
 
