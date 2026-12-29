@@ -5,7 +5,7 @@ description: |
 source_book: Matthew D. Lieberman, Social: Why Our Brains Are Wired to Connect (Crown Publishers, 2013; ISBN 9780307889096).
 source_chapter: Whole-book sample audit; external methodological reference: Henrich, Heine & Norenzayan (2010), not a Lieberman chapter.
 tags: [social-neuroscience, cultural-validity, WEIRD, sampling, external-validity]
-related_skills: [cangjie-m281-social-three-adaptations, cangjie-m281-neuroscience-policy-translation-gap, cangjie-m281-five-step-social-brain-application]
+related_skills: [cangjie-m281-social-three-adaptations, cangjie-m281-neuroscience-policy-translation-gap, cangjie-m281-five-step-social-brain-application, cangjie-m281-local-context-social-brain-application]
 ---
 
 # WEIRD样本与文化效度：检查社会脑结论的外推范围
@@ -141,6 +141,8 @@ Lieberman在书中综合社会心理学和社会神经科学研究，研究样�
 - composes-with: cangjie-m281-social-three-adaptations
 - composes-with: cangjie-m281-neuroscience-policy-translation-gap
 - composes-with: cangjie-m281-five-step-social-brain-application
+- audits: cangjie-m281-local-context-social-brain-application
+- audits: cangjie-m281-five-step-social-brain-application
 
 ## 审计信息
 
