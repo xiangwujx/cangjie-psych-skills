@@ -112,6 +112,7 @@ related_skills: [cangjie-m198-behavioral-experiment-falsifiable-homework, cangji
 - composes-with: `cangjie-m198-behavioral-experiment-falsifiable-homework`（第六步必须落到生活里）
 - contrasts-with: `cangjie-m198-distortion-reference-audit`（分层不等于判定歪曲）
 - part-of: `cangjie-m198-collaborative-empiricism`（同一张表在协作姿态下才成立）
+- composes-with: `cangjie-m198-mediation-lens`（分层判断事实与解释后，再识别需要何种中介与支持）
 
 ## 审计信息
 
