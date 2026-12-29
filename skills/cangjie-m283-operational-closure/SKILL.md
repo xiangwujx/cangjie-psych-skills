@@ -137,8 +137,8 @@ Maturana与Varela在西班牙语第VII章“神经系统与认识”讨论神经
 - composes-with: cangjie-m283-knowing-is-effective-action
 - related-to: cangjie-m283-experience-gap
 - contrasts-with: cangjie-m283-representation-pressure-test
-- uses-perturbation-concept: cangjie-m283-trigger-not-instruct
-- clarified-by: cangjie-m283-autopoiesis-judge
+- uses-perturbation-concept: `cangjie-m283-trigger-not-instruct` （本卡使用目标卡界定的扰动概念）
+- clarified-by: `cangjie-m283-autopoiesis-judge` （目标卡进一步澄清本卡的关键论点）
 
 ## 审计信息
 
