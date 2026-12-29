@@ -5,7 +5,7 @@ description: |
 source_book: 《习得性无助》 马丁·E·P·塞利格曼（Martin E. P. Seligman，1975）
 source_chapter: Chapter 7: Emotional Development and Education — The classroom
 tags: [psychology, seligman, learned-helplessness, research-method, evidence-audit]
-related_skills: [cangjie-m278-cross-species-translation-audit, cangjie-m278-death-helplessness-speculation-boundary, cangjie-m278-animal-research-ethics-historical-critique]
+related_skills: [cangjie-m278-cross-species-translation-audit, cangjie-m278-three-deficit-profile, cangjie-m278-restore-response-efficacy]
 ---
 
 # 课堂无助：同时检查学习反馈与制度性障碍
@@ -109,9 +109,9 @@ related_skills: [cangjie-m278-cross-species-translation-audit, cangjie-m278-deat
 - **临床诊断**需要专业评估，本技能不提供诊断。
 ## 相关 skills
 
-- composes-with: `cangjie-m278-cross-species-translation-audit`
-- composes-with: `cangjie-m278-death-helplessness-speculation-boundary`
-- composes-with: `cangjie-m278-animal-research-ethics-historical-critique`
+- audited-by: `cangjie-m278-cross-species-translation-audit`
+- composes-with: `cangjie-m278-three-deficit-profile`
+- composes-with: `cangjie-m278-restore-response-efficacy`
 
 ## 审计信息
 
