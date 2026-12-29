@@ -10,7 +10,9 @@ related_skills: [cangjie-m241-dimension-over-type, cangjie-m241-shallow-and-wide
 
 # 从具体反应到人格类型：四层组织结构
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据
 
 > 艾森克在“人格结构理论”一节明确提出四个行为组织层级：
 >
@@ -49,7 +51,9 @@ related_skills: [cangjie-m241-dimension-over-type, cangjie-m241-shallow-and-wide
 
 ---
 
-## A1 — 原著中的应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的应用
 
 ### 案例 1：人格行为组织的四层结构（Chapter I, §7, pp.28–31）
 - **问题**：单次行为、习惯反应、特质与类型之间如何区分。
