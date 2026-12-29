@@ -78,6 +78,9 @@ related_skills: [cangjie-m249-evidence-chain-five-links, cangjie-m249-validity-t
 
 ---
 
+### 跨书方法分工
+- 与跨书M281 `weird-sample-cultural-validity` 的区别：本卡检查研究样本的人口与社会背景能否外推到目标人群；M281进一步检查社会脑研究的任务、刺激、互动规范和测量指标在不同文化中是否具有相同含义。先用本卡核对样本差距；若任务本身带有文化脚本，再用M281审查任务效度。样本代表性与测量等价性不可互相替代。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写结论**。
