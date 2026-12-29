@@ -892,3 +892,9 @@ M280旧审计日志中的1097张为历史临时统计；当前README、catalog�
 - 新发现并移除6条跨书related_skills声明，涉及M233两张卡、M235三张卡；各卡本书内关系目标保留，跨书方法关系转由审计日志记录。
 - 本轮修订5张Skill文件，清理6条越界目标。GitHub Actions run #1413（run id `52530866809`）提交后处于in_progress，待结果复核。
 - 具体记录见PSYCHOLOGY-LIBRARY-AUDIT-LOG.md第195节。
+
+## 四十二、M233标准标题修复及全库CI复验（2026-12-29）
+
+- M233剩余7张卡的A1、B标题已标准化，原有来源／证据／应用细分标题保留为下级标题；M233书目段不再出现结构错误。
+- 最新run #1435（run id `52531394628`）全库ERROR由200降至179，涉及Skill由64张降至56张；cross-book target错误为0。
+- 当前strict仍未通过，剩余错误集中于M234、M235、M236、M237、M240、M241、M244及M241索引。具体记录见PSYCHOLOGY-LIBRARY-AUDIT-LOG.md第196节。
