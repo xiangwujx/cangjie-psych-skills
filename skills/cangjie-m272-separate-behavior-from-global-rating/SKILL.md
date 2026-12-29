@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-four-pairs-emotion-grading, cangjie-m272-e-must-be
 
 # 讨厌这次的行为，别否定整个自己
 
-## R — 原著理论依据（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（章节级转述；页码待核）
 
 原著 **Chapter 3: Theory** 讨论整体贬低（global rating）及无条件自我接纳（unconditional self-acceptance, USA）；**Chapter 4: The Therapy Process** 讨论如何帮助来访者改变相关信念。REBT区分对具体行为、表现和选择的评价，与对整个人作全局性价值判定。
 
@@ -31,7 +33,9 @@ related_skills: [cangjie-m272-four-pairs-emotion-grading, cangjie-m272-e-must-be
 
 ---
 
-## A1 — 迁移示例（构造案例，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 迁移示例（构造案例，非原著案例）
 
 ### 示例：一次汇报失败后说“我就是个没用的人”
 - **行为层**：本次汇报结构不清，关键数据准备不足。
