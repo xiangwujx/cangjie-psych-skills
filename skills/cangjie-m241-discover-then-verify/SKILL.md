@@ -139,6 +139,8 @@ related_skills: [cangjie-m241-shallow-and-wide-coverage, cangjie-m241-correlatio
 - composes-with: `cangjie-m241-factor-label-circularity-guard`（命名循环）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 4.1 节三步策略与反对循环原文；第 5.1 节强项一"发现与验证分离"；第 4.3 节逐章研究内容表；第 4.4 节内在张力一；第 5.2 节弱点一、五）／V2 ✓（可外推至数据洞察、指标提炼、用户研究、绩效归因、诊断）／V3 ✓（「同一批数据不能既发现又证实」，与"数据自证"的分析习惯相反）
-- **来源文件**：汉斯·艾森克《人格的维度》LY.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **三重验证**：V1 ✓（Chapter I §5 pp.19–21：全书研究安排；Chapter II §1 pp.33–37：初始因素分析；Chapters III–VI：后续操作化测量；Chapter VII pp.244–262：综合与限制）／V2 ✓（将原著方法迁移到数据审查、测量设计、指标治理或人群推广等明确场景，并标明迁移边界）／V3 ✓（保留原著中反直觉的限制：因素不是因果实体、样本外推有限、命名不能替代定义、概括层级越高具体预测越弱等；各卡按自身主题选取）
+- **来源文件**：H. J. Eysenck, *Dimensions of Personality* (London: Kegan Paul, Trench, Trübner, 1947). 核验文本：1998 Transaction Publishers再版全文PDF（含作者新增的Transaction Edition Introduction）；正文页码按原书印刷页码，1998年新增序言单独标识。<https://hanseysenck.com/wp-content/uploads/2019/12/1947_eysenck_-_dimensions_of_personality_transaction_pub.pdf>
+- **来源边界**：LY.md解析稿仅作旧版导航，不作为原著证据；1932/1947等原著主张与1998作者回顾、后期研究史及蒸馏者方法分别标注。
+- **蒸馏时间**：2026-12-29
