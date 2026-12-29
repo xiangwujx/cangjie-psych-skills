@@ -54,11 +54,17 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 - **结论**：属转介。
 - **结果**：不列入本书原创贡献。
 
-### 案例 2：心理熵的来源归属（Chapter 1 “Safety”）
-- **问题**：本书是否首次公开马斯洛未刊理论。
-- **方法论的使用**：查生前出版物（1969年期刊论文及1971年《The Farther Reaches of Human Nature》）。
-- **结论**："湮没理论首次公开"无依据。
-- **结果**：改写为"普及并重构"。
+### 案例 2：马斯洛超越思想的出版史归属（Introduction；Chapter 8 “Theory Z”）
+- **问题**：考夫曼是否首次公开马斯洛未刊超越理论。
+- **方法论的使用**：查马斯洛生前发表的1969年期刊论文及1971年《The Farther Reaches of Human Nature》。
+- **结论**：超越思想并非首次公开；考夫曼的贡献是普及、重构与整合。
+- **结果**：区分思想原作者与后来的综合者。
+
+### 案例 3：心理熵的来源归属（Chapter 1 “Safety”）
+- **问题**：心理熵是否由考夫曼原创。
+- **方法论的使用**：追溯Hirsh、Mar与Peterson（2012）的Entropy Model of Uncertainty。
+- **结论**：考夫曼在本书中转介、概述和应用该框架，不是概念原创者。
+- **结果**：把概念归属标回原始理论来源。
 
 ---
 
