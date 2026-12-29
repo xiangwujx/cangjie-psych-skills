@@ -140,6 +140,11 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 1 “Safety”；Chapter 5 “Love”；Introduction；Chapter 8 “Theory Z”；Appendix I–II；相关外部来源另列）／V2 ✓（可外推至二手材料核查、讲义写作、知识库编目、大师话术鉴别）／V3 ✓（「材料归谁、重构归谁要分开写」，与"引用即归属"的抄录习惯相反）
-- **来源文件**：斯科特·巴里·考夫曼《自我超越》.md（解析稿，非全文；页码待核）
-- **蒸馏时间**：2026-12-23
+- **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020；简体中文版班柏译，中信出版社，2023。
+- **已核实的概念归属**：
+  - Quiet ego：原著 Chapter 5 “Love”有专节讨论；概念源头为 Bauer & Wayment（2008），四特征的测量操作化见 Wayment et al.（2015）。Kaufman 属转介与整合应用。
+  - Psychological entropy：原著 Chapter 1 “Safety”明确出现；理论框架源自 Hirsh, Mar & Peterson（2012）的 EMU 论文。Kaufman 属转介与应用。
+  - Maslow 的超越思想：已见于 Maslow 1969年发表的“Various Meanings of Transcendence”及“Theory Z”，并收入1971年 *The Farther Reaches of Human Nature*；Kaufman 的贡献应表述为普及、重构与整合。
+- **方法边界**：原创／重构／转介／未核到四档是本 Skill 的审计框架，不是 Kaufman 在书中提出的分类。
+- **证据限制**：英文原著完整文本尚未取得逐页核验条件；本轮以原著可检索章节信息、作者官方书摘、原始研究和出版信息校正重大归属错误，不声称全书逐页审计完成。
+- **版本说明**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；旧稿中的第九至第十二章均非原著章号。
