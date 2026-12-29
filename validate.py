@@ -297,7 +297,7 @@ def main():
                           "## E — 可执行步骤 (Execution)")
         if not a2:
             problems.append((name, "empty A2 trigger section"))
-        if not re.search(r"蒸馏时间\**：\s*20\d{2}-\d{2}-\d{2}", text):
+        if not has_distillation_date(text):
             warnings.append((name, "missing distillation date marker"))
 
         refs = list_field(fm, "related_skills")
