@@ -113,6 +113,10 @@ related_skills: [cangjie-m189-disempowerment-disconnection-map, cangjie-m189-saf
 
 - composes-with: `cangjie-m189-safety-first-sequencing`（先安全处置，再归还决定权）
 - contrasts-with: `cangjie-m189-vicarious-trauma-support-check`（约束越权 vs 照护耗竭）
+- composes-with: `cangjie-m189-disempowerment-disconnection-map`（识别失权与失联后，核查方案是否恢复主体性）
+- composes-with: `cangjie-m189-three-stage-recovery-compass`（将赋权要求落实到安全、记忆与重新联结的阶段）
+- related-to: `cangjie-m189-fragmented-memory-narrative`（叙事处理须保留当事人的选择权与解释权）
+- audited-by: `cangjie-m189-trauma-evidence-boundary-audit`（防止赋权叙述被误当作事实或诊断证据）
 
 ## 审计信息
 
