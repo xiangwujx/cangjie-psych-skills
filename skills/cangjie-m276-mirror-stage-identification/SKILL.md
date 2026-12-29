@@ -2,7 +2,7 @@
 name: cangjie-m276-mirror-stage-identification
 description: |
   把外部形象、身份标签或他人评价当作完整自我，形象受挫时出现强烈防御。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: Le stade du miroir comme formateur de la fonction du Je telle qu'elle nous est révélée dans l'expérience psychanalytique (1949)；L'agressivité en psychanalyse (1948)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-imaginary-aggressivity, cangjie-m276-cure-variants-boundary]
