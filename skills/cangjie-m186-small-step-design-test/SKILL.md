@@ -121,6 +121,7 @@ related_skills: [cangjie-m186-countercontrol-preflight, cangjie-m186-freedom-exi
 - composes-with: `cangjie-m186-claim-evidence-layering`（明写证据层级与价值前提）
 - contrasts-with: `cangjie-m186-freedom-exit-cost-map`（制度性退出 vs 个人退出成本）
 - composes-with: `cangjie-m186-abc-functional-analysis`（最小单元内的行为改动可先用三格）
+- composes-with: `cangjie-m186-punishment-redesign`（将后果重建拆成可观察、可撤回的小步试验）
 
 ## 审计信息
 
