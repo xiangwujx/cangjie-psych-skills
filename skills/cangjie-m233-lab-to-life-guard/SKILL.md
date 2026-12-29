@@ -3,7 +3,7 @@ name: cangjie-m233-lab-to-life-guard
 description: |
   当有人用「心理学实验证明」来解释日常生活——「研究表明人会从众，所以开会没人反对很正常」「实验室证实人会服从权威」——时使用：做外推审查——看任务与人日常生活的距离、样本与时代、以及结论后来是否被重复出来；阿希线段判断任务具有清晰的知觉答案与受控的群体程序；将其外推到涉及利害、长期关系或模糊议题的日常判断，需要额外证据。后续重复研究与跨文化元分析显示，效应大小会受到研究程序、时代与文化等因素影响。语言信号：「科学实验都证明了」「研究显示人都这样」「这是人性」「人家几十年前就做了实验」。适用于引用经典实验前的自查、评估「某研究说」类论断、设计与解读内部实验、判断人群行为；不适用于结论已被多国多代重复且效应量明确的成熟发现（那时可直接使用），也不能因此否定一切实验研究的价值。英文触发：ecological validity / replication boundary。
 source_book: 《社会心理学》 所罗门·E.阿希（1952）
-source_chapter: 原始研究Asch从众实验；后续外推与文化差异证据：Perrin & Spencer (1980)；Bond & Smith (1996)
+source_chapter: Asch (1952), 第16章，pp.450–501；后续研究：Perrin & Spencer (1980), Bulletin of the British Psychological Society, 33, 405–406；Perrin & Spencer (1981), British Journal of Social Psychology, 20(3), 205–209；Bond & Smith (1996), Psychological Bulletin, 119(1), 111–137
 tags: [validity, replication, experiment, evidence, culture]
 related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-naming-is-not-explaining, cangjie-m233-group-not-sum]
 ---
@@ -14,11 +14,11 @@ related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-namin
 
 > Asch线段判断实验属于受控的、答案明确的知觉任务；将其结果外推到长期关系、真实利害与模糊议题，需要额外论证，不能直接视为日常行为定律。
 >
-> Perrin与Spencer（1980）报告其英国重复研究未获得与早期美国研究相同的效应模式；Bond与Smith（1996）的跨文化元分析检视了文化背景对从众研究结果的调节。两项工作属于后续研究，不是阿希本人在原始实验中的发现。
+> Perrin与Spencer（1980）在英国工程专业学生样本中进行重复研究，报告几乎没有从众反应；这一结果不能单独证明从众效应消失。Perrin与Spencer（1981）进一步指出，当不同群体关系与不顺从的个人代价较高时，可观察到与阿希研究相近的顺从水平。Bond与Smith（1996）汇总17个国家的133项研究，发现美国研究中的从众水平随年代下降，跨文化差异与个人主义—集体主义指标相关。上述均为后续研究，不是阿希原始实验的结论。
 >
 > 现代研究复现与伦理评估应分别处理：实验程序涉及欺骗或隐瞒时，须按当代伦理规范审查；这不自动使历史结果失效。
 
-— 后续证据：Perrin & Spencer (1980), British Journal of Social and Clinical Psychology, 19, 1–11；Bond & Smith (1996), Psychological Bulletin, 119(1), 111–137
+— 后续证据：Perrin & Spencer (1980), “The Asch Effect—A Child of Its Time?”, *Bulletin of the British Psychological Society*, 33, 405–406；Perrin & Spencer (1981), *British Journal of Social Psychology*, 20(3), 205–209；Bond & Smith (1996), *Psychological Bulletin*, 119(1), 111–137
 
 ---
 
@@ -50,9 +50,10 @@ related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-namin
 - **可支持结论**：社会压力可能影响明确知觉任务中的公开判断；结果受实验条件制约。
 
 ### 后续证据：重复研究与跨文化比较
-- **Perrin & Spencer（1980）**：对英国样本的重复研究报告了与早期研究不同的结果模式。
-- **Bond & Smith（1996）**：跨文化元分析检视文化背景对从众效应的调节。
-- **证据边界**：两者均为后续研究，不能写成阿希本人在原著中完成的自我批评。
+- **Perrin & Spencer（1980）**：英国工程专业学生样本的重复研究几乎未出现顺从；该结果受样本与任务匹配等因素限制。
+- **Perrin & Spencer（1981）**：在具有较高社会身份与不顺从代价的群体情境中，报告了与阿希研究相近的顺从水平，说明情境与关系结构会影响结果。
+- **Bond & Smith（1996）**：对17个国家133项研究的元分析，检视年代变化及个人主义—集体主义与从众水平的关系。
+- **证据边界**：这些研究共同说明结果受样本、情境和文化条件调节；不能简化为「英国人不从众」或「文化决定从众」。它们均为后续研究，不是阿希本人在原著中的自我批评。
 
 ### 应用迁移：审查现实场景中的「研究证明」
 - **性质**：本 Skill 的证据外推检查流程，不是阿希原著提供的现成清单。
