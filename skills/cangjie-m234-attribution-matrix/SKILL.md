@@ -3,7 +3,7 @@ name: cangjie-m234-attribution-matrix
 description: |
   当你要解释“为什么这件事发生／为什么是他做成／为什么这个方案被接受”时使用：同时考察行动者的理由、个人因素与社会条件，再用两个反事实测试辅助定权重——换成能力相近的行动者，事情还会发生吗？换到不同制度与知识条件下，这个想法还会被接受吗？反事实只用于明确权重假设，不能代替史料。适用于人事与业绩复盘、创新与失败归因、历史事件与行业变迁分析；不适用于纯自然事件与个体心理诊断。英文触发：reasons and causes / individual action and social conditions / attribution matrix.
 source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
-source_chapter: Chapter 1, “Understanding History” / “Historiography of Psychology,” pp.23–30 (reasons/causes; internalism/externalism; Great Man/zeitgeist); counterfactual tests are application extensions
+source_chapter: Chapter 1, “Explanation,” p.11 ff. (reasons and causes); “Historiography of Psychology,” pp.26–30 (Great Man/zeitgeist); counterfactual tests are application extensions
 tags: [attribution, causation, history, analysis, counterfactual]
 related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-history, cangjie-m234-historiography-four-questions]
 ---
@@ -12,9 +12,9 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 
 ## R — 原文依据 (Reading)
 
-> Leahey指出，历史事件既可从行动者的理由（reasons）解释，也可从造成行为的个人与社会原因（causes）解释；历史学者应同时考虑两类解释，并权衡观念本身的理性价值与促成其提出、接受或拒绝的个人和社会原因（第1章，“Understanding History”相关讨论，pp.23–30）。
+> Leahey在第1章“Explanation”部分区分行动者给出的理由（reasons）与造成行为的原因（causes），并以Hinckley枪击里根事件说明两种解释可能分离；历史解释应同时检查行动者理由与因果条件（p.11 ff.）。
 >
-> 他进一步讨论内史／外史，以及“大人物”与时代精神（Zeitgeist）两种历史解释倾向；既不能把历史完全归于伟人，也不能把人写成时代力量操纵的木偶（第1章，“Historiography of Psychology”相关讨论，pp.26–30）。
+> 他在“Historiography of Psychology”部分讨论内史／外史，以及“大人物”与时代精神（Zeitgeist）两种历史解释倾向；既不能把历史完全归于伟人，也不能把人写成时代力量操纵的木偶（pp.26–30）。
 >
 > 本卡的“替代行动者测试、换时代测试”和权重矩阵，是把上述区分转化为复盘工具；不是作者在书中给出的固定测试程序。
 
@@ -46,12 +46,12 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 ## A1 — 原著依据与应用定位 (Source & Application)
 
 ### 原著例子：原因与理由的区分
-- **文本位置**：第1章，“Understanding History”相关讨论，pp.23–30。
+- **文本位置**：第1章，“Explanation”，p.11 ff.
 - **案例**：作者用Hinckley枪击里根事件区分行为的物理原因、行动者给出的理由，以及精神病理证据对责任判断的影响。
 - **可支持结论**：解释行动时，原因链与理由链可能并存，不能只选一条。
 
 ### 原著例子：大人物与时代精神
-- **文本位置**：第1章，“Historiography of Psychology”相关讨论，pp.26–30。
+- **文本位置**：第1章，“Historiography of Psychology”，pp.26–30。
 - **案例**：作者对照Carlyle的“大人物史观”与Hegel／Marx式Zeitgeist解释。
 - **可支持结论**：历史解释须同时考察个人行动与更广泛的社会条件。
 
