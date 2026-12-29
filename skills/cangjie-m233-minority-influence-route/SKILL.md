@@ -42,7 +42,9 @@ related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-verifiability
 
 ---
 
-## A1 — 外部研究与应用定位 (External Research & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 外部研究与应用定位 (External Research & Application)
 
 ### 原始研究：Moscovici、Lage与Naffrechoux（1969）
 - **研究问题**：少数派是否能够影响多数成员的判断。
@@ -104,7 +106,9 @@ related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-verifiability
 
 形成一份少数意见推进方案：核心主张与证据、独立复核结果、可调整的表达路径、风险评估、下一次沟通动作及复核节点。
 
-## B — 边界与应用风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与应用风险
 
 ### 不要在以下情况使用此 skill
 
