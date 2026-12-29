@@ -14,9 +14,9 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 ## R — 原文 (Reading)
 
-> **安静自我（quiet ego）**：概念源头可追溯至 **Bauer & Wayment（2008）**；四特征及Quiet Ego Scale的操作化来自 **Wayment、Bauer与Sylaska（2015）**，包括超脱觉察、包容性认同、观点采择与成长心态。现有解析稿将Kaufman书中的讨论定位于Chapter 5 “Love”，但英文原著具体页码与小节标题尚待直接核验。Kaufman在本书中属于转介与整合应用，不应列为概念原创者。
+> **安静自我（quiet ego）**：概念的早期系统阐述可追溯至 **Bauer & Wayment（2008）**；四特征及Quiet Ego Scale的操作化来自 **Wayment、Bauer与Sylaska（2015）**，包括超脱觉察、包容性认同、观点采择与成长心态。现有解析稿将Kaufman书中的讨论定位于Chapter 5 “Love”，但英文原著具体页码与小节标题尚待直接核验。Kaufman在本书中属于转介与整合应用，不应列为概念原创者。
 >
-> **心理熵（psychological entropy）**：旧审计称本书未出现该术语，判断错误。Kaufman关于 *Transcend* 的官方访谈页面将“Psychological entropy”列为本书讨论主题；但本轮尚未取得可逐页核对的英文原著全文，因此不把它精确定位到第1章或某个小节。理论来源应追溯至 Hirsh, Mar & Peterson（2012），其论文提出 Entropy Model of Uncertainty（EMU）并定义 psychological entropy；Kaufman在本书中转介、概述和应用相关框架，不能写成他原创，也不能写成未出现。
+> **心理熵（psychological entropy）**：旧审计称本书未出现该术语，判断错误。Kaufman关于 *Transcend* 的官方访谈页面将“Psychological entropy”列为本书讨论主题；但本轮尚未取得可逐页核对的英文原著全文，因此不把它精确定位到第1章或某个小节。EMU框架中对psychological entropy的理论化与明确界定见 Hirsh, Mar & Peterson（2012）；Kaufman在本书中转介、概述和应用相关框架，不能写成他原创，也不能写成未出现。
 >
 > 知识库写"首次系统整理并公开发表马斯洛晚年未竟的超越理论……文献学奠基性"——**这个定位过强**。马斯洛的超越思想已于1969年在《Journal of Transpersonal Psychology》公开发表（“Various Meanings of Transcendence”及“Theory Z”），并收入1971年 *The Farther Reaches of Human Nature*；考夫曼的贡献应写为**普及、重构与整合**，材料归马斯洛，重构归考夫曼。（Introduction；Chapter 8 “Theory Z”；Maslow, 1969, 1971）
 
@@ -149,7 +149,7 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 - **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020；简体中文版班柏译，中信出版社，2023。
 - **已核实的概念归属**：
   - Quiet ego：概念源头为 Bauer & Wayment（2008），四特征的量表操作化见 Wayment et al.（2015）；现有解析稿将Kaufman书中讨论定位于Chapter 5 “Love”，但具体页码和小节标题待直接核验。Kaufman属转介与整合应用。
-  - Psychological entropy：Kaufman关于 *Transcend* 的官方访谈明确将其列为本书讨论主题；理论框架源自 Hirsh, Mar & Peterson（2012）的 EMU论文。Kaufman属转介与应用；精确章节与页码待核。
+  - Psychological entropy：Kaufman关于 *Transcend* 的官方访谈明确将其列为本书讨论主题（https://scottbarrykaufman.com/podcast/transcend-with-scott-barry-kaufman/）；EMU框架中该构念的理论化与明确界定见 Hirsh, Mar & Peterson（2012）。Kaufman属转介与应用；精确章节与页码待核。
   - Maslow 的超越思想：已见于 Maslow 1969年发表的“Various Meanings of Transcendence”及“Theory Z”，并收入1971年 *The Farther Reaches of Human Nature*；Kaufman 的贡献应表述为普及、重构与整合。
 - **方法边界**：原创／重构／转介／未核到四档是本 Skill 的审计框架，不是 Kaufman 在书中提出的分类。
 - **证据限制**：英文原著完整文本尚未取得逐页核验条件；本轮以原著可检索章节信息、作者官方书摘、原始研究和出版信息校正重大归属错误，不声称全书逐页审计完成。
