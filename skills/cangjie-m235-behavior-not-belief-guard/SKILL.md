@@ -3,7 +3,7 @@ name: cangjie-m235-behavior-not-belief-guard
 description: |
   当你准备从服从行为推断被试信念，或把实验结果推广成普遍人性结论时使用：区分行为记录、当事人对实验真实性的信念、独立访谈与后续档案解释；再审查样本和情境外推。Milgram问卷表格的百分比方向容易误读，必须区分总体分布与服从者子样本；外部研究也对信念与服从关系提出再分析。适用于研究引用、实验效度评估和论文讨论；不适用于把方法争议当作否定全部局部实验结果的理由。英文触发：behavior versus belief / believability / demand characteristics.
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
-source_chapter: Chapter 14 “Problems of Method,” pp.169–178; external discussion: Orne & Holland (1968); Perry (2013); Perry et al. (2019), DOI: 10.1177/0190272519861952; Doris, Niemi & Machery (2024), DOI: 10.4000/11pu1, Perry et al. (2019 online / 2020 issue), DOI 10.1177/0190272519861952
+source_chapter: Chapter 14 “Problems of Method,” pp.169–178; external discussion: Orne & Holland (1968); Perry (2013); Perry et al. (2020), DOI: 10.1177/0190272519861952; Doris, Niemi & Machery (2024), DOI: 10.4000/11pu1, Perry et al. (2019 online / 2020 issue), DOI 10.1177/0190272519861952
 tags: [method, inference, validity, evidence, critique]
 related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-explain-not-excuse, cangjie-m235-obedience-three-dimensions]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-
 >
 > Perry等（2020）根据Murata未发表数据重建信念与服从的交叉表：在最高信念组，62.3%被试选择中止、37.7%继续到最高等级；信念较低时，服从比例总体上升。作者同时提醒，问卷回覆率、回忆与事后解释仍限制结论。
 >
-> 后续批评提出需求特征、实验者暗示与实验真实性问题（Orne & Holland, 1968）；Perry（2013）根据档案和访谈质疑Milgram对部分被试信念及实验过程的呈现。Perry等（2019）对Murata未发表数据的再分析发现，在23个实验条件中的18个条件里，完全相信电击真实的被试平均施加的电击水平更低。Doris、Niemi与Machery（2024）使用同一批交叉数据，发现违抗者中85.1%、服从者中73.8%属于前两类相信者；两组差异较小（d约0.3），据此认为“不相信实验真实性”只能解释服从结果的一小部分。两篇研究对同一档案数据的分析重点与结论不同，须并列呈现。
+> 后续批评提出需求特征、实验者暗示与实验真实性问题（Orne & Holland, 1968）；Perry（2013）根据档案和访谈质疑Milgram对部分被试信念及实验过程的呈现。Perry等（2020）对Murata未发表数据的再分析发现，在23个实验条件中的18个条件里，完全相信电击真实的被试平均施加的电击水平更低。Doris、Niemi与Machery（2024）使用同一批交叉数据，发现违抗者中85.1%、服从者中73.8%属于前两类相信者；两组差异较小（d约0.3），据此认为“不相信实验真实性”只能解释服从结果的一小部分。两篇研究对同一档案数据的分析重点与结论不同，须并列呈现。
 
 — 原始依据：Chapter 14 “Problems of Method,” pp.169–178；外部争论见Orne & Holland (1968)、Perry (2013)、Perry et al. (2019)
 
