@@ -44,7 +44,9 @@ related_skills: [cangjie-m233-social-field-reading, cangjie-m233-prestige-effect
 
 ---
 
-## A1 — 证据与应用定位 (Evidence & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 证据与应用定位 (Evidence & Application)
 
 ### 原始研究：Asch（1946）印象形成实验
 - **研究问题**：同一组人格特质描述中，替换一个特质词是否会改变整体印象。
@@ -104,7 +106,9 @@ related_skills: [cangjie-m233-social-field-reading, cangjie-m233-prestige-effect
 
 形成一份评价校准记录：原始标签、可观察维度、每项证据及来源、反例、遮蔽标签前后差异，以及带不确定性说明的修订判断。
 
-## B — 边界与应用风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与应用风险
 
 ### 不要在以下情况使用此 skill
 
