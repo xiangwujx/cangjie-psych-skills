@@ -4928,3 +4928,10 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - SKILL-INDEX存在旧slug残留，已清除并同步新slug；README与目录清单一并回归检查。
 - run #1137还暴露了M234、M235、M236、M240、M241等其他书目的既存结构／索引问题，以及全库大量日期标记警告；这些属于跨书全库问题，本轮不扩大整改范围。
 - 已提交上述M242定向修复，触发GitHub Actions run #1157（当前排队中）；等待该轮结果确认本册定向修复是否通过。
+
+
+### M242验证日志二次复核（2026-12-29）
+
+- run #1157的Unit tests通过；Strict whole-library validation仍失败。该次运行时M242仍有5张卡缺少被验证器识别的中文触发语：extremizing-requires-diversity、selection-effect-audit、independent-then-aggregate、brier-two-sided-score、settle-able-proposition-card。现已在5张卡description中补入带引号的中文触发短语，并回读确认验证器所需的中英文信号均存在。
+- run #1157的SKILL-INDEX mismatch同时包含M241两项旧slug及M242旧slug；M242旧slug已从SKILL-INDEX清除并回读确认，M241索引问题不属于本书范围。
+- 上述修复发生在run #1157之后；尚无包含这些最终修复的成功CI结果。M242本册结构的本地／接口回归检查通过，等待下一次CI或独立验证确认。全库严格校验仍不能标记为通过。
