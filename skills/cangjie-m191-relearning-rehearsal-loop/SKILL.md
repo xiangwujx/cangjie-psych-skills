@@ -5,7 +5,7 @@ description: |
 source_book: 《情商：为什么情商比智商更重要》 丹尼尔·戈尔曼
 source_chapter: 第二节「总纲与学术坐标」·核心立论其五；第四节「关键核心概念」·「情绪再学习」；第四部分第十二「家庭熔炉」、第十三「创伤与情绪再学习」、第十四「气质并非命运」；第五节「问题与操作化」·五步闭环⑤「修习」
 tags: [emotional-relearning, rehearsal, exposure, temperament, plasticity]
-related_skills: [cangjie-m191-emotion-naming-checkin, cangjie-m191-hijack-pause-alert, cangjie-m191-explanatory-style-rewrite, cangjie-m191-eq-claim-audit]
+related_skills: [cangjie-m191-emotion-naming-checkin, cangjie-m191-hijack-pause-alert, cangjie-m191-explanatory-style-rewrite, cangjie-m191-eq-claim-audit, cangjie-m191-delay-gratification-ladder, cangjie-m191-dual-channel-empathy]
 ---
 
 # 情绪再学习：把「我就这样」改写成「我还没练过」
