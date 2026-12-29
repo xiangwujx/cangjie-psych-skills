@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-adult-vs-infant-plasticity, cangjie-m282-interacti
 
 # 跨模态皮层重组：从感觉剥夺研究看功能可塑性的边界
 
-## R — 原著理论与后续证据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论与后续证据 (Reading)
 
 Johnson第2版第10章以交互式特异化为核心主题，提供分析脑功能发展与专门化的理论框架。先天失明者视觉皮层参与语言加工的研究属于原著之后的外部研究，可用于检验功能重组的可能性，但不能归为Johnson第2版原文案例。
 
@@ -34,7 +36,9 @@ Bedny等人2012年的研究比较先天失明、后天失明和视力正常成�
 - 神经重组不等于原功能完全恢复。
 - 发展阶段、任务类型和控制条件决定研究结论能否外推。
 
-## A1 — 后续研究案例 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 后续研究案例 (Past Application)
 
 ### 案例 1：先天与后天失明者的语言相关视觉皮层活动（Bedny et al., 2012）
 
