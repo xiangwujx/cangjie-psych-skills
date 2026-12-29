@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-knowledge-compels-ethics, cangjie-m283-observer-lo
 
 # 爱与伦理责任：审查从生物学描述到规范义务的推论
 
-## R — 原著依据与批判位置 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据与批判位置 (Reading)
 
 Maturana与Varela在西班牙语第X章“知识之树”中，将“知知”与伦理责任联系起来。作者指出，认识者应警惕确定性的诱惑，承认自己的确信不是事实为真的证明，并意识到自己所见的世界是在与他人的社会语言耦合中共同带到手边的。
 
@@ -49,7 +51,9 @@ Maturana与Varela在西班牙语第X章“知识之树”中，将“知知”�
 - 伦理论证必须说明谁承担代价、谁获得保护。
 - 不能把作者关于“社会现象需要爱／接纳”的生物学主张，直接扩大为无条件容忍所有行为的道德命令。
 
-## A1 — 原著论证的批判性阅读 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著论证的批判性阅读 (Past Application)
 
 ### 案例：从“爱是社会生活基础”到“知知带来伦理责任”（Chapter X）
 
