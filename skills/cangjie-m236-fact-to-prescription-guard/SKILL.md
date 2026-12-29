@@ -10,7 +10,9 @@ related_skills: [cangjie-m236-brain-constraint-culture, cangjie-m236-intuition-b
 
 # 事实推不出处方
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene在第二版序言中指出，数学认知研究开始影响教育实践，并可能帮助有计算困难风险的儿童；第5章讨论算术教学、计算器和数感教学（序言pp.ix–x；第5章pp.104–128）。
 >
@@ -40,7 +42,9 @@ related_skills: [cangjie-m236-brain-constraint-culture, cangjie-m236-intuition-b
 
 ---
 
-## A1 — 原著应用议题与方法边界 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著应用议题与方法边界 (Source & Application)
 
 ### 原著议题：脑与教育
 - **文本位置**：第二版序言pp.ix–x；第5章pp.104–128。
@@ -97,7 +101,7 @@ related_skills: [cangjie-m236-brain-constraint-culture, cangjie-m236-intuition-b
 
 形成一份研究到教育建议审计表：经验事实、机制解释、教育目标、桥接假设、干预证据、成本与不确定性。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 用它否定所有基于研究的实践建议。
