@@ -53,7 +53,7 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-estimation-t
 
 1. 教孩子数学或给幼儿选课。
 2. 设计培训课程与教材顺序。
-3. 自己入门编程、乐器、会计、语法。
+3. 设计数学学习的入门课程和算术练习。
 4. 审查一门课是不是"从背开始"。
 5. 发现学员会做题但不会判断。
 
