@@ -5,7 +5,7 @@ description: |
 source_book: 《生理心理学原理》 威廉·冯特
 source_chapter: 第二节 核心立论其二「方法论：实验内省法」；第八节 模型 ②「程序优于自省」及其适用边界；第八节实操「五步经验分析闭环」
 tags: [introspection, procedure, self-observation, review, method]
-related_skills: [cangjie-m219-direct-experience-audit, cangjie-m219-known-limits-list, cangjie-m219-measurement-three-questions]
+related_skills: [cangjie-m219-direct-experience-audit, cangjie-m219-known-limits-list, cangjie-m219-affect-three-axis]
 ---
 
 # 程序优于自省：先定规矩，再往里看
