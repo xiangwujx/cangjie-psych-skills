@@ -4218,3 +4218,37 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - Yaden et al. (2017), author-hosted full text: https://ppc.sas.upenn.edu/sites/default/files/transcendentexper.pdf
 - Yaden (2020), University of Pennsylvania dissertation: https://repository.upenn.edu/server/api/core/bitstreams/46b557d3-3c27-4144-babb-7331797fc5b2/content
 - Kaufman (2018), author-hosted full text: https://library.scottbarrykaufman.com/uploads/2018/11/Kaufman-self-actualization-2018.pdf
+
+## M238第七章配套课程证据与11卡概念边界复核（2026-12-29）
+
+### 一、官方配套课程材料
+
+- 重新检查作者与Jordyn Feingold编写的 Transcend Course: Growth Challenges。Growth Challenge #13题为“Create a Peak Experience & Live in the B-Realm”，位于PDF第30—32页。
+- 练习引导参与者回顾高峰体验，或回顾敬畏／心流经历，并检查体验促进条件、阻碍条件；列出的体验特征包括感知广阔、自我缩小、认知调适需要、联结感、时空感变化、整体和谐、较少恐惧与自我批评及身体感受。
+- 练习进一步要求识别促进／阻碍因素，并在安全前提下尝试安排一次体验。材料标注由Scott Barry Kaufman与Jordyn Feingold编写。
+- 证据定位：这是作者参与编写的配套课程材料，可直接证明课程练习如何组织；不能替代《Transcend》第七章正文，也不能推断书内原文逐字采用相同清单。课程并列使用peak experience、awe与flow是引导方式，不证明三者是同义构念。
+- 练习设计不等于结果保证；不能由“安排一次体验”的任务推出体验必然发生，更不能推出持久人格改变或幸福感改善。
+
+### 二、出版社预览入口复核
+
+- Hachette UK / Sheldon Press的2022年平装版书目页列有“Read Excerpt”入口；点击后仍返回书目页，未提供可读取的节选正文。因此，本轮未获得可合法逐页核验Chapter 7的出版方正文。
+- Google Books页面仍只提供有限书目、目录及选页信息；不足以逐页核对Chapter 7案例、脚注和参考文献。第三方整本翻页镜像不作为原著证据。
+- 结论维持：第七章原著案例及引文尚未完成逐项核验；不得将课程PDF、访谈或二手摘要冒充书内正文。
+
+### 三、11张Skill的概念混淆回归检查
+
+- 对M238现存11张Skill逐项抽查“高峰体验／敬畏／心流／自我消融／联结感／幸福感／持久人格变化”等术语。
+- 未发现其余10张卡把自我消融、关系联结、幸福感和人格改变直接视为同一变量的重大混淆。
+- love-vs-belonging-cut与sail-three-check中的联结定义仍限定在安全域归属／被看见，与成长域之爱区分；不把联结感等同于self-loss。
+- emergence-discipline继续区分可训练的条件与不能保证的涌现结果；其“健康超越不可直接追求”依据作者官方帆船节选，练习与涌现之间的解释保持为蒸馏者综合判断。
+- 本轮只对healthy-vs-unhealthy-transcendence补充Growth Challenge #13的官方课程证据及其边界；其余卡片未发现需要为此主题修改的实质问题。
+
+### 四、本轮写回
+
+- 已更新 skills/cangjie-m238-healthy-vs-unhealthy-transcendence/SKILL.md，增加“作者配套课程中的高峰体验练习：可核内容与原著边界”。
+- 本轮复核后回读文件与日志，确认写入内容和来源边界；M238仍未完成原著逐项核验，不进入M239。
+
+来源：
+- 官方课程PDF：https://library.scottbarrykaufman.com/uploads/2020/12/Transcend-Course-Growth-Challenges.pdf
+- 出版社书目页：https://www.sheldonpress.co.uk/titles/scott-barry-kaufman/transcend/9781399805582/
+- Google Books书目页：https://books.google.com/books?id=JimrDwAAQBAJ
