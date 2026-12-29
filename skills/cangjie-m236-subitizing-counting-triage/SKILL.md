@@ -3,7 +3,7 @@ name: cangjie-m236-subitizing-counting-triage
 description: |
   当一个孩子（或成人）数数总出错、数得慢、总要一个一个点，判断"是不会数还是看不到数量"时使用：分诊两条通路——①感数（1—4 个物体瞬间直认，不需数）②计数（更多数量须逐个点数，靠语言与顺序）；先用多次短时呈现、不同点阵布局测感数，再观察较大集合的计数过程；单次反应不能判断能力。若感数任务持续困难而计数程序相对稳定，提示需进一步评估近似数量表征；若感数稳定而计数乱序、丢数、重复，需检查计数程序、注意与工作记忆。语言信号：「他数数总跳号」「每次都要一个个点」「四个东西还要数」「数到后面就乱了」。适用于幼儿数学评估、低年级学习困难分诊、家长自查、教学设计分层；不适用于把感数上限当绝对常量（3—4 这个边界随呈现方式浮动），也不能用一次测试定论。英文触发：subitizing / counting。
 source_book: 《脑与数学》（中文译本）；原著：Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, revised and updated edition, Oxford University Press, 2011, ISBN 9780199753871
-source_chapter: 第 3.1 节感数与计数双轨模型；第 6.1 论点 2
+source_chapter: 中文译本第3.1、3.3节及相关神经心理案例；英文2011修订版Chapter 3, “The Adult Number Line,” p.53 ff.；Chapter 7, “Losing Number Sense,” p.161 ff.
 tags: [math, assessment, development, diagnosis, education]
 related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-dyscalculia-triage, cangjie-m236-estimation-thermometer]
 ---
