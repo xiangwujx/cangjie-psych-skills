@@ -104,7 +104,7 @@ related_skills: [cangjie-m199-safety-precondition-check, cangjie-m199-healthy-sa
 
 ## 相关 skills
 - audited-by: `cangjie-m199-safety-precondition-check`（结构分析并用的刹车）
-- part-of: `cangjie-m199-healthy-sample-inference-audit`（「社会设计引申」证据资格）
+- composes-with: `cangjie-m199-healthy-sample-inference-audit`（社会设计引申时核验样本与外推资格）
 - contrasts-with: `cangjie-m199-deficiency-growth-aftertaste`（个人动机 vs 制度激励）
 - composes-with: `cangjie-m199-metapathology-value-naming`（「正当」被剥夺常是协同缺失信号）
 
