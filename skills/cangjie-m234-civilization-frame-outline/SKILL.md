@@ -10,7 +10,9 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-teleology-ba
 
 # 长时段背景的三阶铺陈
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Leahey在第7版序言中说明，本版将心理学的史前适应背景与专业化历史结合起来，并以心理学如何受到社会经济变化影响、又如何反过来影响社会为叙事主线（第7版序言，p.XIV）。
 >
@@ -42,7 +44,9 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-teleology-ba
 
 ---
 
-## A1 — 原著结构与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著结构与应用定位 (Source & Application)
 
 ### 原著结构：从适应史到专业心理学
 - **文本位置**：第7版序言，p.XIV；第2章开篇，pp.35–36。
@@ -101,7 +105,9 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-teleology-ba
 
 形成一份三阶背景提纲：对象成为问题、结构变得可分析、方法与制度条件形成；每阶附代表文本、页码和当时未知项，并注明该框架为本Skill综合。
 
-## B — 边界与失效风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与失效风险
 
 ### 不要在以下情况使用此 skill
 - 把西方心理学的历史顺序直接当作所有文明的普遍发展阶段。
