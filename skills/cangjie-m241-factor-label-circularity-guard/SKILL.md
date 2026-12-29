@@ -1,14 +1,14 @@
 ---
 name: cangjie-m241-factor-label-circularity-guard
 description: |
-  当你从数据中提取结构并准备命名（分群、因子、画像、问题归类）时使用：把数据支持的特征与研究者选择的名称分开；命名时优先考虑中性、可修订的标签，避免名称提前带入未经验证的理论含义；因此做三件事：①命名前先写下"我依据哪几条数据特征起这个名"②同时写一个中性代号（组一／因子甲）并行使用③写"改名条件"（出现什么证据就要换名）。语言信号：「这组明显就是焦虑型用户」「这个因子就是责任心」「不用中性名，大家一看就懂」「名字只是标签，不影响结论」。适用于用户分群命名、因子与指标命名、诊断归类、内容标签体系、团队问题归因；不适用于需要对外沟通的场景中过度中性化（那时要兼顾可懂），也不能因为怕循环就拒绝命名——研究需要可交流的记号，问题在名字是否被当成发现。英文触发：neutral factor labeling。
+  当你从数据中提取结构并准备命名（分群、因子、画像、问题归类）时使用：把数据支持的特征与研究者选择的名称分开；命名时优先考虑中性、可修订的标签，避免名称提前带入未经验证的理论含义；因此做三件事：①命名前先写下"我依据哪几条数据特征起这个名"②同时写一个中性代号（组一／因子甲）并行使用③写"改名条件"（出现什么证据就要换名）。语言信号：「这组明显就是焦虑型用户」「这个因子就是责任心」「不用中性名，大家一看就懂」「名字只是标签，不影响结论」。适用于用户分群命名、因子与指标命名、诊断归类、内容标签体系、团队问题归因；不适用于需要对外沟通的场景中过度中性化（那时要兼顾可懂），也不能因为怕命名偏差而拒绝命名——研究需要可交流的记号，问题在名字是否被当成发现。英文触发：neutral factor labeling。
 source_book: 《人格的维度》 汉斯·艾森克
 source_chapter: Chapter I, §4, pp.17–18 (denotative/connotative concepts); Chapter II, §3, pp.45–50 (terminology risks and neutral factor label P); Chapter VII, pp.244–246 (operational meanings and population limits)
 tags: [naming, bias, factors, segmentation, method]
 related_skills: [cangjie-m241-denotative-connotative-split, cangjie-m241-discover-then-verify, cangjie-m241-dimension-over-type]
 ---
 
-# 名字是你起的，不是数据给的
+# 因子命名的中性化与可修订性
 
 ## R — 原著依据 (Reading)
 
@@ -76,7 +76,7 @@ related_skills: [cangjie-m241-denotative-connotative-split, cangjie-m241-discove
 
 - 「这组明显就是焦虑型用户」「这个因子就是责任心」「不用中性名，一看就懂」「名字只是标签，不影响结论」
 - 「我们已经定名叫……」
-- 英文：labeling circularity
+- 英文：neutral factor labeling
 
 ### 与相邻 skill 的区分
 
