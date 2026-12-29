@@ -114,6 +114,7 @@ related_skills: [cangjie-m202-reinforcer-audit, cangjie-m202-countercontrol-exit
 - contrasts-with: `cangjie-m202-countercontrol-exit-right`（被设计者识别 vs 设计者护栏）
 - audited-by: `cangjie-m202-reinforcer-audit`（核对强化物身份与时程的关系）
 ---
+- related-to: `cangjie-m202-private-event-reframing`（强化时程不能单独证明动机，需区分可观察反应与私人事件）
 
 ## 审计信息
 
