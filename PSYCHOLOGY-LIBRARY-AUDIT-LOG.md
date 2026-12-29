@@ -4942,3 +4942,7 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - \`randomized-evidence-gate\` 的训练试验来源进一步分层：原著Chapter 4、Chapter 8叙述IARPA训练指南的随机分配与训练、练习、反馈；Mellers et al. (2014), *Psychological Science* 25(5), “Psychological Strategies for Winning a Geopolitical Forecasting Tournament”是正式同行评审论文，报告training、teaming、tracking对校准和分辨力的影响。
 - Chang et al. (2016), *Judgment and Decision Making* 11(5), “Developing Expert Political Judgment: The Impact of Training and Practice on Judgmental Accuracy in Geopolitical Forecasting Tournaments”是出版后续四年研究，报告训练组Brier表现相对对照组改善；明确标为后续研究，不倒写成2015年原著内容。
 - 已将两项研究的来源层级、发表时间和边界写入 \`randomized-evidence-gate\`，避免将后续证据与原著叙述混为一谈。
+
+
+- **重要细节纠偏**：Chapter 8原文将“训练指南知识”与“实践”描述为相互促进，并另行强调实践需要清晰及时的反馈；旧卡将“训练与实践交互”扩大写成“训练与实践、反馈存在交互”，概念越界。现已拆开表述。
+- **后续证据限制**：Chang et al. (2016)报告训练和目标练习对准确性各有贡献，但研究未发现跨年度稳定的训练×练习交互。卡片现明确标注：书中Chapter 8的交互描述属于原著当时报告，不能外推成后续研究均复现的普遍规律。
