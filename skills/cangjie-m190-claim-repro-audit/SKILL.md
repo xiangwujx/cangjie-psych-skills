@@ -108,6 +108,7 @@ related_skills: [cangjie-m190-intuition-credibility-test, cangjie-m190-outside-v
 - composes-with: `cangjie-m190-outside-view-preflight`（存疑后改走基率与试探）
 - contrasts-with: `cangjie-m190-substitution-question-card`（案头审计 vs 当场自省）
 - contrasts-with: `cangjie-m190-two-selves-ledger`（标强度 vs 用透镜）
+- composes-with: `cangjie-m190-heuristic-bias-scan`（复现性核查需识别启发式与测量偏差对结果的影响）
 
 ## 审计信息
 
