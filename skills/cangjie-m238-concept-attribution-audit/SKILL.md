@@ -14,7 +14,7 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 ## R — 原文 (Reading)
 
-> **安静自我（quiet ego）**：概念的早期系统阐述可追溯至Bauer与Wayment主编的2008年APA文集，其中第1章“The Psychology of Quieting the Ego”由两人合著（pp. 7–19）；四特征及Quiet Ego Scale的操作化来自 **Wayment、Bauer与Sylaska（2015）**，包括超脱觉察、包容性认同、观点采择与成长心态。现有解析稿将Kaufman书中的讨论定位于Chapter 5 “Love”，但英文原著具体页码与小节标题尚待直接核验。Kaufman在本书中属于转介与整合应用，不应列为概念原创者。
+> **安静自我（quiet ego）**：概念的早期系统阐述可追溯至Bauer与Wayment主编的2008年APA文集，其中第1章“The Psychology of Quieting the Ego”由两人合著（pp. 7–19）；四特征及量表操作化见Wayment、Bauer与Sylaska（2015）。Wayment与Bauer后续综述／章节进一步说明quiet ego的四个特征及其“平衡与成长”核心（作者个人公开稿：https://scottbarrykaufman.com/wp-content/uploads/2017/11/WaymentBauer_2017.pdf）。现有解析线索将Kaufman书中的讨论定位于Chapter 5 “Love”，但英文原著具体页码与小节标题尚待合法原文直接核验。Kaufman在本书中属于转介与整合应用，不应列为概念原创者。
 >
 > **心理熵（psychological entropy）**：旧审计称本书未出现该术语，判断错误。现有目录/解析线索将“Psychological Entropy”定位于Chapter 1 “Safety”；Kaufman在Sean Carroll访谈中也直接讨论该概念，并将其与对未知的强烈恐惧联系起来。访谈可证明作者本人确实讨论该概念，但不能替代书内逐页核验；精确页码仍待核。EMU框架中对psychological entropy的理论化与明确界定见 Hirsh, Mar & Peterson（2012）；Kaufman在本书中转介、概述和应用相关框架，不能写成他原创，也不能写成未出现。
 >
