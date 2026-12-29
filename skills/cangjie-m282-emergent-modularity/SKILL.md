@@ -126,8 +126,8 @@ Johnson第2版第10章以交互式特异化为核心主题，第11章将其置�
 
 ## 相关 skills
 
-- elaborates: cangjie-m282-interactive-specialization
-- clarified-by: cangjie-m282-innate-constraint-not-blueprint
+- elaborated-by: cangjie-m282-interactive-specialization（交互式特异化理论解释功能专门化如何在发展过程中涌现）
+- clarified-by: cangjie-m282-innate-constraint-not-blueprint（先天约束边界防止把涌现模块误读为任意塑造或固定蓝图）
 - related-to: cangjie-m282-pruning-window
 - contrasts-with: cangjie-m282-atypical-developmental-trajectory
 
