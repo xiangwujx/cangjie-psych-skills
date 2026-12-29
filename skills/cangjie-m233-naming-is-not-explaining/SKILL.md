@@ -44,7 +44,9 @@ related_skills: [cangjie-m233-prestige-effect-check, cangjie-m233-social-field-r
 
 ---
 
-## A1 — 原著理论与方法化加工 (Source & Method Development)
+## A1 — 书中的应用 (Past Application)
+
+### 原著理论与方法化加工 (Source & Method Development)
 
 ### 原始依据：Asch（1952）对描述性解释的批评
 - **文本**：*Social Psychology*（1952），第16章 “Group Forces in the Modification and Distortion of Judgments”, pp.450–501。
@@ -102,7 +104,9 @@ related_skills: [cangjie-m233-prestige-effect-check, cangjie-m233-social-field-r
 
 形成一份解释审查表：原始解释、输入条件、转换机制、输出结果、反例条件、竞争解释，以及当前应归类为「机制解释／描述／命名」的判断。
 
-## B — 边界与应用风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与应用风险
 
 ### 不要在以下情况使用此 skill
 
