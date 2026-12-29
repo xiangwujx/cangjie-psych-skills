@@ -106,6 +106,7 @@ related_skills: [cangjie-m206-evolutionary-just-so-story-guard, cangjie-m206-mis
 - audited-by: `cangjie-m206-evolutionary-just-so-story-guard`（单层归因、稻草人与自然化检查）
 - contrasts-with: `cangjie-m206-mismatch-reformat`（约束外推 vs 改造呈现）
 - composes-with: `cangjie-m206-task-analysis-five-steps`（把文化形式提示转成可检验假设时才交棒）
+- composes-with: `cangjie-m206-social-contract-audit`（文化生成机制需与社会契约和制度稳定机制对照）
 
 ## 审计信息
 
