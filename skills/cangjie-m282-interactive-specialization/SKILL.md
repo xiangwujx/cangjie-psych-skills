@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-three-views-triage, cangjie-m282-innate-constraint
 
 # 交互式特异化：功能专门化如何在发展中形成
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 英文第2版第10章以Interactive Specialization为章题，第1章将其置于人类功能性脑发展的理论视角中，第11章讨论整合的发展认知神经科学。出版社公开的第2版第1章样章明确区分成熟取向、交互式特异化和技能学习取向，并将交互式特异化描述为皮层区域之间的相互作用和组织过程。
 
@@ -40,7 +42,9 @@ Johnson在其2000年论文“Functional Brain Development in Infants: Elements o
 
 研究功能专门化必须追踪发展过程、区域间互动、任务响应和行为结果，而不只比较成熟成人的最终状态。
 
-## A1 — 原著与作者原始理论中的应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著与作者原始理论中的应用 (Past Application)
 
 ### 案例 1：婴儿功能性脑发展框架（Johnson, 2000）
 
