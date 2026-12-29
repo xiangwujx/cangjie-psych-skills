@@ -76,6 +76,9 @@ related_skills: [cangjie-m268-three-anxieties-locate, cangjie-m268-triple-depend
 
 ---
 
+### 跨书方法分工
+- 与跨书M254 `signal-not-weakness` 的区别：本卡讨论焦虑信号与防御的心理时序；M254讨论依恋关系中的checking back行为及安全基地回应。焦虑体验不能直接等同于依恋回望行为，依恋确认也不能据此推断信号焦虑机制。
+
 ## E — 可执行步骤 (Execution)
 
 1. **记事件**：一次焦虑的具体时点。
