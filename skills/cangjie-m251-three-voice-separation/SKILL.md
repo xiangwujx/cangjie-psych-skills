@@ -121,8 +121,8 @@ related_skills: [cangjie-m251-element-layering-condition-vs-symptom, cangjie-m25
 
 ## 相关 skills
 
-- composes-with: `cangjie-m251-element-layering-condition-vs-symptom`（要素分层）
-- composes-with: `cangjie-m251-attention-budget-three-accounts`（注意力账）
+- related-to: `cangjie-m251-element-layering-condition-vs-symptom`（两者均做层次区分，但对象分别为心流条件／征候与研究／理论／劝喻声音；仅概念邻接，不构成同一操作流程）
+- related-to: `cangjie-m251-attention-budget-three-accounts`（两者都涉及注意力，但前者区分文本声音，后者核算注意力资源；仅概念邻接，不构成步骤组合）
 - composes-with: `cangjie-m251-flow-capture-by-platforms`（外部收编）
 
 ## 审计信息
