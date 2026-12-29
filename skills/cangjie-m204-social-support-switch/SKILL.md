@@ -111,6 +111,7 @@ related_skills: [cangjie-m204-five-condition-disconfirmation-check, cangjie-m204
 - contrasts-with: `cangjie-m204-reinterpretation-proselytizing-loop`（电源／分岔 vs 回路驱动力）
 - composes-with: `cangjie-m204-five-step-disconfirmation-audit`（对应步骤 5 开关判定）
 - audited-by: `cangjie-m204-conditional-claim-crucial-case`（审计「在场则加固」外推为通则的风险）
+- related-to: `cangjie-m204-precommit-falsification-exit`（事前退出条件可降低群体支持转为信念加固的风险）
 
 ## 审计信息
 
