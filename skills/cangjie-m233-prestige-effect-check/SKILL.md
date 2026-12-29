@@ -41,7 +41,9 @@ related_skills: [cangjie-m233-central-trait-recheck, cangjie-m233-naming-is-not-
 
 ---
 
-## A1 — 原始理论与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原始理论与应用定位 (Source & Application)
 
 ### 原始理论：Asch（1948）对声望与判断的再解释
 - **文本**：Asch, “The Doctrine of Suggestion, Prestige and Imitation in Social Psychology”, *Psychological Review*, 55(5), 250–276, DOI: 10.1037/h0057270。本轮未取得论文全文，以下对其解释的概括由可核验的学术史资料辅助确认。
@@ -101,7 +103,9 @@ related_skills: [cangjie-m233-central-trait-recheck, cangjie-m233-naming-is-not-
 
 形成一份来源审查记录：原始语义理解、去标识化后的事实命题评价、来源资质与利益关系、语义变化说明、评价差异及最终采纳决定。
 
-## B — 边界与应用风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与应用风险
 
 ### 不要在以下情况使用此 skill
 
