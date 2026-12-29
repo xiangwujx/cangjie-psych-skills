@@ -5,7 +5,7 @@ description: |
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 11, pp.149–152; Chapter 12 “Strain and Disobedience,” pp.153–164
 tags: [design, organization, safety, dissent, institution]
-related_skills: [cangjie-m235-peer-dissent-lever, cangjie-m235-slippery-slope-breakpoint, cangjie-m235-agentic-state-audit, cangjie-m233-meeting-dissent-design]
+related_skills: [cangjie-m235-peer-dissent-lever, cangjie-m235-slippery-slope-breakpoint, cangjie-m235-agentic-state-audit]
 ---
 
 # 退出通道：让"停"变成可选动作
