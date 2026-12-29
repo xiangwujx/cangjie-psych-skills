@@ -64,8 +64,8 @@ VIA分类的功能是提供共同词汇，帮助研究和实践者识别优势�
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
-- 与 `cangjie-m279-job-career-calling-work-recrafting` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
+- 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：三种生活路径卡区分愉悦、优势投入和意义贡献；本卡提供优势分类及其行为识别依据。
+- 与 `cangjie-m279-job-career-calling-work-recrafting` 的区别：工作重构卡把优势应用到岗位和职业任务；本卡先识别候选优势，不直接替代工作设计。
 
 ## E — 可执行步骤 (Execution)
 
