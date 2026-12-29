@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-awfulizing-three-questions, cangjie-m272-four-pair
 
 # "受不了"是判断，不是事实
 
-## R — 原著理论与训练工具边界（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论与训练工具边界（章节级转述；页码待核）
 
 原著 **Chapter 3: Theory** 讨论低挫折耐受（low frustration tolerance, LFT）作为非理性信念模式之一；**Chapter 4: The Therapy Process** 讨论如何通过认知、情绪和行为方法改变相关反应。核心是将“我不能忍受”与“我非常不喜欢但仍能应对”区分开来。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m272-awfulizing-three-questions, cangjie-m272-four-pair
 
 ---
 
-## A1 — 训练示例（自建练习，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 训练示例（自建练习，非原著案例）
 
 ### 示例：等待回复时出现强烈不适
 - **识别信念**：“对方必须马上回复，否则我受不了。”
