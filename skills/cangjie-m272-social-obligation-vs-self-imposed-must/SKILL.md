@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-three-kinds-of-musts, cangjie-m272-rational-word-a
 
 # 有些"应该"是义务，有些是自己加的码
 
-## R — 原著理论与文化批判边界（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论与文化批判边界（章节级转述；页码待核）
 
 原著 **Chapter 3: Theory** 讨论绝对化要求及其与情绪困扰的关系。将“社会义务”与“个人额外加码”区分，是本卡引入的文化与伦理审查视角，不是已核实的原著正式分类。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m272-three-kinds-of-musts, cangjie-m272-rational-word-a
 
 ---
 
-## A1 — 文化情境示例（后设分析，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 文化情境示例（后设分析，非原著案例）
 
 ### 示例：家庭赡养与“必须让所有人满意”
 - **责任**：对长辈承担的合理照料责任，需要结合家庭成员能力与现实条件讨论。
