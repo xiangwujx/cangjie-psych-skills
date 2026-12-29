@@ -3,7 +3,7 @@ name: cangjie-m236-dyscalculia-triage
 description: |
   当学生持续出现数量理解、数词映射或算术学习困难时使用：先区分近似数量感、精确数词理解、符号映射、算术事实提取和执行过程，再决定是否需要专业评估。Dehaene第二版序言提到有数学困难风险的儿童可从简单游戏和软件中受益，但本书没有给出“5%患病率”或临床诊断量表；Mr. N是脑损伤后的获得性失算，不等于发展性计算障碍。适用于教育初筛与转介准备；不用于医学诊断。英文触发：dyscalculia / mathematical learning difficulties / acquired acalculia.
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
-source_chapter: Preface to the Second Edition, pp.ix–x; Chapter 7 “Losing Number Sense,” pp.161–190; Chapter 10 “The Number Sense, Fifteen Years Later,” pp.237–278
+source_chapter: Preface to the Second Edition, pp.ix–x; Chapter 7 “Losing Number Sense,” pp.161–190; Chapter 10 “The Number Sense, Fifteen Years Later,” pp.237–278 (updated educational context; not a clinical prevalence estimate)
 tags: [dyscalculia, diagnosis, learning, education, referral]
 related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-subitizing-counting-triage, cangjie-m236-intuition-before-symbol-order]
 ---
