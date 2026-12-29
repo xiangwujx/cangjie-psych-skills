@@ -115,6 +115,7 @@ related_skills: [cangjie-m205-dissonance-magnitude-estimate, cangjie-m205-reduct
 - composes-with: `cangjie-m205-dissonance-magnitude-estimate`（步骤 2 的展开模块）
 - composes-with: `cangjie-m205-reduction-path-triage`（步骤 3 的展开模块）
 - composes-with: `cangjie-m205-triple-lock-unlock`（步骤 4、5 的展开模块）
+- composes-with: `cangjie-m205-consequence-inference-audit`（五步工作流中需单独核查后果推断）
 
 ## 审计信息
 
