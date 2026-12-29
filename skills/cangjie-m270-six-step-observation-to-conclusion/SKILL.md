@@ -10,7 +10,9 @@ related_skills: [cangjie-m270-failure-locates-structure, cangjie-m270-capability
 
 # 看到不等于证明：中间隔五步
 
-## R — 蒸馏者自建的证据审查流程
+## R — 原文 (Reading)
+
+**本节来源说明：** 蒸馏者自建的证据审查流程
 
 本卡“观察—结论六步”是蒸馏者为防止从单次行为直接跳到认知结构判断而建立的证据审查流程，不是皮亚杰原著中现成的六步方法。
 
@@ -37,7 +39,9 @@ related_skills: [cangjie-m270-failure-locates-structure, cangjie-m270-capability
 
 ---
 
-## A1 — 本工具的使用示例（非皮亚杰原著流程）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 本工具的使用示例（非皮亚杰原著流程）
 
 ### 示例：分析儿童未寻找被遮挡的物体
 - **记录**：任务条件、儿童行为、提示及反应过程。
