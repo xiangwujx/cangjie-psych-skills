@@ -79,6 +79,8 @@ Lieberman在第八章“Trojan Horse Selves”讨论自我与社会环境之间�
 - cangjie-m281-social-three-adaptations：提供连接、心智解读和协调的总框架。
 - cangjie-m281-social-self-control-panoptic：聚焦被观察感、规范监督和自我控制。
 - cangjie-m281-mentalizing-recursive-inference：聚焦个体如何推断他人信念与意图。
+- cangjie-m201-five-step-intergroup-analysis：从群体范畴、比较维度、边界条件和干预层面分析现实群际摩擦；本卡则聚焦群体价值如何进入个体自我概念。若问题涉及弱势群体成员的离开、留任或集体抗争策略，再转 M201 `permeability-legitimacy-strategy-map`。
+- cangjie-m232-conformity-dual-motive：区分信息性影响与规范性影响，并识别公开顺从；本卡进一步检查影响是否进入私人态度与长期自我概念。公开一致不能证明身份内化。
 
 ## E — 可执行步骤 (Execution)
 
@@ -145,6 +147,8 @@ Lieberman在第八章“Trojan Horse Selves”讨论自我与社会环境之间�
 - composes-with: cangjie-m281-social-three-adaptations
 - composes-with: cangjie-m281-social-self-control-panoptic
 - composes-with: cangjie-m281-mentalizing-recursive-inference
+- composes-with: cangjie-m201-five-step-intergroup-analysis（群体层面的范畴与比较结构）
+- composes-with: cangjie-m232-conformity-dual-motive（信息性／规范性影响与公开顺从）
 
 ## 审计信息
 
