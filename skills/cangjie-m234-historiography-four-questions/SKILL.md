@@ -2,7 +2,7 @@
 name: cangjie-m234-historiography-four-questions
 description: |
   当你要评估一部学科史、综述或行业演进叙事时使用：本卡整合四组史学取舍进行审查——①现时主义／历史语境化②内史／外史③大人物／时代条件④连续发展／革命断裂。四轴是蒸馏者综合，不是Leahey原著明列的统一模型；每一轴都必须附文本证据。适用于学科史、教材、综述和自己的历史写作；不适用于短评和简短科普。英文触发：historiography audit / presentism / internalism and externalism.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
 source_chapter: Chapter 1, “The Nature of Scientific Change” and “Understanding History,” pp.14–23; four-axis scheme is a distiller synthesis
 tags: [historiography, reading, evaluation, textbook, method]
 related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-attribution-matrix, cangjie-m234-teleology-backdraft-guard]
@@ -118,7 +118,7 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-attribution-
 
 ## 审计信息
 
-- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2013（英文原版）。
+- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2012, ISBN 9780132438490（英文原版）；2013年西班牙语版为授权译本。
 - **本轮正文核验范围**：章节标题与页码以英文第7版为基准；具体段落定位使用同版授权西班牙语译本辅助核对。当前未取得英文原版全书正文，因此不宣称完成英文原文逐页核验。
 - **来源归属规则**：原著明确论述与本Skill的蒸馏者操作化已分开标注；本卡步骤和应用案例不得反向归为Leahey原文流程。
 - **原蒸馏来源记录**：此前记录为《心理学史》SY.md；本轮未独立回读该源文件，故不以其内部章节编号作为原著定位。
