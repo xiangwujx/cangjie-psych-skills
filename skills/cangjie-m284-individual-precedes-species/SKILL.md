@@ -152,7 +152,7 @@ Maturana与Varela的理论把单个生命统一体作为自创生组织的实现
 
 - composes-with: cangjie-m284-reproduction-copy-triad（繁殖与复制）
 - audited-by: cangjie-m284-is-ought-individual（事实到规范的推论审查）
-- contrasts-with: cangjie-m284-cognitive-domain-two-sides（系统层级与观察者描述域）
+- related-to: cangjie-m284-cognitive-domain-two-sides（系统层级与观察者描述域）
 - composes-with: cangjie-m284-history-cannot-explain（历史与机制解释）
 
 ## 审计信息
