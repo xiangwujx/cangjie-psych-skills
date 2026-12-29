@@ -78,6 +78,9 @@ related_skills: [cangjie-m267-four-way-dream-work-dismantle, cangjie-m267-body-f
 
 ---
 
+### 跨书方法分工
+- 与跨书M266 `manifest-vs-latent-two-layer-text` 的区别：本卡是《精神分析引论》中的记录与假设管理工具，要求显层逐字记录、隐层并列多种可能并保持不确定；M266依据《梦的解析》，分析显梦与潜在思想之间的改写关系。需要防止访谈者把解释写成事实时用本卡；研究梦的显隐内容理论时用M266。两栏笔记只管理假设，不证明右栏任何解释为真。
+
 ## E — 可执行步骤 (Execution)
 
 1. **建两栏**：左显右隐。
