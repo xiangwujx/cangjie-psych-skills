@@ -102,6 +102,7 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 - composes-with: `cangjie-m242-selection-effect-audit`（样本审计）
 
 ## 审计信息
+- **蒸馏/审计时间**：2026-12-29
 - **原著核验**：Chapter 5 "Supersmart?" 的“Outside First”先查基准率再用个案细节调整；Appendix Commandment 3要求对看似独特的事件也寻找比较类。
 - **实质纠偏**：旧版把“真正新事物无参照类”列为直接失效条件；现改为寻找最近似比较类，同时标注低可比性、扩大不确定区间，禁止硬造参照类。
 - **证据边界**：外部视角是初始锚点，不替代内部证据。
