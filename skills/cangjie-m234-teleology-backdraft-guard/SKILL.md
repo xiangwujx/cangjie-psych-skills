@@ -2,7 +2,7 @@
 name: cangjie-m234-teleology-backdraft-guard
 description: |
   当你把长时段历史、项目或个人发展写成“一步一步走到今天”时使用：检查是否把后来的结果倒写成早期阶段的存在目的；区分真实条件、当事人事先目标与事后赋予的意义。该程序是本Skill对Leahey历史观的批判性应用，不是作者自述的固定方法。适用于学科史、企业史、项目复盘和个人成长叙事；不适用于否认真实的条件积累或事先明确的目标。英文触发：teleological narrative / hindsight in history.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
 source_chapter: Preface to 7th edition, p.XIV; Chapter 1, “The History of Science,” pp.20–22; applied critique of the book’s long-range narrative
 tags: [teleology, hindsight, narrative, history, writing]
 related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-anachronism-check, cangjie-m234-falsifiable-history-claim]
@@ -120,7 +120,7 @@ Leahey强调历史可能采取不同路径，并以现代化作为理解前现�
 
 ## 审计信息
 
-- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2013（英文原版）。
+- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2012, ISBN 9780132438490（英文原版）；2013年西班牙语版为授权译本。
 - **本轮正文核验范围**：章节标题与页码以英文第7版为基准；具体段落定位使用同版授权西班牙语译本辅助核对。当前未取得英文原版全书正文，因此不宣称完成英文原文逐页核验。
 - **来源归属规则**：原著明确论述与本Skill的蒸馏者操作化已分开标注；本卡步骤和应用案例不得反向归为Leahey原文流程。
 - **原蒸馏来源记录**：此前记录为《心理学史》SY.md；本轮未独立回读该源文件，故不以其内部章节编号作为原著定位。
