@@ -3,7 +3,7 @@ name: cangjie-m233-lab-to-life-guard
 description: |
   当有人用「心理学实验证明」来解释日常生活——「研究表明人会从众，所以开会没人反对很正常」「实验室证实人会服从权威」——时使用：做外推审查——看任务与人日常生活的距离、样本与时代、以及结论后来是否被重复出来；阿希的线段判断任务答案绝对明确、群体是陌生人临时组合，而日常判断涉利害、长期关系与模糊议题，两者不是一回事；从众率还会随时代与文化显著变化（Perrin 与 Spencer 的英国重复、Bond 与 Smith 的跨文化元分析）。语言信号：「科学实验都证明了」「研究显示人都这样」「这是人性」「人家几十年前就做了实验」。适用于引用经典实验前的自查、评估「某研究说」类论断、设计与解读内部实验、判断人群行为；不适用于结论已被多国多代重复且效应量明确的成熟发现（那时可直接使用），也不能因此否定一切实验研究的价值。英文触发：ecological validity / replication boundary。
 source_book: 《社会心理学》 所罗门·E.阿希（1952）
-source_chapter: 第 7 节批评 1、2；第 5 节最脆弱一环
+source_chapter: 原始研究Asch从众实验；后续外推与文化差异证据：Perrin & Spencer (1980)；Bond & Smith (1996)
 tags: [validity, replication, experiment, evidence, culture]
 related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-naming-is-not-explaining, cangjie-m233-group-not-sum]
 ---
@@ -12,13 +12,13 @@ related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-namin
 
 ## R — 原文 (Reading)
 
-> 最脆弱一环：从「线段判断的顺从」推到「日常社会行为中的从众」。前者任务无意义、答案绝对明确、群体为陌生人临时组合；后者涉及真实利害、长期关系与模糊议题。（第 5 节）
+> Asch线段判断实验属于受控的、答案明确的知觉任务；将其结果外推到长期关系、真实利害与模糊议题，需要额外论证，不能直接视为日常行为定律。
 >
-> Perrin 与 Spencer 于 1980 年代在英国重复该实验，未获得 1950 年代美国样本那样的顺从率；Bond 与 Smith 的跨文化元分析显示集体主义文化下顺从率更高。（第 7 节批评 2）
+> Perrin与Spencer（1980）报告其英国重复研究未获得与早期美国研究相同的效应模式；Bond与Smith（1996）的跨文化元分析检视了文化背景对从众研究结果的调节。两项工作属于后续研究，不是阿希本人在原始实验中的发现。
 >
-> 伦理：从众实验使用 confederates 与欺骗，按现代伦理标准不可直接复制。（第 7 节批评 5）
+> 现代研究复现与伦理评估应分别处理：实验程序涉及欺骗或隐瞒时，须按当代伦理规范审查；这不自动使历史结果失效。
 
-— 第 5、7 节
+— 后续证据：Perrin & Spencer (1980), British Journal of Social and Clinical Psychology, 19, 1–11；Bond & Smith (1996), Psychological Bulletin, 119(1), 111–137
 
 ---
 
@@ -137,6 +137,6 @@ related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-namin
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第 5 节最脆弱一环、谬误清单；第 7 节批评 1、2、5；第 3 节「存疑」项含 Perrin 与 Spencer、Bond 与 Smith）／V2 ✓（可外推至引用自查、方案论证、内部实验设计、科普辨别）／V3 ✓（「三道关卡分级使用」，与「研究证明就是定论」的习惯相反）
+- **三重验证**：V1 ✓（Asch原始实验与Perrin & Spencer 1980、Bond & Smith 1996后续研究分层标注；后续研究不再误记为阿希原著自我批评）／V2 ✓（可外推至引用自查、方案论证、内部实验设计、科普辨别）／V3 ✓（「三道关卡分级使用」，与「研究证明就是定论」的习惯相反）
 - **来源文件**：所罗门·阿希《社会心理学》LY.md
 - **蒸馏时间**：2026-12-23
