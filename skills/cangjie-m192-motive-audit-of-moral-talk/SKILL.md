@@ -5,7 +5,7 @@ description: |
 source_book: 《道德的起源：一种进化论解释》 丹尼斯·L·克雷布斯
 source_chapter: 第4节「认知迁移建构」·模型五「道德话语的动机审计」；第3节 3.2 论点 5；第3节 3.3 核心概念表「道德推理」行；第4节 4.3 场景一
 tags: [motive-audit, moral-discourse, self-justification, moral-reasoning, accountability]
-related_skills: [cangjie-m192-function-over-content-definition, cangjie-m192-provisional-reason-dominance, cangjie-m192-function-to-duty-boundary-audit, cangjie-m192-five-step-evolution-audit]
+related_skills: [cangjie-m192-function-over-content-definition, cangjie-m192-provisional-reason-dominance, cangjie-m192-function-to-duty-boundary-audit, cangjie-m192-five-step-evolution-audit, cangjie-m192-situation-function-stage-reframe]
 ---
 
 # 道德话语动机审计：别问「他说得对不对」，先问「这番话在替谁办事」
