@@ -2,8 +2,8 @@
 name: cangjie-m237-evidence-layer-tagging
 description: |
   当你读一篇科普、一份研究综述或一个"科学共识"说法，想分清哪些能直接引用、哪些只是假设、哪些是外推时使用：给每条主张贴三色标签——M（多方法收敛，可当工作知识）／H（竞争中的假设，可用于设计比较）／E（教育、政策或文化外推，须另找行为与实施证据）；重读时专门检查 H 与 E 有没有被传播成 M。语言信号：「研究证明」「科学共识是」「这是学界公认」「书上就这么说的」。适用于读神经科学与教育学文献、评审引用科学的方案、写综述与汇报、识别"科学感"话术；不适用于无需引用的日常讨论，也不能因为标了 H 就否定该假设的价值——标注是为了分层使用，不是为了全盘否定。英文触发：M/H/E tagging / evidence layering。
-source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
-source_chapter: 第 5.2 节论证强弱分层；第 5.3 节标记法
+source_book: Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 978-0-670-02110-9
+source_chapter: Chapters 2–3, pp.53–170; Chapter 5, pp.195–234; Chapter 8, pp.301–322; Conclusion, p.323 onward; M/H/E/P labels are the distiller’s framework, not an original section
 tags: [evidence, reading, critique, method, research]
 related_skills: [cangjie-m237-brain-to-classroom-bridge, cangjie-m237-necessary-not-sufficient-node, cangjie-m237-intervention-three-layer-test]
 ---
