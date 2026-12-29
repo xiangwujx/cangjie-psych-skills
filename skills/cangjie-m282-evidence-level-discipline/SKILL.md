@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-cross-level-transfer, cangjie-m282-premise-audit-b
 
 # 证据纪律：来源身份、研究设计与结论权限
 
-## R — 方法依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 方法依据 (Reading)
 
 发展认知神经科学教材通常综合原始实验、综述、理论模型和作者解释。引用时必须分清：作者在目标版次中的直接主张、作者转述的原始研究、出版后出现的外部研究、其他学者的理论，以及蒸馏者自行建立的应用工具。
 
@@ -51,7 +53,9 @@ related_skills: [cangjie-m282-cross-level-transfer, cangjie-m282-premise-audit-b
 
 每个教材主张至少记录作者、书名、版次、年份、章节或页码。若只核对目录和节选，应明确证据范围，不将章节主题核验表述为全文逐页核验。
 
-## A1 — 应用示例 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 应用示例 (Past Application)
 
 ### 案例：教材中的敏感期主张
 
