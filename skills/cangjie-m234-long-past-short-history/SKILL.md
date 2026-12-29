@@ -1,7 +1,7 @@
 ---
 name: cangjie-m234-long-past-short-history
 description: |
-  当有人问某学科何时真正成立，或你要判断一个领域的历史深度时使用：区分问题与思想的长期积累、可重复方法与专业建制的形成，以及两者如何接合。该双时间尺度模型是本Skill对Leahey第7版全书结构的综合，不是作者明列的普遍发展定律。适用于学科史、行业成熟度判断和综述开篇；不适用于把相似词语直接当作同一研究对象。英文触发：long past / short history / professionalization.
+  当有人问某学科何时真正成立，或你要判断一个领域的历史深度时使用：区分问题与思想的长期积累、可重复方法与专业建制的形成，以及两者如何接合。该双时间尺度模型是本Skill对Leahey第7版全书结构的综合，不是作者明列的普遍发展定律。适用于学科史、行业成熟度判断和综述开篇；不适用于把相似词语直接当作同一研究对象。语言信号：「学科史如何写」「内史与外史」「学科什么时候成立」「问题积累与专业建制」；英文触发：long past / short history / professionalization.
 source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
 source_chapter: Preface to 7th edition, p.XIV; Introductory Essay, pp.1–6; Chapter 1, pp.8–31; Chapters 2–8, pp.35–234
 tags: [discipline, history, maturity, model, judgment]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m234-concept-drift-trace, cangjie-m234-teleology-backdr
 
 # 漫长的过去，短暂的历史
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Leahey在第7版序言中指出，心理学史不应只从专业化时期写起，还应纳入人类进化形成的心理适应背景；他将心理学专业化置于约1900年前后的历史脉络中（第7版序言，p.XIV）。
 >
@@ -42,7 +44,9 @@ related_skills: [cangjie-m234-concept-drift-trace, cangjie-m234-teleology-backdr
 
 ---
 
-## A1 — 原著结构与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著结构与应用定位 (Source & Application)
 
 ### 原著结构：专业化之前的深历史
 - **文本位置**：第7版序言，p.XIV；第2章，pp.35–36。
@@ -101,7 +105,9 @@ related_skills: [cangjie-m234-concept-drift-trace, cangjie-m234-teleology-backdr
 
 形成一份学科时间结构图：长期问题积累、方法与专业建制形成、两者接合条件、关键史料，以及模型不适用的边界。
 
-## B — 边界与失效风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与失效风险
 
 ### 不要在以下情况使用此 skill
 - 用它证明某领域“历史悠久所以更权威”。
