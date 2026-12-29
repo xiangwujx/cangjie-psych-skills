@@ -2,11 +2,13 @@
 name: cangjie-m238-healthy-vs-unhealthy-transcendence
 description: |
   当有人（或你自己）在追求高峰体验、灵性成长、超越小我、投身宏大事业，而你需要判断这是"整合"还是"防御"时使用：看四个分水岭——①是否更宽容还是更排斥（把不信者视为低级）②是否更能承担日常还是逃离日常③是否更需要被见证（越修越需要崇拜）④是否越修越依赖某个人或某套体验（成瘾性追求）。整合型超越扩大关系与责任，防御型超越收缩关系并索取特殊地位。语言信号：「我开悟了你不懂」「只有我们这个圈子是真的」「必须每天打坐／刷高峰体验才活得像人」「为了大事业可以不管家里」。适用于灵性团体与课程甄别、加入组织前的判断、个人修行自查、对亲友状态变化的观察；不适用于把一切宗教与修行实践当病理，也不能仅凭外人观感给人贴"灵性自恋"的标签——须看长期行为与关系后果。英文触发：healthy vs unhealthy transcendence。
-source_book: 《自我超越》 斯科特·巴里·考夫曼
-source_chapter: 第十章 10.2（健康/不健康超越）；第八章 8.2 第 3 问；第十一章
+source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
+source_chapter: "Chapter 7 “Peak Experiences”; Chapter 8 “Theory Z”; author’s official excerpt “The Sailboat Metaphor”. The four-part screening heuristic is an analyst extension, not an author-provided clinical instrument."
 tags: [transcendence, spirituality, discernment, risk, ethics]
 related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-love-vs-belonging-cut, cangjie-m238-byproduct-relocation]
 ---
+
+> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
 
 # 整合还是逃亡：超越的四个分水岭
 
@@ -93,13 +95,13 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-love-vs-belongi
    - 完成标准：三条。
 2. **过四分水岭**：对异己／对日常／对被看见／对体验。
    - 完成标准：四格各填一句。
-3. **查关系净变化**：三年内亲近的人数量与深度。
-   - 完成标准：一句判断。
+3. **查关系变化**：观察一段时间内关系质量、互惠性、边界和异议空间的变化；不以亲近人数作为指标。
+   - 完成标准：一条趋势判断及具体行为例子。
 4. **查责任净变化**：承担的事务增减。
    - 完成标准：一句。
 5. **做可停性测试**：设想停一个月，会发生什么？
    - 完成标准：一句预测。
-6. **给结论与建议**：整合型继续；防御型列三项具体应对（减少投入、拉回日常责任、引入外部视角）。
+6. **给暂定判断与建议**：只描述目前更接近“关系／责任扩展”还是“关系收缩／特殊地位索取”，不把启发式结果当人格诊断；必要时提出减少依赖、恢复日常责任、引入独立外部视角等选项。
    - 判停条件：出现经济控制、隔离亲友、健康受损 → 立即按高风险处理，寻求外部支持，不自行"劝醒"；发现自己正在给他人判病 → 停，改为只描述行为与后果。
 
 ---
