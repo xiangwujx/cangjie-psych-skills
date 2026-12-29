@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-job-career-calling-work-recrafting, cangjie-m279-l
 
 【转述·推断】本书区分pleasant life、good life与meaningful life：愉悦生活重视积极情绪，良好生活重视标志性优势的运用，有意义生活则把优势用于超越自我的事业或对象。三者共同构成full life。
 
-— 原著锚点：Chapter 1 的 pleasant/good/meaningful life 预告；Chapter 13 Reprise；Chapter 14 Meaning and Purpose。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：Chapter 1 的 pleasant/good/meaningful life 预告；Chapter 13 Reprise；Chapter 14 Meaning and Purpose。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
