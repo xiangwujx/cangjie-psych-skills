@@ -5,7 +5,7 @@ description: |
 source_book: 《当预言失败时》 利昂·费斯廷格、亨利·里肯、斯坦利·沙赫特
 source_chapter: 第3节「认知迁移建构」·模型 3「社会支持开关模型（作者原有推论）」；第2节「总纲与学术坐标」·核心命题（六句）；第5节「全书框架与论证结构审计」·框架 3 社会验证框架
 tags: [social-support, isolation, cohesion, schism, prediction]
-related_skills: [cangjie-m204-five-condition-disconfirmation-check, cangjie-m204-reinterpretation-proselytizing-loop, cangjie-m204-five-step-disconfirmation-audit, cangjie-m204-precommit-falsification-exit]
+related_skills: [cangjie-m204-five-condition-disconfirmation-check, cangjie-m204-reinterpretation-proselytizing-loop, cangjie-m204-five-step-disconfirmation-audit, cangjie-m204-precommit-falsification-exit, cangjie-m204-conditional-claim-crucial-case]
 ---
 
 # 社会支持开关：聚在一起不一定更坚定，也可能更快分裂
