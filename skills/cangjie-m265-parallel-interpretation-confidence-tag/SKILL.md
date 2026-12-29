@@ -77,6 +77,9 @@ related_skills: [cangjie-m265-mechanism-first-exclusion-gate, cangjie-m265-exit-
 
 ---
 
+### 跨书方法分工
+- 与跨书M267 `confidence-grade-before-interpretation` 的区别：本卡先生成并列的多个候选解释，逐一列支持与反证，防止选择性释义；M267对已经提出的解释逐条评定“可立／存疑／只作假设”，并写明反证条件。解释容易被单一路径锁定时先用本卡扩展候选，再用M267逐条落判；多解并列不能代替判断。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写事件**：一次失误或一段材料。
