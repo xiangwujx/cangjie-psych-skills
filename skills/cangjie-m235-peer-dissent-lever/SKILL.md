@@ -67,7 +67,7 @@ Milgram的Experiment 17使用**两名同伴**先后公开拒绝；不是一个�
 
 - 「大家都这么想但没人说」「我一个人反对没用」「等别人先说」
 - 「说了也白说」
-- 英文：peer dissent / first dissenter
+- 英文：peer rebellion / peer support / collective disobedience
 
 ### 与相邻 skill 的区分
 
