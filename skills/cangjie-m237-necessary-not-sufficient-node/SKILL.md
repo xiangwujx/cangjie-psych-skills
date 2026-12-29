@@ -2,8 +2,8 @@
 name: cangjie-m237-necessary-not-sufficient-node
 description: |
   当有人指着"某个脑区／某个部门／某个岗位被激活／被使用"来证明某功能就在这里、或某流程就该这样设计时使用：把必要与充分分开——受损后功能丧失只能说明该处有**必要贡献**（是接口、通路还是关键节点），不能说明它单独完成全部功能；再补三问：任务对照扣除了什么？其他部分是否也参与？在不同人群与不同任务下它怎么变？语言信号：「这块脑区负责阅读」「这个部门就是管审批的」「系统里这个模块就是干这个的」「它被激活了所以功能在这」。适用于评审"定位式"论断、组织职能梳理、系统模块设计、解读研究结论；不适用于资源极度受限时先抓关键节点（那时够用即可），也不能因此否定定位研究的价值——必要节点仍是干预的着力点。英文触发：necessary but not sufficient / node vs system。
-source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
-source_chapter: Dehaene (2009)第2.3、4.3节及表4-1；外部理论补充：Price & Devlin (2011), “The Interactive Account of Ventral Occipitotemporal Contributions to Reading,” Trends in Cognitive Sciences, 15(6), 246–253, DOI 10.1016/j.tics.2011.04.001
+source_book: Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 978-0-670-02110-9
+source_chapter: Chapter 2 “The Brain’s Letterbox,” pp.53–118, especially pp.61–68; external model: Price & Devlin (2011), Trends in Cognitive Sciences 15(6), 246–253, DOI 10.1016/j.tics.2011.03.004
 tags: [inference, method, organization, brain, critique]
 related_skills: [cangjie-m237-brain-to-classroom-bridge, cangjie-m237-evidence-layer-tagging, cangjie-m237-recycling-not-blank-slate]
 ---
