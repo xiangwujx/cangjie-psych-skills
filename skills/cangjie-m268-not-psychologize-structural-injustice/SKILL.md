@@ -75,6 +75,9 @@ related_skills: [cangjie-m268-triple-dependence-autonomy-audit, cangjie-m268-int
 
 ---
 
+### 跨书方法分工
+- 与跨书M245 `dont-psychologize-real-injustice` 的区别：本卡把事实、权力差距和心理／结构归因分层，强调结构问题与个体心理可以并存但互不取消；M245先做现实核对，检查权利、健康、经济和名誉是否受损，防止把真实不公心理化。发现明显现实伤害时先用M245止住心理化；需要进一步分析权力关系及多层归因时用本卡。两卡高度相邻但各自保留原著理论边界。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写事实**：谁做了什么、规定怎么写。
