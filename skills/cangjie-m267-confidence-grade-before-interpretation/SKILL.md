@@ -74,6 +74,9 @@ related_skills: [cangjie-m267-reverse-analogy-test, cangjie-m267-sample-scope-la
 
 ---
 
+### 跨书方法分工
+- 与跨书M265 `parallel-interpretation-confidence-tag` 的区别：本卡负责给具体解释结论分档并写出反证条件；M265负责生成至少三种候选读法并比较支持与反证。解释来源单一或有选择性释义风险时，先用M265扩展候选，再用本卡分别落判；本卡不能替代候选生成。
+
 ## E — 可执行步骤 (Execution)
 
 1. **列结论**：一句一条。
