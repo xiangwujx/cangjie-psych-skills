@@ -24,7 +24,7 @@ related_skills: [cangjie-m273-cooperation-not-unilateral-yielding, cangjie-m273-
 
 | 条件 | 检验 |
 |---|---|
-| 平等承担 | 任务清单谁在做 |
+| 责任与资源匹配 | 任务、能力与投入如何分配 |
 | 纳入对方 | 你的计划里有他的成长吗 |
 | 解问题 | 上次冲突怎么收场 |
 
