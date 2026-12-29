@@ -8,7 +8,7 @@ tags: [goals, wellbeing, management, reframing, kpi]
 related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-check, cangjie-m238-healthy-vs-unhealthy-transcendence]
 ---
 
-> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
+> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／蒸馏稿内部索引（非原著章节）／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
 
 # 幸福在结果栏，不在目标栏
 
@@ -113,7 +113,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 ### 作者在书中警告的失败模式
 
 - 把幸福当作可直接追求的目标，会导致"越追越远"；书中引马斯洛语说明它是副产品（Chapter 6 “Purpose”）。
-- "全书对毒性积极性的系统性解毒"是分析者评价，非作者自述——不要把它写成作者主张（第三章 3.2 第 3 条）。
+- "全书对毒性积极性的系统性解毒"是分析者评价，非作者自述——不要把它写成作者主张（Chapter 6 “Purpose” 第 3 条）。
 - 作者把自我实现说成 "has selfish connotations"，但全书又要求先有坚固船体，态度并不完全一贯（作者官网“帆船隐喻”节选；原著第8章“Theory Z”相关论述）。
 
 ### 作者的盲点 / 时代局限
@@ -138,6 +138,8 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第四章 4.1 马斯洛引语 B 级逐字；第三章 3.2 第 3 条归属纠偏；第十章 10.1 模型四、六；第八章 8.1 第 3 条；作者官网 A 级 growth 引文）／V2 ✓（可外推至个人状态管理、企业考核设计、育儿期待、社区运营）／V3 ✓（「当目标就躲，当结果就来」，与"设定目标就会改善"的管理常识相反）
-- **来源文件**：斯科特·巴里·考夫曼《自我超越》.md（解析稿，非全文；页码待核）
-- **蒸馏时间**：2026-12-23
+- **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020；简体中文版仅作辅助对照。
+- **本轮可核证据**：幸福副产品引文在原著 Chapter 6 “Purpose”中归于 Maslow；作者官网“ The Sailboat Metaphor”节选支持成长方向与整合论述。
+- **归属边界**：幸福副产品是 Maslow 的引语，Kaufman 在本书中转述；“把幸福移到结果栏”及行为清单、观察期属于本 Skill 的应用设计。
+- **证据限制**：目前未取得英文原著完整可逐页核对文本，页码不作伪精确标注；BPS书评仅作二手引文佐证。
+- **版本说明**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；旧稿中的10.x模型号均为蒸馏稿内部标签，不是作者正式模型。
