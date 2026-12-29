@@ -5,7 +5,7 @@ description: |
 source_book: 《情商：为什么情商比智商更重要》 丹尼尔·戈尔曼
 source_chapter: 第四节「关键核心概念」·第四章「认识自己」；第五节「问题与操作化」·五步闭环①「觉知」⑤「修习」；第八节「认知迁移体系」·模型⑤「情绪命名法」
 tags: [emotional-awareness, self-awareness, affect-labeling, journaling, check-in]
-related_skills: [cangjie-m191-hijack-pause-alert, cangjie-m191-explanatory-style-rewrite, cangjie-m191-relearning-rehearsal-loop, cangjie-m191-eq-claim-audit]
+related_skills: [cangjie-m191-hijack-pause-alert, cangjie-m191-explanatory-style-rewrite, cangjie-m191-relearning-rehearsal-loop, cangjie-m191-eq-claim-audit, cangjie-m191-delay-gratification-ladder, cangjie-m191-dual-channel-empathy]
 ---
 
 # 情绪命名与每日复盘：说不出名字的情绪，管不了
