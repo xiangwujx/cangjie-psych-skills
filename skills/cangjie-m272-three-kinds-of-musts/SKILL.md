@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-find-the-must-sentence, cangjie-m272-four-pairs-em
 
 # 你在要求谁：自己、他人，还是这个世界
 
-## R — 原著理论依据（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（章节级转述；页码待核）
 
 原著 **Chapter 3: Theory** 讨论绝对化要求的不同指向：对自己（必须成功、必须获得认可）、对他人（他人必须按我的期待行事）以及对生活/世界（环境必须顺利、不能出现困难）。**Chapter 4: The Therapy Process** 讨论如何识别并质疑这些要求。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m272-find-the-must-sentence, cangjie-m272-four-pairs-em
 
 ---
 
-## A1 — 迁移示例（构造案例，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 迁移示例（构造案例，非原著案例）
 
 ### 示例：团队形成“必须零失误”的要求
 - **对自己**：我必须完美完成任务，否则我就是无能。
