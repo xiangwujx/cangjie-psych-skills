@@ -1,14 +1,13 @@
 ---
 name: cangjie-m240-analysis-not-education-role-split
 description: |
-  当你在与一个人长期相处（带孩子、带下属、做教练、陪家人）时发现"我又要理解他，又要纠正他"这两件事互相破坏，或当有人主张"陪伴必须带教育""不管就是放纵"时使用：先把两个角色分开——理解者是听与看、不指导不评价不给奖惩；教育者是定规则、给后果、教方法；两者可以在不同时段由同一人承担，但**不能在同一个时段混用**，否则对方会把"被理解"体验为"被评估"，从此不再说真话。语言信号：「我陪他玩，可总忍不住教他」「不管他他就不学」「要么全放手要么全盯着」「我说了不评价，结果还是点评了两句」。适用于亲子与师生关系、带教与管理、咨询与朋友身份的冲突、家庭中"理解者"与"管教者"的分配；不适用于必须立即制止的危险行为（先制止，再谈角色），也不能把"不教育"当放任——分开的是时段与角色，不是责任。英文触发：analysis vs education。
-source_book: 《儿童精神分析》 梅兰妮·克莱因
+  当你在长期关系中既要倾听理解、又要制定规则或提供指导，发现两种任务互相干扰时使用。Klein在1932年文本中讨论的是专业儿童精神分析设置中避免教育性措施；本Skill将其有限迁移为一般沟通建议：可明确区分倾听时段与规则／指导时段，但这不是Klein提出的普遍亲子教育定律。适用于亲子、师生、带教和管理沟通的自我检查；不适用于紧急安全处置，也不能用“角色分离”逃避责任。英文触发：analysis vs education.
 source_chapter: Introduction, pp.18–19（Anna Freud与Klein的儿童分析技术分歧）；Chapter IV, pp.117–119（分析者与父母的职责、教育与分析的区分）
 tags: [roles, boundaries, parenting, management, listening]
 related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-interpretation-validity-guard, cangjie-m240-low-intensity-interpretation]
 ---
 
-# 同一个时段，只能当一种人
+# 分析与教育角色边界：非临床沟通中的时段管理
 
 ## R — 原文 (Reading)
 
