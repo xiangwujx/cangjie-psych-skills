@@ -44,7 +44,9 @@ related_skills: [cangjie-m237-brain-to-classroom-bridge, cangjie-m237-decoding-v
 
 ---
 
-## A1 — 应用迁移 (Application)
+## A1 — 书中的应用 (Past Application)
+
+### 应用迁移 (Application)
 
 ### 案例 1：A/B 两课程（第 4.6 节假设案例）
 - **问题**：两个都加了字母—音素练习，效果如何区分。
