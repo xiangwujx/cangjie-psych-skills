@@ -3235,3 +3235,29 @@ M234《心理学史》10张Skill完成当前范围内的版本、来源归属、
 - 仍需进行十张卡的最终逐卡回读、相邻Skill触发边界复核，以及A1案例来源归属的完整检查；本条不代表M235最终验收通过。
 
 - **M235绑定因素概念再校正**：回读Milgram第11章“Binding Factors”与第12章“Strain and Disobedience”后，确认行动连续性、情境义务、礼貌规范、初始承诺与退出尴尬属于binding factors；焦虑／紧张属于strain信号，不应列为同一类维持因素。已修订agentic-state-audit与just-following-orders-check的R、I、A1／E表述，并将二者分开记录。
+
+
+### M235《服从权威》方法质量与执行验收结论（2026-12-29）
+
+#### 最终复核
+
+对目录登记的10张Skill完成逐卡回读，核对R原著依据、I方法骨架、E执行步骤、完成标准、判停条件、最终交付、B边界、A1来源归属、A2触发及相邻Skill职责。十张卡均具备上述结构与可交付产物；目录内相关Skill目标无悬空引用。
+
+#### 最终修正要点
+
+- 代理状态的四项即时先行条件第二项是「进入权威系统」，自愿进入是本实验中强化承诺的方式，不能替代一般条件。
+- binding factors与strain严格区分：行动连续性、情境义务、礼貌规范、初始承诺、退出尴尬属于维持因素；焦虑／紧张是strain信号，可能推动退出。
+- Remote-Feedback条件在300伏时仍有墙面敲击反馈，315伏后停止回应；不再描述成完全无声无反馈。
+- Experiment 17直接检验的是两名同伴先后反抗，完全服从率10%；不再把单一同伴的效果写成已由原实验验证。
+- Milgram Table 7的总体比例与服从者子样本比例分母不同；Perry等指出的是原表百分比方向遮蔽了信念与服从的关系，不是80.1%与约75%的算术矛盾。
+- 滑坡复盘区分回顾性候选偏离点与未来前置停止标准；单因素变式设计删除任意样本量／不变项门槛；退出通道四问和三领域服从观察均明确为应用框架，不冒充原著量表或普遍定律。
+
+#### 验收结论
+
+**M235方法质量与执行验收通过，可以结束并进入M236。**
+
+通过范围：十张Skill的原著机制归属、方法逻辑、执行步骤、完成标准、判停条件、最终交付、适用边界及主要跨卡触发职责。
+
+证据限制：Perry等（2019 online／2020 issue）对Murata未发表数据的再分析已逐项核对；问卷仍是事后测量，存在回忆、回应偏差与信念构念测量限制。三领域观察框架、个人自查流程、退出通道设计、单因素应用流程均为蒸馏者方法化加工，不能归为Milgram原著提出的正式量表或流程。
+
+主要原著：Milgram, S. (1974). *Obedience to Authority: An Experimental View*. Harper & Row (U.S. first edition)；Tavistock Publications (U.K. first edition)。主要核验章节：第1、2、4、9、11、12、14章。外部再分析：Perry, Brannigan, Wanner & Stam（2019 online／2020 issue）, “Credibility and Incredulity in Milgram’s Obedience Experiments: A Reanalysis of an Unpublished Test”, *Social Psychology Quarterly*, 83(1), 88–106, DOI 10.1177/0190272519861952。
