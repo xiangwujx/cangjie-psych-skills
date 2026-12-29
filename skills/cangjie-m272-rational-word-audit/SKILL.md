@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-anger-suppression-or-action, cangjie-m272-half-lea
 
 # "理性"有三套标准，别混着用
 
-## R — 原著概念与外部批评分层
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著概念与外部批评分层
 
 原著 **Chapter 3: Theory** 使用“理性/非理性”区分信念，并将逻辑一致性、事实依据和实际后果纳入判断。**Chapter 5: Evaluation** 则涉及对REBT理论与疗效的评价。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m272-anger-suppression-or-action, cangjie-m272-half-lea
 
 ---
 
-## A1 — 概念审查示例（后设分析，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 概念审查示例（后设分析，非原著案例）
 
 ### 示例：是否留在一个待遇不佳的岗位
 - **逻辑**：相关推理是否自相矛盾。
