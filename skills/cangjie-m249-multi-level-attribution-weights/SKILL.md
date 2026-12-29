@@ -79,6 +79,9 @@ related_skills: [cangjie-m249-life-anchor-reverse-check, cangjie-m249-evidence-c
 
 ---
 
+### 跨书方法分工
+- 与跨书M282 `neuroconstructivism-multi-level` 的区别：本卡是解释具体行为问题的通用多层归因工具，要求给生物、认知、个体、社会因素排序并选择干预点；M282是认知发展研究中的神经建构主义理论框架，分析多层约束与发展轨迹，不提供个体诊断或通用归因权重。现实行为分析用本卡；发展机制研究用M282。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写清行为**：可观察、可计数。
