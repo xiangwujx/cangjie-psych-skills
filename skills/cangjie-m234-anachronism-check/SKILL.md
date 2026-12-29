@@ -3,7 +3,7 @@ name: cangjie-m234-anachronism-check
 description: |
   当你评价旧作者、旧理论或历史行动时，觉得“当时怎么这么蠢”或“现在看当然错”时使用：先重建当时可得信息、问题处境和可用工具，再分开评价语境内的合理性与跨时代的正确性。理解不等于免责，尤其不能用语境豁免伤害与伦理底线。适用于经典阅读、历史事件评价、旧方案复盘和跨文化理解；不适用于用历史语境替代事实与责任判断。英文触发：presentism / anachronism / historical context.
 source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
-source_chapter: Chapter 1, “Science, History, and Psychology,” pp.20–23; Chapter 2, “The Legacy of Ancient Greece,” pp.31–33
+source_chapter: Chapter 1, “Understanding History” / “History of Science” / “Historiography of Psychology,” pp.23–27; Chapter 2, “The Past Is Another Country,” p.36
 tags: [presentism, historicism, history, evaluation, empathy]
 related_skills: [cangjie-m234-context-dossier, cangjie-m234-historiography-four-questions, cangjie-m234-teleology-backdraft-guard]
 ---
@@ -12,9 +12,9 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-historiography-four-
 
 ## R — 原文依据 (Reading)
 
-> Leahey指出，传统的科学史常把历史写成通向当下知识的进步阶梯，把不符合今天知识的旧理论视为理性偏差；新的历史研究则要求进入一个时代的思想处境，而不是从当前学科状态倒推过去（第1章，pp.20–23）。
+> Leahey指出，传统的科学史常把历史写成通向当下知识的进步阶梯，把不符合今天知识的旧理论视为理性偏差；新的历史研究则要求进入一个时代的思想处境，而不是从当前学科状态倒推过去（第1章，“Understanding History”及相关史学讨论，pp.23–27）。
 >
-> 第2章以“过去是另一个国度”为题，强调历史解释必须重建过去人们的世界理解，同时承认史料不完整、无法完全复原过去（第2章，pp.32–33）。
+> 第2章以“过去是另一个国度”为题，强调历史解释必须重建过去人们的世界理解，同时承认史料不完整、无法完全复原过去（第2章，“The Past Is Another Country”，p.36）。
 >
 > 本卡的「先还原当时信息、问题、工具，再分别作语境内与跨时代评价」是蒸馏者的操作化步骤；“不要用今天的胜负评判过去”是概括，不是原文直接引句。
 
@@ -46,12 +46,12 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-historiography-four-
 ## A1 — 原著依据与应用定位 (Source & Application)
 
 ### 原著论述：自由主义史学与现时主义
-- **文本位置**：第1章，pp.20–23。
+- **文本位置**：第1章，“Understanding History”及相关史学讨论，pp.23–27。
 - **核心内容**：把科学史写成通向当下真理的进步故事，会把过去的错误简单处理为非理性，并忽略当时的社会与思想条件。
 - **可支持结论**：解释过去必须重建当时问题和观念背景；不能从当前结论反推过去必然走向今天。
 
 ### 原著论述：过去是另一个国度
-- **文本位置**：第2章，pp.32–33。
+- **文本位置**：第2章，“The Past Is Another Country”，p.36。
 - **核心内容**：历史学者应努力理解过去人们如何看待世界，但资料残缺使完全复原不可能。
 - **应用迁移**：评价旧理论时列出当时可得信息、待解决问题和可用工具；这套四步清单是本Skill的操作化，不是作者原文流程。
 
