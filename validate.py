@@ -47,6 +47,38 @@ def list_field(fm, key):
     return REF_RE.findall(m.group(1))
 
 
+STANDARD_RELATIONS = {"composes-with", "part-of", "contrasts-with",
+                      "audited-by", "follows", "related-to"}
+
+
+def description_block(fm):
+    m = re.search(r"(?ms)^description:\s*\|\s*\n(.*?)(?=^[a-z_]+:|\Z)", fm)
+    return m.group(1) if m else ""
+
+
+def section_body(text, start_heading, end_heading):
+    m = re.search(r"(?ms)^" + re.escape(start_heading) + r"\s*\n(.*?)(?=^" +
+                  re.escape(end_heading) + r"\s*$)", text)
+    return m.group(1).strip() if m else ""
+
+
+def relation_lines(section):
+    parsed = []
+    for line in section.splitlines():
+        if REF_RE.search(line):
+            label = REL_LABEL_RE.match(line)
+            target = REF_RE.search(line)
+            parsed.append((label.group(1) if label else None,
+                           target.group(0), line.strip()))
+    return parsed
+
+
+def relation_has_reason(line):
+    target = REF_RE.search(line)
+    tail = line[target.end():] if target else ""
+    return bool(re.search(r"[（(][^）)]{3,}[）)]", tail))
+
+
 def relation_section(text):
     m = re.search(r"(?ms)^## 相关 skills\s*\n(.*?)(?=^## 审计信息\s*$)", text)
     return m.group(1) if m else ""
