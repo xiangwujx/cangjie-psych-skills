@@ -55,8 +55,8 @@ related_skills: [cangjie-m279-happiness-formula-set-range-adaptation, cangjie-m2
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：本卡处理“积极心理学三支柱：积极情绪、积极特质与积极制度”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-past-satisfaction-gratitude-forgiveness` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
+- 与 `cangjie-m279-happiness-formula-set-range-adaptation` 的区别：幸福公式卡分析幸福的影响来源S/C/V；本卡说明积极心理学的研究对象由情绪、特质和制度三类构成。
+- 与 `cangjie-m279-past-satisfaction-gratitude-forgiveness` 的区别：过去情绪卡聚焦感恩、宽恕和记忆重评；本卡提供学科层面的三支柱研究地图。
 
 ## E — 可执行步骤 (Execution)
 
