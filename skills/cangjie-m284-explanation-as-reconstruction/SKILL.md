@@ -10,7 +10,9 @@ related_skills: [cangjie-m284-definition-replaces-paradigm, cangjie-m284-autopoi
 
 # 解释作为重构：说明组件如何通过关系生成现象
 
-## R — 原著依据与文本归属 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据与文本归属
 
 Maturana与Varela在1980年合著论文《Autopoiesis: The Organization of the Living》Chapter I开篇明确指出：解释是对现象的重新表述，说明现象的组成部分如何通过相互作用和关系生成该现象（“An explanation is always a reformulation of a phenomenon showing how its components generate it through their interactions and relations.”）。
 
@@ -41,7 +43,9 @@ Maturana与Varela在1980年合著论文《Autopoiesis: The Organization of the L
 - 不同类型现象需要不同解释形式，不能强行使用同一机制模板。
 - 解释重构必须覆盖待解释现象，不能只解释局部片段。
 
-## A1 — 原著中的理论线索 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的理论线索
 
 ### 案例：生命组织的机制解释（Chapter I）
 
@@ -144,4 +148,4 @@ Maturana与Varela在1980年合著论文《Autopoiesis: The Organization of the L
 - **方法归属**：四步重构流程为蒸馏者操作化，不是原著命名模型。
 - **纠错说明**：删除“Biology of Cognition第VIII节”错误（该论文仅有I—VII七部分）；将来源改为1980年合著论文Chapter I；不把四步流程归给作者。
 - **证据边界**：已核对1980年D. Reidel英文全文扫描及两篇主文的作者归属；本卡引用的是合著论文正文，不是Maturana单著1970年论文。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
