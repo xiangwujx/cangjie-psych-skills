@@ -5045,3 +5045,10 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 
 
 - **CI #1187／#1188复核**：两次运行Unit tests均通过，Strict whole-library validation均失败；日志筛查均只显示M241的SKILL-INDEX旧slug mismatch，无M242或本轮M262触发边界修改的卡片级ERROR。M242的13个slug在catalog.json与SKILL-INDEX.md均存在；M262 description已回读确认收窄至专家／顾问／公开评论者断言编码。
+
+
+### M242 Bayesian question clustering概率边界补强（2026-12-29）
+
+- Chapter 12的朝鲜半岛例子将导弹发射、核试验、网络攻击、炮击等子问题视为对总体“大问题”的累积诊断信息；原文明确说子问题答案具有累积性，并以点描画作比喻。
+- 为防止误用，已在failed-to-settle-fallback的解释和边界中补明：子问题不是互斥剧本；没有联合概率结构、条件关系与模型依据时，不能把各子问题概率直接相乘或相加冒充总体概率。
+- 该限制是对原著问题聚类逻辑的概率建模边界澄清，不改变作者提出的探索性定位。
