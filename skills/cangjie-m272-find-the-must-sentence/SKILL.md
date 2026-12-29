@@ -8,7 +8,7 @@ tags: [psychology, cbt, emotion, language, method]
 related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-kinds-of-musts, cangjie-m272-three-disputations]
 ---
 
-# 找到那句带"必须"的话，才找到真正的原因
+# 找到绝对化要求，不必执着于那个词
 
 ## R — 原著理论依据与识别方法边界（章节级转述；页码待核）
 
