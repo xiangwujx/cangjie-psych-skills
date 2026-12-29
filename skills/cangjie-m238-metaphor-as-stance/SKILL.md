@@ -2,21 +2,23 @@
 name: cangjie-m238-metaphor-as-stance
 description: |
   当你要评估或选用一个模型图（金字塔、漏斗、飞轮、阶梯、帆船、闭环），或要反驳"这个图就是事情本来的样子"时使用：先把图当**教学装置**而非事实——任何图像都在选择强调什么、隐藏什么；三步走：①问这张图让人看见什么、看不见什么②问它在替谁的利益服务（哪种行为被奖励）③按目标换图，而不是争论哪张更"真"。语言信号：「这就是底层逻辑」「按这个模型一步步来」「人家大厂都用这个框架」「不达顶层就是没成功」。适用于战略与组织模型评审、政策图解、教学模型选型、反驳"闯关式成功学"；不适用于需要可证伪数学模型做预测的场合（比喻不承担预测），也不能因为"只是比喻"就否认所有模型的价值——好的图能纠正误读。英文触发：metaphor as stance / model as teaching device。
-source_book: 《自我超越》 斯科特·巴里·考夫曼
-source_chapter: Kaufman (2020)第二章、第五章E3、第十章10.1模型一；外部图像史：Bridgman, Cummings & Ballard (2019), “Who Built Maslow’s Pyramid?,” Academy of Management Learning & Education, 18(1), 81–98, DOI 10.5465/amle.2017.0351
+source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
+source_chapter: "Introduction; Chapter 8 “Theory Z”; author’s official excerpt “The Sailboat Metaphor”; external historical research: Bridgman, Cummings & Ballard (2019)."
 tags: [model, metaphor, critique, strategy, communication]
 related_skills: [cangjie-m238-integration-over-attainment, cangjie-m238-concept-attribution-audit, cangjie-m238-emergence-discipline]
 ---
+
+> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
 
 # 换一张图，就换一套被强调的事实
 
 ## R — 原文 (Reading)
 
-> 大众把需要层次读成一座金字塔——逐级闯关、完成即永久解锁、只能向上不能回头。作者指出这既非马斯洛所绘，也违背其过程性本意："人的成熟是持续过程，成长 'not a sudden, saltatory phenomenon'，常是进两步退一步。"（第二章）
+> 大众把需要层次读成一座金字塔——逐级闯关、完成即永久解锁、只能向上不能回头。作者指出这既非马斯洛所绘，也违背其过程性本意："人的成熟是持续过程，成长 'not a sudden, saltatory phenomenon'，常是进两步退一步。"（作者官网“帆船隐喻”节选；图像史部分另据 Bridgman et al., 2019）
 >
 > 人生"不是攀登顶峰的旅程，更像一片辽阔的海洋"；"Life isn't a trek up a summit. It's more like a vast ocean, full of new opportunities for meaning and discovery — but also danger and uncertainty." 关键在于"not which level you reach, but the harmonious *integration* that you have within yourself"。（作者官网，A 级）
 >
-> 最强辩护不是"帆船比金字塔更科学"，而是：**任何理论图像都是教学装置，选择图像就是选择强调什么**。金字塔强调顺序与层级，帆船强调整合与方向。（第十章 10.1 模型一；第六章 6.2）
+> 最强辩护不是"帆船比金字塔更科学"，而是：**任何理论图像都是教学装置，选择图像就是选择强调什么**。金字塔强调顺序与层级，帆船强调整合与方向。（作者官网“帆船隐喻”节选；图像作为教学装置属本Skill的分析性提炼）
 
 — 第二章；第六章 6.2；第十章
 
@@ -46,13 +48,13 @@ related_skills: [cangjie-m238-integration-over-attainment, cangjie-m238-concept-
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：金字塔的来历（第二章；第五章 E1）
+### 案例 1：金字塔的来历（Introduction；Bridgman, Cummings & Ballard, 2019）
 - **问题**：大众以为金字塔是马斯洛原作。
 - **方法论的使用**：查图源（作者官网＋Bridgman 2019＋多馆书目）。
 - **结论**：图像传播链包括Davis（1957）阶梯式直角三角图与McDermid（1960）等边金字塔图。
 - **结果**：图像考古成为全书起点。
 
-### 案例 2：帆船替换（第五章 E3）
+### 案例 2：帆船替换（作者官网“帆船隐喻”节选）
 - **问题**：新图是否更"真"。
 - **方法论的使用**：区分教学表达力与理论精确度。
 - **结论**：帆船是更好的教学装置，非更好检验的模型。
