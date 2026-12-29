@@ -10,7 +10,9 @@ related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-living-is-
 
 # AI能否成为观察者：区分语言输出、递归自描述与生命组织
 
-## R — 原著依据与文本归属 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据与文本归属
 
 1980年汇编中的《Biology of Cognition》是Maturana单著，原文为1970年BCL 9.0报告。其Section III.A“The Observer”明确提出，观察者是一个生命系统；在该文结论中，作者将观察者的出现与生命系统通过定向互动形成共识语言域和自我意识联系起来。
 
@@ -49,7 +51,9 @@ related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-living-is-
 - 因此不能只凭“AI不是碳基生命”就判定永远不可能成为观察者；应检查它是否满足作者定义的组织与互动条件。
 - 现有模型具备语言输出或递归提示，不足以证明它具有自创生组织、共识语言域或自我意识。
 
-## A1 — 原著中的理论线索 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的理论线索
 
 ### 案例：观察者的生物学条件（Maturana, 1970, Section III.A）
 
@@ -153,4 +157,4 @@ related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-living-is-
 - **合著文本背景**：Maturana & Varela, “Autopoiesis: The Organization of the Living” (1980), pp. 73–141; observer and autopoietic-machine claims must be kept distinct.
 - **方法归属**：AI四层审查与五步流程为蒸馏者当代应用。
 - **证据边界**：已核对1970年BCL原始英文文本及1980年重印本；原著未讨论当代大语言模型。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
