@@ -110,6 +110,8 @@ related_skills: [cangjie-m207-reflection-calibration, cangjie-m207-threat-loweri
 
 - composes-with: `cangjie-m207-reflection-calibration`（立场落地为可否定句式）
 - part-of: `cangjie-m207-threat-lowering-five-steps`（对应步骤 2 还参照系）
+- composes-with: `cangjie-m207-locus-of-evaluation-return`（识别外部评价后，将判断标准逐步交还当事人）
+- related-to: `cangjie-m207-relationship-sufficiency-boundary`（内部评价能力的恢复受关系安全条件影响）
 
 ## 审计信息
 
