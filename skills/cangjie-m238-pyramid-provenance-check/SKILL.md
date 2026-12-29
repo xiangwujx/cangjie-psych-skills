@@ -3,7 +3,7 @@ name: cangjie-m238-pyramid-provenance-check
 description: |
   当有人用"某张图／某句话就是某位大师的原意"来支撑论证，或你要批判一个流行说法（如"马斯洛金字塔""某某定律""某某模型"）时使用：先做出处考据，再做双防——①防稻草人：批之前确认这真是本人所说，而非后人（常是咨询与培训业）添加②防翻案过头：确认"不是他画的"不等于"他否认了这个结构"；产出三段：可核的最早出处、本人原话边界、后人添加部分。语言信号：「这就是某某的原意」「他早就说过」「这个模型是他创的」「这套理论本来就是骗人的」。适用于辟谣与科普写作、课程与讲义考据、反驳"大师原话"式论证、给知识库条目补溯源；不适用于需要完整学术考据的正式论文，也不能把"考据不清"当"因此全是假的"——图像可能是后人加的，理论内核仍可能是本人的。英文触发：provenance check / straw man check。
 source_book: 《自我超越》 斯科特·巴里·考夫曼
-source_chapter: 前言第 2 条；第五章 E1；第六章 6.1
+source_chapter: Kaufman (2020)前言第2条、第五章E1、第六章6.1；外部考据：Bridgman, Cummings & Ballard (2019), “Who Built Maslow’s Pyramid?,” Academy of Management Learning & Education, 18(1), 81–98, DOI 10.5465/amle.2017.0351
 tags: [provenance, critique, sources, rhetoric, teaching]
 related_skills: [cangjie-m238-concept-attribution-audit, cangjie-m238-metaphor-as-stance, cangjie-m238-integration-over-attainment]
 ---
@@ -12,11 +12,11 @@ related_skills: [cangjie-m238-concept-attribution-audit, cangjie-m238-metaphor-a
 
 ## R — 原文 (Reading)
 
-> "马斯洛从未画过金字塔"这句话本身是对的，但它是**考夫曼的论证，不是无争议事实**。作者官网逐字写 "In fact, Maslow never actually created a pyramid to represent the hierarchy of needs"〔A 级〕；学界考据（Bridgman 等 2019）进一步定位到 **1957 年教科书的阶梯图与 1960 年管理咨询心理学家 Charles McDermid 的三角图**〔B 级〕。
+> "马斯洛没有绘制金字塔图"有较强的档案证据支持。Bridgman、Cummings与Ballard（2019）检索马斯洛档案及其著作，未发现他用几何图形表达需要层次；他们追溯到 **Keith Davis 1957年《Human Relations in Business》第41页的阶梯式直角三角图**，以及 **Charles D. McDermid 1960年发表于Business Horizons的等边金字塔图**。后者被认为是目前可追溯到的最早出版金字塔版本。
 >
 > 把"金字塔"当成马斯洛原创来批判，是**打稻草人**；但把它当成"纯粹的骗局"也**过火**——层级序列确为马斯洛本人所设。（前言第 2 条）
 >
-> 考夫曼批判的是图像背后的"闯关式成就意识形态"，而非马斯洛本人；金字塔图的实际作者其图示服务于"以最低成本激励员工"的管理目的。（第五章 E1；第六章 6.1）
+> 考夫曼批判的是图像背后的"闯关式成就意识形态"，而非马斯洛本人；Davis与McDermid把层级图用于管理教学、咨询和员工激励语境。不能把图像的管理用途反推为马斯洛本人理论的全部意图。（第五章 E1；第六章 6.1）
 
 — 前言第 2 条；第五章 E1；第六章 6.1
 
@@ -53,8 +53,8 @@ related_skills: [cangjie-m238-concept-attribution-audit, cangjie-m238-metaphor-a
 ### 案例 1：金字塔的实际作者（第五章 E1）
 - **问题**：金字塔是谁画的。
 - **方法论的使用**：官网 A 级 + Bridgman 2019 + 多馆书目互证。
-- **结论**：1957 教科书阶梯图 + 1960 管理顾问三角图。
-- **结果**：批判对象从马斯洛转向"闯关式意识形态"。
+- **结论**：1957年Davis阶梯式直角三角图；1960年McDermid等边金字塔图。
+- **结果**：区分马斯洛的需要层次理论与后人制作、用于管理传播的几何图像。
 
 ### 案例 2：双防的成立（前言第 2 条）
 - **问题**：能否说"金字塔是骗局"。
