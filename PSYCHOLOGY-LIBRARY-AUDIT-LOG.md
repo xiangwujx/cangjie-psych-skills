@@ -526,3 +526,24 @@ M280-AUDIT-LOG.md中曾记录全库1097张，这是当时的临时统计口径�
 ### M271补充：最终表格回读（2026-12-29）
 
 - `cangjie-m271-similar-model-matching`最终回读确认，年龄／性别固定匹配项已替换为任务经验、当前起点、任务条件、资源支持和成功策略；标题口诀、R段与表格口径一致。最终提交：`cf8608cea099da10ef972aa13b0af8fd7b8d5ef1`。
+
+
+## 三十二、逐册方法与关系审计：M273《阿德勒论灵魂与情感》（2026-12-29）
+
+- 读取并检查18/18张Skill正文；目录实际文件数为18。frontmatter的name、source_book、source_chapter均有内容，文件slug与name对应。
+- 关系网络：18个节点、54条关联声明；目标均存在，无自引用；按无向协作关系检查，18个节点构成一个连通分量，无孤立节点。18组单向声明关系保留待typed relation语义判断，不机械补齐。
+- 本书是石磊编译的中文选编本，不是逐篇标注出处的单一原著。各卡均将选编本表述、候选阿德勒原作、蒸馏者自建方法和现代批评分层；候选原作章节仅为主题对应，未逐段核实，不宣称原著全文核验。
+- 重点检查并修正的实际调用风险：
+  - `cangjie-m273-early-recall-interview-five-questions`：移除招聘终面的人格观察场景，避免把早期回忆访谈用于招聘判断；明确不作事实取证、不暗示回忆。
+  - `cangjie-m273-memory-as-index-not-evidence`：将“问它说明什么，不问是不是真的”改为探索当事人如何理解，避免被误读为放弃事实核查。
+  - `cangjie-m273-inferiority-three-directions`：纠正“三选一”的互斥暗示，明确能力建设、支配竞争与回避保护可并存。
+  - `cangjie-m273-emotion-as-purpose-probe`：弱化标题中的意图归因，改为探索情绪可能起到的作用，保留非工具化解释。
+  - `cangjie-m273-cooperation-three-conditions`：将“平等承担”改为“责任与资源匹配”，避免把合作误读为任务平均分配。
+  - `cangjie-m273-mind-body-one-process`：标题改为“身体状态是线索，不是心理结论”，避免把身体表现当作隐藏心理真相。
+  - `cangjie-m273-organ-compensation-direction`：移除“短板必然逼人补偿”的决定论语气，强调先补真实资源与支持。
+  - `cangjie-m273-same-spot-explosion-pattern`：标题改为重复冲突的观察工具；统一样本要求，样本不足时只作初步假设。
+  - `cangjie-m273-common-vs-private-meaning`：将“是否含他人”的简化判据改为共享事实、允许反证和共同任务检验。
+  - `cangjie-m273-five-step-adler-reading`：修正失败信号缺失时的流程回路，返回重设迁移假设。
+  - `cangjie-m273-teleology-falsifiability-guard`：不再以“哪条更省事”作为解释优劣标准，改为比较证据、解释覆盖度和剩余不确定性。
+- 其余Skill保留其自建方法声明、现实结构边界、医学与创伤边界及选编本来源限制；未为统一格式而强行改写。
+- **M273结论：书内文件、元数据存在性、关联目标完整性、无自引用、连通性及主要方法边界检查通过；18组单向声明关系留待typed relation语义审计。中文选编本未逐篇标注原作出处，原著逐段核验不在本轮通过范围内。**
