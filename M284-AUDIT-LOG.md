@@ -179,3 +179,10 @@ catalog.json登记26张Skill：
 - 本次完成：19/26张。
 - 文件已写回GitHub；Skill commit：59c283978ffa3326c235c72a74ff41d6bc0c5dea。
 - 索引slug与26张目录登记未变；本次仅替换该Skill正文并追加审计日志，待全书验收时统一核对索引、关联与目录。
+
+
+20. observer-is-product：纠正原卡的章节定位和客观性定义。核对Maturana 1970年单著“Biology of Cognition”1980年重印本：p.8位于Section III “Cognitive Function in General”下“The Observer”小节；pp.48–53属于Section VI “Conclusions”，全篇没有Section VIII。删除“客观性就是可复现性”这一无原文直接支持的定义，改为区分观察者参与、区分动作、合作检验和相对主义；将可复核流程明确标为蒸馏者操作化。修正作者归属，避免把Maturana单著直接写成Maturana与Varela共同论述。
+
+- 本次完成：20/26张。
+- 文件已写回GitHub；commit：b795809651b4c7918b7331e39cac93ffd1eb8c48。
+- 原文定位已通过1970年原始论文的1980年重印版分页文本复核。
