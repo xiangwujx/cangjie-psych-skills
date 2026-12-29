@@ -135,9 +135,9 @@ Johnson第2版（2005）讨论脑与认知功能的发育关系，并以交互�
 ## 相关 skills
 
 - audited-by: cangjie-m282-cross-level-transfer
-- uses-methods: cangjie-m282-method-question-pairing
+- uses-methods: cangjie-m282-method-question-pairing（按教育转译所处证据层级选择对应研究设计）
 - audited-by: cangjie-m282-evidence-level-discipline
-- specialized-by: cangjie-m282-sensitive-period-three-layer-gap
+- specialized-by: cangjie-m282-sensitive-period-three-layer-gap（敏感期案例将一般教育转译边界具体化为三层时间窗口检验）
 
 ## 审计信息
 
