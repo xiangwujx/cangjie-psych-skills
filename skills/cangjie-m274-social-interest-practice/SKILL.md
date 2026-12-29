@@ -2,7 +2,7 @@
 name: cangjie-m274-social-interest-practice
 description: |
   当需要判断一个行动是否真正考虑他人和共同生活，而不是只看表面热情、合群或口头善意时使用。语言信号：「这算不算社会兴趣」「他很会交际但会合作吗」「行动有没有顾及他人」。适用于团队合作、教育、关系决策和自我检视；不适用于用单一行为给人作道德定性。英文触发：social interest in action.
-source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_book: "Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage (Leipzig: S. Hirzel, 1929; Erstauflage 1927); 中文书名：《理解人性》"
 source_chapter: II. Kapitel. Soziale Beschaffenheit des Seelenlebens — 4. Gemeinschaftsgefühl; Die Lehre vom Charakter — I. Kapitel. Allgemeines — 2. Die Bedeutung des Gemeinschaftsgefühls für die Charakterentwicklung
 tags: [adlerian, social-interest, cooperation, ethics, behavior]
 related_skills: [cangjie-m274-social-context-reading, cangjie-m274-goal-directed-behavior-inference, cangjie-m274-character-as-adaptation]
