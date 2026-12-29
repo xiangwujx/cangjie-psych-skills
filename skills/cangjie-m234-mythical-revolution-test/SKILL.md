@@ -10,7 +10,9 @@ related_skills: [cangjie-m234-falsifiable-history-claim, cangjie-m234-historiogr
 
 # 反神话化：这场「革命」真的发生过吗
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Leahey（1992）指出，美国实验心理学史常被讲成两次Kuhnian革命：心智主义被行为主义推翻，行为主义又被认知主义取代。但作者认为，行为主义变化主要是快速而连续的演进；认知革命的证据更弱。
 >
@@ -47,7 +49,9 @@ related_skills: [cangjie-m234-falsifiable-history-claim, cangjie-m234-historiogr
 
 ---
 
-## A1 — 原始论文案例与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原始论文案例与应用定位 (Source & Application)
 
 ### 原始案例：行为主义革命
 - **文本位置**：Leahey（1992），pp.310–312。
@@ -107,7 +111,9 @@ related_skills: [cangjie-m234-falsifiable-history-claim, cangjie-m234-historiogr
 
 形成一份革命判定矩阵：革命主张、旧秩序与异常、Cohen四项证据、Porter四项判据、连续性证据及分级结论。
 
-## B — 边界与失效风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与失效风险
 
 ### 不要在以下情况使用此 skill
 - 仅凭一个新术语或新技术出现就宣布革命。
