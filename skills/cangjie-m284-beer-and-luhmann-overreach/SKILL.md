@@ -149,6 +149,7 @@ related_skills: [cangjie-m284-coupling-higher-order, cangjie-m284-criteria-and-s
 - composes-with: cangjie-m284-coupling-higher-order
 - composes-with: cangjie-m284-criteria-and-scope-disputes
 - uses-definition: `cangjie-m284-autopoiesis-three-clauses` （本卡使用目标卡提供的定义）
+- audits: `cangjie-m284-coupling-higher-order`
 
 ## 审计信息
 
