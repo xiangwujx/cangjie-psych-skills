@@ -5,7 +5,7 @@ description: |
 source_book: 《实验心理学史》 E.G.波林
 source_chapter: 第5节「全书框架与论证结构审计」·四个底层框架、表5-1、审计逻辑谬误风险；第4节 一「波林实际使用的研究方法」
 tags: [framework-audit, evidence-chain, selective-evidence, circular-reasoning, hidden-premise]
-related_skills: [cangjie-m188-presentism-misreading-check, cangjie-m188-zeitgeist-greatperson-attribution, cangjie-m188-thought-history-five-step, cangjie-m188-eight-question-field-template]
+related_skills: [cangjie-m188-presentism-misreading-check, cangjie-m188-zeitgeist-greatperson-attribution, cangjie-m188-thought-history-five-step, cangjie-m188-eight-question-field-template, cangjie-m188-dual-origin-convergence-map, cangjie-m188-sq3r-five-layer-recall]
 ---
 
 # 框架—证据审计：把宏大叙事的骨架拆出来，看最强处与最脆弱一环
