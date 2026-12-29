@@ -5350,3 +5350,13 @@ M243的12张Skill已完成当前可取得公开资料范围内的版本、目录
 - **M268/M281：** M268从反复僵局反推理论模型可能缺少的功能或环节；M281审查从脑区激活反推心理过程的神经影像推断。已明确两种reverse inference的证据逻辑不同。
 - 五组均保留独立；路由说明已写回GitHub。当前跨书触发边界定向回归累计48组候选、94张不同Skill。该数值为候选驱动的人工定向回归，不是1096张Skill全量两两比较。
 - **本批结论：** 未发现必须合并或删除的Skill；已修复的均为入口分流、概念近名或证据层级边界，不改变各卡原著归属和核心方法。
+
+## 一百九十二、跨书语义回归中的越界引用清理（2026-12-29）
+
+- CI #1385的208条ERROR中，发现M233 `social-field-reading` 与 `central-trait-recheck` 两张卡的frontmatter `related_skills`均引用了跨书M232 `situation-first-attribution`。根据GEN_SPEC，related_skills只能指向本书目录内Skill；跨书互补关系不得写入该字段。
+- 已从两张M233卡的frontmatter移除该M232目标，保留所有M233书内关系。重新读取两张文件后，frontmatter目标集合与正文“相关 skills”目标集合均完全一致：3/3、3/3；无新增、丢失或重复目标。
+- M232与M233两张卡在方法上仍互补：M232处理基本归因错误中的情境—特质核验；M233社会场卡处理具体互动中的位置、评价权和功能；M233中心特质卡处理整体印象中标签对其他特质判断的重组。跨书关系只记录于本审计日志，不写入书内关系字段。
+- 修订提交：M233 `social-field-reading` `9c1d8d6e863f37a67df5becf290289dd42dc0f0b`；M233 `central-trait-recheck` `06660fe36269a41a08865cbd1d183ed6fb5b0859`。两张卡已回读验证。
+- GitHub Actions run #1393（run id `52530104419`，head commit `06660fe36269a41a08865cbd1d183ed6fb5b0859`）提交时状态queued，待最终结果复核。
+
+**本轮结论：** 修复两条真实跨书related_skills违规，并完成正文／frontmatter目标集合回归；跨书语义保留，书内关系约束恢复。
