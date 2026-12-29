@@ -3986,3 +3986,28 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - Kang et al. (2018): https://pmc.ncbi.nlm.nih.gov/articles/PMC6176572/
 - Kaufman / Mindscape interview (2020-04-06): https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-the-psychology-of-transcendence/
 - Official book description and contents: https://www.penguinrandomhouse.com/books/552566/transcend-by-scott-barry-kaufman-phd/9781524704988/
+
+
+## M238补充研究核验：Peak Experiences的经验研究并非单向支持（2026-12-29）
+
+### 一、找到的原始研究
+
+- Ebersole, P. (1972). “Effects and Classification of Peak Experiences.” *Perceptual and Motor Skills*, 30(2), 631–639. DOI: 10.2466/pr0.1972.30.2.631。研究分析78名大学生提交的83份高峰体验报告；摘要称其中55%的报告没有显示持久影响。这提醒我们不能把每次高峰体验都写成必然带来长期成长或自我实现。
+- Wuthnow, R. (1978). “Peak Experiences: Some Empirical Tests.” *Journal of Humanistic Psychology*, 18(3), 59–76. DOI: 10.1177/002216787801800307。基于旧金山湾区随机抽样调查，报告有高峰体验者更常报告生命意义感、思考人生目的、冥想及社会关怀价值；作者将结果描述为与Maslow部分假设一致。该结果是调查关联，不能单独证明高峰体验导致自我实现。
+- Mathes, E. W. (1982). “Peak Experience Tendencies: Scale Development and Theory Testing.” *Journal of Humanistic Psychology*, 22(3). DOI: 10.1177/0022167882223011。研究开发Peak Scale并检验若干Maslow高峰体验假设；摘要报告高峰体验自述与B-values相关。量表和理论操作化仍需检查全文、样本及信效度，不能只凭摘要视为已确立测量标准。
+- Wilson, S. R., & Spencer, R. C. (1990). “Intense Personal Experiences: Subjective Effects, Interpretations, and After-effects.” *Journal of Clinical Psychology*, 46(5), 565–573. DOI: 10.1002/1097-4679(199009)46:5<565::AID-JCLP2270460504>3.0.CO;2-3。摘要指出，多数受访者最积极的体验并未达到Maslow所描述的高峰体验；研究者认为，只有少数情况下高峰体验才会启动治疗性改变或自我实现。此研究再次限制“峰值体验必然转化为持久成长”的推论。
+- Hoffman, E., Kaneshiro, S., & Compton, W. C. (2012). “Peak-Experiences Among Americans in Midlife.” *Journal of Humanistic Psychology*, 52(4). DOI: 10.1177/0022167811433851。对153名40—65岁美国参与者进行问卷与经验描述编码；摘要报告人际喜悦类高峰体验出现频率最高。该研究描述中年样本的体验类型，不能代表所有年龄、文化或健康超越状态。
+
+### 二、对M238卡片的影响判断
+
+- 以上文献是Maslow高峰体验概念的外部经验研究，不代表已经确认它们全部出现在Kaufman《Transcend》的参考文献中；原著全文及参考文献页仍未取得。
+- 这些研究共同提示：高峰体验的发生、主观意义、短期情绪效应与长期改变必须分开。高峰体验可与意义感、价值取向相关，但长期效果并非必然，研究设计也多为自陈、调查或有限样本。
+- 因此，healthy-vs-unhealthy-transcendence 不应将Chapter 7的Peak Experiences当作健康超越的充分证据；emergence-discipline 也不能把练习或高峰体验描述为必然带来超越结果。现有卡片已将四分筛查和执行步骤标为蒸馏者启发式，未发现需要进一步修改的错误归属。
+- 后续若获得Kaufman原著参考文献页，应按书中实际引用逐篇核对；目前仅将上述研究登记为外部原始证据与反向限制。
+
+来源：
+- Ebersole (1972): https://journals.sagepub.com/doi/10.2466/pr0.1972.30.2.631
+- Wuthnow (1978): https://journals.sagepub.com/doi/10.1177/002216787801800307
+- Mathes (1982): https://journals.sagepub.com/doi/10.1177/0022167882223011
+- Wilson & Spencer (1990): https://pubmed.ncbi.nlm.nih.gov/2246361/
+- Hoffman, Kaneshiro & Compton (2012): https://journals.sagepub.com/doi/10.1177/0022167811433851
