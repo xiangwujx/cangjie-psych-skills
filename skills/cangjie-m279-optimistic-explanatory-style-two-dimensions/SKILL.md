@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-pleasure-gratification-flow, cangjie-m279-via-six-
 
 【转述·推断】第六章把解释风格作为面向未来的认知习惯，重点考察坏事被解释为持久还是暂时、普遍还是局部；乐观不等于否认事实，而是检验解释是否过度扩大。
 
-— 原著锚点：Chapter 6: Optimism about the Future；permanence 与 pervasiveness 两个解释维度。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：Chapter 6: Optimism about the Future；permanence 与 pervasiveness 两个解释维度。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
