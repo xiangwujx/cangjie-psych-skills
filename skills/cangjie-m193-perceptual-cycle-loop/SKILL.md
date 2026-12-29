@@ -116,6 +116,7 @@ related_skills: [cangjie-m193-preattentive-conflict-hook, cangjie-m193-schema-en
 - composes-with: `cangjie-m193-schema-entry-diagnosis`（第 0 圈摸底）
 - contrasts-with: `cangjie-m193-ecological-validity-audit`（循环结构 vs 情境代表性）
 - composes-with: `cangjie-m193-reconstructive-memory-freeze`（每圈结束的即时固化）
+- composes-with: `cangjie-m193-chunk-anchor-recoding`（知觉循环识别加工路径，锚点重编码帮助整理后续记忆与提取）
 
 ## 审计信息
 
