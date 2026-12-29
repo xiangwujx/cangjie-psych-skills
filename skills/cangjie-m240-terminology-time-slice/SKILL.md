@@ -141,5 +141,5 @@ related_skills: [cangjie-m240-backward-inference-guard, cangjie-m240-split-all-g
 
 ## 审计信息
 - **三重验证**：V1 ✓（合规说明术语时序段原文；第 3 节模型 3 括注"书中尚无位态术语"；第 8 节线 1 年份；第 2 节五"开创类判断须有学术史证据"；第 1 节三版中译）／V2 ✓（可外推至论文引用、讲义编写、首创断言评审、概念索引）／V3 ✓（「词有生日」，与"意思差不多就能互引"的引用习惯相反）
-- **来源文件**：梅兰妮·克莱因《儿童精神分析》LY.md（解析稿，未逐字核对全书）
+- **来源文件**：Klein, *The Psycho-Analysis of Children* (1932), authorized English translation; German first-edition text not fully accessed in this audit.
 - **蒸馏时间**：2026-12-23
