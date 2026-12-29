@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-classroom-helplessness-structural-analysis, cangji
 
 【转述·推断】第七章把婴幼儿发展描述为行动与环境反馈的持续互动；真实控制经验是形成控制感知的必要条件，但实际控制与主观感知不能混为一谈。
 
-— 原著锚点：Chapter 7: Emotional Development and Education；infant response-outcome synchrony；development of perceived control。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：Chapter 7: Emotional Development and Education；infant response-outcome synchrony；development of perceived control；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m278-classroom-helplessness-structural-analysis, cangji
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 7: Emotional Development and Education；infant response-outcome synchrony；development of perceived control。；正文转述已对照1975年英文全文转录）／V2 ✓（适用于亲子教育、课堂任务设计和康复训练。设置孩子能影响结果的微任务，及时反馈真实效果；随着能力发展逐步扩大自主范围。）／V3 ✓（反直觉判据：第七章作者明确承认该章关于动机和情绪发展的论述较为推测性，实验基础弱于前半部实验章节。不能把发展假说当作已证实的普遍规律。）。
+- **三重验证**：V1 ✓（Chapter 7: Emotional Development and Education；infant response-outcome synchrony；development of perceived control；正文转述已对照1975年英文全文转录）／V2 ✓（适用于亲子教育、课堂任务设计和康复训练。设置孩子能影响结果的微任务，及时反馈真实效果；随着能力发展逐步扩大自主范围。）／V3 ✓（反直觉判据：第七章作者明确承认该章关于动机和情绪发展的论述较为推测性，实验基础弱于前半部实验章节。不能把发展假说当作已证实的普遍规律。）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
