@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-rebt-proposition-evidence-audit,  cangjie-m272-reb
 
 # 中等效应是"有效但不神奇"
 
-## R — 外部证据与原著章节边界
+## R — 原文 (Reading)
+
+**本节来源说明：** 外部证据与原著章节边界
 
 原著 **Chapter 5: Evaluation** 讨论REBT的疗效评价；本卡的主要数值来自David、Cotet、Matu、Mogoase与Stefan的后续系统综述和元分析，文章2017年在线发表、2018年刊于 *Journal of Clinical Psychology* 74(3), 304–318，DOI: 10.1002/jclp.22514。该研究不是2011年原著内容。
 
@@ -37,7 +39,9 @@ related_skills: [cangjie-m272-rebt-proposition-evidence-audit,  cangjie-m272-reb
 
 ---
 
-## A1 — 外部证据阅读示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 外部证据阅读示例（非原著案例）
 
 ### 示例：判断REBT是否优于其他心理治疗
 - **总效应**：先说明d=0.58是跨对照条件的组间总体效应。
