@@ -143,7 +143,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 ## 审计信息
 
 - **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020；简体中文版仅作辅助对照。
-- **本轮可核证据**：作者官网“The Sailboat Metaphor”节选支持成长方向与整合论述。Maslow关于“唯一幸福的人是正在做好重要之事的人”的后半句可由公开教学资料追溯至1965年 *Eupsychian Management* p.6；Kaufman在《Transcend》第6章“Purpose”将幸福副产品引语置于一段连续论证中，二手书摘将其定位在p.193。两者是交叉定位线索，不是对Kaufman书页或1962录音的直接核验。
+- **本轮可核证据**：作者官网“The Sailboat Metaphor”节选支持成长方向与整合论述。Maslow关于“唯一幸福的人是正在做好重要之事的人”的后半句可由公开教学资料追溯至1965年 *Eupsychian Management* p.6；Kaufman在《Transcend》第6章“Purpose”将幸福副产品引语置于一段连续论证中；公开章节摘要可确认该章节主题，但未提供足以核验的原书页影像。精确页码仍待核。
 - **归属边界**：幸福副产品是 Maslow 的引语，Kaufman 在本书中转述；“把幸福移到结果栏”及行为清单、观察期属于本 Skill 的应用设计。
-- **证据限制**：目前未取得可合法公开逐页核对的Kaufman原著文本或Maslow 1962年录音／逐字稿；第6章与p.193由二手书评／书摘交叉定位，仍非本轮直接核验。1965年p.6仅支持后半句的独立发表线索。
+- **证据限制**：目前未取得可合法公开逐页核对的Kaufman原著文本或Maslow 1962年录音／逐字稿；Chapter 6由公开章节摘要支持，精确页码未核。1965年p.6仅支持后半句的独立发表线索。
 - **版本说明**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；旧稿中的10.x模型号均为蒸馏稿内部标签，不是作者正式模型。
