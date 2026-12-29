@@ -4463,3 +4463,40 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - **M239：按公开证据边界结案。** 九张Skill可继续使用；涉及隐性／显性错误信念理解、预期性注视的复制可靠性和行为脚本替代解释时，必须保留争议限定。
 - 本结案不表示“黑猩猩是否具有完整心智理论”已获得终局证明。
 - **不启动M240。** 等待用户下一步指示。
+
+
+## M240原著证据与方法归属第一轮审计（2026-12-29）
+
+### 一、原著范围与证据可得性
+
+- 书目：Melanie Klein, `Die Psychoanalyse des Kindes` (Vienna: Internationaler Psychoanalytischer Verlag, 1932)；同年出版Alix Strachey授权英译本 `The Psycho-Analysis of Children`。
+- 1932年德文初版是作者原语言文本。Frommann-Holzboog《Gesammelte Schriften》编辑说明指出，德文初版措辞应视为最权威版本；同年英译本由Alix Strachey完成，后有H. A. Thorner修订。
+- 本轮取得并逐段核读的全文为宾夕法尼亚大学公开的1960年Evergreen英文版PDF。该版本保留1932年正文，同时收录Klein于1948年撰写的第三版序言（pp.11–13）。
+- 德文初版的书目、目录及出版社编辑说明已核对；但未取得可逐页读取的1932年德文全文。因此本轮页码锚点均明确标为英文版页码，不伪称完成德文原文逐字核验。
+- 另核读Klein 1930年论文“The Importance of Symbol-Formation in the Development of the Ego”, *International Journal of Psycho-Analysis*, 11:24–39；该文是Dick个案的原始出处，不属于1932年书正文。
+
+### 二、十张卡的实质性纠偏
+
+1. `analysis-not-education-role-split`：将来源锚点改为Introduction pp.18–19与Chapter IV pp.117–119；限定“分析与教育分开”是精神分析设置原则，亲子／管理场景中的分时角色规则属于蒸馏者迁移。
+2. `backward-inference-guard`：改用Chapter I pp.27–28、Chapter VIII pp.198–200等真实章节锚点；区分Klein的临床理论主张与现代前瞻性发展证据，不再把Stern等人的婴儿研究概括为对Klein的直接实验反证。
+3. `harsh-inner-judge-trace`：以Rita个案及Chapter VIII早期超我论述为依据；明确“四步追踪模型”是蒸馏者重构，不是Klein原文的编号流程。
+4. `interpretation-validity-guard`：将Klein实际使用的游戏扩展、焦虑变化、移情及后续材料视为临床过程指标；独立评定、反例与可推翻条件属于现代证据审查补充，删除“只能以学派方式传承”等无依据断言。
+5. `low-intensity-interpretation`：纠正方法归属。Klein主张及时且深入的解释、贴近儿童具体思维表达，并描述焦虑分小剂量出现；“低强度短句、暂定问句、允许否认”明确标为面向非临床沟通的蒸馏者适配。
+6. `play-setting-discipline`：改用Chapter I pp.29–31、Chapter II p.40及Chapter XI p.287注；原著支持游戏材料和个人材料抽屉，但没有逐项规定固定房间、固定时间、固定玩具箱及成人言语占比，这些标为蒸馏者设置管理规则。
+7. `repeat-pattern-three-times`：改用Peter个案与Chapter II pp.45–52；明确原著关注重复主题、变式和情绪强度，没有“三次才算模式”的阈值。三次门槛属于本Skill的记录操作化。
+8. `split-all-good-all-bad`：以Chapter IX pp.213–215的好／坏母亲意象、内摄与投射为锚点；全好／全坏量表和小挫折触发属于蒸馏者操作化；后期“位态”理论不回填为1932年正文。
+9. `symbol-channel-check`：纠正Dick个案来源。Dick个案来自Klein 1930年独立论文，不在1932年《儿童精神分析》正文中；将其作为外部原始论文补充，并限制单一个案的因果外推。
+10. `terminology-time-slice`：纠正版本层次。1960年英文版含1948年第三版序言，序言已经使用paranoid position与depressive position；不能笼统声称“该版本全书没有位态术语”，也不能将后期术语归入1932年正文。
+
+### 三、方法论Skill调用
+
+- 调用并运用心理学库M186 `claim-evidence-layering`：逐条区分原著事实、临床观察、作者理论推断、外部研究与蒸馏者操作化，防止证据跨层借力。
+- 调用并运用M188 `framework-evidence-audit`：检查解释链是否循环、单案例是否被过度推广、来源材料是否被选择性引用，以及框架是否超出原著支持范围。
+- 两项方法用于审计程序；不替代原著证据，也不把其结论反向归给Klein。
+
+### 四、阶段结果与未结事项
+
+- 10/10张Skill已开始或完成原著章节锚点与方法归属纠偏；涉及的正文和来源字段已写回GitHub。
+- 已确认三项高影响问题并修正：解析稿章节号误作原著章节、蒸馏者操作规则误归作者、Dick个案跨文献误归属。
+- 仍需对十张卡的A1案例、B边界、执行步骤和来源字段进行最终逐卡回归；并检查是否存在未标明的后续理论、外部临床主张或不当泛化。
+- M240尚未结案；本轮不重复结构字段与关系网络审计。继续依据可取得的公开原著证据推进。
