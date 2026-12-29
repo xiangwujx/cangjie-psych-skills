@@ -14,7 +14,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 
 ## R — 原文 (Reading)
 
-> 现有二手引文链将这段话归于Maslow，并称Kaufman在Chapter 6 “Purpose”转引其1962年口述材料；但当前可合法公开读取的原著材料不足以让我独立核对第193页及逐字文本。因此本卡保留该句作为**待逐页复核的转引线索**，不得表述为本轮已直接核验原著。即使Kaufman确有转引，原话归Maslow，转述归Kaufman。
+> 这段完整表述包含两个证据层次：其一，“Happiness is an epiphenomenon…a by-product…”被Kaufman归于Maslow 1962年夏季日记／口述记录，目前公开可见的转录线索仍非Maslow原始手稿，故标为**二手转录待核**；其二，“The only happy people I know…”这一相近但不同的句子，可追溯到Maslow的 *Eupsychian Management*（1965，二手引文定位至p.6；后来的 *The Maslow Business Reader* 又收录相关句子）。两者不能合并成同一条已核实的原始引文。Kaufman在Chapter 6 “Purpose”中的转述位置及p.193仍待合法原著逐页核验。
 >
 > "Growth is a direction, not a destination." 关键在于"not which level you reach, but the harmonious *integration* that you have within yourself"。（作者官网，A 级）
 >
@@ -141,7 +141,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 ## 审计信息
 
 - **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020；简体中文版仅作辅助对照。
-- **本轮可核证据**：作者官网“The Sailboat Metaphor”节选支持成长方向与整合论述。幸福副产品引文目前仅有二手引文链及原著章节定位线索，尚未取得可合法公开逐页核验的原著正文；不得标为直接核验通过。
+- **本轮可核证据**：作者官网“The Sailboat Metaphor”节选支持成长方向与整合论述。Maslow关于“唯一幸福的人是正在做好重要之事的人”的相近表述可追到1965年 *Eupsychian Management*（现有二手来源定位p.6），但这不能证明“happiness is an epiphenomenon”完整句在同一原始文本中；后者仍需查Maslow 1962年日记原件。
 - **归属边界**：幸福副产品是 Maslow 的引语，Kaufman 在本书中转述；“把幸福移到结果栏”及行为清单、观察期属于本 Skill 的应用设计。
-- **证据限制**：目前未取得英文原著完整可逐页核对文本；Chapter 6与p.193仅作为待核定位线索，不作为已核页码。BPS书评及其他二手转引仅用于追踪来源链。
+- **证据限制**：目前未取得英文原著完整可逐页核对文本；Chapter 6与p.193仅作为待核定位线索，不作为已核页码。1962年日记句与1965年已发表的相近句必须分开记录；二手来源仅用于追踪来源链。
 - **版本说明**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；旧稿中的10.x模型号均为蒸馏稿内部标签，不是作者正式模型。
