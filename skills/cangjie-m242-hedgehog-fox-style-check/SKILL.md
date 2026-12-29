@@ -14,11 +14,11 @@ related_skills: [cangjie-m242-failed-to-settle-fallback, cangjie-m242-dragonfly-
 
 ## R — 原文 (Reading)
 
-> 作者借用刺猬与狐狸的比喻，讨论预测者如何处理复杂现实：刺猬倾向用一个大理念组织事实，狐狸则容纳多种视角、承认不确定并调整判断。作者将这一认知风格与其早期《Expert Political Judgment》研究联系起来。（Chapter 3, "Keeping Score"）
+> 作者明确交代该比喻的思想来源：古希腊诗人阿基洛科斯关于狐狸与刺猬的诗句，经以赛亚·伯林1953年文章《The Hedgehog and the Fox》发展为思想风格隐喻；Tetlock将“大理念型专家”称为刺猬，将更折衷、使用多种分析工具的专家称为狐狸，并把这种区分用于其专家预测研究。（Chapter 3, "Keeping Score"）
 >
 > Chapter 4进一步说明，优秀预测者并非只靠知识量或智力，而要以开放、分析和自我修正的方式处理信息。（Chapter 4, "Superforecasters"）
 >
-> 该比喻描述思考倾向，不是临床或人格诊断；原著没有规定“提出三个以上解释就属于狐狸”的数量阈值。
+> 该比喻描述思考倾向，不是临床或人格诊断。Tetlock还明确指出自己的模型不是二分法，而是连续谱；人会随议题和情境改变风格。原著没有规定“提出三个以上解释就属于狐狸”的数量阈值。
 
 — 原著章节：Chapter 3、Chapter 4。
 
