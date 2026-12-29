@@ -5,7 +5,7 @@ description: |
 source_book: 《自创生与认知：生命的实现》；分别注明Maturana 1970年单著“Biology of Cognition”及Maturana、Varela合著“Autopoiesis: The Organization of the Living”
 source_chapter: “Biology of Cognition”, Section VI “Conclusions”, pp. 48–56；合著论文Chapter II “Dispensability of Teleonomy”, pp. 85–86；Chapter V “Presence of Autopoiesis”, pp. 118–121
 tags: [maturana-varela, misreading, epistemology, teleology, language]
-related_skills: [cangjie-m284-observer-is-product, cangjie-m284-language-as-orientation, cangjie-m284-purposeless-not-directionless, cangjie-m284-criteria-and-scope-disputes]
+related_skills: [cangjie-m284-observer-is-product, cangjie-m284-language-as-orientation, cangjie-m284-purposeless-not-directionless, cangjie-m284-criteria-and-scope-disputes, cangjie-m284-is-ought-individual]
 ---
 
 # 三类常见误读：强命题的范围与保留项
@@ -155,6 +155,9 @@ related_skills: [cangjie-m284-observer-is-product, cangjie-m284-language-as-orie
 - composes-with: cangjie-m284-language-as-orientation（语言互动）
 - composes-with: cangjie-m284-purposeless-not-directionless（无目的性）
 - composes-with: cangjie-m284-criteria-and-scope-disputes（理论批评）
+- audits: cangjie-m284-is-ought-individual
+- audits: cangjie-m284-language-as-orientation
+- audits: cangjie-m284-observer-is-product
 
 ## 审计信息
 
