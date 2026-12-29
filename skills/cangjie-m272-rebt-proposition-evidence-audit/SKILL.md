@@ -69,6 +69,7 @@ related_skills: [cangjie-m272-efficacy-evidence-reading, cangjie-m272-rational-w
 - 与 `cangjie-m272-efficacy-evidence-reading` 的区别：那张专读疗效数据，本 skill 读整本书的命题。
 - 与 `cangjie-m272-rational-word-audit` 的区别：那张查"理性"一词。
 - 与 `cangjie-m272-rebt-vs-ct-division` 的区别：那张讲疗法分工。
+- 与跨书M271 `claim-strength-audit` 的区别：本卡专审REBT的P1—P7命题类型及其对应证据问题，防止把机制、疗效和价值立场混成一个“科学性”结论；M271提供跨理论、跨用途的通用证据到应用审计。先用本卡识别REBT具体命题，再用M271判断其证据状态能否支持当前教学、论证或实践用途。M271不是REBT专属模型，M272也不能代替一般理论审计。
 
 ---
 
