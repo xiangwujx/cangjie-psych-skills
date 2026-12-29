@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-operational-closure, cangjie-m283-certainty-suspen
 
 # 认识即有效行动：知识必须绑定存在域、问题与观察者
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+> 本节定位：原著依据
 
 Maturana与Varela在西班牙语第I章提出，认识应从生命体在其存在域中的有效行动来理解。原文将“conocer”描述为使生命体能够在特定环境中继续存在的有效行动（acción efectiva），即生命体在其存在域中的操作有效性。
 
@@ -40,7 +42,9 @@ Maturana与Varela在西班牙语第I章提出，认识应从生命体在其存�
 - 操作有效性不等于理论解释充分。
 - “有效行动”不是“只要有用就是真”，也不是取消事实核查和专业标准。
 
-## A1 — 原著中的方法线索 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+> 本节定位：原著中的方法线索
 
 ### 案例 1：认识作为存在域中的有效行动（Chapter I）
 
