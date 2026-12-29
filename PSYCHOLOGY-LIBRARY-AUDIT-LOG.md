@@ -4186,3 +4186,35 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - 已在healthy-vs-unhealthy-transcendence卡片中明确“peak”一词的构念边界，并增补方法学限制。
 
 来源：Newberg et al. (2001)作者公开全文，尤其pp. 114–122：https://www.andrewnewberg.com/pdfs/2001/SPECTMedit9.pdf
+
+
+## M238自我超越体验（STE）构念边界复核（2026-12-29）
+
+### 1. Yaden et al. (2017)综述框架
+
+- Yaden, Haidt, Hood, Vago, & Newberg (2017), “The Varieties of Self-Transcendent Experience,” *Review of General Psychology*, 21(2), 143–160, DOI 10.1037/gpr0000102。作者将STE定义为暂时性心理状态，并以自我显著性降低和联结感增强概括其特征；该文是整合性综述与理论组织框架。
+- 文中明确指出，相关现象包括正念、心流、爱、敬畏、高峰体验和神秘体验等不同构念；这些构念各自只具有部分自我超越特征，不是同义词。作者提出的强度连续谱属于理论组织方案，不意味着所有状态已经证明共享单一机制或统一测量结构。
+- 文中“Dimensions of Unity”把STE分为自我消融（annihilational component）与关系性联结（relational component），并明确指出两者可能分别出现，甚至只有其中一个维度；可能涉及不同心理过程和神经机制。该文也承认“自我”具体哪些心理过程变化尚不清楚，仍需后续研究。
+- 概念纠偏：不能从自我边界减弱直接推断联结、关怀、亲社会或心理健康；也不能将联结体验解释为必须消灭个体身份。
+
+### 2. Yaden (2020)博士论文：量表开发与关联证据
+
+- David B. Yaden, *The Measurement and Experimental Manipulation of Self-Transcendent Experience*, University of Pennsylvania博士论文，2020。
+- 摘要报告三类STE量表的初步开发与验证跨研究总样本N=1,890，并指出联结分量表与幸福感相关，而自我消融分量表没有相同关联。论文另报告实验操纵研究合计N=1,286；这两组样本数对应论文不同研究部分，不应混淆。
+- 在转化性STE研究中，联结分量表与生活满意度、幸福感、目的、情绪和行为变化等自陈结果的关联总体强于自我消融分量表；控制体验效价、宗教性和灵性后，关联会收窄，部分模型中只剩与亲近他人的联结和生活满意度的关系。
+- 作者指出该领域体验主观、缺乏可靠行为标志；样本来源、题项语义冗余和跨文化验证仍有限制，建议未来使用更稳健访谈标准、不同样本来源和跨文化研究。因此这是量表开发与相关证据，不是因果证明或临床诊断工具。
+
+### 3. Kaufman (2018)术语对照
+
+- Kaufman (2018)使用Yaden当时在准备中的STE-S特质版，10个条目、两个因子：self-loss与unity；样本N=522。自我实现特征与unity相关r=.62、与self-loss相关r=.001。原论文Discussion明确将结果解释为：自我实现者可在保持强身份感的同时与共同人性产生联结。
+- 术语严谨性：Kaufman (2018)的unity与Yaden (2020)量表研究中的connection概念相近，但不是可直接视为同一版本的同名量表。必须保留不同研究的量表版本、因子命名和样本口径。
+
+### 4. 已完成写回
+
+- 在 skills/cangjie-m238-healthy-vs-unhealthy-transcendence/SKILL.md 新增“自我超越体验（STE）的概念边界：自我消融与联结感是可分维度”，明确2017理论框架、2020量表研究、Kaufman 2018术语差异及其证据限制。
+- 该修订属于M238外部理论与测量证据补充，不冒充Kaufman《Transcend》原著中已逐页核实的章节内容。
+
+来源：
+- Yaden et al. (2017), author-hosted full text: https://ppc.sas.upenn.edu/sites/default/files/transcendentexper.pdf
+- Yaden (2020), University of Pennsylvania dissertation: https://repository.upenn.edu/server/api/core/bitstreams/46b557d3-3c27-4144-babb-7331797fc5b2/content
+- Kaufman (2018), author-hosted full text: https://library.scottbarrykaufman.com/uploads/2018/11/Kaufman-self-actualization-2018.pdf
