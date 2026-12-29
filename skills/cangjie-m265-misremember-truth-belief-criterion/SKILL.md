@@ -127,7 +127,7 @@ related_skills: [cangjie-m265-screen-memory-three-layer-read, cangjie-m265-paral
 
 - composes-with: `cangjie-m265-screen-memory-three-layer-read`（遮蔽三层）
 - composes-with: `cangjie-m265-parallel-interpretation-confidence-tag`（多解并列）
-- composes-with: `cangjie-m265-three-times-baseline-rule`（三次原则）
+- related-to: `cangjie-m265-three-times-baseline-rule`（两者都涉及记忆与重复模式的可靠性，但前者核查单次回忆的确信和旁证，后者核查同类失误是否高于个人基线；仅主题邻接，不构成操作步骤）
 
 ## 审计信息
 - **三重验证**：V1 ✓（第六节金句四、五为【原文·已核（第十章摘录，世界图书版第205页起）】；第六节表 6-1"错记"行操作义与"不是什么"；第六节推理原文"错记最可辨…使错记可从外部判定，为全书少见的可操作判据"；第五节表 5-2"单源材料"与"不可否证"；第三节 M3 失效；第八节书单九）／V2 ✓（可外推至核实陈述、家庭争论、口述史、事实核查、回忆评估）／V3 ✓（「看他不觉得错」，与"我肯定没错"相反）
