@@ -90,6 +90,8 @@ related_skills: [cangjie-m238-hull-leak-inspection, cangjie-m238-sail-three-chec
 
 ## E — 可执行步骤 (Execution)
 
+> 以下步骤是本Skill对原著思想的操作化整理，属于蒸馏者设计的执行流程；除非另有明确原著引文，不应表述为Kaufman规定的标准程序、量表或固定剂量。
+
 1. **画时间线**：起点、最高点、现在，三个状态各一句。
    - 完成标准：三点。
 2. **判净趋势**：起点 vs 现在，净进步还是净退步？
