@@ -115,6 +115,8 @@ related_skills: [cangjie-m186-small-step-design-test, cangjie-m186-credit-dignit
 - composes-with: `cangjie-m186-small-step-design-test`（证据层级与价值前提写入试验卡）
 - composes-with: `cangjie-m186-credit-dignity-check`（审计「尊严＝功劳」的推论边界）
 - composes-with: `cangjie-m186-freedom-exit-cost-map`（审计「自由即退出成本」的重定义）
+- related-to: `cangjie-m186-abc-functional-analysis`（行为功能分析提供本书行为控制主张的具体应用场景）
+- related-to: `cangjie-m186-punishment-redesign`（惩罚替代是行为控制主张的实践检验场景）
 
 ## 审计信息
 
