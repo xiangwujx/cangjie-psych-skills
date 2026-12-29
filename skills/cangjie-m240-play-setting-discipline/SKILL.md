@@ -58,23 +58,25 @@ related_skills: [cangjie-m240-repeat-pattern-three-times, cangjie-m240-analysis-
 
 ### 用户会在什么情境下需要此 skill？
 
-1. 孩子不愿说学校发生了什么。
-2. 下属沉默、只答"还好"。
-3. 家人经历变故后闭口不谈。
-4. 要做长期的一对一辅导与陪伴。
-5. 设计儿童活动室或谈话空间。
+1. 一对一交流中，对方不愿立即表达。
+2. 设计学习、讨论或创作活动，希望参与者有多种表达方式。
+3. 亲子或师生交流中，成人提问过多、评价过快。
+4. 团队复盘时，需要让成员自愿表达不同意见。
+5. 希望记录活动过程，但不把沉默或作品内容心理化。
 
 ### 语言信号（出现这些就应激活）
 
-- 「你倒是说啊」「问什么都不讲」「他就是不肯表达」「我都问八百遍了」
-- 「我陪他玩，可他一直在旁边看手机」
-- 英文：play technique setting
+- “你倒是说啊”
+- “问什么都不讲”
+- “他就是不肯表达”
+- “我是不是问得太多了”
+- 英文：voluntary expression setting
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m240-repeat-pattern-three-times` 的区别：那张处理"看到之后怎么记"，本 skill 处理"怎么看得到"。
-- 与 `cangjie-m240-analysis-not-education-role-split` 的区别：那张管角色边界，本 skill 管场景条件。
-- 与 `cangjie-m240-low-intensity-interpretation` 的区别：那张给开口的第一句话，本 skill 给开口之前的准备。
+- 与 `cangjie-m240-repeat-pattern-three-times` 的区别：那张整理发生了什么，本卡改善表达与观察条件。
+- 与 `cangjie-m240-analysis-not-education-role-split` 的区别：那张区分理解与教育角色，本卡处理活动环境。
+- 与 `cangjie-m240-low-intensity-interpretation` 的区别：那张规范提问与倾听，本卡减少表达环境中的压力。
 
 ---
 
