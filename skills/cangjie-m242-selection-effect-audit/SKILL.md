@@ -14,7 +14,7 @@ related_skills: [cangjie-m242-brier-two-sided-score, cangjie-m242-randomized-evi
 
 ## R — 原文 (Reading)
 
-> 作者说明，Good Judgment Project最初有数千人自愿报名，约2,800人完成测试并开始预测；作者明确指出，这些志愿者远非随机抽样，不能假设其代表美国或其他地区的总体人口。（Chapter 5, "Supersmart?"）
+> 作者说明，Good Judgment Project最初有数千人自愿报名，约3,200人通过初始心理测验并开始预测；书中后续在绩效比较时也使用约2,800名参赛者这一口径。作者明确指出，这些志愿者远非随机抽样，不能假设其代表美国或其他地区的总体人口。（Chapter 4, "Superforecasters"；Chapter 5, "Supersmart?"）
 >
 > 作者进一步描述了参与者愿意投入大量业余时间、关注复杂国际议题等特征，说明样本进入机制本身具有选择性。（Chapter 5）
 >
@@ -34,9 +34,9 @@ related_skills: [cangjie-m242-brier-two-sided-score, cangjie-m242-randomized-evi
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例：Good Judgment Project志愿者样本（Chapter 5, "Supersmart?"）
+### 案例：Good Judgment Project志愿者样本（Chapter 4–5）
 - **问题**：能否把GJP参与者的智力、知识和预测表现推广到普通人群？
-- **方法论的使用**：作者披露数千人自愿报名，约2,800人完成筛选并参与预测，并明确提醒这不是随机抽样。
+- **方法论的使用**：作者披露数千人自愿报名，约3,200人通过初始测验并开始预测；后续绩效比较使用约2,800名参赛者口径，并明确提醒志愿样本不是随机抽样。
 - **结论**：必须限制总体推广；不能把志愿样本当作人口代表样本。
 - **边界**：这一样本选择事实不等于对训练效果作出否定结论。
 
@@ -101,6 +101,6 @@ related_skills: [cangjie-m242-brier-two-sided-score, cangjie-m242-randomized-evi
 - composes-with: `cangjie-m242-diversity-not-headcount`（分歧结构）
 
 ## 审计信息
-- **原著核验**：Chapter 5明确指出约2,800名完成测试并开始预测的GJP志愿者远非随机抽样，不能假设代表总体。
+- **原著核验**：Chapter 4报告数千人报名、约3,200人通过初始测验并开始预测；Chapter 5在绩效比较时使用约2,800名参赛者口径。作者明确指出志愿者远非随机抽样，不能假设代表总体。
 - **实质纠偏**：旧版将样本自选推演为“方法有效但效果可能被高估”或“也可能只是这类人罕见”；现明确样本选择主要限制外部推广，本身既不能证明方法有效，也不能证明无效。
 - **证据边界**：随机分配与随机抽样分属内部效度和外部效度问题。
