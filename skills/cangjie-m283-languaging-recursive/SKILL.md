@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-communication-no-transmission, cangjie-m283-mind-n
 
 # 语言作为递归协调：从沟通行为到语言域与反思
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 Maturana与Varela在西班牙语第VIII章区分沟通与沟通行为：观察者把社会耦合中出现的行为称为沟通行为，把由此观察到的行为协调称为沟通。第IX章进一步定义语言域。
 
@@ -36,7 +38,9 @@ Maturana与Varela在西班牙语第VIII章区分沟通与沟通行为：观察�
 - 行为协调的递归与形式语言学的句法递归是不同概念。
 - 不能把一般沟通行为、语言域和反思性语言活动压缩成一个层次。
 
-## A1 — 原著中的理论线索 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著中的理论线索 (Past Application)
 
 ### 案例：语言域与人类意识（Chapter IX）
 
