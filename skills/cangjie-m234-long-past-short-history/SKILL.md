@@ -2,7 +2,7 @@
 name: cangjie-m234-long-past-short-history
 description: |
   当有人问某学科何时真正成立，或你要判断一个领域的历史深度时使用：区分问题与思想的长期积累、可重复方法与专业建制的形成，以及两者如何接合。该双时间尺度模型是本Skill对Leahey第7版全书结构的综合，不是作者明列的普遍发展定律。适用于学科史、行业成熟度判断和综述开篇；不适用于把相似词语直接当作同一研究对象。英文触发：long past / short history / professionalization.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
 source_chapter: Preface to 7th edition, p.XIV; Introductory Essay, pp.1–6; Chapter 1, pp.8–31; Chapters 2–8, pp.35–234
 tags: [discipline, history, maturity, model, judgment]
 related_skills: [cangjie-m234-concept-drift-trace, cangjie-m234-teleology-backdraft-guard, cangjie-m234-historiography-four-questions, cangjie-m234-civilization-frame-outline]
