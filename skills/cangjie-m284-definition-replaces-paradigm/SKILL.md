@@ -10,7 +10,9 @@ related_skills: [cangjie-m284-explanation-as-reconstruction, cangjie-m284-autopo
 
 # 概念澄清：把模糊争论改写为可判定条件
 
-## R — 原著依据与方法归属 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据与方法归属
 
 Maturana与Varela在1980年合著论文《Autopoiesis: The Organization of the Living》Chapter I中，区分自创生机器和异创生机器，并以生产网络、组分再生和拓扑统一体来定义自创生组织。Chapter II进一步讨论目的论解释的可有可无，并主张物理空间中的自创生是生命组织的必要且充分条件。
 
@@ -35,7 +37,9 @@ Maturana与Varela在1980年合著论文《Autopoiesis: The Organization of the L
 - 不应为了支持既有结论而任意改写概念。
 - 对跨学科术语，应说明新定义与原学科用法之间的差异。
 
-## A1 — 原著中的概念工作 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的概念工作
 
 ### 案例：以自创生组织定义生命（Chapter I–II）
 
@@ -137,4 +141,4 @@ Maturana与Varela在1980年合著论文《Autopoiesis: The Organization of the L
 - **方法归属**：“定义替代范式”及五步概念重构流程为蒸馏者命名和操作化，不是原著术语。
 - **纠错说明**：删除虚构的“第VI章6.2／6.4／6.5／7.3”；删除“作者推理引擎”归属；将“定义重构”从作者原法改为基于原著的蒸馏者工具。
 - **证据边界**：已核对1980年Reidel英文全文；本卡所述是对作者定义工作的概括，不声称作者原文使用“definition replaces paradigm”表述。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
