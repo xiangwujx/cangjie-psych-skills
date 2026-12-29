@@ -984,16 +984,16 @@ M280-AUDIT-LOG.md中曾记录全库1097张，这是当时的临时统计口径�
 
 ## 五十三、正文关系段与frontmatter一致性专项复核（2026-12-29）
 
-- 范围：M242—M269中此前补算的17本书，共259张Skill；M270—M284共282张Skill。逐卡比对frontmatter的related_skills目标集合与正文“相关 skills”段目标集合，并检查每条正文关系是否带关系类型标签。
+- 范围：M242—M269中此前补算的17本书，共259张Skill；M270—M284共281张Skill。逐卡比对frontmatter的related_skills目标集合与正文“相关 skills”段目标集合，并检查每条正文关系是否带关系类型标签。
 - 首轮发现16处不一致：
   - M277有14张卡的frontmatter声明了目标，但正文关系段漏列；已逐条补入并写明关系语义。涉及research-method-choice、behavior-situation-personality-equation、trait-state-role-context、trait-taxonomy、heritability-environment-boundary、personality-learning-mechanisms、factor-analysis-inference、psychometric-source-triangulation、test-validity-purpose-fit、objective-test-method-effect、dynamic-motivation-measurement、clinical-assessment-boundary、personality-integration-context、school-social-assessment-ethics。
   - M282 interactive-specialization正文多出atypical-developmental-trajectory，已补入frontmatter；top-heavy-debate的frontmatter误指three-views-triage，正文实际指向method-question-pairing，已按方法适配关系修正。
 - 16处修订均已回读；M277的14张卡及M282两张卡现均满足frontmatter与正文目标集合完全一致。
-- 本次541张卡的专项扫描未发现其他目标缺项、多余目标或无类型标签的关系行。该结论只覆盖上述541张卡，不外推至全库其余555张。
+- 本次540张卡的专项扫描未发现其他目标缺项、多余目标或无类型标签的关系行。该结论只覆盖上述541张卡，不外推至全库其余556张。
 - M282关系图随两处修订校准为21节点、87条声明、60条无向边、27组双向关系、33条单向声明；仍为单一连通分量，无孤立节点。
 - M271 claim-strength-audit另作方法纠错：移除“最弱一条决定整本书承重”，改为按当前用途逐条评估必要主张、证据状态和外推范围；不再给整本书计算单一可信度。
 - 跨书触发边界新增修订：M242/M262区分自我预测校准与他人选拔评估；M215/M251区分自助文本的作者自述／科学讲解／教练建议与研究结果／理论构念／实践劝喻；M283/M284分别限定《知识之树》与1980年汇编的来源触发。
-- **专项结论：541/541张卡正文关系目标与frontmatter一致，关系行均有类型标签；发现的16处结构错配已修复。全库其余555张仍需后续执行同类扫描，不能据此宣称1096张全部通过。**
+- **专项结论：540/540张卡正文关系目标与frontmatter一致，关系行均有类型标签；发现的16处结构错配已修复。全库其余555张仍需后续执行同类扫描，不能据此宣称1096张全部通过。**
 
 
 ## 五十四、严格包含关系循环修复：M274（2026-12-29）
