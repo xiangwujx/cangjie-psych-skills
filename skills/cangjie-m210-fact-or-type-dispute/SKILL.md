@@ -123,7 +123,7 @@ related_skills: [cangjie-m210-attitude-function-split, cangjie-m210-compensation
 - composes-with: `cangjie-m210-attitude-function-split`（词汇基础）
 - composes-with: `cangjie-m210-compensation-dialogue`（把外部争执手法借用到内部冲突）
 - contrasts-with: `cangjie-m210-type-label-audit`（内部分析 vs 对外表述）
-- audited-by: `cangjie-m210-dominant-function-diagnose`（判定对方基准前，先确认自己的基准）
+- composes-with: `cangjie-m210-dominant-function-diagnose`（先确认自己的判断基准，再比较双方标准，避免把自身偏好投射给对方）
 
 ## 审计信息
 
