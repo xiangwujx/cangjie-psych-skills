@@ -85,7 +85,7 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-observation-t
 
 ## 相关 skills
 - composes-with: cangjie-m274-social-context-reading
-- composes-with: cangjie-m274-observation-to-hypothesis
+- audited-by: cangjie-m274-observation-to-hypothesis
 - part-of: cangjie-m274-whole-pattern-synthesis
 
 ## 审计信息
