@@ -95,6 +95,7 @@ related_skills: [cangjie-m277-personality-integration-context, cangjie-m277-scho
 ## 相关 skills
 
 - composes-with: `cangjie-m277-personality-integration-context`
+- related-to: `cangjie-m277-research-method-choice`（临床评估与研究设计目标不同，需明确用途后再选择方法）
 - composes-with: `cangjie-m277-school-social-assessment-ethics`
 
 ## 审计信息
