@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-believable-success-threshold, cangjie-m271-mastery
 
 # 失败归到方法上，别归到人身上
 
-## R — 原著理论依据（转述；正文页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（转述；正文页码待核）
 
 原著 **Chapter 3: Sources of Self-Efficacy** 将亲身掌握经验列为自我效能的重要来源，并讨论个体如何解释成功与失败。对失败的解释会影响后续效能判断；把失败归于可调整的策略或努力条件，与把失败归于固定、不可改变的能力不足，可能产生不同后果。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m271-believable-success-threshold, cangjie-m271-mastery
 
 ---
 
-## A1 — 迁移示例（非原著案例，正文待核）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 迁移示例（非原著案例，正文待核）
 
 ### 示例：教师一次课堂讨论组织失败
 - **问题**：一次失败后，教师准备放弃讨论式教学。
