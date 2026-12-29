@@ -79,6 +79,7 @@ Lieberman在书中多处引用神经影像研究解释社会认知、疼痛、�
 - cangjie-m281-social-three-adaptations：提供原著社会脑理论总框架。
 - cangjie-m281-social-pain-neural-overlap-caution：处理社会痛苦与身体疼痛的具体神经重叠问题。
 - cangjie-m281-weird-sample-cultural-validity：审查研究样本和跨文化外推，不替代神经推断逻辑审查。
+- 与跨书M268 `stuck-point-reverse-inference` 的区别：本卡限定神经影像中从神经活动反推心理过程的推断；M268从理论或个案反复出现的僵局反推模型缺项。不能把神经影像反向推断的选择性证据规则套成一般的模型生成流程。
 
 ## E — 可执行步骤 (Execution)
 
