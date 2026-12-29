@@ -5,7 +5,7 @@ description: |
 source_book: 《进化心理学》 勒达·科斯米德斯（科斯米德斯—托比纲领，非巴斯教材）
 source_chapter: 3. 认知迁移建构·模型 2：领域特殊性判断模型；4. 解析本书方法论·一、本纲领实际使用的方法（七法）·实验判决
 tags: [content-sensitivity, wason-task, domain-specificity, control-design, diagnosis]
-related_skills: [cangjie-m206-task-analysis-five-steps, cangjie-m206-mismatch-reformat, cangjie-m206-falsifiability-guard]
+related_skills: [cangjie-m206-task-analysis-five-steps, cangjie-m206-mismatch-reformat, cangjie-m206-evolutionary-just-so-story-guard]
 ---
 
 # 同结构换内容检验：表现突变是「领域特殊」的指纹，不是能力高低
@@ -110,7 +110,7 @@ related_skills: [cangjie-m206-task-analysis-five-steps, cangjie-m206-mismatch-re
 
 - part-of: `cangjie-m206-task-analysis-five-steps`（第 4 步设对照）
 - composes-with: `cangjie-m206-mismatch-reformat`（诊断后交棒呈现改造）
-- audited-by: `cangjie-m206-falsifiability-guard`（以实验证本体、概念滑动）
+- audited-by: `cangjie-m206-evolutionary-just-so-story-guard`（以实验证本体、概念滑动）
 
 ## 审计信息
 
