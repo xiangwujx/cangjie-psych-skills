@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-s
 
 # 别问"你自信吗"，问"这件事你能不能做"
 
-## R — 原著理论依据（转述；正文页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（转述；正文页码待核）
 
 原著 **Chapter 2: The Nature and Structure of Self-Efficacy** 讨论自我效能信念的多维结构。Bandura通常以任务难度层级（level）、信念强度（strength）和普遍性/广泛性（generality）描述效能判断的维度。测量应围绕明确任务与行为标准设计，不能用一个笼统的“自信总分”代替不同任务上的判断。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-s
 
 ---
 
-## A1 — 测量示例（操作化转译，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 测量示例（操作化转译，非原著案例）
 
 ### 示例：教师课堂管理效能测量
 - **任务拆分**：分别列出课堂开场、组织小组讨论、处理冲突和全班纪律等任务。
