@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-five-step-maturana-loop, cangjie-m283-observer-log
 
 # 生成性解释：提出概念系统，并检验它能否生成现象
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+> 本节定位：原著依据
 
 Maturana与Varela在西班牙语第I章“认识认识”中的“Explicación”一节，先指出：解释是一个命题，它在某个共享验证标准的观察者共同体中，用可接受的概念系统重新表述或重构某一现象的观察。作者区分魔法式解释与科学解释，关键在于科学解释系统如何生成，以及它是否满足特定的验证标准。
 
@@ -43,7 +45,9 @@ Maturana与Varela在西班牙语第I章“认识认识”中的“Explicación�
 - 解释的适用范围必须与实际检验范围一致。
 - 四项条件是验证循环，不是僵硬的线性流程。
 
-## A1 — 原著中的方法线索 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+> 本节定位：原著中的方法线索
 
 ### 案例：解释认识现象（Chapter I）
 
