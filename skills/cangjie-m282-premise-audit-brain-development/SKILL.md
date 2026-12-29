@@ -138,7 +138,7 @@ related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-cross-leve
 - composes-with: cangjie-m282-cross-level-transfer
 - uses-methods: cangjie-m282-method-question-pairing（将隐含前提改写为可检验问题并匹配研究设计）
 - related-to: cangjie-m282-three-views-triage
-- audits: cangjie-m282-five-step-johnson-loop
+- audits: cangjie-m282-five-step-johnson-loop（检查五步阅读流程是否识别并检验发展神经科学研究的隐含前提）
 
 ## 审计信息
 
