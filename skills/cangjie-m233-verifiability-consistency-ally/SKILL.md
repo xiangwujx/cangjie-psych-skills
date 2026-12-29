@@ -3,7 +3,7 @@ name: cangjie-m233-verifiability-consistency-ally
 description: |
   当你要预测「这次会上会不会有人跟着错」「他会不会当众改口」，或要降低群体的从众时使用：看三个结构变量——判断是否客观可核验（即使答案明确，多数意见仍可能影响公开判断；任务可核验性与多数一致性须分别分析）、多数是否完全一致（出现一个盟友，顺从率骤降）、表态是否公开且有代价。改这三个变量，比鼓励「勇敢发言」有效得多。语言信号：「没人反对就过了」「大家都这么说」「他明明算错了还点头」「说了也没用」。适用于会议与评审、合规举报、投票与表决、舆情判断、家长与孩子的公开对峙；不适用于任务本身模糊无客观标准的场景（此时他人意见是唯一信息，机制转为信息性影响），也不能以为「给个盟友」就解决一切（公开表态的代价结构仍要处理）。英文触发：unanimity ally verifiability。
 source_book: 《社会心理学》 所罗门·E.阿希（1952）
-source_chapter: Asch从众实验（1951/1956相关研究）；可核验任务、多数一致性与伙伴条件；公开作答为实验程序特征，三变量框架为蒸馏者综合
+source_chapter: 第16章 “Group Forces in the Modification and Distortion of Judgments”, pp.450–501（1952版）；相关原始研究：Asch (1955) “Opinions and Social Pressure”；Asch (1956) “Studies of Independence and Conformity”；三变量框架为蒸馏者综合
 tags: [conformity, dissent, meeting, decision, structure]
 related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-group-not-sum, cangjie-m233-minority-influence-route]
 ---
