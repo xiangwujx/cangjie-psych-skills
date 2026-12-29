@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-mastery-first-intervention, cangjie-m271-similar-m
 
 # 信念为什么低：四个来源查一遍
 
-## R — 原著理论依据（转述；正文页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（转述；正文页码待核）
 
 原著 **Chapter 3: Sources of Self-Efficacy** 系统讨论效能信念的四类信息来源：亲身掌握经验（enactive mastery experience）、替代经验（vicarious experience）、言语劝说（verbal persuasion）以及生理和情绪状态（physiological and affective states），并讨论如何整合这些信息。
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m271-mastery-first-intervention, cangjie-m271-similar-m
 
 ---
 
-## A1 — 诊断示例（非原著案例，正文待核）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 诊断示例（非原著案例，正文待核）
 
 ### 示例：教师不愿尝试新的课堂组织方式
 - **掌握经验**：是否有过相关任务的成功实践。
