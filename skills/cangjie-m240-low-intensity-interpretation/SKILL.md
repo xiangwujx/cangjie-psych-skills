@@ -112,9 +112,9 @@ related_skills: [cangjie-m240-repeat-pattern-three-times, cangjie-m240-interpret
 
 ### 作者在书中警告的失败模式
 
-- 以反应证解释："孩子变安静"被当作"解释正确"，而"放松"可由被关注、被允许等多种原因造成（第 5 节次弱一环与谬误清单）。
-- 解释过长、过于文学化；在孩子焦虑高峰时强行解释（第 4 节失败方式）。
-- 非专业者做深层解释，可能给孩子植入不属于他的叙事（第 4 节风险）。
+- 以反应证解释："孩子变安静"被当作"解释正确"，而"放松"可由被关注、被允许等多种原因造成（Klein原著Chapter II, pp.46–59；此处的替代解释清单为蒸馏者审查）。
+- 解释过长、过于文学化；在孩子焦虑高峰时强行解释（蒸馏者整理的风险提示；原著依据见Chapter II, pp.46–61）。
+- 非专业者做深层解释，可能给孩子植入不属于他的叙事（蒸馏者的临床安全边界，不作为Klein原文引述）。
 
 ### 作者的盲点 / 时代局限
 
@@ -137,6 +137,6 @@ related_skills: [cangjie-m240-repeat-pattern-three-times, cangjie-m240-interpret
 - composes-with: `cangjie-m240-harsh-inner-judge-trace`（严酷自责）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 4 节方法三四原文；五步流程第 4 步与质量检查点；失败方式四条；第 3 节迁移场景 1；第 5 节次弱一环与谬误清单；第 7 节批评 2、7）／V2 ✓（可外推至亲子、师生、带教、亲密关系、危机安抚）／V3 ✓（「说中的标志是对方能继续」，与"说中就是对方承认"的直觉相反）
-- **来源文件**：梅兰妮·克莱因《儿童精神分析》LY.md（解析稿）
+- **三重验证**：V1 ✓（Klein 1932, Chapter II, pp.46–61：解释时机、深度、焦虑剂量与儿童具体语言；低强度表达及判停规则为蒸馏者适配）／V2 ✓（可外推至亲子、师生、带教、亲密关系、危机安抚）／V3 ✓（「说中的标志是对方能继续」，与"说中就是对方承认"的直觉相反）
+- **来源文件**：Klein, *The Psycho-Analysis of Children* (1932), authorized English translation; German first-edition text not fully accessed in this audit
 - **蒸馏时间**：2026-12-23
