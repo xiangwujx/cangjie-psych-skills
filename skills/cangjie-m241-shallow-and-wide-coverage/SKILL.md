@@ -10,7 +10,9 @@ related_skills: [cangjie-m241-discover-then-verify, cangjie-m241-correlation-mec
 
 # 真基本的东西，换个领域也认得出
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据
 
 > **“浅而广”的研究取向**：艾森克说明，他有意从运动、感觉、知觉和概念等不同领域选择测量项目；如果抽出的因素确实是人格因素，就应当能够覆盖人格的多种不同表现。作者借用Gross的术语，将这一安排称为“shallow-broad”，而不是“deep-narrow”。（Chapter I, §5, pp.19–21）
 >
@@ -47,7 +49,9 @@ related_skills: [cangjie-m241-discover-then-verify, cangjie-m241-correlation-mec
 
 ---
 
-## A1 — 原著中的应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的应用
 
 ### 案例 1：跨领域安排测量项目（Chapter I, §5, pp.19–21；Chapters III–VI）
 - **问题**：从因素分析得到的人格维度，能否在不同性质的行为与测量领域中体现。
