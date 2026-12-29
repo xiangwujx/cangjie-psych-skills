@@ -2,7 +2,7 @@
 name: cangjie-m274-gender-role-historical-audit
 description: |
   当阅读心理学经典中关于男性、女性、性别角色或家庭分工的判断，并准备将其用于当代教育和关系时使用。语言信号：「这是生理差异还是社会角色」「作者是不是把时代偏见当自然规律」「这套性别观还能否成立」。适用于经典文本批判阅读、性别角色讨论和家庭制度分析；不适用于把历史文本直接当作当代性别科学结论。英文触发：historical gender-role claim audit.
-source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_book: "Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage (Leipzig: S. Hirzel, 1929; Erstauflage 1927); 中文书名：《理解人性》"
 source_chapter: VII. Kapitel. Das Verhältnis der Geschlechter — 2. Der Vorrang des Mannes in der heutigen Kultur; 3. Das Vorurteil von der Minderwertigkeit der Frau
 tags: [adlerian, gender, history, critical-reading, social-roles]
 related_skills: [cangjie-m274-social-context-reading, cangjie-m274-observation-to-hypothesis, cangjie-m274-family-constellation-context]
@@ -86,6 +86,7 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-observation-t
 - composes-with: cangjie-m274-family-constellation-context
 
 ## 审计信息
-- **三重验证**：V1 ✓（第一编第七章页87–96）／V2 ✓（经典阅读、家庭与教育讨论）／V3 ✓（作者反对性别压迫不等于其时代性别框架全部有效）
+- **三重验证**：V1 ✓（VII. Kapitel. Das Verhältnis der Geschlechter — 2. Der Vorrang des Mannes in der heutigen Kultur; 3. Das Vorurteil von der Minderwertigkeit der Frau；德文第三版1929，初版1927）／V2 ✓（经典阅读、家庭与教育讨论）／V3 ✓（作者反对性别压迫不等于其时代性别框架全部有效）
+- **页码说明**：此前记录的中文页码未注明译本版次，不能作为1929年德文原版页码；本轮改用可核对的德文章节锚点。
 - **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
