@@ -105,6 +105,7 @@ related_skills: [cangjie-m242-outside-view-base-rate, cangjie-m242-failed-to-set
 - composes-with: `cangjie-m242-score-treadmill-guard`（评分副作用）
 
 ## 审计信息
+- **蒸馏/审计时间**：2026-12-29
 - **原著核验**：Chapter 3强调清晰定义、时间边界和概率评分；Chapter 4提供有明确截止时间与判定条件的IARPA问题；Chapter 12承认重大总体问题可能无法直接评分。
 - **实质纠偏**：旧版把四要素命题卡和“来源字段”直接归为作者原文模板；现标明它们是蒸馏者整理，原著提供的是清晰定义、时间边界与可结算要求。
 - **证据边界**：价值判断和不可直接评分的大问题不强行压成数字。
