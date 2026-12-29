@@ -116,6 +116,8 @@ related_skills: [cangjie-m188-presentism-misreading-check, cangjie-m188-zeitgeis
 - contrasts-with: `cangjie-m188-zeitgeist-greatperson-attribution`（审计模型 vs 使用模型）
 - contrasts-with: `cangjie-m188-thought-history-five-step`（逆向拆解 vs 正向构建）
 - audited-by: `cangjie-m188-eight-question-field-template`（结论交八问逐条追问）
+- composes-with: `cangjie-m188-dual-origin-convergence-map`（将理论来源的多源汇合纳入证据结构审查）
+- composes-with: `cangjie-m188-sq3r-five-layer-recall`（审查后用分层阅读与回忆流程固定证据链）
 
 ## 审计信息
 
