@@ -60,9 +60,9 @@ related_skills: [cangjie-m275-encouragement-at-discouragement, cangjie-m275-whol
 
 - 本卡回答「这个具体个案如何形成补偿路径、下一步如何支持」；理论概念的来源与机制解释须回到原著章节，不用个案模板替代理论辨析。
 
-- 与 `cangjie-m275-encouragement-at-discouragement` 的区别：本卡聚焦“自卑与补偿路径分析”所描述的特定任务；相邻卡处理其前置、后续或另一生活领域，不以同一流程重复执行。
-- 与 `cangjie-m275-whole-style-case-formulation` 的区别：本卡聚焦“自卑与补偿路径分析”所描述的特定任务；相邻卡处理其前置、后续或另一生活领域，不以同一流程重复执行。
-- 与 `cangjie-m275-social-interest-evidence-check` 的区别：本卡聚焦“自卑与补偿路径分析”所描述的特定任务；相邻卡处理其前置、后续或另一生活领域，不以同一流程重复执行。
+- 与 `cangjie-m275-encouragement-at-discouragement` 的区别：受挫点鼓励法直接设计勇气恢复和能力练习；本卡分析补偿机制及其行动代价，不把解释当干预。
+- 与 `cangjie-m275-whole-style-case-formulation` 的区别：整体生活风格个案建构整合多类长期资料；本卡聚焦不足感如何组织补偿目标和策略。
+- 与 `cangjie-m275-social-interest-evidence-check` 的区别：社会兴趣证据检验判断合作行为与互惠；本卡分析补偿方向，社会兴趣只作为后续检验维度之一。
 
 ## E — 可执行步骤 (Execution)
 
