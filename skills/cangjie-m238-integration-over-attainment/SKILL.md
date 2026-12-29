@@ -18,7 +18,7 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-hull-leak-inspect
 >
 > Maslow的需要层次允许多种需要部分同时满足，优先次序也受个体与情境影响；Kaufman的六需要帆船模型是对Maslow思想的重组与扩展，不是Maslow原著中的六级固定层级。（Bridgman et al., 2019；Kaufman, 2020）
 >
-> 全书把自我实现说成 "has selfish connotations" 的同时又要求先有坚固船体——张力处提示："整合"不等于"逐项最优"，而是各部分的相互支撑（Chapter 8 “Theory Z” 第 3 条）。
+> 全书把自我实现说成 "has selfish connotations" 的同时又要求先有坚固船体——张力处提示："整合"不等于"逐项最优"，而是各部分的相互支撑（此处是分析者对理论张力的概括，不标注为作者原著“第3条”）。
 
 — 作者官网“The Sailboat Metaphor”节选；Chapter 8 “Theory Z”相关主题
 
