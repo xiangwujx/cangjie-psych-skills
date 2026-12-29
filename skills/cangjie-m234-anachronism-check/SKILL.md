@@ -2,7 +2,7 @@
 name: cangjie-m234-anachronism-check
 description: |
   当你评价旧作者、旧理论或历史行动时，觉得“当时怎么这么蠢”或“现在看当然错”时使用：先重建当时可得信息、问题处境和可用工具，再分开评价语境内的合理性与跨时代的正确性。理解不等于免责，尤其不能用语境豁免伤害与伦理底线。适用于经典阅读、历史事件评价、旧方案复盘和跨文化理解；不适用于用历史语境替代事实与责任判断。英文触发：presentism / anachronism / historical context.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
 source_chapter: Chapter 1, “Science, History, and Psychology,” pp.20–23; Chapter 2, “The Legacy of Ancient Greece,” pp.31–33
 tags: [presentism, historicism, history, evaluation, empathy]
 related_skills: [cangjie-m234-context-dossier, cangjie-m234-historiography-four-questions, cangjie-m234-teleology-backdraft-guard]
@@ -123,7 +123,7 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-historiography-four-
 
 ## 审计信息
 
-- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2013（英文原版）。
+- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2012, ISBN 9780132438490（英文原版）；2013年西班牙语版为授权译本。
 - **本轮正文核验范围**：章节标题与页码以英文第7版为基准；具体段落定位使用同版授权西班牙语译本辅助核对。当前未取得英文原版全书正文，因此不宣称完成英文原文逐页核验。
 - **来源归属规则**：原著明确论述与本Skill的蒸馏者操作化已分开标注；本卡步骤和应用案例不得反向归为Leahey原文流程。
 - **原蒸馏来源记录**：此前记录为《心理学史》SY.md；本轮未独立回读该源文件，故不以其内部章节编号作为原著定位。
