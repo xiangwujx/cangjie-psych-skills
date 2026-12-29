@@ -116,7 +116,7 @@ related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-interpretati
 - 用角色分离逃避该承担的管教责任。
 - 用"我在听"掩盖事后算账。
 
-### 作者在书中警告的失败模式
+### 原著依据与蒸馏者风险（按来源区分）
 
 - Klein主张分析过程中避免教育性措施（Introduction, pp.18–19）；这是其精神分析技术立场，不应外推为所有亲子互动都禁止指导。
 - 对家长的要求是尽量不干预分析过程，同时在儿童急性焦虑或强烈抵抗时提供必要合作（Chapter IV, pp.117–119）。
