@@ -45,6 +45,12 @@ source_chapter: Chapter One
         self.assertIn(label, validate.STANDARD_RELATIONS)
         self.assertFalse(validate.relation_has_reason(line))
 
+    def test_combined_distillation_audit_date_is_recognized(self):
+        self.assertTrue(validate.has_distillation_date("- **蒸馏/审计时间**：2026-12-28"))
+
+    def test_revision_date_is_not_misreported_as_distillation_date(self):
+        self.assertFalse(validate.has_distillation_date("- **修订时间**：2026-12-29"))
+
     def test_dependency_cycles_are_detected(self):
         nodes = {"a", "b", "c"}
         graph = {"a": {"b"}, "b": {"a"}, "c": set()}
