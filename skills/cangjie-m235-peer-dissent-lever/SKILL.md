@@ -2,7 +2,7 @@
 name: cangjie-m235-peer-dissent-lever
 description: |
   当团队中成员都不认同某项要求却无人表达时使用：Milgram的关键实验不是“一个人说不”，而是两名同伴公开拒绝，40名被试中36名违抗实验者。应用时先评估报复风险，再建立独立支持、异议保护和可持续制度；不能保证一名同伴就能带动全组。适用于会议异议、组织沉默和反方机制设计；不适用于缺乏保护的公开对抗。英文触发：peer rebellion / peer support / collective disobedience.
-source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 9 “Group Effects,” pp.113–122; Experiment 17 “Two Peers Rebel,” pp.116–121, Table 5
 tags: [dissent, group, influence, design, courage]
 related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-dimensions, cangjie-m235-just-following-orders-check]
