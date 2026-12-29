@@ -97,6 +97,10 @@ related_skills: [cangjie-m233-prestige-effect-check, cangjie-m233-social-field-r
 
 ---
 
+### 最终交付
+
+形成一份解释审查表：原始解释、输入条件、转换机制、输出结果、反例条件、竞争解释，以及当前应归类为「机制解释／描述／命名」的判断。
+
 ## B — 边界与应用风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
