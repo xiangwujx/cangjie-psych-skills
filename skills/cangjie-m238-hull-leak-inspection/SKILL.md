@@ -142,7 +142,7 @@ related_skills: [cangjie-m238-sail-three-check, cangjie-m238-regression-normaliz
 
 - **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020。
 - **原著依据**：Chapters 1–3分别讨论安全、联结与自尊；作者官网“The Sailboat Metaphor”节选明确将三者列为船体的安全需要。
-- **应用性加工**：三栏事实记录、0–3自拟刻度、优先修补一项及复检周期均为使用者自我观察工具，不是作者验证的量表或临床阈值。
+- **应用性加工**：三栏事实记录、优先修补安排及复检周期均为使用者自我观察工具，不是作者验证的量表或临床阈值。
 - **关键限制**：BPS书评中的“some”引文属于二手材料，原著页码待核；不能据此把“有一些”扩展成通用的量化安全标准。
 - **安全边界**：严重剥夺、现实危险、急性创伤或明显功能受损时，本Skill不能替代安全处置、资源支持或专业评估。
 - **证据限制**：英文原著全文尚未取得逐页核验；量表信效度必须回到具体量表的原始研究，不归于本书未核实章节。
