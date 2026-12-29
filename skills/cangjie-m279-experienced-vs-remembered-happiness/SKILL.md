@@ -55,7 +55,7 @@ related_skills: [cangjie-m279-descriptive-normative-ethics-boundary]
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：本卡处理“体验与记忆：防止用单一回忆替代幸福测量”的具体问题；相邻卡处理相关但不同的幸福机制。
+- 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：本卡区分即时体验、回顾性记忆和总体满意度；相邻卡审查幸福描述能否推出伦理结论，不负责设计测量工具。
 
 ## E — 可执行步骤 (Execution)
 
