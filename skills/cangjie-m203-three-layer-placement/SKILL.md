@@ -5,7 +5,7 @@ description: |
 source_book: 《积极心理学入门》（中译本《打开积极心理学之门》） 克里斯托弗·彼得森
 source_chapter: 第2节「总纲与学术坐标」·表 2-1 积极心理学的三层框架；第3节「认知迁移建构」·模型 1 三层定位模型；第4节·五步「三层干预」流程
 tags: [three-layer, framework, diagnosis, intervention, level-placement]
-related_skills: [cangjie-m203-explanatory-style-rewrite, cangjie-m203-enabling-institution-check, cangjie-m203-pleasure-engagement-meaning, cangjie-m203-effect-size-discount]
+related_skills: [cangjie-m203-peterson-explanatory-style-three-dimensions, cangjie-m203-enabling-institution-check, cangjie-m203-pleasure-engagement-meaning, cangjie-m203-effect-size-discount]
 ---
 
 # 三层定位：先归层，再下手，别把制度问题当心态问题
@@ -61,7 +61,7 @@ related_skills: [cangjie-m203-explanatory-style-rewrite, cangjie-m203-enabling-i
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m203-explanatory-style-rewrite` 的区别：本 skill 决定在哪层动手；后者把灾难化解释拆成三句可改写的话，归层为制度层时不该动用。
+- 与 `cangjie-m203-peterson-explanatory-style-three-dimensions` 的区别：本 skill 决定在哪层动手；后者把灾难化解释拆成三句可改写的话，归层为制度层时不该动用。
 - 与 `cangjie-m203-enabling-institution-check` 的区别：本 skill 输出三层排序；后者用「做好人会不会吃亏」判赋能。
 - 与 `cangjie-m203-pleasure-engagement-meaning` 的区别：后者在体验层内再分快感／投入／意义。
 
@@ -114,7 +114,7 @@ related_skills: [cangjie-m203-explanatory-style-rewrite, cangjie-m203-enabling-i
 - audited-by: `cangjie-m203-effect-size-discount`（选动作 vs 证据）
 - composes-with: `cangjie-m203-enabling-institution-check`（制度层细化判据）
 - part-of: `cangjie-m203-pleasure-engagement-meaning`（体验层内部再分辨）
-- contrasts-with: `cangjie-m203-explanatory-style-rewrite`（检验是否错判为解释问题）
+- contrasts-with: `cangjie-m203-peterson-explanatory-style-three-dimensions`（检验是否错判为解释问题）
 
 ## 审计信息
 
