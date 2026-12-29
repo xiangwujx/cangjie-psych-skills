@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-three-deficit-profile, cangjie-m278-theory-falsifi
 
 【转述·推断】经典三组设计包括可逃组、接受与可逃组相同刺激但无法控制刺激的配对组，以及不接受该刺激的对照组；关键是使两组刺激暴露一致，只改变行动是否能影响结果。
 
-— 原著锚点：Chapter 3: Experimental Studies；Chapter 4 对 triadic design 的解释；Chapter 6 对可控性与可预测性混杂的讨论。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：Chapter 3: Experimental Studies；Chapter 4 对 triadic design 的解释；Chapter 6 对可控性与可预测性混杂的讨论；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -117,7 +117,7 @@ related_skills: [cangjie-m278-three-deficit-profile, cangjie-m278-theory-falsifi
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 3: Experimental Studies；Chapter 4 对 triadic design 的解释；Chapter 6 对可控性与可预测性混杂的讨论。；正文转述已对照1975年英文全文转录）／V2 ✓（可迁移到教育干预、产品实验和组织制度评估时，采用伦理可行的自然实验、随机试验或匹配设计。人类研究不能复制动物电击流程；应以低风险任务、真实知情同意和可退出机制代替。）／V3 ✓（反直觉判据：配对设计只在刺激参数和其他条件真正匹配时有识别力。分组非随机、基线差异、测试条件变化、实验者期望和选择性报告都可能破坏因果解释。动物实验结果不能直接推出人类临床疗效。）。
+- **三重验证**：V1 ✓（Chapter 3: Experimental Studies；Chapter 4 对 triadic design 的解释；Chapter 6 对可控性与可预测性混杂的讨论；正文转述已对照1975年英文全文转录）／V2 ✓（可迁移到教育干预、产品实验和组织制度评估时，采用伦理可行的自然实验、随机试验或匹配设计。人类研究不能复制动物电击流程；应以低风险任务、真实知情同意和可退出机制代替。）／V3 ✓（反直觉判据：配对设计只在刺激参数和其他条件真正匹配时有识别力。分组非随机、基线差异、测试条件变化、实验者期望和选择性报告都可能破坏因果解释。动物实验结果不能直接推出人类临床疗效。）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
