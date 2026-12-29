@@ -132,7 +132,7 @@ Westermann等人（2007）将多层约束和经验依赖的表征建构作为神
 ## 相关 skills
 
 - composes-with: cangjie-m282-three-views-triage
-- elaborated-by: cangjie-m282-interactive-specialization
+- elaborated-by: cangjie-m282-interactive-specialization（交互式特异化说明初始约束如何与经验共同塑造后续功能组织）
 - related-to: cangjie-m282-emergent-modularity
 - related-to: cangjie-m282-neuroconstructivism-multi-level
 
