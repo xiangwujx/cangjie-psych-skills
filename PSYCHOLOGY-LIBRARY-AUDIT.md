@@ -1,7 +1,7 @@
 # 心理学库整体验收审计（进行中）
 
 - 仓库：`xiangwujx/cangjie-psych-skills`
-- 审计基线：main 分支，递归文件树 SHA `db4723bf1d5ec8b8e1d88cc132f5246a0c7a9f0e`
+- 审计基线：main 分支，递归文件树 SHA `c45e1262e0c966f02d95141f67fc6e1668dee4b3`
 - 审计日期：2026-12-29
 - 状态：进行中；本报告记录已核验结果，不代表全库验收通过。
 
@@ -82,15 +82,17 @@ M284的26张书内引用闭合结果已有单书审计记录。其余书目尚�
 
 ## 五、第四阶段：跨书重复候选
 
-### 5.1 完全相同的 slug
+### 5.1 同名 slug 冲突的整改状态
 
-发现4组跨书同 slug：
-1. M191 / M203：`explanatory-style-rewrite`
-2. M197 / M198：`behavioral-experiment-design`
-3. M206 / M224：`falsifiability-guard`
-4. M271 / M272：`claim-strength-audit`
+此前发现的4组同名 slug 已在当前 main 分支完成全局唯一化改名：
+1. M198：`behavioral-experiment-design` → `behavioral-experiment-falsifiable-homework`
+2. M203：`explanatory-style-rewrite` → `peterson-explanatory-style-three-dimensions`
+3. M206：`falsifiability-guard` → `evolutionary-just-so-story-guard`
+4. M272：`claim-strength-audit` → `rebt-proposition-evidence-audit`
 
-同 slug 只用于定位候选，不自动等于方法重复。
+当前 catalog、SKILL-INDEX 与实际文件树均已同步。对 M198、M203、M206、M272 共42张卡进行改名后引用复核，检查145条 related_skills 关系，未发现旧 slug 残留或本书关系目标缺失。
+
+改名解决了命名碰撞；语义层面的重复与触发重叠仍需单独判断。
 
 ### 5.2 已抽查的高相似候选
 
