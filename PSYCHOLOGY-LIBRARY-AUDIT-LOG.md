@@ -4160,3 +4160,16 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - Griffiths et al. (2008), full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC3050654/
 - Griffiths et al. (2011), PubMed: https://pubmed.ncbi.nlm.nih.gov/21285581/ (18-person dose-effect study; distinct from the 52-person MacLean personality analysis)
 - Newberg et al. (2001), PubMed: https://pubmed.ncbi.nlm.nih.gov/11306250/ ; author-hosted PDF: https://www.andrewnewberg.com/pdfs/2001/SPECTMedit9.pdf
+
+
+## M238补充更正：18人剂量研究与52人人格分析不可混淆（2026-12-29）
+
+- Griffiths et al. (2011), “Psilocybin Occasioned Mystical-Type Experiences: Immediate and Persisting Dose-Related Effects,” *Psychopharmacology*, 218(4), 649–665, DOI 10.1007/s00213-011-2358-5，样本为18名成人（17人无既往迷幻剂使用史），属于双盲剂量效应研究，14个月随访。
+- 该研究报告39%参与者在实验某个时点经历极强恐惧／焦虑，44%报告妄想或偏执想法；作者强调研究对象经过筛查、充分准备、现场密切监护与后续接触，不能据此推断非受控使用安全。
+- MacLean et al. (2011) 的开放性人格论文分析样本为52人，整合Griffiths团队2006与2011两项实验的数据；其中30人达到研究定义的完整神秘体验标准。它与18人剂量效应研究是不同分析层级，不能把18人当作MacLean人格分析的样本数。
+- 已将此区分补入 skills/cangjie-m238-healthy-vs-unhealthy-transcendence/SKILL.md，并明确保留急性恐惧和偏执体验的数据，避免只摘取长期积极评价。
+
+来源：
+- Griffiths et al. (2011), PubMed: https://pubmed.ncbi.nlm.nih.gov/21674151/
+- Griffiths et al. (2011), full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC3308357/
+- MacLean et al. (2011), full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC3537171/
