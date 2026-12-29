@@ -1,7 +1,8 @@
 ---
 name: cangjie-m236-dyscalculia-triage
 description: |
-  当孩子数学长期落后，家长或老师要判断"是懒、是教法不对、还是确有学习障碍"时使用：初筛三方面——①数量表征与算术是否持续、显著低于年龄／年级预期②困难是否影响学习或日常功能，且有足够教学机会③是否需要进一步排查语言、注意、工作记忆、焦虑、视听觉与共病因素；记忆或语言正常不是必要条件。迪昂书中的约5%是其时代估计，不是适用于所有人群与诊断标准的固定流行率。此卡只作初筛与转介提示，不作诊断。语言信号：「怎么练都不行」「背了忘、忘了背」「语文挺好数学就完蛋」「是不是有病」。适用于学习困难初步分诊、家校沟通、干预方案选择、转介前的判断；不适用于做正式诊断（须专业评估）、也不能把"数学差"直接当障碍——绝大多数落后并非障碍。英文触发：dyscalculia / developmental dyscalculia。
+  当学生持续出现数量理解、数词映射或算术学习困难时使用：先区分近似数量感、精确数词理解、符号映射、算术事实提取和执行过程，再决定是否需要专业评估。Dehaene第二版序言提到有数学困难风险的儿童可从简单游戏和软件中受益，但本书没有给出“5%患病率”或临床诊断量表；Mr. N是脑损伤后的获得性失算，不等于发展性计算障碍。适用于教育初筛与转介准备；不用于医学诊断。英文触发：dyscalculia / mathematical learning difficulties / acquired acalculia.
+source_book:
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
 source_chapter: Preface to the Second Edition, pp.ix–x; Chapter 7 “Losing Number Sense,” pp.161–190; Chapter 10 “The Number Sense, Fifteen Years Later,” pp.237–278
 tags: [dyscalculia, diagnosis, learning, education, referral]
@@ -10,15 +11,17 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-subitizing-c
 
 # 计算障碍分诊：三个条件同时成立
 
-## R — 原文 (Reading)
+## R — 原文依据 (Reading)
 
-> 认知贡献：为**发展性计算障碍**（约占人口 5%）提供识别与干预框架。（第 2.3 节）
+> Dehaene在第二版序言中指出，数学认知研究已开始应用于教育，并提到有发展计算困难风险的儿童可能从简单游戏和软件中获益（Preface to the Second Edition, pp.ix–x）。
 >
-> 概念表：发展性计算障碍——**数感选择性受损**的学习障碍；vs 一般数学差；约占 5%，**识别依赖数感测验**。
+> 第7章以Mr. N等脑损伤病例讨论获得性失算（acalculia），展示近似数量知识与精确计算可能出现不同程度的损伤（pp.164–166）。
 >
-> 实操其四：识别计算障碍——数量直觉显著落后而记忆正常的孩子，需要针对性**数感干预而非重复刷题**。（第 3.3 节）
+> 本书没有提供发展性计算障碍的临床诊断标准，也没有给出可直接引用的“约5%患病率”。Mr. N是成年后脑损伤导致的获得性失算，不能当作发展性计算障碍儿童的诊断模板。
+>
+> 本卡的“教育初筛—记录功能困难—专业转介”流程是蒸馏者的教育应用，不是Dehaene的临床诊断程序。
 
-— 第 2.3、6.2、3.3 节
+— 原始依据：Preface to the Second Edition; Chapter 7 “Losing Number Sense”; Chapter 10 educational updates
 
 ---
 
@@ -43,22 +46,22 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-subitizing-c
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著依据与应用定位 (Source & Application)
 
-### 案例 1：失算症与 N 先生的双分离（第三部分）
-- **问题**：数感能否被选择性损伤。
-- **方法论的使用**：病人证据。
-- **结论**：该个案支持数感相关能力可选择性受损。
-- **结果**：提供成人数值能力损伤的个案参照，不构成儿童发展性计算障碍诊断模板。
+### 原著提示：发展性数学困难
+- **文本位置**：第二版序言，pp.ix–x。
+- **内容**：作者指出，脑与数学研究开始帮助理解学校教育如何发展精确数概念，也可能帮助有计算困难风险的儿童。
+- **边界**：该段没有提供患病率或临床诊断阈值。
 
-### 案例 2：干预方向（第 3.3 节）
-- **问题**：落后的孩子该练什么。
-- **方法论的使用**：先测数感，再定练法。
-- **结论**：直觉落后 → 补数感；程序落后 → 练步骤。
-- **结果**：避免无效刷题。
+### 原著病例：获得性失算Mr. N
+- **文本位置**：第7章，pp.164–166。
+- **内容**：脑损伤后精确计算严重受损，但部分近似数量判断保留。
+- **边界**：这是获得性神经损伤病例，不是发展性计算障碍的典型诊断案例。
+
+### 应用迁移
+- 课堂观察、功能记录和转介准备属于教育初筛；诊断须由合格专业人员完成。
 
 ---
-
 ## A2 — 触发场景 (Future Trigger) ★
 
 ### 用户会在什么情境下需要这个 skill？
