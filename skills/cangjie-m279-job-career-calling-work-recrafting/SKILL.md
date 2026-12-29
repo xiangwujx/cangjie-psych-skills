@@ -55,9 +55,9 @@ related_skills: [cangjie-m279-love-relationships-strengths-attachment, cangjie-m
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-love-relationships-strengths-attachment` 的区别：本卡处理“工作意义重构：区分工作、职业与使命”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-parenting-child-strengths-family-review` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
-- 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
+- 与 `cangjie-m279-love-relationships-strengths-attachment` 的区别：亲密关系卡处理伴侣互动、依恋和回应式倾听；本卡处理工作取向、岗位职责与优势重构。
+- 与 `cangjie-m279-parenting-child-strengths-family-review` 的区别：养育卡处理儿童优势观察和家庭练习；本卡处理成人职业角色与工作任务设计。
+- 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：三种生活路径卡区分愉悦、优势投入和意义贡献；本卡只深入处理工作领域中的job、career、calling和工作重构。
 
 ## E — 可执行步骤 (Execution)
 
