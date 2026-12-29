@@ -2,8 +2,8 @@
 name: cangjie-m236-intuition-before-symbol-order
 description: |
   当你设计以符号表达数量、关系或规则的技能入门顺序，尤其是数学及部分编程、乐谱、会计教学时使用：先建立可理解的意义模型，再引入符号——三条顺序原则：直觉先于符号、意义先于口诀、估算先于精算；若学习者缺少意义模型就直接操练符号，可能增加机械记忆负担并削弱迁移；但不同技能、年龄与教学目标的顺序需要验证。语言信号：「先背下来再说」「公式记住就行」「这个要从小练熟」「不理解但会用也行」。适用于数学与理科启蒙、编程与乐器入门、职业培训课程设计、教材编排审查、给自己补一门新技能；不适用于必须靠肌肉记忆与程序熟练的技能环节（那确实需要反复练，但练的是已理解的步骤），也不能把"先直觉"读成"不要练熟"。英文触发：intuition before symbols。
-source_book: 《脑与数学》（中文译本）；原著：Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, revised and updated edition, Oxford University Press, 2011, ISBN 9780199753871
-source_chapter: 中文译本第二部分第5章相关教学讨论；英文2011修订版Chapter 5, “Small Heads for Big Calculations,” p.104 ff.；Chapter 4, “The Language of Numbers,” p.79 ff.
+source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
+source_chapter: Chapter 5 “Small Heads for Big Calculations,” pp.104–128, especially “Teaching Number Sense,” pp.120–128; Chapter 10, pp.237–278
 tags: [teaching, curriculum, sequence, learning, design]
 related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-estimation-thermometer, cangjie-m236-fact-to-prescription-guard]
 ---
