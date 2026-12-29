@@ -2,8 +2,8 @@
 name: cangjie-m235-agentic-state-audit
 description: |
   当有人说「我只是按流程办」「上面让我这么做的」「这不是我定的」，而这件事的后果落在别人身上时使用：审计代理状态的三根支柱——①权威是否被当事人视为合法②当事人是否自愿进入这段关系③指令是否在该权威职权范围内；三根任何一根松动，代理状态即瓦解，责任就回到当事人身上。语言信号：「我只是执行」「领导让的」「按制度来的」「我只是个环节」「别问我，问上级」。适用于排查组织中的责任真空、审计层层授权、分析官僚行为、判断自己是否处在"替他人意志做事"的位置、写合规与风险报告；不适用于当事人确无判断能力与退出可能的情形，也不能把代理状态当成"人格消失"——当事人全程清醒、能判断对错，仍负有责任。英文触发：agentic state / just following orders。
-source_book: 《服从权威》 斯坦利·米尔格拉姆
-source_chapter: 理论章；第 3 节模型 1
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_chapter: Chapters 10–12, pp.123–164; especially Chapter 11 “The Process of Obedience: Applying the Analysis to the Experiment,” pp.135–152
 tags: [authority, responsibility, organization, compliance, audit]
 related_skills: [cangjie-m235-just-following-orders-check, cangjie-m235-structure-explain-not-excuse, cangjie-m235-exit-channel-design]
 ---
