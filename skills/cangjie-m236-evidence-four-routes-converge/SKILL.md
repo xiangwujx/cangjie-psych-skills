@@ -3,7 +3,7 @@ name: cangjie-m236-evidence-four-routes-converge
 description: |
   当你要判断一个认知理论是否有多源证据支持时使用：检查动物研究、婴儿研究、行为实验、神经心理学和脑成像等不同证据能否相互约束，并区分它们各自能证明什么。Dehaene全书整合了多类研究，但没有提出固定的“四路线验证法”；四路线是本Skill的整理框架。适用于跨方法研究综述和理论评估；不适用于把多种弱证据简单相加成确定结论。英文触发：converging evidence / multiple methods / numerical cognition.
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
-source_chapter: Preface to the Second Edition, pp.ix–x; Introduction, pp.xvii–xxi; Chapters 1–3, pp.3–78; Chapters 7–10, pp.161–278
+source_chapter: Preface to the Second Edition, pp.ix–x; Introduction, pp.xvii–xxii; Chapters 1–3, pp.3–78; Chapters 7–10, pp.161–278
 tags: [evidence, method, research, triangulation, verification]
 related_skills: [cangjie-m236-double-dissociation-evidence, cangjie-m236-two-component-split, cangjie-m236-fact-to-prescription-guard]
 ---
