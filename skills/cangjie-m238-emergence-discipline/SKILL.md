@@ -55,7 +55,7 @@ related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-sta
 - **结果**：目标栏只留可做的条件。
 
 ### 案例 2：练习篇的张力（Chapter 8 “Theory Z”；Appendices I–II）
-- **问题**：既然不可直求，为何还有练习与 19 项挑战。
+- **问题**：既然不可直求，为何仍附有练习材料与成长挑战。
 - **方法论的使用**：区分"制造"与"移除障碍"。
 - **结论**：练习的正当用法是后者。
 - **结果**：作者留下张力，由读者判断——本 skill 取"移除障碍"一侧。
@@ -115,7 +115,7 @@ related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-sta
 ### 作者在书中警告的失败模式
 
 - "超越不可直求"与"练习／挑战／仪表盘"的张力：知识库把它做成"第六步·借风"的主动操作，即把涌现现象工具化（Chapter 8 “Theory Z” 张力一）。
-- 若超越是涌现的，为什么还要设 19 项挑战？这些挑战是可证伪的干预，还是自我观察的提示？（Appendix II “Growth Challenges”；具体问题由蒸馏者提出）
+- 若超越是涌现的，为什么还附有成长挑战？这些挑战是可证伪的干预，还是自我观察的提示？（Appendix II “Growth Challenges”；具体问题由蒸馏者提出，挑战数量待英文原著全文核对）
 - 从自我超越到“共同人性／良善社会”包含规范性主张，不能仅凭经验数据推出；这是对Chapter 8 “Theory Z”价值论述的分析者审查，不是原著的子节编号。
 
 ### 作者的盲点 / 时代局限
