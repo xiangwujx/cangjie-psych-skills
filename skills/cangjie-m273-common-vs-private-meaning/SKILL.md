@@ -8,7 +8,7 @@ tags: [psychology, adlerian, values, team, diagnosis]
 related_skills: [cangjie-m273-meaning-is-assigned-not-found, cangjie-m273-cooperation-three-conditions, cangjie-m273-inferiority-three-directions]
 ---
 
-# 只装得下自己的意义，迟早撞墙
+# 私人逻辑与共同常识：用共享事实检验
 
 ## R — 概念辨析与来源边界
 
@@ -22,7 +22,7 @@ related_skills: [cangjie-m273-meaning-is-assigned-not-found, cangjie-m273-cooper
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**看他撞墙之后改什么。**
+一句口诀：**查共享事实、允许反证、检验共同任务。**
 
 | 判 | 依据 |
 |---|---|
