@@ -96,6 +96,10 @@ related_skills: [cangjie-m235-behavior-not-belief-guard, cangjie-m235-obedience-
 
 ---
 
+### 最终交付
+
+形成一份实验变式方案：基线、操纵因素、无法控制的差异、行为指标、样本量依据、伦理审查和因果结论边界。
+
 ## B — 边界 (Boundary)
 
 ### 不要在以下情况使用此 skill
@@ -118,6 +122,7 @@ related_skills: [cangjie-m235-behavior-not-belief-guard, cangjie-m235-obedience-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第 2 节方法革新段；第 4 节六种方法逐条的"执行要点"；表 5-1 各变体适用边界；第 5 节谬误清单；第 7 节批评 1）／V2 ✓（可外推至试点对照、话术比较、流程验证、小规模 A/B）／V3 ✓（「一次只改一处，改两处就白做」，与「多改几处一起看效果」的直觉相反）
-- **来源文件**：斯坦利·米尔格拉姆《服从权威》LY.md
-- **蒸馏时间**：2026-12-23
+- **版本基准**：Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974（英国初版，ISBN 0-422-74580-4）；美国Harper & Row版同年出版。
+- **原文范围**：本轮已读取1974年英文Tavistock版全文；文中页码按该版原书页码定位。
+- **来源归属**：实验程序、数据和理论概念按Milgram原文标注；组织治理、审计表、退出通道和研究设计流程均明确作为Skill的应用加工。
+- **本轮复核**：2026-12-29；修正来源章节、数据解释、方法边界与执行输出。
