@@ -65,7 +65,7 @@ related_skills: [cangjie-m236-two-component-split, cangjie-m236-subitizing-count
 
 1. 判断两项能力是一个还是两个。
 2. 评估一篇"证明某功能独立"的论文。
-3. 排查学习困难是否单一病灶。
+3. 判断某项认知困难是否涉及可分离的功能成分。
 4. 分析系统模块是否耦合。
 5. 反驳"这不是一回事吗"式论断。
 
