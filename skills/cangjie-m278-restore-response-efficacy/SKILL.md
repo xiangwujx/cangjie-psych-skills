@@ -1,7 +1,7 @@
 ---
 name: cangjie-m278-restore-response-efficacy
 description: |
-  当你遇到当事人知道有可行办法却不愿尝试，或一次次失败后无法相信自己的行动会产生结果时使用。语言信号：「“做什么都没用”」「“我知道该做什么，但就是动不了”」「“尝试过也没有改变”」。适用于研究分析、教育支持、心理沟通和证据审查；不适用于替代临床诊断或把结构性问题归咎于个人。英文触发：restore response efficacy.
+  当当事人知道有可行办法，却不相信行动能改变结果，或反复经历失败后形成“做了也没用”的预期时使用：恢复反应效能／行动—结果预期。这里的效能指相信某种行动能够产生预期结果，不等于Bandura所说“我能否执行该行动”的自我效能。语言信号：「“做什么都没用”」「“我知道该做什么，但就是动不了”」「“尝试过也没有改变”」。适用于研究分析、教育支持、心理沟通和证据审查；不适用于替代临床诊断或把结构性问题归咎于个人。英文触发：restore response efficacy.
 source_book: 《习得性无助》 马丁·E·P·塞利格曼（Martin E. P. Seligman，1975）
 source_chapter: Chapter 4: Theory: Cure and Immunization；Chapter 5: Depression
 tags: [psychology, seligman, learned-helplessness, research-method, evidence-audit]
@@ -18,7 +18,7 @@ related_skills: [cangjie-m278-depression-model-evidence-lines, cangjie-m278-stat
 
 ## I — 方法论骨架 (Interpretation)
 
-恢复行动效能的核心是让行动与结果重新建立可观察联系。对人类支持应强调合作、选择权、低风险任务、及时反馈和逐步扩大，不使用强迫或羞辱来制造所谓成功体验。
+恢复反应效能的核心是让行动与结果重新建立可观察联系。此处“反应效能”指对行动有效性的判断，接近行动—结果预期；它不同于执行者对自身能力的自我效能判断。对人类支持应强调合作、选择权、低风险任务、及时反馈和逐步扩大，不使用强迫或羞辱来制造所谓成功体验。
 
 ### 机制拆解
 - **客观条件**：确认实际行动机会、结果依存关系或预测信号。
@@ -63,6 +63,9 @@ related_skills: [cangjie-m278-depression-model-evidence-lines, cangjie-m278-stat
 - 与 `cangjie-m278-depression-model-evidence-lines` 的区别：本卡聚焦“恢复行动效能：用可验证的成功经验打破无效预期”的具体方法边界；相邻卡处理其前后相连的另一理论环节。
 - 与 `cangjie-m278-state-trait-assessment-separation` 的区别：本卡不替代相邻卡的测量或实验设计；需要时两卡串联调用。
 - 与 `cangjie-m278-predictability-controllability-separation` 的区别：本卡输出的是本主题的判断；相邻卡用于检查相邻条件或外推风险。
+
+### 跨书方法分工
+- 与跨书M271 `efficacy-vs-outcome-expectation` 的区别：本卡关注“行动是否能改变结果”的反应效能／结果预期，以及行动—结果关系是否有可观察证据；M271进一步把“我能否执行行动”的自我效能预期与“执行后会发生什么”的结果预期分开测量。若当事人相信行动有效但认为自己做不到，优先检查M271的效能预期与技能条件；若认为行动本身无效，使用本卡核对真实结果依存关系。不要把两者合并成一个“行动效能”分数。
 
 ## E — 可执行步骤 (Execution)
 
