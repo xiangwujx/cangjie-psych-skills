@@ -199,3 +199,10 @@ catalog.json登记26张Skill：
 
 - 本次完成：21/26张。
 - 文件已写回GitHub；commit：b327739904afcdfc956cbd5912216609c256a795。
+
+
+
+21. perturbation-compensation：重写扰动—结构变化—补偿方法卡。删除旧卡中的“定理一（自主）”及4.1、4.4、7.1等非原著编号；严格区分1980年合著论文Chapter I pp.79–81与Maturana 1970年单著《Biology of Cognition》Section V及知觉案例。纠正“扰动域外＝系统根本看不见”“补偿必然成功”等绝对化说法，补入扰动作用通道、当前结构、互动历史、组织后果与失稳边界。六步执行流程标明为蒸馏者操作化。
+
+- 本次完成：21/26张。
+- 文件已写回GitHub；Skill commit：1a8ee92255483e1a1cb1024e1d5942dbe93cd230。
