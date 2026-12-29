@@ -113,6 +113,7 @@ related_skills: [cangjie-m200-healthy-specimen-lens, cangjie-m200-need-hierarchy
 - part-of: `cangjie-m200-healthy-specimen-lens`（F3 SA框架的两半）
 - audited-by: `cangjie-m200-need-hierarchy-audit`（先排除地板问题）
 - contrasts-with: `cangjie-m200-d-b-motivation-split`（能量性质 vs 成长障碍）
+- related-to: `cangjie-m200-pyramid-four-critiques`（自我实现恐惧不能简单归因于需要层级中的某一固定层级）
 
 ## 审计信息
 
