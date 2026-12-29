@@ -84,7 +84,15 @@ related_skills: [同书其他skill的完整name，按实际相关性填写]
 - ...
 
 ## 相关 skills
-- composes-with / part-of / contrasts-with / audited-by: `cangjie-<编号段>-<slug>`
+- 关系标签采用受控语义词汇，标准标签：
+  - `composes-with`：两项技能可组合使用，通常构成互补步骤。
+  - `part-of`：当前技能是目标技能所含流程或框架的组成部分。
+  - `contrasts-with`：两项技能需要区分边界，通常为对称关系。
+  - `audited-by`：当前技能由目标技能审查，方向为“当前卡 → 审查卡”。
+  - `follows`：当前技能在执行顺序上接续目标技能，方向为“当前卡 → 前置卡”。
+  - `related-to`：仅表示概念邻接，不暗示组合、顺序或因果；仅在没有更准确关系时使用。
+- 可使用更具体的关系动词（如 `uses`、`applied-in`、`clarified-by`、`grounded-in`），但必须语义明确、方向可判定，并在括号中写出关系理由；若标准标签已足够，不另造近义标签。
+- 每张 Skill 的正文必须有 `## 相关 skills` 段，不能只在 frontmatter 中写 `related_skills`；正文关系标签与 frontmatter 目标必须一致。
 
 ## 审计信息
 - **三重验证**：V1 ✓（<真实锚点列举>）／V2 ✓（<可外推场景>）／V3 ✓（<反直觉判据>）
