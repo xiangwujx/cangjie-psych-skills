@@ -106,9 +106,9 @@ related_skills: [cangjie-m208-safety-before-challenge, cangjie-m208-facilitator-
 
 ## 相关 skills
 
-- part-of: `cangjie-m208-safety-before-challenge`（第①步创设心理安全的展开）
+- composes-with: `cangjie-m208-safety-before-challenge`（五步流程第①步以心理安全为起点）
 - composes-with: `cangjie-m208-facilitator-stance-shift`（第③④步的站位与话术）
-- part-of: `cangjie-m208-self-assessment-rubric`（第⑤步自评与反思的展开）
+- composes-with: `cangjie-m208-self-assessment-rubric`（五步流程第⑤步以自评与反思收束）
 - audited-by: `cangjie-m208-freedom-premise-stress-test`（收尾执行〔应用〕⑤奥苏贝尔测试）
 
 ---
