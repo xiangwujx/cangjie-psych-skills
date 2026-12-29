@@ -8,7 +8,7 @@ tags: [psychology, adlerian, observation, health, method]
 related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-emotion-as-purpose-probe, cangjie-m273-teleology-falsifiability-guard]
 ---
 
-# 身体常比嘴更诚实
+# 身体状态是线索，不是心理结论
 
 ## R — 原著理论与医学边界
 
@@ -20,9 +20,9 @@ related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-emotion
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**先看四个线索，再问它在说什么，先排病再谈心。**
+一句口诀：**先记录身体变化与情境，再提出待检验解释；先排病再谈心。**
 
-| 线索 | 看什么 |
+| 记录项 | 可观察内容 |
 |---|---|
 | 姿态 | 收还是展 |
 | 语速 | 急还是滞 |
