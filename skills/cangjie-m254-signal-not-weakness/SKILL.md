@@ -74,6 +74,9 @@ related_skills: [cangjie-m254-safe-base-exploration-loop, cangjie-m254-approach-
 
 ---
 
+### 跨书方法分工
+- 与跨书M268 `anxiety-as-signal-not-result` 的区别：本卡中的“信号”指依恋关系中探索者回望照料者、确认安全基地仍可接近的行为；M268的“信号焦虑”是精神分析理论中自我预警与防御启动的时序模型。前者是关系行为观察，后者是内在心理机制假设，不能因共享“信号”一词而互相解释。
+
 ## E — 可执行步骤 (Execution)
 
 1. **数列信号**：一周内他问了几次、问什么。
