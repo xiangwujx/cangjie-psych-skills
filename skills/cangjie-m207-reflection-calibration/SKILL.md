@@ -109,6 +109,8 @@ P6 技术命题：治疗师的回应是反映与澄清，不是解释与指导�
 
 - composes-with: `cangjie-m207-internal-reference-check`（立场落地为句式）
 - part-of: `cangjie-m207-threat-lowering-five-steps`（对应步骤 2 还参照系）
+- composes-with: `cangjie-m207-verbatim-coding-audit`（反映前先核对是否忠实于当事人的原话）
+- related-to: `cangjie-m207-relationship-sufficiency-boundary`（反映技术不能替代关系安全与真实接纳）
 
 ## 审计信息
 
