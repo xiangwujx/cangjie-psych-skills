@@ -18,7 +18,7 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-mastery-first
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**五个维度都要"像我"，缺一维就掉效。**
+一句口诀：**只比较与目标任务有关的相似条件，不按表面身份机械匹配。**
 
 | 维 | 问 |
 |---|---|
