@@ -115,6 +115,8 @@ related_skills: [cangjie-m192-selfish-gene-splitter, cangjie-m192-function-over-
 - composes-with: `cangjie-m192-function-over-content-definition`（步骤二「定功能」的展开）
 - composes-with: `cangjie-m192-motive-audit-of-moral-talk`（步骤四前后的现场工具）
 - composes-with: `cangjie-m192-function-to-duty-boundary-audit`（步骤五「查越界」的深化）
+- composes-with: `cangjie-m192-provisional-reason-dominance`（五步审计中核查暂时理由是否被误当成最终解释）
+- composes-with: `cangjie-m192-situation-function-stage-reframe`（将功能解释放回具体情境与演化阶段）
 
 ## 审计信息
 
