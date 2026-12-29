@@ -102,6 +102,7 @@ related_skills: [cangjie-m242-failed-to-settle-fallback, cangjie-m242-dragonfly-
 - composes-with: `cangjie-m242-selection-effect-audit`（样本审计）
 
 ## 审计信息
+- **蒸馏/审计时间**：2026-12-29
 - **原著核验**：Chapter 3以刺猬／狐狸比喻讨论认知风格，并联系Tetlock早期《Expert Political Judgment》研究；Chapter 4继续讨论优秀预测者的开放与修正。
 - **实质纠偏**：旧版引用的“第3.2节论点七”等并非原著章节锚点；现改为实际章节标题，并删除“解释数量阈值”可能被误读为作者标准的写法。
 - **证据边界**：刺猬／狐狸是思考风格比喻，不是人格诊断；不推出狐狸在所有任务都更优。
