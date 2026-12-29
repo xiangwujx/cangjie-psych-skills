@@ -5,7 +5,7 @@ description: |
 source_book: 《认知心理学》 乌尔里克·奈瑟
 source_chapter: 1.4 终极命题；4.2 知觉循环（Perceptual Cycle）；第七部分 核心论点8；第五部分 问题七（知觉循环）；第六部分 第四步·知觉循环；第八部分 理论局限五
 tags: [perceptual-cycle, iterative-learning, course-design, inquiry, revision]
-related_skills: [cangjie-m193-preattentive-conflict-hook, cangjie-m193-schema-entry-diagnosis, cangjie-m193-ecological-validity-audit, cangjie-m193-reconstructive-memory-freeze]
+related_skills: [cangjie-m193-preattentive-conflict-hook, cangjie-m193-schema-entry-diagnosis, cangjie-m193-ecological-validity-audit, cangjie-m193-reconstructive-memory-freeze, cangjie-m193-chunk-anchor-recoding]
 ---
 
 # 知觉循环设计：把单程讲解改成「探索—修正—再探索」的环舞，数一数转了几圈
