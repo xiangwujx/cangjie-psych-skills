@@ -10,7 +10,9 @@ related_skills: [cangjie-m236-fact-to-prescription-guard, cangjie-m236-two-compo
 
 # 文化发明受脑约束
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene在第二版序言中概括本书主线：动物与婴儿具有近似数量处理能力；文化发明（如算盘和阿拉伯数字）进一步把这种数感转化为符号数学能力（序言，pp.ix–x）。
 >
@@ -40,7 +42,9 @@ related_skills: [cangjie-m236-fact-to-prescription-guard, cangjie-m236-two-compo
 
 ---
 
-## A1 — 原著依据与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著依据与应用定位 (Source & Application)
 
 ### 原著例子：数词结构、数字广度与儿童数词学习
 - **文本位置**：第4章“The Cost of Speaking English”及其后关于儿童习得数词规则的讨论；2011年版第4章，pp.79–103。
@@ -101,7 +105,7 @@ related_skills: [cangjie-m236-fact-to-prescription-guard, cangjie-m236-two-compo
 
 形成一份文化工具分析表：认知资源、学习成本、文化制度条件、能力扩展和替代解释。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 把一切“用户不习惯”都归为脑约束。
