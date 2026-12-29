@@ -5022,3 +5022,11 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 
 
 - **最新回归（CI #1183）**：Unit tests通过；Strict whole-library validation仍因M241索引slug mismatch失败。完整日志筛查未发现M242卡片级ERROR。M242本轮修订已写回并回读；全库失败不得记作通过。
+
+
+### M242 dragonfly-micro-update贝叶斯公式核对（2026-12-29）
+
+- 依据Chapter 7 Bayes theorem段落复核：原著确实给出赔率形式的贝叶斯定理，并用“Posterior Odds = Likelihood Ratio × Prior Odds”说明证据如何改变先验判断。
+- 原卡公式块使用单方括号，数学排版不规范；现改为标准LaTeX数学块，并补充似然比定义。
+- 来源归属明确为原著理论公式；逐条证据记录表、更新幅度理由和复查流程属于蒸馏者操作化。特别注明：原著没有要求每条新闻都精确估算似然比。
+- 章节核验依据为可公开读取的英文文本副本Chapter 7（非出版社托管），检索定位可见Bayes theorem与赔率公式段落；来源等级不提升为出版社授权全文。
