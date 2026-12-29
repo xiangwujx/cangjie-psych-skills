@@ -3922,3 +3922,34 @@ https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-th
 - Kaufman官方帆船节选：https://scottbarrykaufman.com/transcend/sailboat-metaphor.html
 - Penguin Random House正式版本信息：https://www.penguinrandomhouse.com/books/552566/transcend-by-scott-barry-kaufman-phd/9781524704988/
 - Miles Raymer, “Review: Scott Barry Kaufman’s ‘Transcend’.” https://www.words-and-dirt.com/words/review-scott-barry-kaufmans-transcend/
+
+
+## M238原著证据续审：案例归属与章节锚点再校正（2026-12-29）
+
+### 一、将概念应用示例与原著具名案例分开
+
+本轮逐卡回读11张M238 Skill的A1与审计信息，发现仍有若干“案例”标题容易使读者误以为是作者在书中讲述的具体个案，现已明确降级：
+
+- `m238-healthy-vs-unhealthy-transcendence`：将“涌现即安全阀”改为“概念应用示例：涌现命题的实践含义”，说明其为蒸馏者解释，不是原著具名案例；同时删除“案例证据强度参差（第七章）”这一未完成逐案核验却作整体判断的表述。
+- `m238-hull-leak-inspection`：将“成功者为何仍空”标为蒸馏者构造的概念应用示例，不再暗示Kaufman讲述了该具体个案。
+- `m238-integration-over-attainment`：将“成功者的空洞”明确标为蒸馏者构造；删除对Chapter 7案例整体证据强弱的无逐项依据判断。
+- `m238-sail-three-check`：上一轮已将“目标矮化”标为蒸馏者构造，非原著具名案例。
+- `m238-byproduct-relocation`：幸福副产品案例标题改为“来源待核”；将“达标问句本身制造焦虑”明确为Skill的解释性推论，不冒充作者原话。
+
+以上卡片均已写回并回读验证。
+
+### 二、清理残留章节锚点与过度解释
+
+- `m238-pyramid-provenance-check`：R段尾部仍残留“前言第2条”的模糊锚点，已替换为Maslow 1943原始论文pp.370–372、386–389、作者官方节选及Bridgman等（2019）外部图像史研究。
+- `m238-byproduct-relocation`：删除“Chapter 6第3条”这一非正式子条编号；将“自我实现有自私色彩”与“整体整合”之间的关系改写为分析者提出的待讨论张力，不直接断言作者自相矛盾。
+- `m238-healthy-vs-unhealthy-transcendence` 与 `m238-integration-over-attainment`：对Chapter 7案例整体证据强度不再作未经逐项核验的概括，改为明确说明全文尚未取得、个案尚未逐项核对。
+
+### 三、本轮写回与验证
+
+- 已更新：`m238-healthy-vs-unhealthy-transcendence`、`m238-hull-leak-inspection`、`m238-integration-over-attainment`、`m238-byproduct-relocation`、`m238-pyramid-provenance-check`。
+- 所有上述文件均在更新后重新fetch回读，目标修改内容存在。
+- 本轮不重复结构字段检查，不以二手书评替代原著全文，不作M238最终通过判定。
+
+### 四、当前结论
+
+M238的11张卡已进行多轮来源归属、章节定位与应用案例性质修订。剩余关键证据缺口仍是：英文原著完整合法文本未取得逐页核验；Maslow 1962年夏季日记原始录音／逐字稿未取得；部分具体研究案例、精确页码与原著论证上下文尚待直接核对。M238保持未完成，不进入M239。
