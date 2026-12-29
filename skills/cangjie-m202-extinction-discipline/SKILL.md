@@ -117,6 +117,7 @@ related_skills: [cangjie-m202-abc-consequence-audit, cangjie-m202-reinforcer-aud
 - follows: `cangjie-m202-reinforcer-audit`（确认强化物身份后再撤除）
 - contrasts-with: `cangjie-m202-shaping-successive-approximation`（衰减行为 vs 建立行为）
 ---
+- composes-with: `cangjie-m202-countercontrol-exit-right`（消退程序必须保留反控制与退出权边界）
 
 ## 审计信息
 
