@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-a-must-be-camera-fact, cangjie-m272-find-the-must-
 
 # ABCDE 写错，练一百次也没用
 
-## R — 原著理论依据（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（章节级转述；页码待核）
 
 原著 **Chapter 3: Theory** 介绍REBT的基本理论，**Chapter 4: The Therapy Process: Primary Change Mechanisms** 讨论治疗过程与改变机制。ABC框架用于分析触发事件（A）、信念及评价（B）与情绪/行为后果（C）；D指对非理性信念进行质疑，E指形成更有效、灵活的替代哲学或信念。
 
@@ -34,7 +36,9 @@ related_skills: [cangjie-m272-a-must-be-camera-fact, cangjie-m272-find-the-must-
 
 ---
 
-## A1 — 迁移示例（构造案例，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 迁移示例（构造案例，非原著案例）
 
 ### 示例：会议提案被否决
 - **A**：主管在会上说“这版方案不符合要求”。
