@@ -12,6 +12,8 @@ related_skills: [cangjie-m284-observer-is-product, cangjie-m284-language-as-orie
 
 ## R — 原文 (Reading)
 
+### 原文
+
 在Maturana 1970年单著“Biology of Cognition”中，作者讨论观察者如何通过定向行为指向自身，再生成描述其自我定向的沟通性描述；由此，观察者可以递归地描述自己正在描述自己。原文将这种递归描述与“self-consciousness”作为新的互动域联系起来（1980年汇编重印本pp. 28–30）。
 
 1980年合著论文“Autopoiesis: The Organization of the Living”Chapter V进一步讨论观察者、自我观察和自我意识（pp. 120–121）。作者指出，能够递归地与自身活动状态互动、并在共识性互动域中形成描述的有机体，可以成为自我观察系统；通过递归描述自身，它生成自我意识的互动域。
@@ -50,6 +52,8 @@ related_skills: [cangjie-m284-observer-is-product, cangjie-m284-language-as-orie
 3. **自我意识不等于所有元认知活动**：不能把任何自我评价、内省句子都直接判定为作者所说的自我意识。
 
 ## A1 — 书中的应用 (Past Application)
+
+### 书中的应用
 
 ### 案例一：观察者递归地描述自身（“Biology of Cognition”, pp. 28–30）
 
@@ -150,7 +154,7 @@ related_skills: [cangjie-m284-observer-is-product, cangjie-m284-language-as-orie
 - **元认知与递归自我观察**：元认知是更宽泛的现代心理学概念，不可与作者术语完全等同。
 - **AI自我报告与意识**：系统生成自我描述，不足以单独证明其具有主观体验。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m284-observer-is-product（观察者）
 - composes-with: cangjie-m284-language-as-orientation（语言互动）
@@ -163,4 +167,4 @@ related_skills: [cangjie-m284-observer-is-product, cangjie-m284-language-as-orie
 - **来源归属**：pp. 28–30来自Maturana单著；pp. 120–121来自Maturana、Varela合著论文，不能混并署名。
 - **方法归属**：六步工作流与流程图为蒸馏者操作化，不是原著明列方法。
 - **证据边界**：1980年Reidel版页码；引文须以英文原文为准。作者关于自我意识的理论定位应作为其理论主张，不表述为当代科学共识。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
