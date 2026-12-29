@@ -117,6 +117,7 @@ related_skills: [cangjie-m202-reinforcer-audit, cangjie-m202-shaping-successive-
 - composes-with: `cangjie-m202-shaping-successive-approximation`（ABC 基线与塑造方案衔接，提供行为及后果基线）
 - composes-with: `cangjie-m202-extinction-discipline`（消退须先有 ABC 基线）
 ---
+- composes-with: `cangjie-m202-variable-ratio-alert`（分析后果时需检查强化时程，避免把偶然频率误判为稳定功能）
 
 ## 审计信息
 
