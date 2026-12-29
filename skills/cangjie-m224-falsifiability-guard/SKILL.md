@@ -81,6 +81,7 @@ related_skills: [cangjie-m224-active-inference-two-roads, cangjie-m224-dark-room
 - 与 `cangjie-m224-dark-room-test` 的区别：那张审行为的封闭化，本 skill 审解释的封闭化。
 - 与 `cangjie-m224-active-inference-two-roads` 的区别：那张选路径，本 skill 检验为路径辩护的理由。
 - 与 `cangjie-m224-prediction-correction-loop` 的区别：那张要求事先预测，本 skill 检查别人（和你自己）是否真的事先预测过。
+- 与跨书M273 `teleology-falsifiability-guard` 的区别：本skill审一般理论或复盘结论是否给出可失败的预言；若判断对象是“某人这样做是为了某个目的”的具体动机归因，优先用M273。
 
 ---
 
