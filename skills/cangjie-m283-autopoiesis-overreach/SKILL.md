@@ -137,9 +137,9 @@ Maturana与Varela在西班牙语第VIII章“社会现象”中讨论由生命�
 
 ## 相关 skills
 
-- uses-strict-definition: cangjie-m283-autopoiesis-judge
-- uses-interaction-concept: cangjie-m283-structural-coupling
-- applied-to-ai: cangjie-m283-ai-autonomy-ruler
+- uses-strict-definition: `cangjie-m283-autopoiesis-judge` （本卡采用目标卡的严格定义）
+- uses-interaction-concept: `cangjie-m283-structural-coupling` （本卡采用目标卡界定的互动概念）
+- applied-to-ai: `cangjie-m283-ai-autonomy-ruler` （目标卡将本卡概念用于AI场景）
 - contrasts-with: cangjie-m283-adaptivity-patch
 
 ## 审计信息
