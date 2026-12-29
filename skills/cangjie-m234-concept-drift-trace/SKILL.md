@@ -10,7 +10,9 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 
 # 概念漂移：同一个词，不是同一件事
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Leahey在第1章借助Bruno Snell的《心智的发现》讨论一个概念性问题：心智究竟是被发现的自然对象、被发明的人工对象，还是由社会历史过程建构的对象？作者说明这三种理解会导向不同的心理学定义及其历史叙述（第1章，“Psychology in History”中关于心智被发现、发明或建构的讨论，p.27 ff.）。三种区分的思想来源须归于Snell及其后续讨论，不应写成Leahey独创的三分法。
 >
@@ -42,7 +44,9 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 
 ---
 
-## A1 — 原著依据与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著依据与应用定位 (Source & Application)
 
 ### 原著例子：心智被发现、发明还是建构
 - **文本位置**：第1章，“Psychology in History”中关于心智被发现、发明或建构的讨论，p.27 ff.。
@@ -99,7 +103,9 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 
 形成一份概念演变表：术语、作者、年代、原文用法、所指对象、研究问题、漂移证据，以及“同名同实／同名不同实／旧瓶新酒”的判断。
 
-## B — 边界与失效风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与失效风险
 
 ### 不要在以下情况使用此 skill
 - 对日常口语中的松散用词进行无必要考据。
