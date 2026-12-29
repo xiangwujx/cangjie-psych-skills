@@ -2,6 +2,7 @@
 name: cangjie-m240-analysis-not-education-role-split
 description: |
   当你在长期关系中既要倾听理解、又要制定规则或提供指导，发现两种任务互相干扰时使用。Klein在1932年文本中讨论的是专业儿童精神分析设置中避免教育性措施；本Skill将其有限迁移为一般沟通建议：可明确区分倾听时段与规则／指导时段，但这不是Klein提出的普遍亲子教育定律。适用于亲子、师生、带教和管理沟通的自我检查；不适用于紧急安全处置，也不能用“角色分离”逃避责任。英文触发：analysis vs education.
+source_book: 《儿童精神分析》 梅兰妮·克莱因
 source_chapter: Introduction, pp.18–19（Anna Freud与Klein的儿童分析技术分歧）；Chapter IV, pp.117–119（分析者与父母的职责、教育与分析的区分）
 tags: [roles, boundaries, parenting, management, listening]
 related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-interpretation-validity-guard, cangjie-m240-low-intensity-interpretation]
