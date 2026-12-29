@@ -117,6 +117,8 @@ related_skills: [cangjie-m188-framework-evidence-audit, cangjie-m188-thought-his
 - composes-with: `cangjie-m188-thought-history-five-step`（其第 5 步「标局限」）
 - contrasts-with: `cangjie-m188-eight-question-field-template`（读后纠偏 vs 现场发问）
 - audited-by: `cangjie-m188-zeitgeist-greatperson-attribution`（审「时代精神」的独立证据要求）
+- composes-with: `cangjie-m188-dual-origin-convergence-map`（比较多源汇合与单一伟人归因，降低时代倒置风险）
+- composes-with: `cangjie-m188-sq3r-five-layer-recall`（用分层阅读回到原文核查历史语境）
 
 ## 审计信息
 
