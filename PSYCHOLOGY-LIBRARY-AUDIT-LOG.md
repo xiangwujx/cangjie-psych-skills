@@ -4173,3 +4173,16 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - Griffiths et al. (2011), PubMed: https://pubmed.ncbi.nlm.nih.gov/21674151/
 - Griffiths et al. (2011), full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC3308357/
 - MacLean et al. (2011), full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC3537171/
+
+
+## M238 Newberg研究方法学细节补核（2026-12-29）
+
+对Newberg et al. (2001)作者公开全文进一步核查：
+- 作者明确称研究为初步SPECT研究，样本8名有15年以上经验的藏传佛教冥想者；研究者选择的是能在实验室重复该冥想体验的实践者。
+- 论文中“peak experience”是该特定冥想练习参与者描述的强烈阶段（吸收于观想对象、思维清晰、时空感减弱），不应未经概念核对就等同于Maslow的peak experience。
+- 研究只在冥想过程一个时间点采集脑血流数据；作者明确承认图像可能反映冥想的其他组成阶段，而非所假定的高峰阶段。
+- ROI分析与SPM分析所得显著脑区并不完全一致；作者指出样本小可能造成SPM假阴性。主观体验难以量化，问卷结果无法有效分析；多个侧化指标未作Bonferroni校正。作者要求更大样本和更多生理／神经测量作后续验证。
+- 因而此研究只能支持“特定冥想任务伴随若干脑血流变化”的初步神经相关证据，不足以证明高峰体验的普遍神经机制、超越体验的本体论解释或长期人格结果。
+- 已在healthy-vs-unhealthy-transcendence卡片中明确“peak”一词的构念边界，并增补方法学限制。
+
+来源：Newberg et al. (2001)作者公开全文，尤其pp. 114–122：https://www.andrewnewberg.com/pdfs/2001/SPECTMedit9.pdf
