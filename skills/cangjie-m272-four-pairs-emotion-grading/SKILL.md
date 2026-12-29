@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-three-kinds-of-musts, cangjie-m272-separate-behavi
 
 # 区分健康与不健康的负性情绪
 
-## R — 原著理论依据与临床使用边界（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据与临床使用边界（章节级转述；页码待核）
 
 原著 **Chapter 3: Theory** 区分健康与不健康的负性情绪，并在 **Chapter 4: The Therapy Process** 中将情绪改变纳入治疗过程。REBT的重点在于情绪是否有助于面对现实、采取适应性行动，及其是否由僵化要求、灾难化或整体贬低等信念维持。
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m272-three-kinds-of-musts, cangjie-m272-separate-behavi
 
 ---
 
-## A1 — 情绪辨析示例（教学工具，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 情绪辨析示例（教学工具，非原著案例）
 
 ### 示例：被同事当众批评
 - **事实**：同事指出报告存在错误。
