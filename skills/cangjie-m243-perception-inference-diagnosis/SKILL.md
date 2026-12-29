@@ -8,7 +8,7 @@ tags: [perception, design, illusion, diagnosis, ux]
 related_skills: [cangjie-m243-memory-retrieval-reconstruction, cangjie-m243-layer-locate-then-stitch, cangjie-m243-six-perspective-toolbox]
 ---
 
-# 错觉不是眼睛坏了，是大脑按老规矩解题
+# 某些错觉，是大脑按常用规则解释特殊线索
 
 ## R — 原文 (Reading)
 
@@ -54,7 +54,7 @@ related_skills: [cangjie-m243-memory-retrieval-reconstruction, cangjie-m243-laye
 ### 案例 1：特定线索下的错觉与知觉推断（第 3 章）
 - **问题**：错觉为何发生。
 - **方法论的使用**：区分"接收"与"推断"两种模型。
-- **结论**：某些错觉可理解为知觉系统在特定线索组合下沿用通常有效的假设而产生的系统性结果。
+- **结论**：某些错觉可由特定线索组合与通常知觉假设之间的冲突解释；该解释不适用于所有错觉。
 - **结果**：给出"问线索、问假设"的读图法。
 
 ### 案例 2：模型失效的边界（第 3 节 M4）
