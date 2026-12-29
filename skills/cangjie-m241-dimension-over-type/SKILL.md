@@ -10,7 +10,9 @@ related_skills: [cangjie-m241-four-layer-structure, cangjie-m241-score-is-not-di
 
 # 从类型标签转向连续维度
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据
 
 > **类型学的困难**：艾森克整理了当时多种二分类型理论，并指出相似术语经常被不同作者赋予不同含义；把这些分类轻率地等同，会造成概念混乱。只有对概念作操作性定义并接受客观检验，才可能比较这些理论。（Chapter I, §3, pp.10–13）
 >
@@ -49,7 +51,9 @@ related_skills: [cangjie-m241-four-layer-structure, cangjie-m241-score-is-not-di
 
 ---
 
-## A1 — 原著中的应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的应用
 
 ### 案例 1：对既有二分类型学作概念清理（Chapter I, §3, pp.10–14）
 - **问题**：不同学派都使用二分类型，但名称相似是否代表理论相同。
