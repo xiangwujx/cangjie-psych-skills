@@ -10,7 +10,9 @@ related_skills: [cangjie-m270-assimilation-accommodation-three-beat, cangjie-m27
 
 # 别问他懂不懂，看他做不做得出来
 
-## R — 原著概念与转译边界
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著概念与转译边界
 
 “图式”（schème）是皮亚杰理论中的核心概念，涉及可重复、可迁移的行动组织方式。感觉运动图式并非某个孤立动作，也不等同于具体动作的外在形状。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m270-assimilation-accommodation-three-beat, cangjie-m27
 
 ---
 
-## A1 — 原著概念的操作化示例（非独立案例复述）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著概念的操作化示例（非独立案例复述）
 
 ### 示例：同一行动组织适用于不同对象
 - **观察**：儿童在不同对象面前重复某类动作。
