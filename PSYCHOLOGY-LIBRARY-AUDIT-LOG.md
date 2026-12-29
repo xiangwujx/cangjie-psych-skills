@@ -4917,3 +4917,6 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - **M262 calibration-vs-resolution-two-axes**：以校准和分辨力评价一个人的长期判断能力；M242 brier-two-sided-score主要建立本书Brier计分尺度、基准比较和评分流程。二者相关但一个是能力评价框架，一个是评分工具；需在后续全库审计中继续检查统计分解的来源归属，当前不合并。
 - **M224《预测算法》prediction-correction-loop**：处理学习中的预测误差与模型修正；M242 dragonfly-micro-update处理现实事件预测中的证据诊断与概率更新。两者都涉及“预测—误差—更新”，但对象分别为学习模型和外部事件概率，保留。
 - 本轮仅抽查高相关跨书候选，不代表完成全库跨书语义审计。
+
+
+- 复核补正：\`hedgehog-fox-style-check\` 的R段除Chapter 3风格研究外，也引用Chapter 4对超预测者开放、分析与自我修正特征的补充说明；source_chapter与R段现统一标为Chapter 3、Chapter 4。原先纠正的是错误的Chapter 2归属，并非删除R段实际引用的Chapter 4。
