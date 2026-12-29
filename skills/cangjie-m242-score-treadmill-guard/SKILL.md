@@ -100,6 +100,7 @@ related_skills: [cangjie-m242-brier-two-sided-score, cangjie-m242-failed-to-sett
 - composes-with: `cangjie-m242-randomized-evidence-gate`（证据等级）
 
 ## 审计信息
+- **蒸馏/审计时间**：2026-12-29
 - **原著核验**：Chapter 3讨论Brier评分及其限制；Chapter 12讨论重要总体问题与可结算小问题之间的张力，并提出问题聚类。
 - **实质纠偏**：旧版把“多假设＋触发条件”当作作者现成替代方案，并将配额和年度审查归于原著；现将问题聚类归回原著，配额和治理制度标为蒸馏者扩展。
 - **证据边界**：评分局限不等于取消评分；不可结算问题也不应伪造概率。
