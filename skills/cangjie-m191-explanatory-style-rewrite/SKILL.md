@@ -66,6 +66,7 @@ related_skills: [cangjie-m191-emotion-naming-checkin, cangjie-m191-hijack-pause-
 - 与 `cangjie-m191-hijack-pause-alert` 的区别：劫持警报在情绪上冲的几十秒；本 skill 在事后归因与长期自我对话。
 - 与 `cangjie-m191-delay-gratification-ladder` 的区别：两者都属自我调节／自我激励，但本 skill 改「解释与语言」，延迟满足梯子改「情境与诱惑结构」。
 - 与 `cangjie-m191-eq-claim-audit` 的区别：本 skill 是给自己做的重评；审计是审「积极心态／情商课」推销有无证据、是否只教话术。
+- 与跨书M203 `peterson-explanatory-style-three-dimensions` 的区别：本卡按戈尔曼解析稿所提的永久性／特定性改写处理自我激励，并要求把责任归位；M203明确采用永久性、普遍性、人格化三维模型，专门检查失败解释的范围和归因。只需把一次挫折从“永远如此”缩回具体事件，并恢复行动时用本卡；需要系统检查“这件事是否扩散到所有领域、是否把责任全归给自己”时用M203。不要把本卡的“特定性”直接等同于M203的“普遍性”，也不要把本卡的责任归位误称为戈尔曼原著的完整三维模型。
 
 ---
 
