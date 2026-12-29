@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-efficacy-not-confidence, cangjie-m271-five-channel
 
 # "我做不到"和"做了没用"是两件事
 
-## R — 原著理论依据（转述；正文页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（转述；正文页码待核）
 
 原著 **Chapter 2: The Nature and Structure of Self-Efficacy** 区分效能预期与结果预期：前者涉及“我能否执行所需行动”，后者涉及“该行动会带来什么结果”。两者相关但不同，行动可能因为能力判断低而没有启动，也可能因为预期结果不值得而没有启动。
 
@@ -31,7 +33,9 @@ related_skills: [cangjie-m271-efficacy-not-confidence, cangjie-m271-five-channel
 - **四格是诊断地图，不是行为结果的确定预测**。
 - **资源、机会、习惯和价值目标也会影响行动**。
 
-## A1 — 行为分析示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 行为分析示例（非原著案例）
 
 ### 示例：慢病患者没有开始运动
 - **问题**：患者知道运动建议，却没有行动。
