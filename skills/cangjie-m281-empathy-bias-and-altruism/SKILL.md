@@ -81,6 +81,9 @@ Lieberman在第七章“Peaks and Valleys”讨论共情与利他行为，关注
 - cangjie-m281-cooperation-prosocial-behavior：分析合作的互惠、信任和制度条件。
 - cangjie-m281-fairness-reward-neural-analogy：分析公平判断与奖赏相关神经活动的关系。
 
+### 跨书方法分工
+- 与跨书M194 `empathy-stop-and-switch` 的区别：本卡分析共情偏向如何影响注意、助人意愿和资源分配，适用于公益、教育与组织的公平设计；M194处理具体关系中助人者的界限、共情疲劳及何时转向实际支持。要审查“帮助谁、资源如何分配”用本卡；要判断“我此刻如何回应、是否超出角色与资源边界”用M194。共情强度不能替代公平判断，设定个人边界也不能代替资源分配制度。
+
 ## E — 可执行步骤 (Execution)
 
 1. **明确帮助对象和真实需要**
