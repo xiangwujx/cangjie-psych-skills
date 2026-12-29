@@ -151,3 +151,36 @@
 
 
 补充：按这38条内部有向关系转换为无向邻接后，11个节点构成1个弱连通分量；即当前 `related_skills` 元数据图中没有孤立卡片。此结果不等于强连通，也不等于每条关系在正文语义上都已充分验证。
+
+
+## 九、2026-12-29二手页码交叉定位与执行流程归属统一
+
+### 1. 二手书评提供的页码定位（仅作检索索引）
+
+Miles Raymer对《Transcend》的详细书评列出若干书内页码，可用于定位合法原著后续核查，不将书评本身等同于原著：
+- Healthy transcendence定义：书评引文定位至p.218；
+- Quiet Ego四特征：pp.134–135；
+- whole love与个体性／联结的整合：pp.139、145；
+- 目标与价值整合：pp.160–162；
+- 脱离内在整合的“quick hits”高峰体验：p.215；
+- whole person定义：p.257；
+- 附录I的自我接纳与最佳自我论述：p.260；人格冲突与韧性段落：pp.265–267；人格变化与环境作用：pp.272–273。
+来源：Words & Dirt书评，2020-08-22：https://www.words-and-dirt.com/words/review-scott-barry-kaufmans-transcend/ 。上述页码属于二手引文定位，后续必须在合法原著中复核上下文、版本及准确页码。
+
+Sloww的详细书摘按原书章节结构整理了Love、Purpose、Healthy Transcendence等部分，并在Purpose部分呈现Maslow幸福副产品引语及其上下文：https://www.sloww.co/transcend-book-scott-barry-kaufman/ 。它是二手章节摘要；支持Chapter 6 “Purpose”的主题定位，不足以单独核定原书具体页码或Maslow录音原件。
+
+### 2. 执行步骤归属统一
+
+本轮在11张Skill的“E — 可执行步骤”标题下统一增加说明：执行步骤是Skill蒸馏者对原著思想的操作化整理，不应被误读为Kaufman规定的标准程序、量表或固定剂量。此举尤其适用于“观察期”“四周回看”“状态标记”“三面优先项”“四分水岭”等工具性设计。
+
+### 3. 章节与条目编号纠偏
+
+继续清理把分析者判断误标为原著章节或条目的内容：
+- `byproduct-relocation`：跨文化幸福观边界不再错误归到“第七章”；幸福副产品引语不再使用未被合法公开原著核实的p.193定位。
+- `sail-three-check`：删除未核实的Chapter 8“第3条”及“第1问”式编号；跨文化边界标为分析者审查。
+- `regression-normalization`：删除未核实的Chapter 8“第2条”定位。
+- `integration-over-attainment`：删除未核实的Chapter 8“第3条”定位。
+
+### 4. 本轮证据状态
+
+二手书评和摘要现在可提供更具体的书内页码索引，特别是Quiet Ego、whole love、目的整合、高峰体验与健康超越。但它们仍不能替代原著正文。M238继续保持“部分证据可核、全书尚未关闭”的状态。
