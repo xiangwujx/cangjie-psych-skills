@@ -1,7 +1,7 @@
 ---
 name: cangjie-m275-inferiority-compensation-analysis
 description: |
-  当用户说「自卑感怎么转化」「总想证明自己」「我害怕失败、被比较」「补偿心理」时使用。英文触发：inferiority feelings; compensation; striving for superiority. 适用于自我理解、关系分析、教育或助人场景中的结构化探索；不用于临床诊断或替代专业评估。英文触发：inferiority compensation analysis.
+  当你已经有一个具体个案或行为记录，需要把笼统的「自卑」转成可讨论的受挫领域、补偿方向、行动成本和下一步支持方案时使用。重点是形成可修正的个案工作假设，并把解释与当事人陈述、事实记录分开。语言信号：「这个人具体在哪个领域受挫」「如何从自卑解释转成行动方案」「怎样判断补偿行为的代价」。适用于自我探索、教育观察和助人对话中的个案结构化；不用于只问理论定义、临床诊断或替代专业评估。英文触发：inferiority compensation case formulation / encouragement / striving for superiority.
 source_book: 《自卑与超越》 阿尔弗雷德·阿德勒（Alfred Adler）
 source_chapter: Chapter III — Feelings of Inferiority and Superiority
 tags: [psychology, adlerian, inferiority, method, practice]
@@ -44,6 +44,8 @@ related_skills: [cangjie-m275-encouragement-at-discouragement, cangjie-m275-whol
 
 ### 用户会在什么情境下需要这个 skill？
 
+本卡定位为个案分析与行动规划：要求已有具体情境或行为记录；若只需理解阿德勒关于不足感与补偿的理论机制，不使用本卡替代理论阅读。
+
 1. 需要把抽象心理概念转成访谈、观察或行动步骤。
 2. 需要理解重复出现的行为模式，但不希望仓促贴标签。
 3. 需要在教育、关系或工作场景中设计低风险的改变实验。
@@ -57,6 +59,8 @@ related_skills: [cangjie-m275-encouragement-at-discouragement, cangjie-m275-whol
 - 英文：inferiority compensation analysis; Adlerian psychology; practical application.
 
 ### 与相邻 skill 的区分
+
+- 本卡回答「这个具体个案如何形成补偿路径、下一步如何支持」；理论概念的来源与机制解释须回到原著章节，不用个案模板替代理论辨析。
 
 - 与 `cangjie-m275-encouragement-at-discouragement` 的区别：本卡聚焦“自卑与补偿路径分析”所描述的特定任务；相邻卡处理其前置、后续或另一生活领域，不以同一流程重复执行。
 - 与 `cangjie-m275-whole-style-case-formulation` 的区别：本卡聚焦“自卑与补偿路径分析”所描述的特定任务；相邻卡处理其前置、后续或另一生活领域，不以同一流程重复执行。
