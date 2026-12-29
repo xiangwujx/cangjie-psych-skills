@@ -111,7 +111,7 @@ related_skills: [cangjie-m203-three-layer-placement, cangjie-m203-effect-size-di
 ## 相关 skills
 
 - part-of: `cangjie-m203-three-layer-placement`（服从归层顺序）
-- contrasted-by: `cangjie-m203-flow-band-design`（先改制度）
+- contrasts-with: `cangjie-m203-flow-band-design`（制度层条件与个体任务难度带需区分）
 - audited-by: `cangjie-m203-effect-size-discount`（审计因果证据）
 - composes-with: `cangjie-m203-signature-strengths-use`（优势有无回报）
 
