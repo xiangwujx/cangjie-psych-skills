@@ -77,7 +77,7 @@ related_skills: [cangjie-m241-dimension-over-type, cangjie-m241-score-is-not-dia
 
 - 「大家心里都明白」「意思差不多就行」「这个词不用定义」「有共识就不用解释」
 - 「我们要提升体验」但没人说清怎么算
-- 英文：extensional vs intensional
+- 英文：denotative vs connotative
 
 ### 与相邻 skill 的区分
 
