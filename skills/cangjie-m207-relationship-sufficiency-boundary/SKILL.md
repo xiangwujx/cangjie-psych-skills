@@ -110,6 +110,8 @@ related_skills: [cangjie-m207-verbatim-coding-audit, cangjie-m207-threat-lowerin
 
 - audited-by: `cangjie-m207-verbatim-coding-audit`（以编码与基准率支撑边界判断）
 - contrasts-with: `cangjie-m207-threat-lowering-five-steps`（何时流程不够需补技术）
+- composes-with: `cangjie-m207-internal-reference-check`（关系安全为内部评价能力的恢复提供条件）
+- composes-with: `cangjie-m207-reflection-calibration`（关系条件需通过反映的准确性与一致性体现）
 
 ## 审计信息
 
