@@ -1008,3 +1008,22 @@ M280-AUDIT-LOG.md中曾记录全库1097张，这是当时的临时统计口径�
 - M276—M284逐卡扫描未发现`part-of`、`requires`、`precedes`或`depends-on`类型边。
 - **结论：发现并修复M274一处严格包含关系循环；已检查的M198、M199、M274及M276—M284严格方向关系子图无剩余循环。**
 - **边界：M186—M197、M200—M269尚未完成全量严格方向类型抽取，不能将本次子集结论扩大为全库有向依赖环审计通过。**
+
+
+## 五十七、严格依赖型关系有向环审计（第四批，M198—M202，2026-12-29）
+
+本批逐张读取 M198—M202 全部 Skill.md，共 35 张（每本 7 张），并复核本批所有关系声明。
+
+### 发现与修复
+
+- **M198**：初检发现 `collaborative-empiricism` 与 `judgment-fact-layering` 互相声明 `part-of`。判断与事实分栏是协作经验主义框架内的检验工具；保留 `judgment-fact-layering → collaborative-empiricism` 的归属关系，将反向关系改为 `composes-with`。行为实验家课卡归属于协作经验主义，方向合理。
+- **M199**：初检发现 `healthy-sample-inference-audit` 与 `synergy-incentive-audit` 互相声明 `part-of`。两者是样本外推审计与制度协同分析的互补方法，不构成上下位结构；两边均改为 `composes-with`。安全前提检查归属于样本推断审计，方向合理。
+- **M200**：未发现循环。成长动机、Jonah 情结等子方法归属于健康样本观察框架；高峰体验条件归属于需要层次审计，方向合理。
+- **M201**：初检发现五步群际分析与上位范畴反弹检验互相声明 `part-of`。上位范畴反弹检验是五步流程第 5 步的专门工具；保留 `superordinate-category-rebound-check → five-step-intergroup-analysis`，将反向关系改为 `composes-with`。其余子方法归属方向合理。
+- **M202**：初检发现 ABC 审计与强化物审计互相声明 `follows`，以及 ABC 审计与塑造方法互相声明 `part-of`。按方法流程，ABC 记录先于强化物识别；塑造方法需要 ABC 基线，强化物识别后才安排强化时程。现将 ABC 与强化物识别改为 `composes-with`，ABC 与塑造改为 `composes-with`，塑造方法对 ABC 基线改为 `requires`；保留 `reinforcer-audit follows abc-consequence-audit` 与 `shaping-successive-approximation follows reinforcer-audit`。方向符合执行顺序。
+
+### 修复验收
+
+上述关系调整均已写回对应 Skill 文件，并通过 GitHub 回读确认。复核 M198—M202 全部 35 张卡的严格依赖声明后，本批初检发现的 5 组环均已消除；当前本批关系图无有向环。
+
+范围说明：本批仅确认 M198—M202 的 35 张卡。心理学库阶段性累计已扫描 M186—M202 共 119 张卡；已知并修复的循环包括 M196、M197、M198、M199、M201、M202 六组。全库 1096 张卡的统一边表及最终强连通分量检测仍未完成。
