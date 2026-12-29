@@ -169,3 +169,10 @@ catalog.json登记26张Skill：
 - 索引检查：SKILL-INDEX.md中M284条目为26张；catalog.json中M284登记数为26；与实际26个SKILL.md文件一致。
 - 验收结论：M284本书的重蒸馏、书内关联闭合和索引一致性检查完成。此结论不代表外部学科库关联、跨库引用或每一种潜在触发情境均已完成运行测试。
 - README.md记录全库99本／1096张Skill；GitHub递归文件树实测1096个SKILL.md，数量一致。\n
+
+### 补充验收（全量文件与引用扫描）
+
+- 对M284的26张Skill正文逐一扫描所有cangjie-*引用，并与仓库全部Skill文件名集合比对：26/26完成，未发现悬空引用。
+- catalog.json中M284登记26个slug，与实际26个SKILL.md文件完全一致；SKILL-INDEX.md的M284条目同样登记26张。
+- 全库递归文件树为1096个SKILL.md；README.md记载1096张Skill，manifest.json登记99本书，三者数量一致。
+- 审计日志12—26每张仅保留一条最终记录；重复的并行过程记录已合并清理。
