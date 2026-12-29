@@ -14,7 +14,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 
 ## R — 原文 (Reading)
 
-> 书中引马斯洛语：**"Happiness is an epiphenomenon. A by-product. Something not to be sought directly, but an indirect reward for virtue."**（BPS 书评逐字引，B 级）
+> Kaufman在第6章p.193转引Maslow于1962年口述、由录音记录的一段未刊材料：**"Happiness is an epiphenomenon. A by-product. Something not to be sought directly, but an indirect reward for virtue."** BPS书评也转引了这段话，但原书才是本卡的直接文本依据。
 >
 > "Growth is a direction, not a destination." 关键在于"not which level you reach, but the harmonious *integration* that you have within yourself"。（作者官网，A 级）
 >
