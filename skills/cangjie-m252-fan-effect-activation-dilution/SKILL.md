@@ -123,7 +123,7 @@ related_skills: [cangjie-m252-load-three-sources, cangjie-m252-five-step-cogniti
 
 - composes-with: `cangjie-m252-load-three-sources`（负荷三源）
 - composes-with: `cangjie-m252-five-step-cognitive-diagnosis`（五步诊断）
-- composes-with: `cangjie-m252-fit-vs-predict-parameter-audit`（参数审计）
+- related-to: `cangjie-m252-fit-vs-predict-parameter-audit`（两者都涉及候选项增多导致表现下降，但前者是记忆提取激活稀释，后者是模型参数过多造成拟合与预测失衡；仅机制类比，不构成操作衔接）
 
 ## 审计信息
 - **三重验证**：V1 ✓（第 6 节 结论 2 原文"加工速度与成功率取决于激活，而激活会被关联数量稀释…不是记性差，是检索通道被分摊了…证据：扇效应的经典实验…限制：真实知识网络远比实验材料复杂，稀释程度难以精确预测"；表 6-1 扇效应行"≠干扰效应；扇效应源于激活分摊，干扰源于竞争""边界：实验材料为人工关联"；激活行"受使用频率与关联数影响""≠注意""数值为模型内部量，不可直接观测"；组块行"边界依赖个体经验"）／V2 ✓（可外推至台账、复习、危急清单、笔记、术语收敛）／V3 ✓（「减扇提单列」，与"多记就多会"相反）
