@@ -968,3 +968,15 @@ M280-AUDIT-LOG.md中曾记录全库1097张，这是当时的临时统计口径�
 - 本批新增 6 条严格依赖边，均通过方向与闭环检查。
 
 范围说明：本节只确认 M188—M192 的 35 张卡；不代表心理学库全库 1096 张卡的严格依赖边提取和有向环检测已完成。全库累计已完成 M186—M192 共 49 张卡的本阶段检查；M186—M187 前批共检出 4 条边，本批 6 条，累计 10 条，当前已检出的边未构成环。
+
+
+## 五十六、严格依赖型关系有向环审计（第三批，M193—M197，2026-12-29）
+
+本批按仓库文件树逐张读取 M193—M197 的全部 Skill.md，共 35 张（每本 7 张）。
+
+- M193—M195：未检出 follows、part-of、requires、precedes、depends-on 五类严格依赖声明。
+- M196：初检发现一组互指的 part-of 边：`five-step-divide-dialogue → intuition-first-reasoning-audit` 与 `intuition-first-reasoning-audit → five-step-divide-dialogue`，构成二节点有向环。结合正文步骤定义，`intuition-first-reasoning-audit` 是五步流程第 3 步调用的独立判断器；保留子工具指向总流程的 part-of，已将总流程反向声明改为 composes-with。另有 `moral-blindspot-four-questions → five-step-divide-dialogue`，方向合理。修复文件：`skills/cangjie-m196-five-step-divide-dialogue/SKILL.md`，已回读验证。
+- M197：初检发现 `adversity-first-triage` 与 `distortion-checklist-audit` 互相声明 part-of，构成二节点有向环。正文表明预检负责决定是否进入认知核查，清单负责后续标签审计；保留 `distortion-checklist-audit → adversity-first-triage`，将预检卡反向 part-of 改为 composes-with。另将 `collaborative-session-six-steps` 对预检卡的 part-of 改为 requires，体现会谈议程启动前必须完成适用预检；`behavioral-experiment-design → collaborative-session-six-steps` 的 part-of 方向合理。两处修复均已回读验证。
+- 修复后，本批严格依赖边为 M196 两条、M197 三条，共 5 条；两组初检环均已消除，当前本批有向图无环。
+
+范围说明：本批仅确认 M193—M197 的 35 张卡。M186—M197 已完成 84 张卡的阶段性严格依赖审计；累计初检边中已记录并修复 M196、M197 两组二节点环。全库 1096 张卡的统一边表与最终全图环检测仍未完成。
