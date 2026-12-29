@@ -4,7 +4,7 @@ description: |
   当你分析新生儿面孔定向与后续个体面孔学习时，需要理解Morton与Johnson提出的CONSPEC／CONLERN双过程理论时使用。语言信号：「新生儿为什么会看脸」「先天面孔偏好和经验学习如何区分」「CONSPEC和CONLERN是什么」。适用于理论史、研究设计和婴儿面孔加工研究审读；不把模型中的年龄假设当作所有婴儿的固定发展日程。英文触发：CONSPEC; CONLERN; infant face recognition.
 source_book: Primary source: Morton, J., & Johnson, M. H. (1991). CONSPEC and CONLERN: A two-process theory of infant face recognition. *Psychological Review*, 98(2), 164–181. DOI: 10.1037/0033-295X.98.2.164. Related context: Johnson, *Developmental Cognitive Neuroscience: An Introduction*, 2nd ed. (2005), Chapter 5: Perceiving and Acting on the Social World.
 source_chapter: Related context in Johnson 2nd ed Chapter 5; the two-process model originates in the 1991 Morton & Johnson article, not in a 2005 textbook chapter.
-tags: [CONSPEC, CONLERN, infant-face-recognition, developmental-theory]
+tags: [conspec, conlern, infant-face-recognition, developmental-theory]
 related_skills: [cangjie-m282-top-heavy-debate, cangjie-m282-three-views-triage, cangjie-m282-erp-component-caution, cangjie-m282-evidence-level-discipline]
 ---
 
