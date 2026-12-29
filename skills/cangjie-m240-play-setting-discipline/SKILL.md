@@ -1,7 +1,8 @@
 ---
 name: cangjie-m240-play-setting-discipline
 description: |
-  当你希望改善自愿表达或观察活动的条件时使用。提供相对稳定、可退出、少评价的环境，并允许对方选择表达方式；记录可观察行为与当事人自述，不从游戏、绘画或沉默推断无意识意义。固定空间、时间和个人材料是可选的沟通适配，不是Klein对一般亲子或管理关系的通用规定。不得将本卡用于诊断或治疗。英文触发：play technique setting.
+  当你希望改善自愿表达或观察活动的条件时使用。提供相对稳定、可退出、少评价的环境，并允许对方选择表达方式；记录可观察行为与当事人自述，不从游戏、绘画或沉默推断无意识意义。固定空间、时间和个人材料是可选的沟通适配，不是Klein对一般亲子或管理关系的通用规定。不得将本卡用于诊断或治疗。语言信号：「游戏中的规则如何影响表达」「如何设置不诱导的游戏环境」「什么时候停止解释」；英文触发：play technique setting.
+source_book: 《儿童精神分析》 梅兰妮·克莱因
 source_chapter: Chapter I, pp.29–39（游戏作为儿童表达媒介）；Chapter II, pp.40–59（游戏分析技术与玩具材料）；Chapter XI, p.287 n.（儿童个人玩具抽屉）
 tags: [play, communication, children, setting, listening]
 related_skills: [cangjie-m240-repeat-pattern-three-times, cangjie-m240-analysis-not-education-role-split, cangjie-m240-low-intensity-interpretation]
