@@ -3,7 +3,7 @@ name: cangjie-m241-correlation-mechanism-gap
 description: |
   当有人（或你自己）用"某项生理／数据指标与某人格／行为相关"来论证"前者决定后者"时使用：先把三种可能方向并列写出来——①指标导致行为②行为反过来塑造指标③第三个变量同时造成两者；再问三件事：有没有干预实验、有没有时间序列、有没有对第三变量的控制；三者皆无时，结论只能写成"伴随出现"，不能写"因为"。语言信号：「他心跳快所以性格急躁」「数据显示用得多就是上瘾」「这个指标高说明他压力大」「硬件指标能测出性格」。适用于解读生理与行为的关联研究、数据归因、绩效与指标因果、健康与情绪关系、算法解释；不适用于已有随机干预或明确机制证据的场合，也不能因为相关不可推因果就否认有用——很多可靠预测正建立在相关之上，问题只是别把它写成机制。英文触发：correlation is not causation。
 source_book: 《人格的维度》 汉斯·艾森克
-source_chapter: Chapter I, §6, pp.17–18 (factor as classification principle, denotative/connotative concepts); Chapter III, pp.74–111 (physiological correlates); Chapter VII, pp.249–251 (limits of theoretical choice and unresolved evidence)
+source_chapter: Chapter I, §4, pp.17–18 (factor as classification principle, denotative/connotative concepts); Chapter III, pp.74–111 (physiological correlates); Chapter VII, pp.249–251 (limits of theoretical choice and unresolved evidence)
 tags: [causality, correlation, mechanism, data, critique]
 related_skills: [cangjie-m241-shallow-and-wide-coverage, cangjie-m241-discover-then-verify, cangjie-m241-measurement-power-ethics]
 ---
