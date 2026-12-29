@@ -12,6 +12,8 @@ related_skills: [cangjie-m284-identity-through-turnover, cangjie-m284-autopoiesi
 
 ## R — 原文 (Reading)
 
+### 原文
+
 Maturana与Varela在Chapter V “Presence of Autopoiesis”中指出，生命系统之所以是生命系统，是因为它在物理空间中实现自创生组织。任何维持身份的结构转变，都必须由其定义性的自创生组织所决定并从属于该组织；一旦失去自创生，生命统一体便解体并丧失身份，作者称之为死亡（1980年D. Reidel版，pp. 112–113）。
 
 这项论述应与Chapter I对自创生机器的定义合读：自创生系统由生产组分的过程网络构成，网络中的过程相互生成并维持该网络。所谓“网络中止”，指构成该组织的生产关系不再实现，不等同于某个组分停止、结构发生变化或外观指标下降。
@@ -48,6 +50,8 @@ Maturana与Varela在Chapter V “Presence of Autopoiesis”中指出，生命系
 - 不把理论生物学定义冒充临床死亡标准或社会系统通用标准。
 
 ## A1 — 书中的应用 (Past Application)
+
+### 书中的应用
 
 ### 案例：生命统一体的身份与死亡（Chapter V §1, pp. 112–113）
 
@@ -145,7 +149,7 @@ Maturana与Varela在Chapter V “Presence of Autopoiesis”中指出，生命系
 - **理论定义与临床标准**：理论生物学概念不能取代医学判定程序。
 - **组织类比与生物学同一**：社会组织可能有维持关系，但不能因此被认定为生物自创生系统。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m284-identity-through-turnover（身份持续）
 - composes-with: cangjie-m284-autopoiesis-vs-allopoiesis（自创生与异创生）
@@ -157,4 +161,4 @@ Maturana与Varela在Chapter V “Presence of Autopoiesis”中指出，生命系
 - **来源归属**：核心死亡与身份论述来自Maturana、Varela合著论文，不是Maturana单著“Biology of Cognition”。
 - **方法归属**：六步核查流程为蒸馏者操作化，不是原著明列程序。
 - **证据边界**：页码采用1980年D. Reidel版；社会类比不构成原著结论，临床标准不由本卡提供。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
