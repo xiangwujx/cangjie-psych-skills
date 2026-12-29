@@ -2,7 +2,7 @@
 name: cangjie-m236-number-sense-foundation
 description: |
   当你要判断一个人（孩子、学生、成人）"数学差"究竟卡在近似数量直觉、精确符号映射还是算法程序时使用：先定位认知层级——人脑具有近似数量表征系统（数感），能比较"8 比 2 大得多"，却不能仅凭该系统精确表征"恰好 8 个"；精确数词与符号算法还依赖文化学习与训练。语言信号：「我家孩子数学就是不行」「背了乘法表也不会用」「算术没问题但一看题就懵」「数学没天赋」。适用于数学学习困难的初步分层诊断、成人数学焦虑的认知溯源、课程与教材顺序审查；不负责设计从实物到符号的完整教学桥接步骤，也不把数感当作万能解释（它只解释近似直觉，不解释精确符号运算），更不能把"数感差"当标签贴人——它是可测、可练的当前能力。英文触发：number sense / approximate number system / math learning difficulty diagnosis。
-source_book: 《脑与数学》 斯坦尼斯拉斯·迪昂
+source_book: 《脑与数学》（中文译本）；原著：Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, revised and updated edition, Oxford University Press, 2011, ISBN 9780199753871
 source_chapter: 第一部分 01—03 章；核心立论 1—2
 tags: [math, learning, foundation, assessment, education]
 related_skills: [cangjie-m236-estimation-thermometer, cangjie-m236-dyscalculia-triage, cangjie-m236-intuition-before-symbol-order]
