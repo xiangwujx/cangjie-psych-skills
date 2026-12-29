@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-cross-leve
 
 # 研究方法与问题配对：先问能测什么，再问能推什么
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 英文第2版没有单独的“Methods and Populations”章节。研究方法分散在脑发育、视觉注意、物体与数字加工、社会认知、记忆、语言、前额叶功能和交互式特异化等主题章节中。第3版（2011）才新增独立的Chapter 2: Methods and Populations。若把第3版的方法章节写成2005年第2版内容，即构成版本混用。
 
@@ -39,7 +41,9 @@ fNIRS等技术应按后续方法学文献更新；不得把第3版以后增加�
 - 多方法收敛能增强解释，但不能自动消除样本偏差和设计缺陷。
 - 发展研究要说明年龄、任务、样本与时间尺度。
 
-## A1 — 原著中的方法场景 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著中的方法场景 (Past Application)
 
 ### 案例 1：婴儿视觉注意与定向（第2版Chapter 3）
 
