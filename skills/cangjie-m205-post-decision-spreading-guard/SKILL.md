@@ -111,6 +111,7 @@ related_skills: [cangjie-m205-triple-lock-unlock, cangjie-m205-five-step-dissona
 - composes-with: `cangjie-m205-triple-lock-unlock`（止损点与拆锁共用，防承诺升级）
 - part-of: `cangjie-m205-five-step-dissonance-workup`（决策后时点的专项流程）
 - contrasts-with: `cangjie-m205-selective-exposure-balance`（重评污染 vs 信息回避）
+- composes-with: `cangjie-m205-consequence-inference-audit`（态度扩散判断需回到决策后果与承诺条件）
 
 ## 审计信息
 
