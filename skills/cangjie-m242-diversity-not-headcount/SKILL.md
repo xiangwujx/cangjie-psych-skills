@@ -7,7 +7,7 @@ description: |
 source_book: 《超预测》 菲利普·泰特洛克 & 丹·加德纳
 source_chapter: Chapter 3 "Keeping Score"；Chapter 9 "Superteams"；外部理论：Scott Page (2008), *The Difference*
 tags: [aggregation, diversity, group, decision, math]
-related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-extreme-only-when-calibrated, cangjie-m242-selection-effect-audit]
+related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-extremizing-requires-diversity, cangjie-m242-selection-effect-audit]
 ---
 
 # 人多不管用，分歧才管用
@@ -68,7 +68,7 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-extreme-o
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m242-independent-then-aggregate` 的区别：那张给流程，本 skill 给判断"要不要聚合"。
-- 与 `cangjie-m242-extreme-only-when-calibrated` 的区别：那张管推移幅度。
+- 与 `cangjie-m242-extremizing-requires-diversity` 的区别：那张管推移幅度。
 - 与 `cangjie-m242-selection-effect-audit` 的区别：那张审样本，本 skill 审分歧结构。
 
 ---
@@ -103,7 +103,7 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-extreme-o
 ## 相关 skills
 
 - composes-with: `cangjie-m242-independent-then-aggregate`（落地流程）
-- composes-with: `cangjie-m242-extreme-only-when-calibrated`（推移条件）
+- composes-with: `cangjie-m242-extremizing-requires-diversity`（推移条件）
 - composes-with: `cangjie-m242-selection-effect-audit`（样本审计）
 
 ## 审计信息
