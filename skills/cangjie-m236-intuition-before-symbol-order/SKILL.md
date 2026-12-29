@@ -1,7 +1,7 @@
 ---
 name: cangjie-m236-intuition-before-symbol-order
 description: |
-  当教学直接从符号规则和机械算法开始，学生却无法把数字与数量联系起来时使用：先检查学生已有的近似数感，再用具体材料、数轴和直观模型建立数量意义，随后引入符号规则和精确算法。Dehaene在第5章讨论数感教学和具体直观模型；本卡的教学顺序是蒸馏者建议，不是适用于所有年龄与内容的固定阶段律。适用于小学算术和教学设计；不适用于延迟必要的符号训练。英文触发：teaching number sense / intuitive models / concrete representations.
+  当教学直接从符号规则和机械算法开始，学生却无法把数字与数量联系起来时使用：先检查学生已有的近似数感，再用具体材料、数轴和直观模型建立数量意义，随后引入符号规则和精确算法。Dehaene在第5章讨论数感教学和具体直观模型；本卡的教学顺序是蒸馏者建议，不是适用于所有年龄与内容的固定阶段律。适用于小学算术和教学设计；不适用于延迟必要的符号训练。语言信号：「先教符号还是先建立数感」「学生会算却不懂数量」「如何从具体材料过渡到算法」；英文触发：teaching number sense / intuitive models / concrete representations.
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
 source_chapter: Chapter 5 “Small Heads for Big Calculations,” pp.104–128, especially “Teaching Number Sense,” pp.120–128
 tags: [teaching, curriculum, sequence, learning, design]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-estimation-t
 
 # 直觉先于符号
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene在第5章“Teaching Number Sense”中指出，学生若只机械执行符号程序，却不能把数字与数量意义联系起来，就容易形成缺乏理解的算术知识（第5章，pp.120–128）。
 >
@@ -36,7 +38,9 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-estimation-t
 
 ---
 
-## A1 — 原著教学讨论与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著教学讨论与应用定位 (Source & Application)
 
 ### 原著案例：RightStart数感课程
 - **文本位置**：第5章，pp.124–127。
@@ -92,7 +96,7 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-estimation-t
 
 形成一份教学设计单：先备数感、具体表征、符号映射、精确算法、迁移任务和调整条件。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 把“直觉先于符号”变成所有内容、年龄和学生的固定顺序。
