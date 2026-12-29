@@ -156,7 +156,7 @@ related_skills: [cangjie-m284-purposeless-not-directionless, cangjie-m284-indivi
 - composes-with: cangjie-m284-purposeless-not-directionless（描述命题与目的）
 - composes-with: cangjie-m284-individual-precedes-species（个体层级命题）
 - audited-by: cangjie-m284-three-misreadings-1980（全书概念误读审查）
-- audits: cangjie-m284-individual-precedes-species
+- audits: cangjie-m284-individual-precedes-species（审查从个体作为组织单位直接推出个体绝对不可牺牲的规范跳跃）
 
 ## 审计信息
 
