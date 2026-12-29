@@ -3,7 +3,7 @@ name: cangjie-m234-historiography-four-questions
 description: |
   当你要评估一部学科史、综述或行业演进叙事时使用：本卡整合四组史学取舍进行审查——①现时主义／历史语境化②内史／外史③大人物／时代条件④连续发展／革命断裂。四轴是蒸馏者综合，不是Leahey原著明列的统一模型；每一轴都必须附文本证据。适用于学科史、教材、综述和自己的历史写作；不适用于短评和简短科普。英文触发：historiography audit / presentism / internalism and externalism.
 source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
-source_chapter: Chapter 1, “The Nature of Scientific Change” and “Understanding History,” pp.14–23; four-axis scheme is a distiller synthesis
+source_chapter: Chapter 1, “The Nature of Scientific Change,” p.16 ff.; “Understanding History” / “Historiography of Psychology,” pp.23–30; four-axis scheme is a distiller synthesis
 tags: [historiography, reading, evaluation, textbook, method]
 related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-attribution-matrix, cangjie-m234-teleology-backdraft-guard]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-attribution-
 
 ## R — 原文依据 (Reading)
 
-> Leahey在第1章分散讨论了几组史学取舍：自由主义史学与现时主义／新历史取向（pp.20–23）、内史与外史（pp.21–22）、大人物史观与Zeitgeist解释（pp.21–22），以及科学变化中的连续发展与革命性断裂（pp.14–17）。
+> Leahey在第1章分散讨论了几组史学取舍：自由主义史学与现时主义／新历史取向（pp.23–30）、内史与外史（pp.26–30）、大人物史观与Zeitgeist解释（pp.21–22），以及科学变化中的连续发展与革命性断裂（pp.14–17）。
 >
 > 这几组讨论为本卡的四轴审查提供材料，但作者没有把它们命名为一个统一的“四问模型”。四轴框架及“先标位置、再查一致性”的步骤是蒸馏者综合。
 >
@@ -42,11 +42,11 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-attribution-
 ## A1 — 原著依据与应用定位 (Source & Application)
 
 ### 原著例子：Boring与自由主义／内史叙事
-- **文本位置**：第1章，pp.21–22。
+- **文本位置**：第1章，“Historiography of Psychology”，pp.26–30。
 - **核心内容**：Leahey将Boring的《实验心理学史》描述为具有自由主义、内史和传统辩护倾向的学科史。
 
 ### 原著例子：作者对自身史学位置的说明
-- **文本位置**：第1章，p.23。
+- **文本位置**：第1章，“Historiography of Psychology”后段，p.30附近。
 - **核心内容**：Leahey承认自己受新历史影响，但仍更接近思想史传统，未完全采用社会科学式因果分析。
 - **应用意义**：作者对自身位置的明示，可用于示范如何检查史书的取舍，而不把有立场直接判为不可信。
 
