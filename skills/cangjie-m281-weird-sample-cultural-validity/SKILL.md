@@ -1,7 +1,7 @@
 ---
 name: cangjie-m281-weird-sample-cultural-validity
 description: |
-  当评估社会心理学或神经科学研究能否推广到不同文化、阶层、年龄和制度环境时使用。语言信号：「西方大学生样本能代表人类吗」「社会脑研究有文化偏差吗」「实验结果能直接用于中国吗」。适用于跨文化研究审查与本地应用；不以文化标签替代样本证据。英文触发：WEIRD samples; cultural validity; cross-cultural generalization; external validity.
+  当你评估一项社会心理学或社会神经科学研究中的任务、社会规范、刺激材料或神经指标，换到另一种文化与制度环境后是否仍具有相同含义时使用。重点检查研究任务是否依赖特定文化脚本、互动规则或熟悉度，不能只看被试国籍。语言信号：「这个社会脑任务在不同文化里测的是同一件事吗」「实验材料是否带着西方规范」「神经指标能直接解释本地互动吗」。适用于社会脑研究的跨文化任务效度审查与本地复现设计；不替代一般研究的人群样本外推审查。英文触发：social neuroscience task validity / cultural task assumptions / cross-cultural measurement equivalence.
 source_book: Matthew D. Lieberman, Social: Why Our Brains Are Wired to Connect (Crown Publishers, 2013; ISBN 9780307889096).
 source_chapter: Whole-book sample audit; external methodological reference: Henrich, Heine & Norenzayan (2010), not a Lieberman chapter.
 tags: [social-neuroscience, cultural-validity, WEIRD, sampling, external-validity]
@@ -75,6 +75,7 @@ Lieberman在书中综合社会心理学和社会神经科学研究，研究样�
 - cangjie-m281-social-three-adaptations：提供原著三项社会适应框架。
 - cangjie-m281-neuroscience-policy-translation-gap：处理从研究证据到政策处方的层级跳跃。
 - cangjie-m281-five-step-social-brain-application：处理社会脑研究的场景迁移流程。
+- 与M249《认知心理学》的「WEIRD样本外部效度」区分：M249检查目标人群与研究样本在地域、年龄、学历等方面的差异及独立重复证据；本卡进一步检查社会神经科学任务、刺激和规范前提在不同文化中是否测量同一构念。
 
 ## E — 可执行步骤 (Execution)
 
