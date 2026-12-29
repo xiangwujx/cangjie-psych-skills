@@ -74,6 +74,7 @@ related_skills: [cangjie-m266-manifest-vs-latent-two-layer-text, cangjie-m266-si
 - 与 `cangjie-m266-manifest-vs-latent-two-layer-text` 的区别：那张给两层结构，本 skill 给四种转换。
 - 与 `cangjie-m266-six-step-text-decoding` 的区别：那张给流程，本 skill 给机制表。
 - 与 `cangjie-m266-secondary-revision-too-smooth` 的区别：那张专攻润饰。
+- 与跨书M267 `four-way-dream-work-dismantle` 的区别：本卡依据《梦的解析》区分凝缩、移置、具象化（Darstellbarkeit）和二次润饰；M267依据《精神分析引论》讨论压缩、移置、象征和润饰。M266的具象化不是M267的象征解释，不能把两套四项清单合并成同一套原著机制。
 
 ---
 
