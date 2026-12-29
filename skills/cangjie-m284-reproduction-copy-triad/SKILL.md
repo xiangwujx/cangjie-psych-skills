@@ -12,6 +12,8 @@ related_skills: [cangjie-m284-individual-precedes-species, cangjie-m284-language
 
 ## R — 原文 (Reading)
 
+### 原文
+
 Maturana与Varela在Chapter IV第3节“Reproduction, a Complication of the Unity”中明确指出，繁殖需要先有一个可被繁殖的统一体，因此在操作上次于该统一体的建立；繁殖不构成生命组织的定义特征。作者把复制现象区分为三种：replication、copy和self-reproduction（pp. 100–102）。
 
 ### 三种机制
@@ -47,6 +49,8 @@ Maturana与Varela在Chapter IV第3节“Reproduction, a Complication of the Unit
 3. 不把生物自我繁殖的机制直接推广为文本、技艺或文化复制的机制。
 
 ## A1 — 书中的应用 (Past Application)
+
+### 书中的应用
 
 ### 案例一：自我繁殖与生命组织（Chapter IV §3, pp. 100–101）
 
@@ -155,7 +159,7 @@ Maturana与Varela在Chapter IV第3节“Reproduction, a Complication of the Unit
 - **个体发生与演化**：单一统一体身份持续的结构变化属于个体发生；演化涉及连续繁殖产生的历史网络。
 - **信息传递与自我繁殖**：原著反对把自我繁殖简单描述成独立实体间传递信息；这不等于否认遗传分子在生物过程中的作用。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m284-individual-precedes-species（个体与谱系）
 - composes-with: cangjie-m284-identity-through-turnover（身份持续）
@@ -167,4 +171,4 @@ Maturana与Varela在Chapter IV第3节“Reproduction, a Complication of the Unit
 - **来源归属**：本卡核心文本为Maturana与Varela合著论文；不是Maturana 1970年单著“Biology of Cognition”。
 - **方法归属**：六步分类流程与文化迁移边界为蒸馏者操作化。
 - **证据边界**：页码采用1980年D. Reidel版；关键定义参照英文原文，中文为工作性转述。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
