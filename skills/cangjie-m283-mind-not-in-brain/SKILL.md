@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-languaging-recursive, cangjie-m283-operational-clo
 
 # 心智不只是脑内实体：把认知放回身体与社会语言域
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 Maturana与Varela在西班牙语第VII章讨论神经系统与认知，说明神经系统作为有机体的一部分，通过操作闭合的神经网络扩大有机体可能的感觉—运动状态和结构耦合维度。第IX章进一步讨论语言域、社会耦合与人类意识。
 
@@ -36,7 +38,9 @@ Maturana与Varela在西班牙语第VII章讨论神经系统与认知，说明神
 - 说明所讨论的是神经机制、有机体认知还是社会语言现象。
 - “心智属于社会耦合域”是作者的理论主张，不能直接当作已经解决全部意识问题的终局结论。
 
-## A1 — 原著中的理论线索 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著中的理论线索 (Past Application)
 
 ### 案例：神经系统扩大互动域（Chapter VII）
 
