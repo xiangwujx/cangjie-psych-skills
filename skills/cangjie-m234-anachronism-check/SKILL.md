@@ -2,7 +2,7 @@
 name: cangjie-m234-anachronism-check
 description: |
   当你评价旧作者、旧理论或历史行动时，觉得“当时怎么这么蠢”或“现在看当然错”时使用：先重建当时可得信息、问题处境和可用工具，再分开评价语境内的合理性与跨时代的正确性。理解不等于免责，尤其不能用语境豁免伤害与伦理底线。适用于经典阅读、历史事件评价、旧方案复盘和跨文化理解；不适用于用历史语境替代事实与责任判断。英文触发：presentism / anachronism / historical context.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
 source_chapter: Chapter 1, “Understanding History” / “History of Science” / “Historiography of Psychology,” pp.23–27; Chapter 2, “The Past Is Another Country,” p.36
 tags: [presentism, historicism, history, evaluation, empathy]
 related_skills: [cangjie-m234-context-dossier, cangjie-m234-historiography-four-questions, cangjie-m234-teleology-backdraft-guard]
