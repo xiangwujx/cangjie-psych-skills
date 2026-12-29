@@ -5,7 +5,7 @@ description: |
 source_book: 《社会心理学》 所罗门·E.阿希（1952）
 source_chapter: 阿希《社会心理学》第16章（1952版，pp.450–501）及Asch (1955, 1956)从众研究为机制依据；匿名／保密提交、领导最后表态、少数意见留档等为组织治理迁移方案
 tags: [meeting, dissent, process, decision, governance]
-related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-minority-influence-route, cangjie-m233-group-not-sum, cangjie-m232-group-polarization-guard]
+related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-minority-influence-route, cangjie-m233-group-not-sum]
 ---
 
 # 用流程买异议，不靠喊口号
