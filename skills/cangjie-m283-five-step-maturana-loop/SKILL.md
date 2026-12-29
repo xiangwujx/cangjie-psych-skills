@@ -138,11 +138,11 @@ Maturana与Varela在《知识之树》中讨论认识者、生命组织、结构
 
 ## 相关 skills
 
-- uses-explanation-test: cangjie-m283-generative-explanation
-- uses-autopoiesis-test: cangjie-m283-autopoiesis-judge
-- uses-concepts: cangjie-m283-organization-vs-structure
-- uses-perturbation-model: cangjie-m283-trigger-not-instruct
-- includes-observer: cangjie-m283-observer-logical-accounting
+- uses-explanation-test: `cangjie-m283-generative-explanation` （本卡采用目标卡的解释检验标准）
+- uses-autopoiesis-test: `cangjie-m283-autopoiesis-judge` （本卡采用目标卡的自创生判据）
+- uses-concepts: `cangjie-m283-organization-vs-structure` （本卡以目标卡界定的概念为前提）
+- uses-perturbation-model: `cangjie-m283-trigger-not-instruct` （本卡采用目标卡说明的扰动机制）
+- includes-observer: `cangjie-m283-observer-logical-accounting` （目标卡的观察者维度被纳入本卡分析）
 
 ## 审计信息
 
