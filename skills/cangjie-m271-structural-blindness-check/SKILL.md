@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-causal-direction-check, cangjie-m271-proxy-control
 
 # 先查条件，再谈信念
 
-## R — 原著框架与后设批判边界
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著框架与后设批判边界
 
 原著 **Chapter 1: Theoretical Perspectives** 讨论人类能动性及个体、行为、环境的三元交互决定；**Chapter 10: Organizational Functioning** 与 **Chapter 11: Collective Efficacy** 也涉及组织和群体层面的效能。因此，简单断言“Bandura忽视环境与结构”并不准确。
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m271-causal-direction-check, cangjie-m271-proxy-control
 
 ---
 
-## A1 — 结构条件审查示例（后设批判，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 结构条件审查示例（后设批判，非原著案例）
 
 ### 示例：社区项目参与率低
 - **问题**：居民参与不足，被归因于“缺乏信心或主动性”。
