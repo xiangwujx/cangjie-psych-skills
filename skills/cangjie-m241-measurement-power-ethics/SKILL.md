@@ -144,6 +144,8 @@ related_skills: [cangjie-m241-score-is-not-diagnosis, cangjie-m241-patient-to-po
 - composes-with: `cangjie-m241-factor-label-circularity-guard`（命名偏差）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 7.2 节三段原文："价值中立的表象"、"测量权力的边界"三条责任、"须诚实记录的争议"与"严格区分"；第 7.1 节现代修正）／V2 ✓（可外推至招聘、校园筛查、风控授信、监控、算法决策）／V3 ✓（「量表握着别人的门就是权力」，与"技术中立"的部署心态相反）
-- **来源文件**：汉斯·艾森克《人格的维度》LY.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **三重验证**：V1 ✓（Chapter I §4 pp.17–18与§6 pp.22–27：因素概念与操作定义；Chapter VII pp.245–246：操作变量和样本适用边界；现代伦理闸门与后期研究史另列为蒸馏者补充）／V2 ✓（将原著方法迁移到数据审查、测量设计、指标治理或人群推广等明确场景，并标明迁移边界）／V3 ✓（保留原著中反直觉的限制：因素不是因果实体、样本外推有限、命名不能替代定义、概括层级越高具体预测越弱等；各卡按自身主题选取）
+- **来源文件**：H. J. Eysenck, *Dimensions of Personality* (London: Kegan Paul, Trench, Trübner, 1947). 核验文本：1998 Transaction Publishers再版全文PDF（含作者新增的Transaction Edition Introduction）；正文页码按原书印刷页码，1998年新增序言单独标识。<https://hanseysenck.com/wp-content/uploads/2019/12/1947_eysenck_-_dimensions_of_personality_transaction_pub.pdf>
+- **来源边界**：LY.md解析稿仅作旧版导航，不作为原著证据；1932/1947等原著主张与1998作者回顾、后期研究史及蒸馏者方法分别标注。
+- **蒸馏时间**：2026-12-29
