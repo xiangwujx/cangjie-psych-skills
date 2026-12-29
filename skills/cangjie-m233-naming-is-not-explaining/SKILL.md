@@ -2,8 +2,8 @@
 name: cangjie-m233-naming-is-not-explaining
 description: |
   当一个解释听上去"解释了什么"，实际上只是给现象换了个名字——「他被暗示了」「人群会模仿」「因为从众心理」「是群体无意识」——时使用：追问它有没有说明过程——输入是什么、经什么规则转换、输出为什么是这个而不是别的；只给命名的说法等于把问题重述一遍。语言信号：「这是从众」「群体心理」「大家都这样」「人性使然」「氛围影响」。适用于审查社科解释与商业归因、辨别"术语式解释"、写分析时自检、听汇报时追问机制；不适用于背后已有明确过程模型的术语（那时术语是缩写，不是遁词），也不能因为"命名不是解释"就否定一切概念化工作。英文触发：naming is not explaining / mechanism required。
-source_book: 外部原始理论论文：Solomon E. Asch (1948), “The Doctrine of Suggestion, Prestige and Imitation in Social Psychology”
-source_chapter: Asch (1948), Psychological Review, 55(5), 250–276, DOI: 10.1037/h0057270
+source_book: 《社会心理学》 Solomon E. Asch（1952）；相关理论论文：Asch（1948）“The Doctrine of Suggestion, Prestige and Imitation in Social Psychology”（本轮未取得全文）
+source_chapter: Asch（1952）第16章 “Group Forces in the Modification and Distortion of Judgments”, pp.450–501；Asch（1948）相关论文书目信息：Psychological Review, 55(5), 250–276, DOI: 10.1037/h0057270（全文未取得）
 tags: [explanation, mechanism, reasoning, criticism, jargon]
 related_skills: [cangjie-m233-prestige-effect-check, cangjie-m233-social-field-reading, cangjie-m233-lab-to-life-guard]
 ---
@@ -12,13 +12,13 @@ related_skills: [cangjie-m233-prestige-effect-check, cangjie-m233-social-field-r
 
 ## R — 原文 (Reading)
 
-> Asch（1948）讨论社会心理学中以暗示、声望和模仿解释社会影响的理论，指出这类概念若只用来重述现象，尚未说明判断如何形成或改变。
+> 阿希在《社会心理学》第16章指出，当时有关群体影响的研究常依赖对「暗示」和「声望」作用的描述性表述，缺少对个体与群体互动过程的直接分析（Asch, 1952, 第16章，pp.450–501）。
 >
-> 阿希1952年《社会心理学》第16章进一步研究多数压力、任务清晰度、一致性和伙伴条件。这些实验结果属于1952年群体影响研究，不能倒置成1948年论文的实验结论。
+> 因此，本卡将「命名不是解释」提炼为方法论要求：概念可以描述现象，但若要承担因果解释，还须说明条件、过程与结果。该表述是蒸馏者概括，不是阿希原文的固定术语或直接引句。
 >
-> 「命名不是解释」是本Skill对阿希理论批评的蒸馏性概括，不是已核实的原文直接引句；输入—转换—输出检查也是本Skill的应用工具。
+> Asch（1948）另有题为“The Doctrine of Suggestion, Prestige and Imitation in Social Psychology”的理论论文；本轮核对到书目信息与可靠二手史料对其论点的概述，但未取得该论文全文，故不以其未直接核验的细节作为本卡核心证据。
 
-— 原始理论：Asch (1948), *Psychological Review*, 55(5), 250–276, DOI: 10.1037/h0057270；相关实验背景：Asch (1952), *Social Psychology*, 第16章
+— 主要原始依据：Asch (1952), *Social Psychology*, 第16章；补充书目：Asch (1948), DOI: 10.1037/h0057270（全文未取得）
 
 ---
 
@@ -46,10 +46,11 @@ related_skills: [cangjie-m233-prestige-effect-check, cangjie-m233-social-field-r
 
 ## A1 — 原著理论与方法化加工 (Source & Method Development)
 
-### 原始理论：Asch（1948）对暗示、声望与模仿解释的讨论
-- **文本**：Asch, “The Doctrine of Suggestion, Prestige and Imitation in Social Psychology”, *Psychological Review*, 55(5), 250–276。
-- **理论问题**：把社会影响归结为「暗示」「声望」或「模仿」等标签，是否已经解释了判断变化的心理过程。
-- **可支持结论**：仅给现象命名不足以说明其发生机制；需要分析来源情境与判断意义之间的关系。
+### 原始依据：Asch（1952）对描述性解释的批评
+- **文本**：*Social Psychology*（1952），第16章 “Group Forces in the Modification and Distortion of Judgments”, pp.450–501。
+- **理论问题**：阿希指出，社会影响研究若只用「暗示」「声望」等描述性表述，仍未充分分析个体与群体互动的实际过程。
+- **可支持结论**：概念命名可以描述现象，但不足以单独承担因果解释；需要进一步说明条件、过程与结果。
+- **补充书目**：Asch（1948）同题理论论文的书目信息已核对，但本轮未取得全文，不将其未直接核验的细节作为核心论据。
 
 ### 方法化加工：输入—转换—输出检查
 - **方法**：要求说明输入条件、心理转换过程、输出结果及反例条件。
