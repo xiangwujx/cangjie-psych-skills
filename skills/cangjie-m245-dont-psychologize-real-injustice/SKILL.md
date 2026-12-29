@@ -84,6 +84,7 @@ related_skills: [cangjie-m245-narcissistic-rage-as-integrity-threat, cangjie-m24
 - 与 `cangjie-m245-narcissistic-rage-as-integrity-threat` 的区别：那张处理真实的自体受威胁，本 skill 防误用。
 - 与 `cangjie-m245-selfobject-is-function-not-person` 的区别：那张给功能语言，本 skill 划其禁用地带。
 - 与 `cangjie-m245-mature-narcissism-spectrum` 的区别：那张讲成长，本 skill 讲不推责。
+- 与跨书M268 `not-psychologize-structural-injustice` 的区别：本卡重点拦截以自体心理学术语（如自恋受损、自体客体、原生家庭）消音现实侵害；若问题涉及更广泛的阶层、性别、劳动制度或组织性不公及其心理化解释，使用M268作结构归因审查。
 
 ---
 
