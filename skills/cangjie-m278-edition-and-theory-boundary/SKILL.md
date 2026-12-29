@@ -1,7 +1,7 @@
 ---
 name: cangjie-m278-edition-and-theory-boundary
 description: |
-  当你遇到引用“习得性无助”却不清楚是1975年独著本、1992年新版，还是1993年三人合著本；或把归因三维度直接说成1975年原著理论。时使用。语言信号：「“塞利格曼那本无助”」「“归因三维度是塞利格曼提出的”」「“个人控制时代那本”」。适用于研究分析、教育支持、心理沟通和证据审查；不适用于替代临床诊断或把结构性问题归咎于个人。英文触发：edition and theory boundary.
+  当你遇到引用“习得性无助”却不清楚是1975年独著本、1992年新版，还是1993年三人合著本；或把归因三维度直接说成1975年原著理论时使用。语言信号：「“塞利格曼那本无助”」「“归因三维度是塞利格曼提出的”」「“个人控制时代那本”」。适用于研究分析、教育支持、心理沟通和证据审查；不适用于替代临床诊断或把结构性问题归咎于个人。英文触发：edition and theory boundary.
 source_book: 《习得性无助》 马丁·E·P·塞利格曼（Martin E. P. Seligman，1975）
 source_chapter: 全书书目页、Preface、Chapter 4: Theory: Cure and Immunization
 tags: [psychology, seligman, learned-helplessness, research-method, evidence-audit]
@@ -31,13 +31,13 @@ related_skills: [cangjie-m278-controllability-operationalization, cangjie-m278-c
 ## A1 — 书中的应用 (Past Application)
 
 ### 案例 1：1975年独著本（原著案例）
-- **问题**：需要解释的现象是：原著版权页标明1975年 Martin E. P. Seligman，W. H. Free。
+- **问题**：1975年独著本版权页标明作者为Martin E. P. Seligman，出版者为W. H. Freeman；副标题和八章目录共同用于识别目标版本。
 - **方法论的使用**：将该材料放回本卡所界定的理论环节，不把案例当作单独证明。
 - **结论**：案例支持的是有限的机制假设，需结合其他实验、观察和反例。
 - **结果**：形成可复核的来源归属和适用边界。
 
 ### 案例 2：1993年三人合著本（外部版本对照）
-- **问题**：需要解释的现象是：外部对照来源：Peterson、Maier、Seligman 的1993年书以“个人控制时代的理论”为副。
+- **问题**：1993年Peterson、Maier与Seligman三人合著的 *Learned Helplessness: A Theory for the Age of Personal Control* 是另一部作品，不能与1975年独著本混为一谈。
 - **方法论的使用**：将该材料放回本卡所界定的理论环节，不把案例当作单独证明。
 - **结论**：案例支持的是有限的机制假设，需结合其他实验、观察和反例。
 - **结果**：形成可复核的来源归属和适用边界。
