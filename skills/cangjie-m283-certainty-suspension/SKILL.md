@@ -138,7 +138,7 @@ Maturana与Varela在西班牙语第I章强调，观察者的行动、经验和�
 - composes-with: cangjie-m283-observer-logical-accounting
 - composes-with: cangjie-m283-generative-explanation
 - related-to: cangjie-m283-knowing-is-effective-action
-- clarified-by: cangjie-m283-three-misreadings
+- clarified-by: `cangjie-m283-three-misreadings` （目标卡进一步澄清本卡的关键论点）
 
 ## 审计信息
 
