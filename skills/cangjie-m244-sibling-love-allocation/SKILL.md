@@ -8,7 +8,7 @@ tags: [siblings, fairness, family, conflict, allocation]
 related_skills: [cangjie-m244-emotion-first-then-reason, cangjie-m244-specific-affirmation-not-empty-praise, cangjie-m244-peer-over-toy]
 ---
 
-# 老大欺负老二，多半是爱被分走了
+# 手足冲突，先看公平感与注意力分配
 
 ## R — 原文 (Reading)
 
