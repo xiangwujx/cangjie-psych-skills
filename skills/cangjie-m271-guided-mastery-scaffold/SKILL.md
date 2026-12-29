@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-mastery-first-intervention, cangjie-m271-believabl
 
 # 帮忙要一点点撤，不能一下放手
 
-## R — 原著理论依据与术语边界（转述；正文页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据与术语边界（转述；正文页码待核）
 
 本卡连接两个原著主题：**Chapter 3: Sources of Self-Efficacy** 中的亲身掌握经验，以及 **Chapter 8: Clinical Functioning** 中关于临床改变的应用。引导式掌握（guided mastery）强调在适当支持下逐步完成具有挑战性的任务，使成功经验真实发生，并帮助个体形成对自身行动能力的判断。
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m271-mastery-first-intervention, cangjie-m271-believabl
 
 ---
 
-## A1 — 教学迁移示例（解析稿构造场景，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 教学迁移示例（解析稿构造场景，非原著案例）
 
 ### 示例：教师逐步承担全班讨论组织
 - **起点**：先从小组讨论或短时段组织任务开始。
