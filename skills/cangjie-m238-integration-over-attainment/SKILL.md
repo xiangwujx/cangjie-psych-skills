@@ -5,7 +5,7 @@ description: |
 source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
 source_chapter: "Introduction; Chapters 1–6 (security and growth needs); Chapter 8 “Theory Z”; author’s official excerpt “The Sailboat Metaphor”."
 tags: [evaluation, system, diagnosis, management, review]
-related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-hull-leak-inspection, cangjie-m238-regression-normalization]
+related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-hull-leak-inspection, cangjie-m238-regression-normalization, cangjie-m238-pyramid-provenance-check]
 ---
 
 > **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
@@ -138,6 +138,7 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-hull-leak-inspect
 - composes-with: `cangjie-m238-hull-leak-inspection`（安全域细查）
 - composes-with: `cangjie-m238-regression-normalization`（时间维）
 
+- composes-with: `cangjie-m238-pyramid-provenance-check`（金字塔与帆船的图像考据）
 ## 审计信息
 
 - **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020。
