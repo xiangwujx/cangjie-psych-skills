@@ -3,7 +3,7 @@ name: cangjie-m240-symbol-channel-check
 description: |
   当一个人"学不进去、玩不起来、说不出话"，而你先要判断这是态度问题、智力问题还是表达通道被堵住时使用：查象征通道是否通畅——他能否把无法承受的东西放到一个替代物上（画、故事、玩具、积木、角色扮演、写作、代码）？若能，心智可继续工作；若不能，焦虑无处安放，语言与学习会一起停摆；处置顺序是先给替代物打开通道，再谈知识补差与纪律。语言信号：「他就是不肯学」「讲了多少遍都不会」「这孩子不爱说话」「一写作文就卡住」。适用于儿童学习困难、创伤后的表达障碍、艺术与写作治疗、员工无法表达困境、以及"讲了很多遍仍然不会"的教学场景；不适用于感官、神经发育或环境剥夺造成的困难（那需要专门评估与资源），也不能把"能象征"当治愈——通道通了只是恢复工作的前提。英文触发：symbol formation blocked。
 source_book: 《儿童精神分析》 梅兰妮·克莱因
-source_chapter: 第 3 节模型 4；第 5 节最强部分（Dick 案例）
+source_chapter: Chapter I, pp.29–31（游戏、象征表达及整体情境）；Chapter VIII, pp.208–209（象征化与外部世界关系）；Dick个案不在1932年本书，见Klein, “The Importance of Symbol-Formation in the Development of the Ego” (1930), IJP 11:24–39, esp. pp.24–39
 tags: [symbol, learning, expression, children, trauma]
 related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-repeat-pattern-three-times, cangjie-m240-split-all-good-all-bad]
 ---
@@ -12,13 +12,13 @@ related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-repeat-patte
 
 ## R — 原文 (Reading)
 
-> 模型 4 **象征形成**：把无法承受的焦虑**移置到一个可操作的替代物**上（象征），焦虑因此可被处理；若象征能力受阻，焦虑无处安放，**心智活动（语言、学习、游戏）一并受阻**。书中锚点：Dick 案例。（第 3 节）
+> **1932年原著**：Klein把游戏视为儿童表达幻想、愿望与经验的重要媒介，并强调象征意义必须放在整个分析时段及其情境中理解，不能孤立解读单个玩具（Chapter I, pp.29–31）。
 >
-> 最强部分：象征形成（Dick 案例）——一个几乎不能游戏、不能言语、不能学习的男孩，在象征能力被打开后，语言与学习随之启动。这个案例的说服力不在于理论，而在于"**变化的方向与幅度**"可被外人观察。（第 5 节）
+> **Dick个案的真实来源**：四岁男孩Dick及其象征能力受阻、分析过程与变化，出自Klein的独立论文“The Importance of Symbol-Formation in the Development of the Ego”（1930），*International Journal of Psycho-Analysis*, 11:24–39，不在1932年《儿童精神分析》正文中。1932年书中对该论文有引用，但引用不等于收录Dick个案。
 >
-> 常见误用：把"不会象征"当成智力问题，或把"能象征"当成治愈。（第 3 节模型 4）
+> **因果边界**：Dick个案是临床个案报告，不能单凭个案证明“象征能力打开导致语言与学习恢复”的普遍因果规律。感官、神经发育、环境及教育因素仍须独立评估。
 
-— 第 3、5 节
+— Chapter I, pp.29–31；Klein (1930), IJP 11:24–39
 
 ---
 
@@ -51,11 +51,11 @@ related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-repeat-patte
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：Dick 案例（第 5 节最强部分）
-- **问题**：一个几乎不能游戏、言语、学习的男孩。
-- **方法论的使用**：先打开象征能力。
-- **结论**：语言与学习随之启动。
-- **结果**："象征 ↔ 心智活动"的连接可被外人观察。
+### 案例 1：Dick个案（Klein, 1930, pp.24–39；外部原著论文）
+- **问题**：Klein如何处理一个缺乏象征性游戏、语言和现实联系的儿童。
+- **方法论的使用**：她尝试通过游戏材料和解释建立象征联系，并记录儿童后续反应。
+- **结论**：这是1930年论文中的单一个案，不能归入1932年书的案例章节，也不能作为因果证明。
+- **结果**：本Skill将其作为象征通道观察的历史案例，明确标注外部来源。
 
 ### 案例 2：教育现场的应用（第 8 节）
 - **问题**："学不进去"如何定性。
@@ -143,5 +143,5 @@ related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-repeat-patte
 
 ## 审计信息
 - **三重验证**：V1 ✓（第 3 节模型 4 机制、锚点、适用场景、失效条件、常见误用；第 5 节最强部分原文；第 8 节教育现场应用；第 4 节风险；表 6-1 象征行反例风险）／V2 ✓（可外推至学习困难、创伤表达、艺术与写作、成人卡壳）／V3 ✓（「放不上去就想不下去」，与"学不会就是不用功"的归因相反）
-- **来源文件**：梅兰妮·克莱因《儿童精神分析》LY.md（解析稿）
+- **来源文件**：Klein, *The Psycho-Analysis of Children* (1932)；补充原始个案论文：Klein, “The Importance of Symbol-Formation in the Development of the Ego” (1930), IJP 11:24–39。
 - **蒸馏时间**：2026-12-23
