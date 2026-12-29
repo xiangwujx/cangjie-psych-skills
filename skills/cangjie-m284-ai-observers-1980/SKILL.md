@@ -146,9 +146,9 @@ related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-living-is-
 
 ## 相关 skills
 
-- uses-autopoiesis-definition: cangjie-m284-autopoiesis-three-clauses
+- uses-autopoiesis-definition: `cangjie-m284-autopoiesis-three-clauses` （本卡使用目标卡提供的自创生定义）
 - related-to: cangjie-m284-living-is-cognition
-- uses-recursion-concept: cangjie-m284-recursive-description-self
+- uses-recursion-concept: `cangjie-m284-recursive-description-self` （本卡使用目标卡界定的递归概念）
 - related-to: cangjie-m284-neural-closure-no-encoding
 
 ## 审计信息
