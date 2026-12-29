@@ -71,7 +71,7 @@ catalog.json登记26张Skill：
 
 ## 三、2026-12-29续接进度
 
-已重蒸馏10/26张：
+已重蒸馏11/26张：
 1. ai-observers-1980：纠正原著章节来源，定位到Maturana 1970年单著《Biology of Cognition》Section III.A与VI；区分1980年合著论文中的自创生机器理论，避免把Maturana单著主张归给Varela，也避免对所有未来人工系统作绝对排除。
 2. autopoiesis-three-clauses：纠正“外源养分＝部分自创生”及“长期运作测试”错误；明确原著认为自创生组织无中间态，三检查点是蒸馏者拆分，且定义与必要充分主张分属不同章节。
 3. autopoiesis-vs-allopoiesis：删除不存在的“定理二”和“反抗”等推论；区分产物归属、机器组织、观察者外部I/O描述与异创生用途。
@@ -82,6 +82,7 @@ catalog.json登记26张Skill：
 8. definition-replaces-paradigm：将“定义替代范式”改为蒸馏者概念澄清工具；删除虚构“作者推理引擎”及第VI章6.2/6.4/6.5等编号。
 9. explanation-as-reconstruction：纠正来源为1980年合著论文Chapter I；删除不存在的《Biology of Cognition》第VIII节，明确四步重构流程为蒸馏者工具。
 10. five-step-1980-loop：确认“5.3五步流程”“6.4最强环节”均来自内部解析稿而非原著；删除伪原著归属，重建跨文本蒸馏者五步工作流。
+11. four-consequences：纠正四项后果为自主性、个体性、自我规定边界、无输入／输出；删除“无功能部件”伪后果及不存在的“定理三”等内部编号。
 
 ## 四、原文核验资源与证据范围
 
