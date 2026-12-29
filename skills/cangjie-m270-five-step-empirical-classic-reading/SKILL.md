@@ -10,7 +10,9 @@ related_skills: [cangjie-m270-six-step-observation-to-conclusion, cangjie-m270-t
 
 # 这类书，从结论读起
 
-## R — 蒸馏者自建的实证经典阅读流程
+## R — 原文 (Reading)
+
+**本节来源说明：** 蒸馏者自建的实证经典阅读流程
 
 本卡的五步阅读法是根据实证研究专著的结构特点自建的阅读工具，不是皮亚杰原著中的阅读方法，也不能把解析稿中所列时间预算当作普遍标准。
 
@@ -34,7 +36,9 @@ related_skills: [cangjie-m270-six-step-observation-to-conclusion, cangjie-m270-t
 
 ---
 
-## A1 — 本工具的使用示例（非皮亚杰原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 本工具的使用示例（非皮亚杰原著案例）
 
 ### 示例：阅读一部以观察资料建立理论的专著
 - **第一步**：从目录、导论和结论确认研究问题。
