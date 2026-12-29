@@ -2,8 +2,8 @@
 name: cangjie-m235-peer-dissent-lever
 description: |
   当团队里所有人都觉得不对却没人开口、你想找一个成本最低的改变点时使用：抓「同伴公开反抗」这根杠杆——服从率在有人公开拒绝时会骤降，而且降幅大于受害者苦苦哀求；做法不是劝服所有人，而是让**一个同类**在**公开场合**、以**被容忍的方式**说出"我不做"，并确保他因此不受惩罚，这个先例本身就成了其他人的许可。语言信号：「大家都这么想但没人说」「我一个人反对没用」「等别人先说」「说了也白说」。适用于打破会议沉默与群体一致、推动组织中的第一个反对者、设计试点与示范、处理"合谋式沉默"；不适用于已存在报复风险的环境（须先建保护）、也不能指望一次发声解决结构问题——先例管许可，制度管持续。英文触发：peer dissent / first dissenter。
-source_book: 《服从权威》 斯坦利·米尔格拉姆
-source_chapter: 同伴各章；核心命题第六句
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_chapter: Chapter 9 “Group Effects,” pp.113–122; Experiment 17 “Two Peers Rebel,” pp.116–121, Table 5
 tags: [dissent, group, influence, design, courage]
 related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-dimensions, cangjie-m235-just-following-orders-check]
 ---
