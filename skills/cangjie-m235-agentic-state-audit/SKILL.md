@@ -71,8 +71,8 @@ related_skills: [cangjie-m235-just-following-orders-check, cangjie-m235-structur
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m235-just-following-orders-check` 的区别：那张是当事人自查，本 skill 是外部审计。
-- 与 `cangjie-m235-structure-explain-not-excuse` 的区别：那张防误用，本 skill 给判据。
-- 与 `cangjie-m235-exit-channel-design` 的区别：那张建通道，本 skill 判责任归属。
+- 与 `cangjie-m235-structure-explain-not-excuse` 的区别：那张防误用，本 skill 分析责任体验与转移机制，不作法律归责。
+- 与 `cangjie-m235-exit-channel-design` 的区别：那张建退出通道，本 skill 分析代理状态与责任体验。
 
 ---
 
