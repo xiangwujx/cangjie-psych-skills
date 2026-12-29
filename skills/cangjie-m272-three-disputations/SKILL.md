@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-find-the-must-sentence, cangjie-m272-abcde-write-c
 
 # 驳斥要分三种火力：对不对、真不真、值不值
 
-## R — 原著理论与操作化分类（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论与操作化分类（章节级转述；页码待核）
 
 原著 **Chapter 3: Theory** 与 **Chapter 4: The Therapy Process** 讨论对非理性信念的质疑（disputing）。常见的质疑方向包括逻辑/哲学层面、事实证据层面，以及实际后果或功能层面。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m272-find-the-must-sentence, cangjie-m272-abcde-write-c
 
 ---
 
-## A1 — 驳斥示例（构造练习，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 驳斥示例（构造练习，非原著案例）
 
 ### 示例：提案被否决后认为“他必须认可我”
 - **逻辑**：我希望得到认可，是否能推出对方必须认可？
