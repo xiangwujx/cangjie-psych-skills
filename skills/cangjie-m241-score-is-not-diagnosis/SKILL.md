@@ -10,7 +10,9 @@ related_skills: [cangjie-m241-measurement-power-ethics, cangjie-m241-denotative-
 
 # 高分是倾向，不是诊断
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据
 
 > **神经质因素与临床神经症不是同一概念**：艾森克指出，使用“神经质”这一精神医学术语存在危险，必须说明它在本书中的具体含义。作者讨论了临床神经症究竟属于连续分布的极端，还是叠加于一般分布之上的病理变异，并承认现有材料不足以彻底解决这一争论。（Chapter II, §3, pp.41–50）
 >
@@ -50,7 +52,9 @@ related_skills: [cangjie-m241-measurement-power-ethics, cangjie-m241-denotative-
 
 ---
 
-## A1 — 原著中的应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的应用
 
 ### 案例 1：区分统计因素与临床概念（Chapter II, §§2–3, pp.37–50）
 - **问题**：神经质因素是否等于临床神经症。
