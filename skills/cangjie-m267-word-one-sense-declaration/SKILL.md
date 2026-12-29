@@ -75,6 +75,9 @@ related_skills: [cangjie-m267-four-way-dream-work-dismantle, cangjie-m267-sample
 
 ---
 
+### 跨书方法分工
+- 与跨书M239 `one-word-one-field` 的区别：本卡澄清既有术语在不同文本位置的义项，避免多义混流；M239用于创建新术语并交付定义、判据和复现范式。先判断问题是旧词多义还是确需新概念：旧词多义用本卡，新概念建构再转M239。
+
 ## E — 可执行步骤 (Execution)
 
 1. **列高频词**：出现多且关键的。
