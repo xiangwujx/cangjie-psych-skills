@@ -140,7 +140,7 @@ Maturana与Varela在西班牙语第V章“生命的自然漂变”中提出，�
 
 - composes-with: cangjie-m283-structural-coupling
 - composes-with: cangjie-m283-trigger-not-instruct
-- clarified-by: cangjie-m283-three-misreadings
+- clarified-by: `cangjie-m283-three-misreadings` （目标卡进一步澄清本卡的关键论点）
 - contrasts-with: cangjie-m283-adaptivity-patch
 
 ## 审计信息
