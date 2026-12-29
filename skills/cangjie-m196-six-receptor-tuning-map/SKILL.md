@@ -5,7 +5,7 @@ description: |
 source_book: 《正义之心》 乔纳森·海特
 source_chapter: 导言第二原则段；4.2 模型 M2｜「六味蕾」价值光谱仪；第 6 章「正义之心的味蕾」(p.112)；第 8 章「保守派优势」(p.155)
 tags: [moral-foundations, moral-matrix, tuning, value-conflict, political-psychology]
-related_skills: [cangjie-m196-intuition-first-reasoning-audit, cangjie-m196-symmetry-evidence-audit, cangjie-m196-description-defense-separation, cangjie-m196-five-step-divide-dialogue]
+related_skills: [cangjie-m196-intuition-first-reasoning-audit, cangjie-m196-symmetry-evidence-audit, cangjie-m196-description-defense-separation, cangjie-m196-five-step-divide-dialogue, cangjie-m196-hive-switch-double-edge]
 ---
 
 # 六味蕾价值光谱仪：分歧是调音差异，不是道德有无
