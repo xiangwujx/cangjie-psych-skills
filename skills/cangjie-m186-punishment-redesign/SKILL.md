@@ -28,7 +28,9 @@ related_skills: [cangjie-m186-abc-functional-analysis, cangjie-m186-countercontr
 
 ---
 
-## A1 — 解析稿中的对照示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+### 解析稿中的对照示例（非原著案例）
 
 ### 示例 1：孩子不写作业的四种做法对照（解析稿表3-2）
 - **问题**：吼、没收、扣游戏时间、「考高分才给钱」混着用，短期停、长期更躲。
