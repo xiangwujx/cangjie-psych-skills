@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-observer-logical-accounting, cangjie-m283-operatio
 
 # 剃刀边缘：用逻辑记账避免表征主义与封闭唯我论
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 Maturana与Varela在西班牙语第VI章“行为域”的“逻辑记账”（contabilidad lógica）一节，讨论认识论中的两个极端：
 - **表征主义陷阱**：把外部世界当作预先给定的对象，并认为神经系统通过内部表象复制或再现它。
@@ -36,7 +38,9 @@ Maturana与Varela在西班牙语第VI章“行为域”的“逻辑记账”（c
 - 观察者参与描述，不等于外部世界不存在。
 - 结构耦合需要解释双方互动历史，不能只用概念口号。
 
-## A1 — 原著中的理论线索 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著中的理论线索 (Past Application)
 
 ### 案例：表征主义与唯我论之间的逻辑记账（Chapter VI）
 
