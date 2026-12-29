@@ -148,8 +148,8 @@ related_skills: [cangjie-m282-cross-level-transfer, cangjie-m282-premise-audit-b
 
 - composes-with: cangjie-m282-cross-level-transfer
 - composes-with: cangjie-m282-premise-audit-brain-development
-- uses-methods: cangjie-m282-method-question-pairing
-- updates-with: cangjie-m282-textbook-edition-awareness
+- uses-methods: cangjie-m282-method-question-pairing（以研究问题和结论权限匹配证据设计）
+- updates-with: cangjie-m282-textbook-edition-awareness（用版次与时间边界追踪证据是否已更新）
 
 ## 审计信息
 
