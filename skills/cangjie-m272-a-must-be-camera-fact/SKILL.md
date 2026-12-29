@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-find-the-must-
 
 # 区分触发情境与评价信念，别把主观体验都扔进B
 
-## R — 原著理论与操作化边界（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论与操作化边界（章节级转述；页码待核）
 
 原著 **Chapter 3: Theory** 区分触发事件、信念和情绪/行为后果。A（activating event）可以是外部事件，也可以是内部事件或记忆；关键在于它是引发反应的情境材料，需与个体对事件的评价性信念B区分。
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-find-the-must-
 
 ---
 
-## A1 — 迁移示例（构造案例，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 迁移示例（构造案例，非原著案例）
 
 ### 示例：收到老师关于孩子作业的消息
 - **原句**：“老师故意羞辱我，说孩子又没交作业。”
