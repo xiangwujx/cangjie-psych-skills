@@ -2,11 +2,13 @@
 name: cangjie-m238-concept-attribution-audit
 description: |
   当一份笔记、课程、演讲稿或二手解析把某个概念写成"某人原创／首次提出／由他引入"，而你要据此引用、或要判断这套说法是否可信时使用：三步核查——①查原始提出者（谁最早命名、谁给出操作性定义）②查本书作者的实际关系（原创／重排／转介／只是提及）③查是否有相反或更早的材料（生前已发表？他人早已提出？）；把每个概念标上四档归属：原创、重构、转介、未核到，未核到的一律写"待核"而不是照抄。语言信号：「这是某某提出的」「他首次系统整理了」「这是这本书的核心概念」「某大师独创」。适用于读二手解析与课程材料、写文献综述与讲义、给概念建知识库、核查"首次""独创"类断言；不适用于需要完整文献学考证的正式学术写作（那时须回原始文献与数据库），也不能因为查不到出处就断言他人造假——只能标"未核到"。英文触发：concept attribution audit。
-source_book: 《自我超越》 斯科特·巴里·考夫曼
-source_chapter: Kaufman (2020)第2章2.2、第3章3.2、第8章8.3；外部概念来源：Bauer & Wayment (2008), “The Psychology of Quieting the Ego,” in *Transcending Self-Interest*, pp.7–19, DOI 10.1037/11771-001；量表操作化：Wayment, Bauer & Sylaska (2015), “The Quiet Ego Scale: Measuring the Compassionate Self-Identity,” *Journal of Happiness Studies*, 16, 999–1033；Maslow (1969), “Various Meanings of Transcendence,” *Journal of Transpersonal Psychology*, 1(1), 56–66, and “Theory Z,” 1(2), 31–47; Maslow (1971), *The Farther Reaches of Human Nature*
+source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
+source_chapter: "Chapter 1 “Safety” (psychological entropy); Chapter 5 “Love” (quiet ego); Introduction and Chapter 8 “Theory Z” (Maslow/pyramid and transcendence claims); Appendix I–II where relevant."
 tags: [attribution, sources, method, critique, knowledge]
 related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenance-check, cangjie-m238-emergence-discipline]
 ---
+
+> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
 
 # 概念的归属要查，不能照抄
 
@@ -112,9 +114,9 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 ### 作者在书中警告的失败模式
 
-- 知识库三处过度断言：「首次系统整理……文献学奠基性」过强；「心理熵由考夫曼引入」未核到出处；「因为风浪，我们错失了海洋」未核到出处，不应与可核金句并列（第八章 8.3）。
-- 马斯洛"1970-03-28 病中日记"原句本次未核到逐字文本，应标【转述·推断·待核】，不作 A 级引文（第二章 2.2）。
-- 附录一/二的实际作者归属需读者自行核对（第九章 9.2 Goodreads 第三条与目录互证）。
+- 旧稿最重要的错误是把心理熵标成“本书未出现”：该术语确在第1章“Safety”出现，且其理论来源可追至 Hirsh, Mar & Peterson（2012）。另需区分作者自己的论述与外部金句；未核到逐字来源的句子继续标【待核】，不与原文引句并列。
+- 马斯洛“1970-03-28病中日记”原句本轮仍未核到逐字原件，应标【转述·推断·待核】，不作 A 级引文。
+- 附录I／II的材料归属仍须逐条回到马斯洛原始手稿、讲稿或已发表文本核对；不得把附录标题或二手目录当作作者归属证据。
 
 ### 作者的盲点 / 时代局限
 
