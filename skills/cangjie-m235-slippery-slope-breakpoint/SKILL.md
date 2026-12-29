@@ -2,7 +2,7 @@
 name: cangjie-m235-slippery-slope-breakpoint
 description: |
   当一项授权或行为要求逐步升级，回头看却难以确定何时越界时使用：按时间还原连续行动，检查前一步如何为下一步建立情境义务和退出成本，并寻找可提前中断的节点。Milgram的电击发生器有30个等级、每级15伏，但这不意味着现实滑坡都由30个小步骤构成。适用于合规滑坡、产品降级、项目范围膨胀和渐进让步复盘；不适用于一次性重大越界。英文触发：sequential nature of action / binding factors / incremental commitment.
-source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 1, pp.1–12; Chapter 2, pp.13–26; Chapter 11 “Sequential Nature of the Action,” pp.149–150
 tags: [escalation, commitment, compliance, risk, review]
 related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-dimensions, cangjie-m235-just-following-orders-check]
