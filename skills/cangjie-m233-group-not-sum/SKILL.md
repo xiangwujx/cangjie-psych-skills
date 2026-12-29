@@ -80,6 +80,7 @@ related_skills: [cangjie-m233-social-field-reading, cangjie-m233-verifiability-c
 - 与 `cangjie-m233-social-field-reading` 的区别：那张读单次行为，本 skill 度量群体结构。
 - 与 `cangjie-m233-verifiability-consistency-ally` 的区别：那张给从众开关，本 skill 给群体四变量。
 - 与 `cangjie-m233-meeting-dissent-design` 的区别：那张做流程，本 skill 做结构诊断。
+- 与跨书M248 `group-average-not-individual` 的区别：本卡分析群体影响与团队结构，不判断群体统计能否推断个人；M248专门阻断从群体均值到个体标签的生态谬误。讨论团队人数、意见一致性、角色规范时用本卡；把群体研究结论套到具体成员时转M248。
 
 ---
 
