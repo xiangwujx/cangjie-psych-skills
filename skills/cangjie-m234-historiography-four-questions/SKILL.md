@@ -92,6 +92,10 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-attribution-
 
 ---
 
+### 最终交付
+
+形成一份四轴史学审查表：每轴的位置、原文证据、作者是否明示取舍、正文是否一致，以及该书适合承担的引用用途。
+
 ## B — 边界与失效风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
