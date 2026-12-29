@@ -16,7 +16,7 @@ related_skills: [cangjie-m242-selection-effect-audit, cangjie-m242-brier-two-sid
 
 > Chapter 2以Cochrane的随机试验说明，随机分配能在样本足够时平衡组间既有差异，从而更有力地判断处理是否造成结果差异；作者同时指出实验并不完美，仍需严谨测量与统计检验。（Chapter 2, "Illusions of Knowledge"）
 >
-> Chapter 4描述IARPA项目如何允许研究团队将训练方案随机分配给一组预测者、另设对照组，以检验训练是否提高预测准确性；同一章也说明参与者通过公开招募自愿报名。（Chapter 4, "Superforecasters"）
+> Chapter 4用训练方案作例子说明：应把指南随机分配给一组预测者、另设对照组，再比较预测成绩；这段主要说明研究设计逻辑，不等于整个GJP样本是随机抽样。（Chapter 4, "Superforecasters"）
 >
 > Chapter 8回顾随机对照实验对训练指南效果的检验，并强调训练与实践、及时反馈之间的交互。（Chapter 8, "Perpetual Beta"）
 >
@@ -42,9 +42,9 @@ related_skills: [cangjie-m242-selection-effect-audit, cangjie-m242-brier-two-sid
 - **方法论的使用**：随机将患者分配到不同照护条件，比较结果；作者用此说明未经对照的政策实施无法排除其他解释。
 - **结论**：随机分配与对照能加强因果判断，但仍需考虑样本量、测量与执行质量。
 
-### 案例2：IARPA预测训练试验（Chapter 4、Chapter 8）
+### 案例2：训练指南的随机对照证据（Chapter 4、Chapter 8）
 - **问题**：训练指南是否能提高预测准确性？
-- **方法论的使用**：作者讨论将训练分配给随机选出的预测者并与未训练组比较；后续也报告训练与实践、反馈的关系。
+- **方法论的使用**：Chapter 4以随机分配训练指南的设计说明如何检验训练效果；Chapter 8报告随机对照实验结果，训练指南能提高预测准确性，且训练与实践、反馈存在交互。
 - **结论**：训练效果应通过比较研究检验，不能仅凭参与者主观感受或前后变化下结论。
 
 ## A2 — 触发场景 (Future Trigger) ★
