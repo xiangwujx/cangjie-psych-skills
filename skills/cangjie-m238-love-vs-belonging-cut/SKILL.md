@@ -91,6 +91,8 @@ related_skills: [cangjie-m238-sail-three-check, cangjie-m238-hull-leak-inspectio
 
 ## E — 可执行步骤 (Execution)
 
+> 以下步骤是本Skill对原著思想的操作化整理，属于蒸馏者设计的执行流程；除非另有明确原著引文，不应表述为Kaufman规定的标准程序、量表或固定剂量。
+
 1. **写症状**：具体发生了什么（一句事实）。
    - 完成标准：一句。
 2. **分域**：属"没人可依"还是"无心可给"？
