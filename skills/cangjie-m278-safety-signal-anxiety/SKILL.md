@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-developmental-mastery-synchrony, cangjie-m278-clas
 
 【转述·推断】第六章讨论安全信号假说：当威胁不可控时，能够可靠提示安全或威胁结束的信号，可能改变焦虑和监测反应。
 
-— 原著锚点：Chapter 6: Anxiety and the Safety-Signal Hypothesis；Unpredictability and Monitoring Fear；Systematic Desensitization and Uncontrollability。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：Chapter 6: Anxiety and the Safety-Signal Hypothesis；Unpredictability and Monitoring Fear；Systematic Desensitization and Uncontrollability；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m278-developmental-mastery-synchrony, cangjie-m278-clas
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 6: Anxiety and the Safety-Signal Hypothesis；Unpredictability and Monitoring Fear；Systematic Desensitization and Uncontrollability。；正文转述已对照1975年英文全文转录）／V2 ✓（适用于医疗程序告知、儿童就医、组织变革和危机沟通。用明确时间、步骤、停止条件和求助渠道提供可靠信号；若无法确定，就如实说明未知。）／V3 ✓（反直觉判据：安全信号假说是1975年理论框架中的解释之一。焦虑障碍的机制和治疗远比单一信号机制复杂；临床治疗需由专业人员依据现行指南实施。）。
+- **三重验证**：V1 ✓（Chapter 6: Anxiety and the Safety-Signal Hypothesis；Unpredictability and Monitoring Fear；Systematic Desensitization and Uncontrollability；正文转述已对照1975年英文全文转录）／V2 ✓（适用于医疗程序告知、儿童就医、组织变革和危机沟通。用明确时间、步骤、停止条件和求助渠道提供可靠信号；若无法确定，就如实说明未知。）／V3 ✓（反直觉判据：安全信号假说是1975年理论框架中的解释之一。焦虑障碍的机制和治疗远比单一信号机制复杂；临床治疗需由专业人员依据现行指南实施。）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
