@@ -2,7 +2,7 @@
 name: cangjie-m234-context-dossier
 description: |
   当你读旧作者或旧文献时，无法理解其论证为何如此展开，或准备评价其结论时使用：建立三栏语境档案——①作者面对的问题②作者回应或反驳的对象③当时可用的概念、方法、材料与制度；再列出当时可知与不可知的信息边界。语言信号：「他在说什么」「这结论当时有什么意义」「不知道他为什么纠结这个」。适用于经典原著、旧论文和文献综述；不适用于纯数据型材料，也不能把档案写成人物生平。英文触发：context dossier / historical context reconstruction.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
 source_chapter: Chapter 1, “Understanding History” / “Historiography of Psychology,” pp.23–27; Chapter 2, “The Past Is Another Country,” p.36
 tags: [context, reading, history, interpretation, method]
 related_skills: [cangjie-m234-anachronism-check, cangjie-m234-attribution-matrix, cangjie-m234-concept-drift-trace]
