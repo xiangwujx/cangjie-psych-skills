@@ -3,7 +3,7 @@ name: cangjie-m236-double-dissociation-evidence
 description: |
   当你要判断两项功能是否可分离，或评估别人声称"两个功能是一回事"的证据时使用：找双分离证据——甲损乙存、乙损甲存，两个方向都出现，是功能可分离的强证据；单向分离也有信息，但不足以排除任务难度、损伤范围和补偿等替代解释，更不能单独证明完全独立。语言信号：「这两件事肯定是一回事」「会算就会估」「他两样都不行，所以是一个问题」「这不是同一个能力吗」。适用于判断能力是否可分、排查学习困难的病灶、分析产品功能的耦合、评估研究证据强度、反驳"一体论"；不适用于无法找到选择性损伤样本的情境（那时改用其他证据），也不能把双分离当作解剖定位的充分证据——分离证明可分，不证明分住哪个盒子。英文触发：double dissociation。
 source_book: 《脑与数学》（中文译本）；原著：Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, revised and updated edition, Oxford University Press, 2011, ISBN 9780199753871
-source_chapter: 第 4.3 节五步流程第 3 步；第三部分 07—08 章
+source_chapter: 中文译本第4.3节及第三部分第7—8章；英文2011修订版对应Chapter 7, “Losing Number Sense,” p.161 ff.；Chapter 8, “The Computing Brain,” p.191 ff.
 tags: [evidence, method, dissociation, modularity, diagnosis]
 related_skills: [cangjie-m236-two-component-split, cangjie-m236-subitizing-counting-triage, cangjie-m236-number-sense-foundation]
 ---
