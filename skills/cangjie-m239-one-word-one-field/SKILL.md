@@ -80,6 +80,9 @@ related_skills: [cangjie-m239-mind-reading-definition-test, cangjie-m239-adversa
 
 ---
 
+### 跨书方法分工
+- 与跨书M267 `word-one-sense-declaration` 的区别：M267先处理既有术语在不同语境中的多义并流，建立义项声明；本卡用于提出新术语或新框架，要求定义、判据和可复现范式。已有词义混乱时先用M267澄清，再用本卡决定是否需要创造新概念；不要用造新词掩盖旧词歧义。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写要命名的东西**：一句描述，先不用名词。
