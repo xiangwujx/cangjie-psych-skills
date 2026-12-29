@@ -1,7 +1,7 @@
 ---
 name: cangjie-m235-agentic-state-audit
 description: |
-  当有人说“我只是按流程办”“上面让我这么做的”，而行为后果落在别人身上时使用：分层检查权威服从的背景条件、四项即时先行条件（合法权威感知、自愿进入、命令与权威角色相协调、正当化意识形态），以及维持服从的binding factors。它们是分析线索，不是任一项缺失就自动免责或自动恢复责任的二元诊断。适用于组织授权链、官僚行为与责任转移分析；不适用于人格诊断或法律归责。英文触发：agentic state / antecedent conditions / binding factors.
+  当有人说“我只是按流程办”“上面让我这么做的”，而行为后果落在别人身上时使用：分层检查权威服从的背景条件、四项即时先行条件（感知到合法权威、进入权威系统、命令与权威功能相协调、正当化意识形态；自愿进入是本实验中强化承诺的重要方式），以及维持服从的binding factors。它们是分析线索，不是任一项缺失就自动免责或自动恢复责任的二元诊断。适用于组织授权链、官僚行为与责任转移分析；不适用于人格诊断或法律归责。英文触发：agentic state / antecedent conditions / binding factors.
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapters 10–12, pp.123–164; especially Chapter 11 “The Process of Obedience: Applying the Analysis to the Experiment,” pp.135–152
 tags: [authority, responsibility, organization, compliance, audit]
@@ -29,7 +29,7 @@ related_skills: [cangjie-m235-just-following-orders-check, cangjie-m235-structur
 代理状态审计必须区分四层，不能把它压缩成“三根支柱”：
 
 1. **背景先行条件**：家庭权威经验、非人格化权威社会结构、奖惩结构。它们塑造服从习惯，不等于某次服从的即时原因。
-2. **四项即时先行条件**：感知到合法权威；自愿进入权威系统；命令与权威角色功能相协调；有更广泛的正当化意识形态支持。
+2. **四项即时先行条件**：感知到合法权威；进入权威系统（并核查进入方式；自愿进入在本实验中强化承诺）；命令与权威角色功能相协调；有更广泛的正当化意识形态支持。
 3. **代理状态**：个体将自己理解为执行他人意志的工具，主观责任感转向权威；这不表示意识或道德判断消失。
 4. **binding factors**：行动连续性、情境义务、焦虑等因素，使个体难以退出既有行动序列。
 
@@ -82,7 +82,7 @@ related_skills: [cangjie-m235-just-following-orders-check, cangjie-m235-structur
    - 完成标准：一句事实描述。
 2. **记录背景条件**：家庭权威经验、组织权威结构、奖惩机制；无证据记未知。
    - 完成标准：背景条件与证据来源。
-3. **逐项检查四项即时条件**：合法权威感知、自愿进入、命令与角色功能相协调、正当化意识形态。
+3. **逐项检查四项即时条件**：合法权威感知、进入权威系统及其进入方式、命令与角色功能相协调、正当化意识形态。
    - 完成标准：四项分别记录支持证据、反证和未知。
 4. **检查binding factors**：行动连续性、情境义务、焦虑及退出成本。
    - 完成标准：至少一项有证据的维持因素，或标记未发现。
