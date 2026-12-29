@@ -110,10 +110,10 @@ related_skills: [cangjie-m201-minimal-group-subtraction-design, cangjie-m201-per
 
 ## 相关 skills
 
-- audited-by: `cangjie-m201-minimal-group-subtraction-design`（产出证据）
+- audits: `cangjie-m201-minimal-group-subtraction-design`（本卡审查减法实验所能支持的主张强度，尤其区分足够性与现实主因）
 - contrasts-with: `cangjie-m201-five-step-intergroup-analysis`（证据层 vs 流程）
-- audited-by: `cangjie-m201-permeability-legitimacy-strategy-map`（事后归纳）
-- audited-by: `cangjie-m201-superordinate-category-rebound-check`（长期缺口）
+- audits: `cangjie-m201-permeability-legitimacy-strategy-map`（本卡审查策略类型学的事后归纳性质与预测外推边界）
+- audits: `cangjie-m201-superordinate-category-rebound-check`（本卡审查上位范畴干预的长期证据缺口与反弹结论）
 
 ## 审计信息
 
