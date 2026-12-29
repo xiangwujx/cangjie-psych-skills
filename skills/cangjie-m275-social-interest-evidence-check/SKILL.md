@@ -62,6 +62,7 @@ related_skills: [cangjie-m275-life-meaning-three-tasks, cangjie-m275-crime-preve
 - 与 `cangjie-m275-crime-prevention-cooperation` 的区别：犯罪预防的合作路径设计多层预防与安全支持；本卡不作犯罪风险评估，只检查一般合作行为证据。
 - 与 `cangjie-m275-school-cooperation-design` 的区别：学校合作环境设计改变课堂制度和任务；本卡评估行动者在既定任务中的合作表现。
 - 与 `cangjie-m275-occupation-contribution-design` 的区别：职业贡献设计评估职业路径和工作条件；本卡跨场景检查社会兴趣行为，不限于职业贡献。
+- 与跨书M274 `social-interest-practice` 的区别：M274围绕共同任务作轻量行动观察；本卡要求多来源行为材料、权力与情境条件、竞争解释及可复核记录，适用于需要更严格证据判断的场景。
 
 ## E — 可执行步骤 (Execution)
 
