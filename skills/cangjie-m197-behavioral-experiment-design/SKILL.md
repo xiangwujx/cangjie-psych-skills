@@ -115,6 +115,8 @@ related_skills: [cangjie-m197-fact-interpretation-split, cangjie-m197-adversity-
 
 - audited-by: `cangjie-m197-adversity-first-triage`（实验前的安全与逆境预检）
 - part-of: `cangjie-m197-collaborative-session-six-steps`（作业与反馈环节）
+- composes-with: `cangjie-m197-fact-interpretation-split`（实验前先区分可观察事实与解释性判断）
+- composes-with: `cangjie-m197-downward-arrow-core-belief`（先定位核心信念，再设计可证伪的行为实验）
 
 ## 审计信息
 
