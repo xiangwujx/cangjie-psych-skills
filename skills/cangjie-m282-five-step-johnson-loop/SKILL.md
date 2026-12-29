@@ -143,10 +143,10 @@ Johnson第2版第1章讨论人类功能性脑发展的不同解释视角，包�
 ## 相关 skills
 
 - composes-with: cangjie-m282-three-views-triage
-- uses-methods: cangjie-m282-method-question-pairing
+- uses-methods: cangjie-m282-method-question-pairing（第三步按竞争理论预测选择可区分的研究方法）
 - audited-by: cangjie-m282-premise-audit-brain-development
-- uses-evidence-discipline: cangjie-m282-evidence-level-discipline
-- updates-with: cangjie-m282-textbook-edition-awareness
+- uses-evidence-discipline: cangjie-m282-evidence-level-discipline（每一步均按证据类型限定结论强度）
+- updates-with: cangjie-m282-textbook-edition-awareness（将理论比较与教材版次和后续研究时间线同步）
 
 ## 审计信息
 
