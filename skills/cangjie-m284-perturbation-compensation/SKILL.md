@@ -12,6 +12,8 @@ related_skills: [cangjie-m284-autopoiesis-vs-allopoiesis, cangjie-m284-cognitive
 
 ## R — 原文 (Reading)
 
+### 原文
+
 1980年汇编的“Autopoiesis: The Organization of the Living”Chapter I讨论机器与环境的关系。其关键区分是：外部事件可以触发系统的结构变化，但变化由系统当下的结构所决定；外部事件本身不以指令形式规定系统将发生哪一种内部变化。系统与环境之间的互动，必须结合系统的组织和具体结构来说明（pp. 79–81）。
 
 这里需要区分三个层次：
@@ -49,6 +51,8 @@ related_skills: [cangjie-m284-autopoiesis-vs-allopoiesis, cangjie-m284-cognitive
 - 不能把“没有出现预期反应”直接解释为“系统没有感知到扰动”；还需检查作用通道、观察指标和替代反应。
 
 ## A1 — 书中的应用 (Past Application)
+
+### 书中的应用
 
 ### 案例一：主动与被动运动的视觉发展（Maturana, “Biology of Cognition”, p. 26；Held与Hein研究）
 
@@ -143,7 +147,7 @@ related_skills: [cangjie-m284-autopoiesis-vs-allopoiesis, cangjie-m284-cognitive
 - 当代学习理论、预测加工和感觉运动理论可与本卡对话，但不能未经论证就视为同一理论。
 - 对人工系统而言，外部程序可能直接改变参数或状态；应具体分析系统架构，不能把生物系统的结构决定论无差别推广。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m284-autopoiesis-vs-allopoiesis（组织与产物）
 - composes-with: cangjie-m284-cognitive-domain-two-sides（认知域）
@@ -155,4 +159,4 @@ related_skills: [cangjie-m284-autopoiesis-vs-allopoiesis, cangjie-m284-cognitive
 - **来源归属**：pp. 79–81来自Maturana与Varela合著论文；“Biology of Cognition”相关段落为Maturana单著。不得合并归属。
 - **方法归属**：六步工作流为蒸馏者操作化，不是原著明列步骤。
 - **证据边界**：页码采用1980年D. Reidel版；中译为工作性转述，直接引文需回到英文原文逐句核对。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
