@@ -82,6 +82,7 @@ related_skills: [cangjie-m224-active-inference-two-roads, cangjie-m224-dark-room
 - 与 `cangjie-m224-active-inference-two-roads` 的区别：那张选路径，本 skill 检验为路径辩护的理由。
 - 与 `cangjie-m224-prediction-correction-loop` 的区别：那张要求事先预测，本 skill 检查别人（和你自己）是否真的事先预测过。
 - 与跨书M273 `teleology-falsifiability-guard` 的区别：本skill审一般理论或复盘结论是否给出可失败的预言；若判断对象是“某人这样做是为了某个目的”的具体动机归因，优先用M273。
+- 与跨书M206 `evolutionary-just-so-story-guard` 的区别：本卡用事先预言、推翻条件和不可观测中间项三问审查一般理论或复盘结论；M206专门审进化解释是否沦为适应主义故事，并要求提出可检验的非适应替代解释。一般理论自保问题用本卡；涉及“这是祖先适应／进化必然”的叙事时追加M206，检查领域特有的竞争假说与谬误。M206的领域审计不能被本卡的通用三问完全替代。
 
 ---
 
