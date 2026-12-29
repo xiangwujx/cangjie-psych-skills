@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-efficacy-vs-outcome-expectation, cangjie-m271-caus
 
 # 四个词别混着用：效能、预期、控制点、自尊
 
-## R — 蒸馏者自建的术语审查工具
+## R — 原文 (Reading)
+
+**本节来源说明：** 蒸馏者自建的术语审查工具
 
 本卡把几个容易混淆的概念放在一起比较：自我效能、结果预期、控制点、自尊及核心自我评价。原著 **Chapter 2: The Nature and Structure of Self-Efficacy** 是效能概念与相邻理论的主要依据；但Judge等人2002年的核心自我评价研究、以及解析稿提及的后续量表重叠批评，属于1997年之后的外部文献。
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m271-efficacy-vs-outcome-expectation, cangjie-m271-caus
 
 ---
 
-## A1 — 术语审查示例（后设工具，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 术语审查示例（后设工具，非原著案例）
 
 ### 示例：问卷中的“我能控制生活”
 - **问题**：该条目究竟测自我效能、结果控制信念还是一般自我评价。
