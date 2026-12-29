@@ -114,7 +114,7 @@ related_skills: [cangjie-m197-distortion-checklist-audit, cangjie-m197-behaviora
 
 ## 相关 skills
 
-- part-of: `cangjie-m197-distortion-checklist-audit`（「再看处境」与停用判据）
+- composes-with: `cangjie-m197-distortion-checklist-audit`（预检门禁与认知歪曲标签审计衔接；本卡负责决定是否进入核查）
 - audited-by: `cangjie-m197-behavioral-experiment-design`（成分分析的实证修正）
 
 ## 审计信息
