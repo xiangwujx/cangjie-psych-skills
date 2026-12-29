@@ -2,7 +2,7 @@
 name: cangjie-m237-mirror-generalization-guard
 description: |
   当孩子总把 b 写成 d、p 和 q 分不清，或成人学新符号系统时反复出现方向/镜像类错误，需要判断"是粗心、是视力、还是系统性的旧习惯"时使用：认识镜像泛化——识别自然物体时"左右翻转仍是同一物"是旧优势，但文字里方向有别就成了必须抑制的错误来源；做法是把它当"旧偏好与新规则的竞争"，用成对辨析、口头命名、书写动作、词内语境联合练习，而不是贴"粗心"标签或罚抄。语言信号：「就是粗心」「左右老搞反」「说了多少遍还是错」「是不是眼睛有问题」。适用于低年级书写与认读问题、新符号系统（乐谱、电路图、化学式）学习、避免误诊；不适用于把 b/d 混淆当作阅读障碍诊断依据——它只能提示方向编码困难，需完整评估。英文触发：mirror generalization / mirror invariance。
-source_book: 《脑与阅读》 斯坦尼斯拉斯·迪昂
+source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
 source_chapter: 第 7 章 pp.263 起；第 3.4 节
 tags: [reading, writing, error, development, teaching]
 related_skills: [cangjie-m237-recycling-not-blank-slate, cangjie-m237-letter-name-trap, cangjie-m237-decoding-vs-comprehension-split]
