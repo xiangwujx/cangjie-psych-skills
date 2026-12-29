@@ -5,7 +5,7 @@ description: |
 source_book: 《习得性无助》 马丁·E·P·塞利格曼（Martin E. P. Seligman，1975）
 source_chapter: Chapter 7: Emotional Development and Education
 tags: [psychology, seligman, learned-helplessness, research-method, evidence-audit]
-related_skills: [cangjie-m278-classroom-helplessness-structural-analysis, cangjie-m278-cross-species-translation-audit, cangjie-m278-death-helplessness-speculation-boundary]
+related_skills: [cangjie-m278-classroom-helplessness-structural-analysis, cangjie-m278-cross-species-translation-audit, cangjie-m278-restore-response-efficacy]
 ---
 
 # 发展中的掌握经验：建立行动与反馈的同步关系
@@ -110,8 +110,8 @@ related_skills: [cangjie-m278-classroom-helplessness-structural-analysis, cangji
 ## 相关 skills
 
 - composes-with: `cangjie-m278-classroom-helplessness-structural-analysis`
-- composes-with: `cangjie-m278-cross-species-translation-audit`
-- composes-with: `cangjie-m278-death-helplessness-speculation-boundary`
+- audited-by: `cangjie-m278-cross-species-translation-audit`
+- composes-with: `cangjie-m278-restore-response-efficacy`
 
 ## 审计信息
 
