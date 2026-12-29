@@ -74,6 +74,7 @@ related_skills: [cangjie-m266-four-mechanisms-of-dream-work, cangjie-m266-censor
 - 与 `cangjie-m266-four-mechanisms-of-dream-work` 的区别：那张给四种转换，本 skill 给两层结构。
 - 与 `cangjie-m266-censorship-constraint-strength` 的区别：那张讲为何绕弯。
 - 与 `cangjie-m266-six-step-text-decoding` 的区别：那张给完整流程。
+- 与跨书M267 `two-column-manifest-latent-note` 的区别：本卡说明显层与隐层之间的理论关系；M267提供把原话／原象与多种暂定解释并列记录的格式。模型是解释框架，双栏是记录纪律，可串联但不可互相替代。
 
 ---
 
