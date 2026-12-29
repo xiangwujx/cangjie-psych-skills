@@ -2,7 +2,7 @@
 name: cangjie-m237-recycling-not-blank-slate
 description: |
   当你要给一项新技能、新工具、新制度找落地路径，或判断"这套东西能不能学得会"时使用：用神经元再利用的思路——新能力不是凭空装进空白脑子，而是把**已有回路小幅改作新用途**，因此必须满足三条：①找到与目标最接近的旧能力做入口②改造幅度尽量小（不推翻旧习惯，只加例外）③承认旧组织会带来残余约束（旧偏好会变成新错误）。语言信号：「这个从头学就行」「人是白纸，怎么教都行」「换个系统大家适应一下就好」「为什么这么简单的操作就是学不会」。适用于工具与系统上线的迁移设计、课程入口设计、跨行业转岗、习惯改造、产品新功能学习成本评估；不适用于推翻性的全新范式（那时需要更长周期与更强脚手架），也不能把"再利用"读成"随便哪个旧能力都能改成任何用途"。英文触发：neuronal recycling / minimally turning predispositions to a new use。
-source_book: 《脑与阅读》 斯坦尼斯拉斯·迪昂
+source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
 source_chapter: 导论 p.7；第 2.1、2.2、6.2 节
 tags: [learning, design, transfer, constraint, model]
 related_skills: [cangjie-m237-letter-name-trap, cangjie-m237-mirror-generalization-guard, cangjie-m237-brain-to-classroom-bridge]
