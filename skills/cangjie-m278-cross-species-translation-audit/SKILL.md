@@ -5,7 +5,7 @@ description: |
 source_book: 《习得性无助》 马丁·E·P·塞利格曼（Martin E. P. Seligman，1975）
 source_chapter: Preface；Chapter 3: Experimental Studies；Chapter 5: Depression
 tags: [psychology, seligman, learned-helplessness, research-method, evidence-audit]
-related_skills: [cangjie-m278-death-helplessness-speculation-boundary, cangjie-m278-animal-research-ethics-historical-critique, cangjie-m278-attributional-reformulation-1978-boundary]
+related_skills: [cangjie-m278-death-helplessness-speculation-boundary, cangjie-m278-animal-research-ethics-historical-critique, cangjie-m278-attributional-reformulation-1978-boundary, cangjie-m278-safety-signal-anxiety, cangjie-m278-developmental-mastery-synchrony, cangjie-m278-classroom-helplessness-structural-analysis]
 ---
 
 # 跨物种外推：从动物实验到人类心理问题的证据阶梯
@@ -112,6 +112,9 @@ related_skills: [cangjie-m278-death-helplessness-speculation-boundary, cangjie-m
 - composes-with: `cangjie-m278-death-helplessness-speculation-boundary`
 - composes-with: `cangjie-m278-animal-research-ethics-historical-critique`
 - composes-with: `cangjie-m278-attributional-reformulation-1978-boundary`
+- audits: `cangjie-m278-safety-signal-anxiety`
+- audits: `cangjie-m278-developmental-mastery-synchrony`
+- audits: `cangjie-m278-classroom-helplessness-structural-analysis`
 
 ## 审计信息
 
