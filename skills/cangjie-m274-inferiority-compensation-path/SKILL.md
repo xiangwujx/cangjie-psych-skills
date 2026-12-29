@@ -2,7 +2,7 @@
 name: cangjie-m274-inferiority-compensation-path
 description: |
   当你需要从阿德勒《理解人性》的理论层面，解释不足感如何发展为追求认可、优越或过度补偿时使用。重点是区分客观不足、主观评价、补偿方向和支配性目标，建立机制假设。语言信号：「不足感如何变成竞争」「补偿和过度补偿有什么区别」「追求优越从何而来」。适用于理论阅读、教育观察和关系机制分析；不用于直接制定个案干预方案，不把普通自卑感病理化，也不凭单一行为诊断自卑情结。英文触发：inferiority feelings / compensation / striving for superiority.
-source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_book: "Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage (Leipzig: S. Hirzel, 1929; Erstauflage 1927); 中文书名：《理解人性》"
 source_chapter: V. Kapitel. Minderwertigkeitsgefühl und Geltungsstreben — 1. Die frühkindliche Situation; 2. Ausgleich des Minderwertigkeitsgefühls, Streben nach Geltung und Überlegenheit
 tags: [adlerian, inferiority, compensation, motivation, self-evaluation]
 related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-social-interest-practice, cangjie-m274-observation-to-hypothesis]
@@ -93,6 +93,7 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-soc
 - audited-by: cangjie-m274-observation-to-hypothesis
 
 ## 审计信息
-- **三重验证**：V1 ✓（第一编第五章页53–57）／V2 ✓（自我反思、教育观察、关系理解）／V3 ✓（客观不足与主观评价分离，补偿不必然等于病理）
+- **三重验证**：V1 ✓（V. Kapitel. Minderwertigkeitsgefühl und Geltungsstreben — 1. Die frühkindliche Situation; 2. Ausgleich des Minderwertigkeitsgefühls, Streben nach Geltung und Überlegenheit；德文第三版1929，初版1927）／V2 ✓（自我反思、教育观察、关系理解）／V3 ✓（客观不足与主观评价分离，补偿不必然等于病理）
+- **页码说明**：此前记录的中文页码未注明译本版次，不能作为1929年德文原版页码；本轮改用可核对的德文章节锚点。
 - **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
