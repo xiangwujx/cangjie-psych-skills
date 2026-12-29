@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-causal-direction-check, cangjie-m271-believable-su
 
 # "我能"不等于"我不必用力"
 
-## R — 外部研究与原著理论边界
+## R — 原文 (Reading)
+
+**本节来源说明：** 外部研究与原著理论边界
 
 原著 **Chapter 2: The Nature and Structure of Self-Efficacy** 讨论效能判断、行动与表现之间的关系。效能信念与表现之间可能存在相互作用，不能把二者的相关关系直接解释为单向因果。
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m271-causal-direction-check, cangjie-m271-believable-su
 
 ---
 
-## A1 — 后续研究示例（非Bandura原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 后续研究示例（非Bandura原著案例）
 
 ### 示例：效能判断升高后努力变化
 - **研究问题**：效能判断上升是否必然带来更高努力和更好表现。
