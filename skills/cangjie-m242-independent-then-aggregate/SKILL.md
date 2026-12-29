@@ -7,7 +7,7 @@ description: |
 source_book: 《超预测》 菲利普·泰特洛克 & 丹·加德纳
 source_chapter: Chapter 3 "Keeping Score"；Chapter 7 "Supernewsjunkies?"；Chapter 9 "Superteams"
 tags: [aggregation, team, process, forecasting, decision]
-related_skills: [cangjie-m242-diversity-not-headcount, cangjie-m242-extreme-only-when-calibrated, cangjie-m242-settle-able-proposition-card]
+related_skills: [cangjie-m242-diversity-not-headcount, cangjie-m242-extremizing-requires-diversity, cangjie-m242-settle-able-proposition-card]
 ---
 
 # 先各自关门写，再开门算
@@ -60,7 +60,7 @@ related_skills: [cangjie-m242-diversity-not-headcount, cangjie-m242-extreme-only
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m242-diversity-not-headcount` 的区别：那张解释为何聚合有效（数学），本 skill 给流程。
-- 与 `cangjie-m242-extreme-only-when-calibrated` 的区别：那张管最后一步推移，本 skill 管前四步。
+- 与 `cangjie-m242-extremizing-requires-diversity` 的区别：那张管最后一步推移，本 skill 管前四步。
 - 与 `cangjie-m242-settle-able-proposition-card` 的区别：那张管题目怎么写。
 
 ---
@@ -98,7 +98,7 @@ related_skills: [cangjie-m242-diversity-not-headcount, cangjie-m242-extreme-only
 ## 相关 skills
 
 - composes-with: `cangjie-m242-diversity-not-headcount`（为何有效）
-- composes-with: `cangjie-m242-extreme-only-when-calibrated`（推移条件）
+- composes-with: `cangjie-m242-extremizing-requires-diversity`（推移条件）
 - composes-with: `cangjie-m242-settle-able-proposition-card`（题目一致）
 
 ## 审计信息
