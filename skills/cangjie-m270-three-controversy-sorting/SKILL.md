@@ -10,7 +10,9 @@ related_skills: [cangjie-m270-capability-vs-performance, cangjie-m270-stage-is-s
 
 # 三种争论混在一起，就永远吵不完
 
-## R — 蒸馏者自建的争议分流框架
+## R — 原文 (Reading)
+
+**本节来源说明：** 蒸馏者自建的争议分流框架
 
 “经验争议—框架争议—价值争议”三分法是蒸馏者为整理围绕皮亚杰理论的讨论而建立的分析工具，不是皮亚杰提出的争议分类。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m270-capability-vs-performance, cangjie-m270-stage-is-s
 
 ---
 
-## A1 — 本工具的使用示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 本工具的使用示例（非原著案例）
 
 ### 示例：关于婴儿客体认识发展的争论
 - **经验问题**：不同实验范式测得的行为是否一致。
