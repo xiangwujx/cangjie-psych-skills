@@ -121,6 +121,7 @@ related_skills: [cangjie-m186-abc-functional-analysis, cangjie-m186-countercontr
 - audited-by: `cangjie-m186-countercontrol-preflight`（防「为奖励而奖励」）
 - contrasts-with: `cangjie-m186-claim-evidence-layering`（强化证据最硬，但不等于全部命题）
 - composes-with: `cangjie-m186-small-step-design-test`（新后果结构先小步试）
+- composes-with: `cangjie-m186-credit-dignity-check`（同时审查行为后果与人格归功，避免把条件效果写成固定品性）
 
 ## 审计信息
 
