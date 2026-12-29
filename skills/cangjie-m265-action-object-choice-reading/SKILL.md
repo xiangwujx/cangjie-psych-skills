@@ -74,6 +74,7 @@ related_skills: [cangjie-m265-two-intention-compromise-four-questions, cangjie-m
 - 与 `cangjie-m265-two-intention-compromise-four-questions` 的区别：那张给总框架，本 skill 专攻动作层。
 - 与 `cangjie-m265-mechanism-first-exclusion-gate` 的区别：那张是前置排他。
 - 与 `cangjie-m265-explanatory-right-without-contract` 的区别：那张管解释权。
+- 与跨书M268 `identification-vs-object-choice` 的区别：本卡的“对象”指失误动作所指向的具体物品或人际对象；M268的“对象选择”指精神分析中爱欲投注对象，与“认同”相区分。两处object不是同一概念。
 
 ---
 
