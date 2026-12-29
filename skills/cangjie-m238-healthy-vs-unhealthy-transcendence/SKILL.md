@@ -86,6 +86,15 @@ MacLean, Johnson, & Griffiths（2011）, “Mystical Experiences Occasioned by t
 - 研究有双盲对照药物实验背景，但“是否出现完整神秘体验”不是随机分配条件；因此“神秘体验与开放性变化相关”不等于已证明神秘体验本身是人格变化的唯一原因。
 - 样本小、参与者高度筛选、受控支持性实验情境，结论不能直接推广至一般人群或非临床环境。
 
+### 1A. Griffiths et al.（2011）：18人剂量效应研究（与MacLean 52人分析不同）
+
+Griffiths et al.（2011）, “Psilocybin Occasioned Mystical-Type Experiences: Immediate and Persisting Dose-Related Effects,” *Psychopharmacology*, 218(4), 649–665, DOI 10.1007/s00213-011-2358-5。
+
+- 这是另一项独立发表的18人双盲剂量效应研究（17人此前无迷幻剂使用史），每人完成多次实验会话，并在14个月后随访；不能把18人误写成MacLean 2011人格分析的样本数。MacLean的52人分析整合了Griffiths团队2006和2011两项实验的数据。
+- 研究中39%参与者在某个时点报告极强恐惧／焦虑，44%报告妄想或偏执想法；这些反应发生在受试者已接受筛查、准备并由研究人员持续支持的条件下。
+- 研究作者明确警告，不能将其结果理解为高剂量迷幻剂的非受控使用安全。该研究的积极体验结果与急性心理困难并存，不能只引用长期积极评价而省略风险和研究环境。
+
+
 ### 2. Griffiths et al.（2008）：14个月后意义感与主观生活影响
 
 Griffiths et al.（2008）, “Mystical-Type Experiences Occasioned by Psilocybin Mediate the Attribution of Personal Meaning and Spiritual Significance 14 Months Later,” *Journal of Psychopharmacology*, 22(6), 621–632。
