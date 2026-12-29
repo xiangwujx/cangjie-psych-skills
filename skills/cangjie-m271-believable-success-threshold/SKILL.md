@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-mastery-first-intervention, cangjie-m271-guided-ma
 
 # 太容易的成功，证明范围有限
 
-## R — 原著理论依据（转述；正文页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（转述；正文页码待核）
 
 原著 **Chapter 3: Sources of Self-Efficacy** 讨论亲身掌握经验，并分析成功经验如何形成效能判断。成功经验的意义取决于任务难度、所需努力、情境条件及个体对结果的解释；过于轻易的成功未必足以证明自己能应对更高难度任务。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m271-mastery-first-intervention, cangjie-m271-guided-ma
 
 ---
 
-## A1 — 迁移示例（后设设计工具，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 迁移示例（后设设计工具，非原著案例）
 
 ### 示例：把技能训练任务分成递进层级
 - **问题**：学习者完成过容易任务，却仍不相信自己能完成真实任务。
