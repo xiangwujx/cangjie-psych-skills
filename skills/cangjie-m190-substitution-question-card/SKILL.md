@@ -5,7 +5,7 @@ description: |
 source_book: 《思考，快与慢》 丹尼尔·卡尼曼
 source_chapter: 第三节 认知迁移建构·M1 原题卡；三、两个迁移场景·场景一；第二节 总纲与学术坐标·A3 替代
 tags: [substitution, dual-system, self-check, judgment, metacognition]
-related_skills: [cangjie-m190-heuristic-bias-scan, cangjie-m190-outside-view-preflight, cangjie-m190-fourfold-frame-switch, cangjie-m190-claim-repro-audit]
+related_skills: [cangjie-m190-heuristic-bias-scan, cangjie-m190-outside-view-preflight, cangjie-m190-fourfold-frame-switch, cangjie-m190-claim-repro-audit, cangjie-m190-intuition-credibility-test, cangjie-m190-two-selves-ledger]
 ---
 
 # 原题卡：先问「我答的是原题吗」，再问「顺是不是因为题被换简单了」
