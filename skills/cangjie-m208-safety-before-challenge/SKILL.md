@@ -62,6 +62,7 @@ related_skills: [cangjie-m208-three-conditions-transfer, cangjie-m208-facilitato
 - 与 `cangjie-m208-three-conditions-transfer` 的区别：三条件是**一对一关系品质**（真诚-接纳-共情，十分钟倾听练习）
 - 与 `cangjie-m208-facilitator-stance-shift` 的区别：本 skill 改的是环境与规范（先拆威胁）
 - 与 `cangjie-m208-five-step-learning-design` 的区别：本 skill 是五步程序第①步「创设心理安全（共情氛围——威胁的拆除）」的展开版。
+- 与跨书M257 `safety-gate-before-repair` 的区别：本卡处理团队、课堂和家庭中的发言／学习心理安全及挑战前的威胁移除；若存在暴力、跟踪、经济控制或对伴侣的现实恐惧，立即转M257安全闸，不得把“无错区”或沟通练习用于高危关系。
 
 ---
 
