@@ -10,7 +10,9 @@ related_skills: [cangjie-m241-shallow-and-wide-coverage, cangjie-m241-discover-t
 
 # 反过来也说得通，就等于没说清
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据
 
 > **因素的本体地位**：艾森克明确借用Burt的立场，认为因素严格说来不能被视为实体、实体部分或内在于实体的因果属性；它们是通过选择性运算描述出来的**分类原则**。因素分析本身不足以证明某个因素就是心灵的基本实体；还需要实验与其他证据。（Chapter I, §4, pp.17–18）
 >
@@ -51,7 +53,9 @@ related_skills: [cangjie-m241-shallow-and-wide-coverage, cangjie-m241-discover-t
 
 ---
 
-## A1 — 原著中的应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的应用
 
 ### 案例 1：生理指标与人格因素的关联研究（Chapter III, pp.74–111）
 - **问题**：人格因素是否能在体格与生理指标中找到可测量的相关。
