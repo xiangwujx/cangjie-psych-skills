@@ -2,7 +2,7 @@
 name: cangjie-m274-character-as-adaptation
 description: |
   当某种性格标签被当作天生本质，或需要理解某个特征在具体环境中发挥什么作用时使用。语言信号：「他天生就懒」「她就是控制欲强」「这个特征帮他避免了什么」。适用于行为理解、教育反馈、团队管理和自我观察；不适用于把所有特征都简化为有意策略。英文触发：character as adaptation.
-source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_book: "Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage (Leipzig: S. Hirzel, 1929; Erstauflage 1927); 中文书名：《理解人性》"
 source_chapter: Die Lehre vom Charakter — I. Kapitel. Allgemeines — 1. Wesen und Entstehung des Charakters
 tags: [adlerian, character, adaptation, traits, behavior]
 related_skills: [cangjie-m274-inferiority-compensation-path, cangjie-m274-whole-pattern-synthesis, cangjie-m274-social-interest-practice]
@@ -91,6 +91,7 @@ related_skills: [cangjie-m274-inferiority-compensation-path, cangjie-m274-whole-
 - composes-with: cangjie-m274-social-interest-practice
 
 ## 审计信息
-- **三重验证**：V1 ✓（第二编第一章页115–117）／V2 ✓（教育反馈、团队管理、自我观察）／V3 ✓（性格标签必须还原为情境中的行为，且须与其他解释竞争）
+- **三重验证**：V1 ✓（Die Lehre vom Charakter — I. Kapitel. Allgemeines — 1. Wesen und Entstehung des Charakters；德文第三版1929，初版1927）／V2 ✓（教育反馈、团队管理、自我观察）／V3 ✓（性格标签必须还原为情境中的行为，且须与其他解释竞争）
+- **页码说明**：此前记录的中文页码未注明译本版次，不能作为1929年德文原版页码；本轮改用可核对的德文章节锚点。
 - **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
