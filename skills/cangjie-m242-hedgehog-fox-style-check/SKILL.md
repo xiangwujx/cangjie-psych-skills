@@ -5,7 +5,7 @@ description: |
 
 
 source_book: 《超预测》 菲利普·泰特洛克 & 丹·加德纳
-source_chapter: Chapter 2 "Illusions of Knowledge"；Chapter 4 "Superforecasters"
+source_chapter: Chapter 3 "Keeping Score"；Chapter 4 "Superforecasters"
 tags: [metacognition, style, bias, strategy, diagnosis]
 related_skills: [cangjie-m242-failed-to-settle-fallback, cangjie-m242-dragonfly-micro-update, cangjie-m242-selection-effect-audit]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m242-failed-to-settle-fallback, cangjie-m242-dragonfly-
 
 ## R — 原文 (Reading)
 
-> 作者借用刺猬与狐狸的比喻，讨论预测者如何处理复杂现实：刺猬倾向用一个大理念组织事实，狐狸则容纳多种视角、承认不确定并调整判断。作者将这一认知风格与其早期《Expert Political Judgment》研究联系起来。（Chapter 2, "Illusions of Knowledge"）
+> 作者借用刺猬与狐狸的比喻，讨论预测者如何处理复杂现实：刺猬倾向用一个大理念组织事实，狐狸则容纳多种视角、承认不确定并调整判断。作者将这一认知风格与其早期《Expert Political Judgment》研究联系起来。（Chapter 3, "Keeping Score"）
 >
 > Chapter 4进一步说明，优秀预测者并非只靠知识量或智力，而要以开放、分析和自我修正的方式处理信息。（Chapter 4, "Superforecasters"）
 >
@@ -35,7 +35,7 @@ related_skills: [cangjie-m242-failed-to-settle-fallback, cangjie-m242-dragonfly-
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例：政治评论者与早期专家预测研究（Chapter 2, "Illusions of Knowledge"）
+### 案例：政治评论者与早期专家预测研究（Chapter 3, "Keeping Score"）
 - **问题**：为什么表达鲜明、善讲宏大故事的专家，未必擅长预测？
 - **方法论的使用**：作者借刺猬／狐狸区分单一理论驱动的解释方式与多视角、可修正的思考方式，并联系早期专家预测研究。
 - **结论**：讲故事的流畅度和预测准确性不能画等号；复杂议题需要检视反证与替代解释。
@@ -102,6 +102,6 @@ related_skills: [cangjie-m242-failed-to-settle-fallback, cangjie-m242-dragonfly-
 - composes-with: `cangjie-m242-selection-effect-audit`（样本审计）
 
 ## 审计信息
-- **原著核验**：Chapter 2以刺猬／狐狸比喻讨论认知风格，并联系Tetlock早期《Expert Political Judgment》研究；Chapter 4继续讨论优秀预测者的开放与修正。
+- **原著核验**：Chapter 3以刺猬／狐狸比喻讨论认知风格，并联系Tetlock早期《Expert Political Judgment》研究；Chapter 4继续讨论优秀预测者的开放与修正。
 - **实质纠偏**：旧版引用的“第3.2节论点七”等并非原著章节锚点；现改为实际章节标题，并删除“解释数量阈值”可能被误读为作者标准的写法。
 - **证据边界**：刺猬／狐狸是思考风格比喻，不是人格诊断；不推出狐狸在所有任务都更优。
