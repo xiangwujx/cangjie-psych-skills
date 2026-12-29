@@ -2688,3 +2688,19 @@ M203其余关系分别表达三层框架的组成部分、体验三分与心流�
 - 本项为目录、文件和索引集合一致性检查，不读取或认证每张Skill的正文方法、关系语义和原著证据。
 
 **本轮结论：** 全库99本书、1096张Skill的catalog、manifest、README、SKILL-INDEX与实际文件树完全对齐；未发现索引缺项、孤立目录ID、重复slug或多余文件。此项与前述1096/1096结构字段检查合并，完成全库静态结构及目录一致性验收；方法内容、来源证据、关系目标语义和触发边界仍需按各自验收项目独立判断。
+
+
+## 一百七十二、全库严格依赖关系强连通分量复核（2026-12-29）
+
+- 审查范围：当前 `main` 分支实际存在的1096张Skill；以全库Skill目录作为节点集，结合第六十一至七十三节逐批关系段扫描结果建立严格依赖有向边表。
+- 严格依赖类型：`follows`、`part-of`、`requires`、`precedes`、`depends-on`。
+- 全库边表：共4条严格依赖边，均为M274的单向`part-of`：
+  1. `cangjie-m274-character-as-adaptation → cangjie-m274-whole-pattern-synthesis`
+  2. `cangjie-m274-family-constellation-context → cangjie-m274-whole-pattern-synthesis`
+  3. `cangjie-m274-goal-directed-behavior-inference → cangjie-m274-whole-pattern-synthesis`
+  4. `cangjie-m274-social-context-reading → cangjie-m274-social-interest-practice`
+- 四个源节点与两个目标节点均已回读实际文件确认；目标均存在，未发现自引用或悬空目标。其他书目批次未检出五类严格依赖声明。
+- 对1096个节点及4条有向边运行Tarjan强连通分量算法：得到1096个强连通分量；未发现多节点强连通分量或自环，严格依赖有向环数为0。
+- 本项仅检查严格依赖型关系的有向循环，不把`composes-with`、`related-to`等协作或概念关系误当成执行依赖；也不替代关系语义、跨书目标和触发边界审查。
+
+**本轮结论：** 全库1096个节点、4条严格依赖边完成强连通分量检查；所有边均为合法单向归属关系，未发现悬空目标、自引用或有向环。此前“全库严格依赖边表及最终强连通分量检测未完成”的待办项现已关闭。
