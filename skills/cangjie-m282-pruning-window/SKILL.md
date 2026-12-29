@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-sensitive-period-three-layer-gap, cangjie-m282-cro
 
 # 突触修剪与发展窗口：神经时序不能直接变成教学日历
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 Johnson第2版第2章“Building a Brain”讨论脑的建构与发展，第10章“Interactive Specialization”讨论功能专门化的交互发展框架。突触形成、连接变化、髓鞘化和经验依赖活动，是理解脑发育时间过程的重要主题。
 
@@ -40,7 +42,9 @@ Johnson第2版第2章“Building a Brain”讨论脑的建构与发展，第10�
 - 敏感期必须绑定具体功能、经验类型、群体和测量指标。
 - 教学时机必须由行为和干预研究另行验证。
 
-## A1 — 原著理论场景 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著理论场景 (Past Application)
 
 ### 案例：脑建构与功能专门化
 
