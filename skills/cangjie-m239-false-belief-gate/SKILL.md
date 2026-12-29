@@ -12,7 +12,7 @@ related_skills: [cangjie-m239-beyond-reality-match, cangjie-m239-mind-reading-de
 
 ## R — 原文 (Reading)
 
-> Gilbert Harman在对该文的同期评注“Thought”中提出罐子范式：观察者看到香蕉先放入A罐，另一只黑猩猩离开后香蕉被移至B罐；若观察者预测离场者仍会去A罐寻找，才显示其能按他人的错误信念预测行为。（Harman, 1978, pp.576–577；此段不是Dennett原话）
+> Gilbert Harman在对该文的同期评注“Studying the chimpanzee’s theory of mind”中提出罐子范式：观察者看到香蕉先放入A罐，另一只黑猩猩离开后香蕉被移至B罐；若观察者预测离场者仍会去A罐寻找，才显示其能按他人的错误信念预测行为。（Harman, 1978, pp.576–577；此段不是Dennett原话）
 >
 > Daniel Dennett在“Beliefs about Beliefs”中另以Punch and Judy戏剧说明误信理解：儿童知道Judy已离开盒子，却能预测Punch仍以为Judy在盒中（Dennett, 1978, p.569）。
 >
