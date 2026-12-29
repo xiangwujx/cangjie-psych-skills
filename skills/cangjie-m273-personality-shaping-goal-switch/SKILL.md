@@ -10,7 +10,9 @@ related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-meaning
 
 # 改不了脾气，可以先改"你想证明什么"
 
-## R — 原著理论与操作化边界
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论与操作化边界
 
 > 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；source_chapter所列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
@@ -34,7 +36,9 @@ related_skills: [cangjie-m273-inferiority-three-directions, cangjie-m273-meaning
 
 ---
 
-## A1 — 迁移示例（自建目标重构，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 迁移示例（自建目标重构，非原著案例）
 
 > 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
