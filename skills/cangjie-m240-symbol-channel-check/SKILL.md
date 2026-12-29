@@ -11,7 +11,7 @@ related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-repeat-patte
 
 ## R — 原文 (Reading)
 
-> **1932年原著**：Klein把游戏视为儿童表达幻想、愿望与经验的重要媒介，并强调象征意义必须放在整个分析时段及其情境中理解，不能孤立解读单个玩具（Chapter I, pp.29–31）。
+> **1932年原著**：Klein把游戏视为儿童表达幻想、愿望与经验的重要媒介，并强调象征意义必须放在整个分析时段及其情境中理解，不能孤立解读单个玩具（Chapter I, pp.29–31）。Chapter VIII, p.208进一步把母亲身体意象与外部世界、现实及象征化联系起来；这是Klein的精神分析理论主张，不是现代发展心理学测量结果。
 >
 > **Dick个案的真实来源**：四岁男孩Dick及其象征能力受阻、分析过程与变化，出自Klein的独立论文“The Importance of Symbol-Formation in the Development of the Ego”（1930），*International Journal of Psycho-Analysis*, 11:24–39，不在1932年《儿童精神分析》正文中。1932年书中对该论文有引用，但引用不等于收录Dick个案。
 >
