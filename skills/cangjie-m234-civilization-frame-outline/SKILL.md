@@ -2,7 +2,7 @@
 name: cangjie-m234-civilization-frame-outline
 description: |
   当你要给一个领域写长时段背景，却只会罗列年份或直接跳到成立年份时使用：本卡提供一个蒸馏者的三阶写作框架——①对象何时成为可讨论的问题；②对象何时被拆成可分析的结构；③什么方法、制度与社会条件使研究成为可行的事业。三阶框架用于组织材料，不代表所有领域都按同一路径发展。适用于报告背景、开题综述和学科史写作；不适用于替代精确史实考据，也不能把历史写成“所有时代都在为今天做准备”。英文触发：civilization frame / long-run background.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
 source_chapter: Preface to 7th edition, p.XIV; Introductory Essay, pp.1–6; Chapter 1, pp.20–27; Parts I–II, Chapters 2–7, pp.29–197
 tags: [narrative, background, writing, history, framework]
 related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-teleology-backdraft-guard, cangjie-m234-context-dossier]
@@ -123,7 +123,7 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-teleology-ba
 
 ## 审计信息
 
-- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2013（英文原版）。
+- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2012, ISBN 9780132438490（英文原版）；2013年西班牙语版为授权译本。
 - **本轮正文核验范围**：章节标题与页码以英文第7版为基准；具体段落定位使用同版授权西班牙语译本辅助核对。当前未取得英文原版全书正文，因此不宣称完成英文原文逐页核验。
 - **来源归属规则**：原著明确论述与本Skill的蒸馏者操作化已分开标注；本卡步骤和应用案例不得反向归为Leahey原文流程。
 - **原蒸馏来源记录**：此前记录为《心理学史》SY.md；本轮未独立回读该源文件，故不以其内部章节编号作为原著定位。
