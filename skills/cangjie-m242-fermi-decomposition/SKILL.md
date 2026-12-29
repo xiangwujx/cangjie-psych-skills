@@ -103,6 +103,7 @@ related_skills: [cangjie-m242-outside-view-base-rate, cangjie-m242-dragonfly-mic
 - composes-with: `cangjie-m242-settle-able-proposition-card`（判定终点）
 
 ## 审计信息
+- **蒸馏/审计时间**：2026-12-29
 - **原著核验**：Chapter 5 "Supersmart?" 的“Fermi-ize”以芝加哥钢琴调律师为例，展示拆解子量、暴露假设和估算量级。
 - **实质纠偏**：旧版把“独立误差抵消、相关误差累积”写成原著机制；现删除该一般化断言，明确乘加结构由目标量定义，不凭直觉假设统计独立。
 - **证据边界**：原著示例是粗略估算，不是正式核算或误差传播定理。
