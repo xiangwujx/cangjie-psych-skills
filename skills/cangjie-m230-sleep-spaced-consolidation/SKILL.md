@@ -5,6 +5,7 @@ description: |
 source_book: 《人脑如何学数学》 戴维·A.苏泽
 source_chapter: 第 3 章（学习的基本要素：记忆巩固）；第 10 节复习要点
 tags: [sleep, spacing, memory, study-plan, parents]
+related_skills: [cangjie-m230-working-memory-load-control, cangjie-m230-primacy-recency-lesson-shape]
 ---
 
 # 睡眠与间隔：让大脑替你收工
