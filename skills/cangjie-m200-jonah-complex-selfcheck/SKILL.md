@@ -1,7 +1,7 @@
 ---
 name: cangjie-m200-jonah-complex-selfcheck
 description: |
-  当一个人明明有能力却反复推迟投稿、竞聘、公开表达，把成长停在「等准备好」时使用；也用于识别「我只是害怕成功」式的野心辩护。语言信号：「我怕太出挑」「等准备好了再说」「我不配／我哪有那么厉害」「明明会做却一直拖着」。适用于自我成长、职业与创作抉择、教练与咨询对话、教育教养；不适用于催促施压他人或替代临床评估。英文触发：Jonah complex / fear of greatness / self-sabotage / selling oneself short.
+  当你本人明明具备一定能力，却反复推迟投稿、竞聘、公开表达，把成长停在「等准备好」时使用；也用于自我核查是否把现实限制误称为「害怕成功」。语言信号：「我怕太出挑」「等准备好了再说」「我不配／我哪有那么厉害」「明明会做却一直拖着」。适用于第一人称自我反思、个人职业与创作抉择；不用于评估或给他人贴标签，不适用于催促施压他人，也不替代临床评估。英文触发：Jonah complex / fear of greatness / self-sabotage / selling oneself short.
 source_book: 《动机与人格》 亚伯拉罕·哈罗德·马斯洛
 source_chapter: 第8节 认知迁移体系·模型4「约拿情结自检」；F3 SA框架②；第2节 总纲与学术坐标·核心立论⑦（约拿情结章，篇次标【推断】）
 tags: [jonah-complex, growth, avoidance, courage, self-check]
@@ -48,9 +48,9 @@ related_skills: [cangjie-m200-healthy-specimen-lens, cangjie-m200-need-hierarchy
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 职业／创作抉择：有能力却反复推迟投稿、竞聘、公开表达。
+1. 第一人称自查：我明明具备一定能力，却反复推迟投稿、竞聘或公开表达。
 2. 自我成长：写成长计划时总停在「等准备好」。
-3. 助人／教练对话：来访者把自我贬低说成「我这个人就这样」。
+3. 自我记录：我把自我贬低说成「我这个人就这样」，需要检查这是事实判断还是回避叙事。
 
 ### 语言信号（出现这些就应激活）
 
@@ -59,7 +59,7 @@ related_skills: [cangjie-m200-healthy-specimen-lens, cangjie-m200-need-hierarchy
 - 「明明会做却一直拖着」「我是不是在高估自己」
 - 英文：Jonah complex / fear of greatness / self-sabotage / selling oneself short
 
-### 与相邻 skill 的区分
+### 与相邻 skill 的区分\n\n- 本卡用于本人第一人称自我反思；评估他人时不能把观察到的退缩直接解释成约拿情结，应先取得当事人自己的说明并核查现实条件。
 
 - 与 `cangjie-m200-healthy-specimen-lens` 的区别：SA 清单是「健康的人什么样」的对照镜（F3 ①）；本 skill 是「为什么不敢往那走」的障碍自检（F3 ②）。
 - 与 `cangjie-m200-need-hierarchy-audit` 的区别：若停滞来自低级匮乏未满足（模型1），属地板问题而非约拿情结；先用层级诊断排除。
