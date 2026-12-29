@@ -81,7 +81,7 @@ def relation_has_reason(line):
 
 def has_distillation_date(text):
     return bool(re.search(
-        r"(?:蒸馏时间|蒸馏[/／]审计时间)\\**：\\s*20\\d{2}-\\d{2}-\\d{2}", text
+        r"(?:蒸馏时间|蒸馏[/／]审计时间)\**：\s*20\d{2}-\d{2}-\d{2}", text
     ))
 
 
