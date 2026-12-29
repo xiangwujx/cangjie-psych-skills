@@ -3,7 +3,7 @@ name: cangjie-m239-false-belief-gate
 description: |
   当你要严格检验"某人是否真的在理解他人心理"——孩子、学生、同事、下属、AI 助手——时使用：设一道假信念关——让被试知道真相，同时让另一个角色掌握**错误**信息，然后要求被试预测"那个人会怎么做"；只有依据他人的错误信念（而非事实真相）作出预测，才算真正归了信念。语言信号：「他知道我知道吗」「她应该会去冰箱找吧」「它能不能察觉我搞错了」「这孩子是不是只按事实回答」。适用于儿童心理发展评估与教育设计、沟通类与协作类培训、产品可用性与 AI 的"心智"测试、判断误解发生在哪一侧；不适用于只需要事实核对的场合，也不能用一道题定论——要通过还要看是否稳定、是否跨情境、是否排除"跟着事实走也碰巧对"。英文触发：false belief test。
 source_book: 《黑猩猩有心理理论吗？》 普雷马克 & 伍德拉夫
-source_chapter: 后续BBS评注：Gilbert Harman, “Thought”, pp.576–577（假信念罐子范式）；Daniel Dennett, “Beliefs about Beliefs”, pp.568–570（Punch and Judy误信例）；原论文“Agent-specific knowledge and belief”及“Epistemic states: a program for their experimental investigation”, pp.521–523
+source_chapter: 后续BBS评注：Gilbert Harman, “Studying the chimpanzee’s theory of mind”, pp.576–577（假信念罐子范式）；Daniel Dennett, “Beliefs about Beliefs”, pp.568–570（Punch and Judy误信例）；原论文“Agent-specific knowledge and belief”及“Epistemic states: a program for their experimental investigation”, pp.521–523
 tags: [false-belief, assessment, communication, test-design, mind]
 related_skills: [cangjie-m239-beyond-reality-match, cangjie-m239-mind-reading-definition-test, cangjie-m239-deception-two-dimension]
 ---
