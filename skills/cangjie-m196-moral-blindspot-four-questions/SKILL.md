@@ -109,7 +109,7 @@ M4 是分析者据三原则重建、非作者原有流程：四问——(1) 我�
 
 ## 相关 skills
 
-- audited-by: `cangjie-m196-intuition-first-reasoning-audit`（第 1、2 问以 M1 拆判断链）
+- composes-with: `cangjie-m196-intuition-first-reasoning-audit`（第 1、2 问调用M1拆解判断链）
 - part-of: `cangjie-m196-five-step-divide-dialogue`（对应第 4 步「查群体盲区」）
 - composes-with: `cangjie-m196-hive-switch-double-edge`（第 4 问用 M3 找盲区）
 - contrasts-with: `cangjie-m196-description-defense-separation`（反思程序 vs 越界审计）
