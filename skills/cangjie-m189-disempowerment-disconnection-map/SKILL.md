@@ -115,6 +115,7 @@ related_skills: [cangjie-m189-safety-first-sequencing, cangjie-m189-empowerment-
 - composes-with: `cangjie-m189-safety-first-sequencing`（诊断后先过安全闸门）
 - contrasts-with: `cangjie-m189-empowerment-author-check`（理解损伤 vs 约束权力）
 - audited-by: `cangjie-m189-trauma-evidence-boundary-audit`（防透镜变诊断）
+- composes-with: `cangjie-m189-three-stage-recovery-compass`（识别失权与失联后，用三阶段定位恢复顺序）
 
 ## 审计信息
 
