@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-organization-vs-structure, cangjie-m283-operationa
 
 # 自创生判定：检查生产网络与边界是否共同实现自身
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+> 本节定位：原著依据
 
 Maturana与Varela在西班牙语第II章“生命的组织”中，从细胞代谢说明自创生的核心结构：
 
@@ -47,7 +49,9 @@ Maturana与Varela在西班牙语第II章“生命的组织”中，从细胞代�
 
 同时，**开放物质与能量交换并不排斥自创生**。关键在于输入的物质如何被纳入内部生产网络，以及网络与边界如何共同再生产，而非系统是否完全不依赖环境资源。
 
-## A1 — 原著理论场景 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+> 本节定位：原著理论场景
 
 ### 案例：细胞代谢网络与膜边界（Chapter II）
 
