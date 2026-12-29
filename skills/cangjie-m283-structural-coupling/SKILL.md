@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-trigger-not-instruct, cangjie-m283-natural-drift, 
 
 # 结构耦合：反复互动如何形成结构协调与相容关系
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 Maturana与Varela在西班牙语第IV章讨论有机体与环境的结构耦合，第V章将其用于解释自然漂变，第VIII章讨论生命体之间的社会耦合。
 
@@ -42,7 +44,9 @@ Maturana与Varela在西班牙语第IV章讨论有机体与环境的结构耦合�
 - 耦合关系的维持不自动等于健康、公平或值得保留。
 - 跨到组织或技术领域时，必须证明相应系统确有可识别的结构变化，不能只用“互相影响”代替耦合机制。
 
-## A1 — 原著中的理论场景 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著中的理论场景 (Past Application)
 
 ### 案例：生命体与环境的结构协调（Chapter IV、V）
 
