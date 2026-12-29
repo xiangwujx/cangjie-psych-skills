@@ -16,7 +16,7 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 > **安静自我（quiet ego）**：概念的早期系统阐述可追溯至Bauer与Wayment主编的2008年APA文集，其中第1章“The Psychology of Quieting the Ego”由两人合著（pp. 7–19）；四特征及量表操作化见Wayment、Bauer与Sylaska（2015）。Wayment与Bauer后续综述／章节进一步说明quiet ego的四个特征及其“平衡与成长”核心（作者个人公开稿：https://scottbarrykaufman.com/wp-content/uploads/2017/11/WaymentBauer_2017.pdf）。现有解析线索将Kaufman书中的讨论定位于Chapter 5 “Love”，但英文原著具体页码与小节标题尚待合法原文直接核验。Kaufman在本书中属于转介与整合应用，不应列为概念原创者。
 >
-> **心理熵（psychological entropy）**：旧审计称本书未出现该术语，判断错误。现有目录/解析线索将“Psychological Entropy”定位于Chapter 1 “Safety”；Kaufman在Sean Carroll访谈中也直接讨论该概念，并将其与对未知的强烈恐惧联系起来。访谈可证明作者本人确实讨论该概念，但不能替代书内逐页核验；精确页码仍待核。EMU框架中对psychological entropy的理论化与明确界定见 Hirsh, Mar & Peterson（2012）；Kaufman在本书中转介、概述和应用相关框架，不能写成他原创，也不能写成未出现。
+> **心理熵（psychological entropy）**：旧审计称本书未出现该术语，判断错误。作者本人在Sean Carroll访谈（2020-04-06，约24:41及50:03）明确将psychological entropy置于其帆船模型的Safety讨论中，并解释为环境不确定性过高、不可预测性引发的恐惧与焦虑。访谈证明Kaufman在介绍《Transcend》时确实使用该概念；目前合法可读的Google Books预览尚不能直接核对书内小节标题和页码，因此Chapter 1 “Safety”作为章节锚点保留，精确小节及页码仍待核。EMU框架中对psychological entropy的理论化与明确界定见 Hirsh, Mar & Peterson（2012）；Kaufman在本书中转介、概述和应用相关框架，不能写成他原创，也不能写成未出现。
 >
 > 知识库写"首次系统整理并公开发表马斯洛晚年未竟的超越理论……文献学奠基性"——**这个定位过强**。马斯洛的超越思想已于1969年在《Journal of Transpersonal Psychology》公开发表（“Various Meanings of Transcendence”及“Theory Z”），并收入1971年 *The Farther Reaches of Human Nature*；考夫曼的贡献应写为**普及、重构与整合**，材料归马斯洛，重构归考夫曼。（Introduction；Chapter 8 “Theory Z”；Maslow, 1969, 1971）
 
@@ -124,7 +124,7 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 以下内容分别标明作者原文、作者观点的内在张力、外部研究结论或分析者提出的审查问题；分析者问题不归为作者警告。
 
-- 本书第1章“Safety”确有“Psychological Entropy”小节；该术语及EMU理论框架应归于 Hirsh, Mar & Peterson（2012），Kaufman在本书中作转介与应用。未核到逐字来源的句子继续标【待核】，不与原文引句并列。
+- 心理熵在作者访谈中明确进入《Transcend》的Safety讨论；但合法公开预览尚不足以独立确认书内是否以“Psychological Entropy”为正式小节标题。术语及EMU理论框架应归于 Hirsh, Mar & Peterson（2012），Kaufman属转介与应用。未取得书内直接文本的精确章节／页码继续标【待核】，不与原文引句并列。
 - 马斯洛“1970-03-28病中日记”原句本轮仍未核到逐字原件，应标【转述·推断·待核】，不作 A 级引文。
 - 附录I／II的材料归属仍须逐条回到马斯洛原始手稿、讲稿或已发表文本核对；不得把附录标题或二手目录当作作者归属证据。
 
