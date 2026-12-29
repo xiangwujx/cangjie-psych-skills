@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-structural-coupling, cangjie-m283-education-as-per
 
 # 扰动而非指令：外部作用不直接指定系统变化
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 Maturana与Varela在西班牙语第VI章“行为域”中明确区分扰动（perturbación）与指令（instrucción）。观察者可以识别环境中的某些变化，并说明这些变化能够触发系统的结构变化；但系统的结构决定它与环境发生何种互动，以及哪些环境配置能够触发哪些结构变化。环境并不指定或指令系统内部变化的具体形式。
 
@@ -46,7 +48,9 @@ Maturana与Varela在西班牙语第VI章“行为域”中明确区分扰动（p
 - 结构不是永远固定；经验和持续互动也可能改变结构。
 - “结构决定”不能作为不可反驳的万能解释，必须具体说明结构变量和可观察预测。
 
-## A1 — 原著中的理论线索 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著中的理论线索 (Past Application)
 
 ### 案例：行为与系统—环境关系（Chapter VI）
 
