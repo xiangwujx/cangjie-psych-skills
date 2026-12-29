@@ -111,7 +111,7 @@ related_skills: [cangjie-m278-developmental-mastery-synchrony, cangjie-m278-clas
 
 - composes-with: `cangjie-m278-developmental-mastery-synchrony`
 - composes-with: `cangjie-m278-classroom-helplessness-structural-analysis`
-- composes-with: `cangjie-m278-cross-species-translation-audit`
+- audited-by: `cangjie-m278-cross-species-translation-audit`
 
 ## 审计信息
 
