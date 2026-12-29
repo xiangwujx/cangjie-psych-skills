@@ -132,7 +132,7 @@ related_skills: [cangjie-m213-context-affordance-audit, cangjie-m213-effort-stra
 - contrasts-with: `cangjie-m213-context-affordance-audit`（事后审效应 vs 事前查通道）
 - contrasts-with: `cangjie-m213-false-growth-check`（效果多大 vs 说做是否一致）
 - composes-with: `cangjie-m213-effort-strategy-feedback`（效应落地仍要靠策略与反馈）
-- contrasts-with: `cangjie-m212-symbol-leap-audit`（统计越级 vs 本体越级）
+- composes-with: `cangjie-m213-failure-diagnosis-split`（评价效果主张前，先区分能力缺口与情境性失败）
 
 ## 审计信息
 
