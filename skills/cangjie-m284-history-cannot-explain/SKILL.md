@@ -150,9 +150,9 @@ related_skills: [cangjie-m284-explanation-as-reconstruction, cangjie-m284-purpos
 
 ## 相关 skills
 
-- contrasts-with: cangjie-m284-explanation-as-reconstruction（正面解释标准）
+- composes-with: cangjie-m284-explanation-as-reconstruction（正面解释标准）
 - composes-with: cangjie-m284-purposeless-not-directionless（历史与目的论区分）
-- contrasts-with: cangjie-m284-individual-precedes-species（个体与物种层级）
+- composes-with: cangjie-m284-individual-precedes-species（个体与物种层级）
 - composes-with: cangjie-m284-coupling-higher-order（当前系统—环境机制）
 
 ## 审计信息
