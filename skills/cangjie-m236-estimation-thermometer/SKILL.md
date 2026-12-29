@@ -10,7 +10,9 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-intuition-be
 
 # 估算：数感的体温计
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene在Mr. N病例中使用一条从1到100的垂直线，并将其呈现为温度计，让患者把两位数放到相应位置。Mr. N能够进行大致定位，但精确度明显不足（第7章，pp.164–166）。
 >
@@ -38,7 +40,9 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-intuition-be
 
 ---
 
-## A1 — 原著病例与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著病例与应用定位 (Source & Application)
 
 ### 原著病例：Mr. N的数轴温度计任务
 - **文本位置**：第7章，pp.164–166。
@@ -95,7 +99,7 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-intuition-be
 
 形成一份估算观察记录：任务、单位、数量级、推理过程、误差范围、合理性判断和后续复核；明确非标准化诊断工具。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 用估算替代必要的精确计算。
