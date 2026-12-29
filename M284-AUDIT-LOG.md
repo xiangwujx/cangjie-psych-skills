@@ -213,3 +213,9 @@ catalog.json登记26张Skill：
 
 - 本次完成：22/26张。
 - 文件已写回GitHub；Skill commit：c2ad0bd16d1c9f5fe09e16cccf04fcb021372ac0。
+
+
+22. purposeless-not-directionless：本卡已在当前main分支完成重蒸馏（commit：c2ad0bd16d1c9f5fe09e16cccf04fcb021372ac0）。复核新版确认：将1980年Chapter II “Dispensability of Teleonomy”中的无目的性主张限定为自创生组织的解释层级；区分组织维持、目的表征、观察者功能描述和历史路径；明确不否认人的目标设定及其他理论中的功能解释。将“自然漂变”定位为《知识之树》后期文本中的系统概念，不倒写进1980年；删除以p.102“历史不能作为解释”替代本章目的论论证的混用。
+
+- 本次完成：22/26张。
+- 文件状态：已在当前main分支核对；审计日志补记本轮验收。
