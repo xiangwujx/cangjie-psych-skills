@@ -195,3 +195,10 @@ M266—M269共70张Skill逐卡完成frontmatter name、RIA++固定标题及relat
 当前main分支catalog.json与Git递归文件树逐册比对：M270—M284共15本、282张Skill，所有书目逐项slug集合一致，无缺失或额外文件。该项只证明目录与文件存在一致，不替代正文质量验收。
 
 M280旧审计日志中的1097张为历史临时统计；当前README、catalog、SKILL-INDEX、manifest及实际文件树统一为99本、1096张。后续以当前main分支数据为准。
+
+
+## 十八、M270—M284目录与文件复核
+
+当前main分支catalog.json与Git递归文件树逐册比对：M270—M284共15本、282张Skill，所有书目逐项slug集合一致，无缺失或额外文件。该项只证明目录与文件存在一致，不替代正文质量验收。
+
+M280旧审计日志中的1097张为历史临时统计；当前README、catalog、SKILL-INDEX、manifest及实际文件树统一为99本、1096张。后续以当前main分支数据为准。
