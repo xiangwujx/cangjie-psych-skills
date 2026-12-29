@@ -1328,3 +1328,20 @@ M203、M204、M206、M207 共修正 5 组有向环，4 个 Skill 文件均已写
 - M201：7/7张关系段已读，修复3处审查关系方向误用。
 - M202：7/7张关系段已读，无需修改。
 - 上述修复均已回读验证；本节只覆盖M200—M202。
+
+
+## 七十九、协作型关系语义审计：M203《积极心理学入门》（2026-12-29）
+
+已读取M203全部7张卡的typed关系段，发现并修复3处关系语义问题：
+
+1. `effect-size-discount`是效应量与证据强度审计卡，原将`signature-strengths-use`和`peterson-explanatory-style-three-dimensions`标为`audited-by`，方向与实际职责相反。现改为`audits`，分别明确审查VIA优势测评的结构效度／效应量，以及归因训练的效应量／复现性／适用边界。
+2. `enabling-institution-check`与`flow-band-design`互相使用非标准近义标签`contrasted-by`。两者实际是制度支持与个体任务难度设计的边界对照，已统一改为受控标签`contrasts-with`，并补足双向理由。
+
+修复文件与回读：
+- `skills/cangjie-m203-effect-size-discount/SKILL.md`：提交`1ddcf5599059630af34f134b3394cfca7abe5c05`。
+- `skills/cangjie-m203-enabling-institution-check/SKILL.md`：提交`eb7fdca5c2d2d0fbc84f6bcccf1b4f12018bc4e9`。
+- `skills/cangjie-m203-flow-band-design/SKILL.md`：提交`977f0ec4f7f6ae50d9be7c251ee8838f6b0cb99b`。
+
+M203其余关系分别表达三层框架的组成部分、体验三分与心流窄带设计的衔接、优势使用与效应量审计的关系；未发现需要合并的实质重复。
+
+**结论：M203 7/7张关系段完成语义审查，修复3处关系类型／方向问题；其余关系保留。**
