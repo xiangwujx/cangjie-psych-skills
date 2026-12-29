@@ -5,7 +5,7 @@ description: |
 source_book: 《游戏与现实》 D.W.温尼科特
 source_chapter: 第五章「创造性及其起源」；第3节 认知迁移建构·模型4「顺从即病模型」；第3节 迁移场景2；第4节 五步诊断流程·步骤4「查『顺从度』」
 tags: [compliance, false-self, burnout, good-child, self-observation]
-related_skills: [cangjie-m187-middle-zone-liveness-check, cangjie-m187-good-enough-failure-calibration, cangjie-m187-object-survival-trust-test, cangjie-m187-play-criterion-check]
+related_skills: [cangjie-m187-middle-zone-liveness-check, cangjie-m187-good-enough-failure-calibration, cangjie-m187-object-survival-trust-test, cangjie-m187-play-criterion-check, cangjie-m187-transitional-bridge-guard]
 ---
 
 # 顺从代价筛查：太乖不是没问题，是把问题藏进了「配合」里
