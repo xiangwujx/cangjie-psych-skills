@@ -2926,3 +2926,20 @@ M203其余关系分别表达三层框架的组成部分、体验三分与心流�
 - Gardikiotis, A. (2011). “Minority Influence”, *Social and Personality Psychology Compass*, 5(9), 679–693, DOI: 10.1111/j.1751-9004.2011.00377.x。
 - Doms & Van Avermaet (1980) replication provides a caution that minority/majority conversion effects do not replicate uniformly.
 
+
+
+### M233九张Skill的A1案例来源归属修订（2026-12-29）
+
+逐卡回读发现旧版「A1—书中的应用」将不同性质的内容混在一起，存在把外部研究、蒸馏者迁移案例误写为阿希原著应用的风险。现已将九张卡的A1统一改为「证据与应用定位」或对应表述，明确区分原始研究／原著理论、后续外部研究、蒸馏者方法化加工与现实应用迁移：
+
+- central-trait-recheck：Asch（1946）印象形成研究；面试评价属于应用迁移。
+- group-not-sum：定位到1952年版第16章pp.450–501；四变量不是原著量表。
+- lab-to-life-guard：阿希原始从众研究与Perrin & Spencer（1980）、Bond & Smith（1996）后续证据分开。
+- meeting-dissent-design：阿希研究只支持部分机制；五步会议治理流程标为迁移设计。
+- minority-influence-route：Moscovici等（1969）与Moscovici（1980）后续理论分层；现实少数派策略标为应用。
+- naming-is-not-explaining：以Asch（1948）理论论文为来源；输入—转换—输出是蒸馏者方法化加工。
+- prestige-effect-check：澄清Asch（1948）讨论Lorge（1936）研究，不再误写成阿希本人做的署名替换实验。
+- social-field-reading：区分Lewin场论传统与阿希原著；沉默情境案例标为应用迁移。
+- verifiability-consistency-ally：阿希原始研究与蒸馏者三维诊断模型分开。
+
+九张文件已逐一写回并回读；此项纠正的是案例来源标签与证据归属，不代表每一条原著论断都已完成逐页核验。
