@@ -5,7 +5,7 @@ description: |
 source_book: 《自创生与认知：生命的实现》 Humberto R. Maturana、Francisco J. Varela
 source_chapter: “Autopoiesis: The Organization of the Living”, Chapter IV, p. 102（1980年D. Reidel版）；相关论证参见pp. 100–107；解释的四项要求参见同书前部pp. 52–56
 tags: [maturana-varela, explanation, historical-causation, mechanism, evolutionary-theory]
-related_skills: [cangjie-m284-explanation-as-reconstruction, cangjie-m284-purposeless-not-directionless, cangjie-m284-individual-precedes-species, cangjie-m284-structural-coupling]
+related_skills: [cangjie-m284-explanation-as-reconstruction, cangjie-m284-purposeless-not-directionless, cangjie-m284-individual-precedes-species, cangjie-m284-coupling-higher-order]
 ---
 
 # 历史叙述与机制解释：区分来路、因果过程和当前组织
@@ -79,7 +79,7 @@ related_skills: [cangjie-m284-explanation-as-reconstruction, cangjie-m284-purpos
 - cangjie-m284-explanation-as-reconstruction：提供科学解释的正面构造要求；本卡专门识别历史叙述对机制解释的替代。
 - cangjie-m284-purposeless-not-directionless：讨论无目的性与方向性；本卡讨论历史、因果过程和当前组织的解释层级。
 - cangjie-m284-individual-precedes-species：审查个体与物种层级关系；本卡审查历史形成与当前组织说明是否混淆。
-- cangjie-m284-structural-coupling：分析系统与环境互动的结构耦合；本卡判断历史材料是否足以支撑当前机制主张。
+- cangjie-m284-coupling-higher-order：分析系统与环境互动的结构耦合；本卡判断历史材料是否足以支撑当前机制主张。
 
 ## E — 可执行步骤 (Execution)
 
@@ -149,7 +149,7 @@ related_skills: [cangjie-m284-explanation-as-reconstruction, cangjie-m284-purpos
 - contrasts-with: cangjie-m284-explanation-as-reconstruction（正面解释标准）
 - composes-with: cangjie-m284-purposeless-not-directionless（历史与目的论区分）
 - contrasts-with: cangjie-m284-individual-precedes-species（个体与物种层级）
-- composes-with: cangjie-m284-structural-coupling（当前系统—环境机制）
+- composes-with: cangjie-m284-coupling-higher-order（当前系统—环境机制）
 
 ## 审计信息
 
