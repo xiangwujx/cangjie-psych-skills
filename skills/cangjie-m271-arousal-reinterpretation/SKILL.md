@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-five-channel-
 
 # 心跳快不是判决书，是一个待解释的信号
 
-## R — 原著理论依据（转述；正文页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（转述；正文页码待核）
 
 班杜拉把生理与情绪状态列为自我效能信息的重要来源之一，讨论个体如何解释焦虑、疲劳、疼痛等身体和情绪信号。该来源见原著 **Chapter 3: Sources of Self-Efficacy**，并与 **Chapter 4: Mediating Processes** 中的情感过程相连。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-five-channel-
 
 ---
 
-## A1 — 迁移示例（非原著案例，正文待核）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 迁移示例（非原著案例，正文待核）
 
 ### 示例：慢病患者运动时出现胸闷
 - **问题**：患者把胸闷一概理解为“我做不到”或“危险”。
