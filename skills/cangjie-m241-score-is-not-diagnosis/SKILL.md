@@ -5,7 +5,7 @@ description: |
 source_book: 《人格的维度》 汉斯·艾森克
 source_chapter: Chapter II, §2, pp.37–41 (neuroticism factor); Chapter II, §3, pp.41–50 (distinguishing statistical neuroticism from clinical neurosis and provisional interpretation); Chapter VII, pp.244–246 (operational definitions and population limits)
 tags: [assessment, ethics, screening, hr, interpretation]
-related_skills: [cangjie-m241-measurement-power-ethics, cangjie-m241-extensional-intensional-split, cangjie-m241-patient-to-population-guard]
+related_skills: [cangjie-m241-measurement-power-ethics, cangjie-m241-denotative-connotative-split, cangjie-m241-patient-to-population-guard]
 ---
 
 # 高分是倾向，不是诊断
@@ -85,7 +85,7 @@ related_skills: [cangjie-m241-measurement-power-ethics, cangjie-m241-extensional
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m241-measurement-power-ethics` 的区别：那张管制度与权力，本 skill 管单份报告的解读。
-- 与 `cangjie-m241-extensional-intensional-split` 的区别：那张管定义精度，本 skill 管分数含义。
+- 与 `cangjie-m241-denotative-connotative-split` 的区别：那张管定义精度，本 skill 管分数含义。
 - 与 `cangjie-m241-patient-to-population-guard` 的区别：那张管样本外推，本 skill 管个体解读。
 
 ---
@@ -139,7 +139,7 @@ related_skills: [cangjie-m241-measurement-power-ethics, cangjie-m241-extensional
 ## 相关 skills
 
 - composes-with: `cangjie-m241-measurement-power-ethics`（制度边界）
-- composes-with: `cangjie-m241-extensional-intensional-split`（词义精度）
+- composes-with: `cangjie-m241-denotative-connotative-split`（词义精度）
 - composes-with: `cangjie-m241-patient-to-population-guard`（常模外推）
 
 ## 审计信息
