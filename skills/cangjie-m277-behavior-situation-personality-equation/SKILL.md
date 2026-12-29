@@ -104,6 +104,7 @@ related_skills: [cangjie-m277-trait-state-role-context, cangjie-m277-trait-taxon
 
 - composes-with: `cangjie-m277-trait-state-role-context`
 - composes-with: `cangjie-m277-trait-taxonomy`
+- related-to: `cangjie-m277-heritability-environment-boundary`（行为—情境函数与群体遗传率属于不同分析层级，需防止个体层推断混淆）
 
 ## 审计信息
 - **版本校正**：本卡对应 *The Scientific Analysis of Personality*（1965），不是1957年 *Personality and Motivation: Structure and Measurement*。
