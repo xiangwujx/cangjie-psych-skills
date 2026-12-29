@@ -1,7 +1,8 @@
 ---
 name: cangjie-m240-harsh-inner-judge-trace
 description: |
-  当一个人对过失出现强烈自我贬低或过度自责时，用于区分现实责任、当前环境压力与主观自我评价。可以记录自我批评的原话并检查其是否有事实依据；不得据此推断某位照料者造成了当前反应，或重建未经证实的童年经历。适用于成人自我观察与非临床反思；持续痛苦、功能受损或安全风险应寻求专业支持。英文触发：harsh inner judge / early superego.
+  当一个人对过失出现强烈自我贬低或过度自责时，用于区分现实责任、当前环境压力与主观自我评价。可以记录自我批评的原话并检查其是否有事实依据；不得据此推断某位照料者造成了当前反应，或重建未经证实的童年经历。适用于成人自我观察与非临床反思；持续痛苦、功能受损或安全风险应寻求专业支持。语言信号：「我总觉得自己做得不够好」「内在批评声音从哪里来」「如何区分规则与惩罚」；英文触发：harsh inner judge / early superego.
+source_book: 《儿童精神分析》 梅兰妮·克莱因
 source_chapter: Chapter I, pp.27–28（Rita个案与内摄父母）；Chapter VIII, pp.198–200（早期超我理论）；Chapter IX, pp.210–215（早期超我与强迫性神经症的关系）
 tags: [superego, self-criticism, guilt, anxiety, coaching]
 related_skills: [cangjie-m240-low-intensity-interpretation, cangjie-m240-split-all-good-all-bad, cangjie-m240-backward-inference-guard]
