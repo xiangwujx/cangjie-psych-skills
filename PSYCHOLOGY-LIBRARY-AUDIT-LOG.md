@@ -4956,3 +4956,6 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - **M262 expert-screening-three-questions ↔ M242 hedgehog-fox-style-check / brier-two-sided-score**：M262筛选专家时看是否留有记录、是否修正、是否事后合理化；M242分别提供风格自查与概率评分工具。M262是低成本入口筛查，M242是进一步检验工具，保留。
 - 本轮跨书抽查进一步确认：M190 outside-view-preflight处理项目规划谬误；M242 outside-view-base-rate处理事件预测的基准率；M224 extended-prediction-design处理外部认知支架和误差更新，不属于概率预测方法。三者不合并。
 - **CI run #1169**：Unit tests通过；Strict whole-library validation仍失败，但错误清单中没有M242卡片错误。当前全库失败由其他书目问题导致；本书定向验证项本轮未见失败。不得将此表述为全库严格校验通过。
+
+
+- **案例性质补标**：M242 \`outside-view-base-rate\` 将Renzetti家庭养宠物案例明确标记为作者构造的假设性例题，不作为真实家庭的实证追踪案例。其功能是演示先用美国家庭基准率建立初始概率，再以住房类型等具体信息调整。
