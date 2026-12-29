@@ -2,7 +2,7 @@
 name: cangjie-m234-historiography-four-questions
 description: |
   当你要评估一部学科史、综述或行业演进叙事时使用：本卡整合四组史学取舍进行审查——①现时主义／历史语境化②内史／外史③大人物／时代条件④连续发展／革命断裂。四轴是蒸馏者综合，不是Leahey原著明列的统一模型；每一轴都必须附文本证据。适用于学科史、教材、综述和自己的历史写作；不适用于短评和简短科普。英文触发：historiography audit / presentism / internalism and externalism.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
 source_chapter: Chapter 1, “The Nature of Scientific Change,” p.16 ff.; “Understanding History” / “Historiography of Psychology,” pp.23–30; four-axis scheme is a distiller synthesis
 tags: [historiography, reading, evaluation, textbook, method]
 related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-attribution-matrix, cangjie-m234-teleology-backdraft-guard]
