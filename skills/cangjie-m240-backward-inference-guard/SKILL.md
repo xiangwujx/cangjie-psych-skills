@@ -63,23 +63,25 @@ related_skills: [cangjie-m240-harsh-inner-judge-trace, cangjie-m240-interpretati
 
 ### 用户会在什么情境下需要此 skill？
 
-1. 听到"成年人问题都能追到童年"。
-2. 写个案报告要归因。
-3. 自我解释"我这样是因为小时候"。
-4. 教育文章引用"三岁前定型"。
-5. 有人用童年解释为自己的行为开脱。
+1. 阅读“童年经历导致成年问题”的心理学论断。
+2. 审查个案报告中的早期经历归因。
+3. 自己用童年记忆解释当前情绪或行为。
+4. 评估一项发展研究是否真的支持因果结论。
+5. 区分同期观察、回溯自述与理论推演。
 
 ### 语言信号（出现这些就应激活）
 
-- 「他这样都是因为小时候」「三岁前就定型了」「我一看就知道他小时候缺爱」「成年人的问题都能追到童年」
-- 「心理学早就证明了」
-- 英文：retrospective inference
+- “他现在这样都是因为小时候”
+- “三岁前就定型了”
+- “我一看就知道他小时候缺爱”
+- “成年人的问题都能追到童年”
+- 英文：retrospective inference / causal attribution
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m240-harsh-inner-judge-trace` 的区别：那张用回溯做工具，本 skill 给回溯定档。
-- 与 `cangjie-m240-interpretation-validity-guard` 的区别：那张查单句解释的对错，本 skill 查因果方向的证据。
-- 与 `cangjie-m240-terminology-time-slice` 的区别：那张管术语年代，本 skill 管证据年代。
+- 与 `cangjie-m240-harsh-inner-judge-trace` 的区别：那张记录当前自我评价，本卡审查关于早期成因的证据强度。
+- 与 `cangjie-m240-interpretation-validity-guard` 的区别：那张审查一般解释，本卡特别检查时间顺序与回溯推断。
+- 与 `cangjie-m240-terminology-time-slice` 的区别：那张检查概念年代，本卡检查证据年代与因果关系。
 
 ---
 
