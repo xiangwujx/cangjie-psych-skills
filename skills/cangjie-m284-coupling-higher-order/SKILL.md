@@ -141,7 +141,7 @@ related_skills: [cangjie-m284-individual-precedes-species, cangjie-m284-autopoie
 ## 相关 skills
 
 - composes-with: cangjie-m284-individual-precedes-species
-- uses-definition: cangjie-m284-autopoiesis-three-clauses
+- uses-definition: `cangjie-m284-autopoiesis-three-clauses` （本卡使用目标卡提供的定义）
 - audited-by: cangjie-m284-beer-and-luhmann-overreach
 
 ## 审计信息
