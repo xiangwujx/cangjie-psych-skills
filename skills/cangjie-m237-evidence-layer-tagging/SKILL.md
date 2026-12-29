@@ -1,7 +1,7 @@
 ---
 name: cangjie-m237-evidence-layer-tagging
 description: |
-  当阅读研究中的脑机制、理论模型、跨文化结论和教育建议被混在一起传播时使用：逐条标注证据类型、研究设计、样本独立性、重复情况和外推跨度。M/H/E/P是本Skill自建的标记系统：机制证据、竞争假设、外推结论、实践提案；不是Dehaene原著中的证据等级。适用于研究综述、科普审稿和课程论证；不适用于用标签代替质量评估。英文触发：evidence grading / mechanism versus hypothesis / neuroscience extrapolation.
+  当阅读研究中的脑机制、理论模型、跨文化结论和教育建议被混在一起传播时使用：逐条标注证据类型、研究设计、样本独立性、重复情况和外推跨度。M/H/E/P是本Skill自建的标记系统：机制证据、竞争假设、外推结论、实践提案；不是Dehaene原著中的证据等级。适用于研究综述、科普审稿和课程论证；不适用于用标签代替质量评估。语言信号：「脑科学已经证明」「这个结论属于哪类证据」「研究发现能否直接变成教学建议」；英文触发：evidence grading / mechanism versus hypothesis / neuroscience extrapolation.
 source_book:
 source_book: Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 978-0-670-02110-9
 source_chapter: Chapters 2–3, pp.53–170; Chapter 5, pp.195–234; Chapter 8, pp.301–322; Conclusion, p.323 onward; M/H/E/P labels are the distiller’s framework, not an original section
@@ -11,7 +11,9 @@ related_skills: [cangjie-m237-brain-to-classroom-bridge, cangjie-m237-necessary-
 
 # 三色标签：M、H、E
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene全书从视觉词识别、脑损伤、脑成像、阅读学习和文化演化等角度讨论阅读机制；不同章节的证据类型和推论范围并不相同（Chapters 2–8, pp.53–322）。
 >
@@ -45,7 +47,9 @@ related_skills: [cangjie-m237-brain-to-classroom-bridge, cangjie-m237-necessary-
 
 ---
 
-## A1 — 原著材料与标注示例 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著材料与标注示例 (Source & Application)
 
 ### 原著材料：VWFA及阅读网络
 - **文本位置**：第2章，pp.53–118；第8章，pp.301–322。
