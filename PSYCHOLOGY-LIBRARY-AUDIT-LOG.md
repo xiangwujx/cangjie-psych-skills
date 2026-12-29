@@ -5224,3 +5224,15 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - 详细四步与五类的内容说明目前来自公开二级内容摘要，出版社提供页面可核目录标题和版次，但未开放完整章节正文；卡片已显式标注这一证据层级，不能将二级摘要冒充逐字原著。
 - 研究类型与推断关系已去除固定金字塔：实验须检查操纵、随机分配、对照与混杂；相关研究不单独确定因果；问卷调查可描述或估计关联；自然观察主要描述自然情境行为；个案研究适合深入理解少数／特殊案例，不应简单归为“最弱”；准实验在识别假设明确时可能支持因果推断，作为外部扩展单列。
 - 最新卡片修改触发CI run #1284（run id `52525515384`），状态queued，尚无验证结论。
+
+
+
+### M243本书内触发重叠与CI回归（2026-12-29）
+
+- `six-perspective-toolbox` 与 `layer-locate-then-stitch` 的入口进一步明确：前者选择心理学解释视角（六种工具）；后者判断解释处于生物、个体或社会层级，并检查跨层机制。视角是解释框架，层次是分析层级，不能混用。前者description中的“逐层试一遍”已改为“逐视角试一遍”。
+- `learning-three-layer-diagnosis`（slug保留历史名称）内容已按三种学习机制组织，不再把三机制误作层级或固定优劣阶梯；撤除奖励后的行为变化仅作线索。
+- `memory-retrieval-reconstruction` 与 `perception-inference-diagnosis` 分别处理记忆提取重建和感觉线索的知觉组织；不把两者合并为笼统的“认知偏差”。
+- `design-then-claim-strength` 与 `tone-down-textbook-claim` 分别处理研究设计支持何种推断、以及最终措辞如何匹配证据；先判断证据，再调整语言。
+- `institution-not-character-bias` 处理研究偏差与制度保障，`design-then-claim-strength` 处理单项研究的设计与推断；两者互补。
+- GitHub Actions run #1290（run id `52525809997`）：Unit tests通过（7 tests）；Strict whole-library validation失败，日志208条ERROR，M243卡片级ERROR为0。全库Strict失败仍属于其他书目的既存问题。
+- M243仍未结案：目录、版次、章节锚点和方法边界已持续修正；第8版完整正文及LY.md解析稿仍不可读取，不能宣称逐句原著证据验收完成。
