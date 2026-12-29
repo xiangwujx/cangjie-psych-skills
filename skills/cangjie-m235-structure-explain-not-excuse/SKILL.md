@@ -10,7 +10,9 @@ related_skills: [cangjie-m235-agentic-state-audit, cangjie-m235-just-following-o
 
 # 解释不是免责
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Milgram的代理状态分析解释了服从者如何把自己理解为执行权威意志的工具，并把责任感转向权威（第11章，pp.144–148）。
 >
@@ -42,7 +44,9 @@ Milgram的实验显示，在特定权威和实验条件下，普通成年人可�
 
 ---
 
-## A1 — 原著机制与规范性应用 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著机制与规范性应用 (Source & Application)
 
 ### 原著机制：责任感的转移
 - **文本位置**：第11章，pp.144–148。
@@ -101,7 +105,7 @@ Milgram的实验显示，在特定权威和实验条件下，普通成年人可�
 
 形成两份分开的记录：行为机制解释（权威、情境、责任体验）与规范归责依据（事实、权限、法律和职业规则）。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 把心理机制解释直接当作法律责任结论。
@@ -119,6 +123,13 @@ Milgram的实验显示，在特定权威和实验条件下，普通成年人可�
 - behavior-not-belief-guard防止从行为直接推断信念；本卡防止从心理解释直接推断免责。
 
 ---
+
+
+## 相关 skills
+
+- composes-with: `cangjie-m235-agentic-state-audit`（用权威系统模型解释行为如何发生，再分开讨论责任。）
+- composes-with: `cangjie-m235-just-following-orders-check`（把结构解释与个人责任检查放在同一复盘中。）
+- composes-with: `cangjie-m235-obedience-three-dimensions`（三领域提供情境结构证据，避免只作人格归因。）
 
 ## 审计信息
 
