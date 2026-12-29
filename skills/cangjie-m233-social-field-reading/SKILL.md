@@ -77,6 +77,7 @@ related_skills: [cangjie-m233-group-not-sum, cangjie-m233-verifiability-consiste
 - 与 `cangjie-m233-group-not-sum` 的区别：那张讲如何度量群体，本 skill 讲单次行为的场内功能。
 - 与 `cangjie-m233-verifiability-consistency-ally` 的区别：那张预测从众，本 skill 解释具体互动中的位置与功能。
 - 与 `cangjie-m233-naming-is-not-explaining` 的区别：那张管解释的合法性，本 skill 管场景描述与功能假设。
+- 与M232「先铺处境，再谈人品」的区别：M232列举时间压力、信息缺失、角色模糊等处境变量解释行为；本 skill 还原互动中的位置、权力与关系结构，并提出可证伪的行为功能假设。
 
 ---
 
