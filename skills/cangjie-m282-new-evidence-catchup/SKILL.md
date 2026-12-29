@@ -130,9 +130,9 @@ M282目标底本为Mark H. Johnson单著的英文第2版（Blackwell, 2005）；
 ## 相关 skills
 
 - composes-with: cangjie-m282-textbook-edition-awareness
-- uses-methods: cangjie-m282-method-question-pairing
+- uses-methods: cangjie-m282-method-question-pairing（按待更新主张选择纵向、行为、影像或干预研究）
 - audited-by: cangjie-m282-evidence-level-discipline
-- applied-in: cangjie-m282-education-neuroscience-translation-boundary
+- applied-in: cangjie-m282-education-neuroscience-translation-boundary（将新版证据更新流程用于教育神经科学应用审查）
 
 ## 审计信息
 
