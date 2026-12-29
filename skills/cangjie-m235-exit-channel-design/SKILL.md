@@ -74,7 +74,7 @@ Milgram描述了从服从走向不服从的五步过程：
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m235-peer-dissent-lever` 的区别：那张用"第一个说不的人"撬动群体，本 skill 建制度通道。
+- 与 `cangjie-m235-peer-dissent-lever` 的区别：那张分析两名同伴公开反抗如何削弱权威，本Skill建立可执行的制度退出通道。
 - 与 `cangjie-m235-slippery-slope-breakpoint` 的区别：那张定卡点位置，本 skill 定卡点由谁按、按了有没有事。
 - 与 `cangjie-m235-agentic-state-audit` 的区别：那张查责任断裂，本 skill 补退出机制。
 
