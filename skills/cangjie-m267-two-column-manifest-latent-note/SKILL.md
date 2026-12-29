@@ -74,6 +74,7 @@ related_skills: [cangjie-m267-four-way-dream-work-dismantle, cangjie-m267-body-f
 - 与 `cangjie-m267-four-way-dream-work-dismantle` 的区别：那张管工序拆解，本 skill 管记录格式。
 - 与 `cangjie-m267-body-fact-first-meaning-second` 的区别：那张管躯体优先。
 - 与 `cangjie-m267-confidence-grade-before-interpretation` 的区别：那张给分档。
+- 与跨书M266 `manifest-vs-latent-two-layer-text` 的区别：本卡是防止把解释写成事实的双栏记录格式；M266讨论显梦／显层与隐梦／隐层的理论关系。记录格式不能证明某种隐意真实存在。
 
 ---
 
