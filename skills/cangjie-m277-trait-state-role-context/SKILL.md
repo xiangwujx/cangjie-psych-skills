@@ -62,6 +62,7 @@ related_skills: [cangjie-m277-trait-taxonomy, cangjie-m277-heritability-environm
 ### 与相邻 skill 的区分
 - 与 `cangjie-m277-trait-taxonomy` 的区别：本卡处理人格判断：区分特质、心境与社会角色；相邻卡处理另一个理论环节，不能互相替代。
 - 与 `cangjie-m277-heritability-environment-boundary` 的区别：本卡不替代相邻卡的测量或解释任务；同一研究可串联调用，但结论要分别记录。
+- 与跨书M249 `context-over-trait-check` 的区别：M249快速检查情境与稳定特质；本卡进一步把短时状态和社会角色要求分开，适用于研究或教育／组织场景中的细致判断。
 
 ## E — 可执行步骤 (Execution)
 
