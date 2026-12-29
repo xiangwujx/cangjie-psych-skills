@@ -4,7 +4,7 @@ description: |
   当你评估一项社会心理学或社会神经科学研究中的任务、社会规范、刺激材料或神经指标，换到另一种文化与制度环境后是否仍具有相同含义时使用。重点检查研究任务是否依赖特定文化脚本、互动规则或熟悉度，不能只看被试国籍。语言信号：「这个社会脑任务在不同文化里测的是同一件事吗」「实验材料是否带着西方规范」「神经指标能直接解释本地互动吗」。适用于社会脑研究的跨文化任务效度审查与本地复现设计；不替代一般研究的人群样本外推审查。英文触发：social neuroscience task validity / cultural task assumptions / cross-cultural measurement equivalence.
 source_book: Matthew D. Lieberman, Social: Why Our Brains Are Wired to Connect (Crown Publishers, 2013; ISBN 9780307889096).
 source_chapter: Whole-book sample audit; external methodological reference: Henrich, Heine & Norenzayan (2010), not a Lieberman chapter.
-tags: [social-neuroscience, cultural-validity, WEIRD, sampling, external-validity]
+tags: [social-neuroscience, cultural-validity, weird, sampling, external-validity]
 related_skills: [cangjie-m281-social-three-adaptations, cangjie-m281-neuroscience-policy-translation-gap, cangjie-m281-five-step-social-brain-application, cangjie-m281-local-context-social-brain-application]
 ---
 
