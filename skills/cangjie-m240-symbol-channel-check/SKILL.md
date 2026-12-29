@@ -61,23 +61,25 @@ related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-repeat-patte
 
 ### 用户会在什么情境下需要此 skill？
 
-1. 孩子成绩突然下滑、拒绝写作业。
-2. 学生"讲了很多遍还是不会"。
-3. 经历变故后孩子不说话。
-4. 员工表达不出困境、只会硬扛。
-5. 自己写不出、做不下去、卡在某个任务。
+1. 学习或工作任务中，口头表达困难但书面表达较好。
+2. 参与者不愿公开发言，但可以通过文字或图像表达。
+3. 教学活动只有单一表达方式，部分学习者难以参与。
+4. 某项任务表现不佳，需要排查任务要求、资源与环境因素。
+5. 持续的语言、学习或沟通困难需要判断是否应转介评估。
 
 ### 语言信号（出现这些就应激活）
 
-- 「他就是不肯学」「讲多少遍都不会」「这孩子不爱说话」「一写作文就卡住」
-- 「他是不是脑子不行」
-- 英文：symbol formation blocked
+- “他是不是不愿意学”
+- “口头说不清，但写得出来”
+- “换一种方式后表现不同”
+- “是不是表达方式不适合”
+- 英文：expression access / communication support
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m240-play-setting-discipline` 的区别：那张建场提供条件，本 skill 判断通道是否通。
-- 与 `cangjie-m240-repeat-pattern-three-times` 的区别：那张记内容，本 skill 查承载能力。
-- 与 `cangjie-m240-split-all-good-all-bad` 的区别：那张看判断整合，本 skill 看表达出口。
+- 与 `cangjie-m240-play-setting-discipline` 的区别：那张改善整体表达环境，本卡检查不同表达通道的可及性。
+- 与 `cangjie-m240-repeat-pattern-three-times` 的区别：那张整理重复事件，本卡比较不同任务和表达方式下的表现。
+- 与 `cangjie-m240-interpretation-validity-guard` 的区别：那张审查心理解释，本卡不推断心理病因，只检查支持条件。
 
 ---
 
