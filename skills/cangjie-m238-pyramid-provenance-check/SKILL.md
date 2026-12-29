@@ -16,7 +16,7 @@ related_skills: [cangjie-m238-concept-attribution-audit, cangjie-m238-metaphor-a
 
 > "马斯洛没有绘制金字塔图"有较强的档案证据支持。Bridgman、Cummings与Ballard（2019）检索马斯洛档案及其著作，未发现他用几何图形表达需要层次；他们追溯到 **Keith Davis 1957年《Human Relations in Business》第41页的阶梯式直角三角图**，以及 **Charles D. McDermid 1960年发表于Business Horizons的等边金字塔图**。后者被认为是目前可追溯到的最早出版金字塔版本。
 >
-> 把"金字塔"当成马斯洛原创来批判，是**打稻草人**；但把它当成"纯粹的骗局"也**过火**——马斯洛确实提出需要之间存在相对优先次序；不过他没有把它描述为人人必须逐级完成的固定几何阶梯，多个需要可以同时部分满足，优先次序也会随个体和情境变化。（Introduction；作者官网“帆船隐喻”节选）
+> 把"金字塔"当成马斯洛原创来批判，是**打稻草人**；但把需要层次理论当成"纯粹的骗局"也**过火**。Maslow 1943年原始论文明确提出需要具有相对优先性（p.372），同时指出该顺序并非固定不变，存在个体差异与层级逆转（pp.386–387）；多个基本需要也可由同一行为同时表达或满足（pp.370–371），普通人通常同时部分满足、部分未满足各项需要（p.389）。这些论述不等于人人必须按刚性几何阶梯逐级闯关。
 >
 > 考夫曼批判的是图像背后的"闯关式成就意识形态"，而非马斯洛本人；Davis与McDermid把层级图用于管理教学、咨询和员工激励语境。不能把图像的管理用途反推为马斯洛本人理论的全部意图。（Bridgman, Cummings & Ballard, 2019；作者官网“帆船隐喻”节选）
 
@@ -122,7 +122,7 @@ related_skills: [cangjie-m238-concept-attribution-audit, cangjie-m238-metaphor-a
 
 以下内容分别标明作者原文、作者观点的内在张力、外部研究结论或分析者提出的审查问题；分析者问题不归为作者警告。
 
-- 批"金字塔"打成稻草人（把它当马斯洛原创来批）；但当成"纯粹骗局"也过火（前言第 2 条）。
+- 批"金字塔"打成稻草人（把几何金字塔图当作马斯洛原创来批）；但把需要层次理论当成"纯粹骗局"也过火。Maslow 1943年原始论文pp.372、386–389直接支持相对优先性、层级并非固定、存在逆转以及部分满足；不应把后人图像和原始理论混为一谈。
 - 知识库把"未刊材料"升级为"湮没理论、首次公开"，未核到文献学依据（Introduction）。
 - 书名副标题中的 “New Science” 是出版定位表述，不能单独视为该框架已具有预测效度的证据；若要评估效度，应逐项检查相关实证研究。
 
@@ -149,7 +149,7 @@ related_skills: [cangjie-m238-concept-attribution-audit, cangjie-m238-metaphor-a
 ## 审计信息
 
 - **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020。
-- **作者本人材料**：作者官网“The Sailboat Metaphor”节选明确称Maslow并未制作需要层次金字塔，并说明帆船隐喻的提出。
+- **作者本人材料**：作者官网“The Sailboat Metaphor”节选明确称Maslow并未制作需要层次金字塔，并说明帆船隐喻的提出。Maslow 1943年原始论文另直接证明需要层次理论本身确由Maslow提出，但其结构是相对优先性，不等同于后来流行的固定金字塔图。
 - **外部历史考据**：Bridgman, T., Cummings, S., & Ballard, J. (2019). “Who Built Maslow’s Pyramid? A History of the Creation of Management Studies’ Most Famous Symbol and Its Implications for Management Education.” *Academy of Management Learning & Education*, 18(1), 81–98. DOI: 10.5465/amle.2017.0351。
 - **边界**：1957年Davis图示为阶梯式直角三角图；1960年McDermid文章出现后来常见的金字塔式图示。宜表述为“研究者追溯到的最早可核版本”，不写成绝对无争议的全球第一。
 - **证据限制**：英文原著全文尚未取得逐页核验；图像史主要依据作者官网与Bridgman等人的外部研究。
