@@ -5369,3 +5369,9 @@ M243的12张Skill已完成当前可取得公开资料范围内的版本、目录
 - 两张卡修订提交：`ed47cff7a62d31bdf2e6831f670e293ea47347c1`、`94aeb9a3c8bd1808b82eaf37ec164f29a6df5c27`；已触发GitHub Actions run #1400（run id `52530407496`），提交时queued，待回读。
 
 **本轮结论：** 两条跨书关系字段违规已清除；继而发现并修正两张卡的标准章节标题缺失。等待run #1400确认全库错误数量变化。
+
+## 一百九十四、M233标题修复后CI复验（2026-12-29）
+
+- GitHub Actions run #1400（run id `52530407496`，head commit `94aeb9a3c8bd1808b82eaf37ec164f29a6df5c27`）失败；全库ERROR由run #1393的204条降至200条，涉及Skill数由66张降至64张。
+- M233 `social-field-reading` 与 `central-trait-recheck` 已不再出现在错误清单；其跨书related_skills违规、正文／frontmatter不一致及A1／B标准标题错误均已清除。
+- 剩余200条ERROR集中在M232—M241其他卡片及M241索引；当前strict仍未通过。此项记录只说明本轮两张M233卡的定向修复效果，不宣称全库验收通过。
