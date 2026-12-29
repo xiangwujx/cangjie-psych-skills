@@ -1,12 +1,16 @@
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""校验已生成的 cangjie 心理学 skill。"""
-import os, re, json, collections
+"""可移植的心理学 Skill 库静态校验器。只读检查，不自动改写目录或索引。"""
+import argparse
+import collections
+import json
+import os
+import re
+import sys
 
-SKILLS = r"C:/Users/lenovo/.workbuddy/skills"
-MANIFEST = r"D:/WorkBuddy/2026-12-20-18-19-14/psych-skills/manifest.json"
-manifest = json.load(open(MANIFEST, encoding="utf-8"))
-
-HEADINGS = [
+REQUIRED_FIELDS = ("name", "description", "source_book", "source_chapter",
+                   "tags", "related_skills")
+HEADINGS = (
     "## R — 原文 (Reading)",
     "## I — 方法论骨架 (Interpretation)",
     "## A1 — 书中的应用 (Past Application)",
@@ -15,50 +19,242 @@ HEADINGS = [
     "## B — 边界 (Boundary) ★",
     "## 相关 skills",
     "## 审计信息",
-]
-FIELDS = ["name:", "description:", "source_book:", "source_chapter:", "tags:", "related_skills:"]
+)
+REF_RE = re.compile(r"cangjie-m\d{3}-[a-z0-9-]+")
+BOOK_RE = re.compile(r"m\d{3}$")
+REL_LABEL_RE = re.compile(r"^\s*-\s*([a-z][a-z-]+)\s*:")
 
-problems = []
-catalog = {}
-files = []
-for entry in manifest:
-    p = entry["model"]
-    dirs = sorted(d for d in os.listdir(SKILLS) if d.startswith("cangjie-" + p + "-"))
-    groups = []
-    for d in dirs:
-        path = os.path.join(SKILLS, d, "SKILL.md")
-        if not os.path.exists(path):
-            problems.append((p, d, "MISSING SKILL.md")); continue
-        t = open(path, encoding="utf-8", errors="replace").read()
-        files.append((p, d, len(t.encode("utf-8"))))
-        for f in FIELDS:
-            if f not in t[:1500]: problems.append((p, d, "field " + f))
-        for h in HEADINGS:
-            if h not in t: problems.append((p, d, "heading " + h))
-        m = re.search("name:[ ]*(.+)", t)
-        if not m or m.group(1).strip() != d:
-            problems.append((p, d, "name mismatch: " + (m.group(1).strip() if m else "NONE")))
-        m = re.search("source_book:[ ]*(.+)", t)
-        if m: catalog.setdefault(p, {"book": m.group(1).strip(), "skills": []})
-        catalog.setdefault(p, {"book": "", "skills": []})["skills"].append(d)
-        m = re.search("related_skills:[ ]*\\[(.*?)\\]", t, re.S)
-        if m:
-            refs = [x.strip() for x in m.group(1).split(",") if x.strip()]
-            for r in refs:
-                if not r.startswith("cangjie-" + p + "-"):
-                    problems.append((p, d, "cross-group ref " + r))
-        if not re.search(r"蒸馏时间\**：\s*20\d{2}-\d{2}-\d{2}", t): problems.append((p, d, "date"))
-    if dirs and len(dirs) < 7: problems.append((p, "-", "count below minimum 7: %d" % len(dirs)))
 
-book_count = len(catalog)
-skill_count = len(files)
-sizes = [s for _, _, s in files]
-print("books:", book_count, "/ 99   skills:", skill_count, "(minimum 693; no fixed upper limit)")
-print("bytes: min %d max %d avg %d" % (min(sizes), max(sizes), sum(sizes)//len(sizes)))
-print("problems:", len(problems))
-for x in problems[:40]: print("  ", x)
+def read_text(path):
+    with open(path, encoding="utf-8", errors="replace") as f:
+        return f.read()
 
-out = r"D:/WorkBuddy/2026-12-20-18-19-14/psych-skills/catalog.json"
-json.dump({k: catalog[k] for k in sorted(catalog, key=lambda x: int(x[1:]))},
-          open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-print("catalog.json written")
+
+def frontmatter(text):
+    m = re.match(r"\A---\s*\n(.*?)\n---\s*(?:\n|$)", text, re.S)
+    return m.group(1) if m else ""
+
+
+def field_value(fm, key):
+    m = re.search(r"(?m)^" + re.escape(key) + r":\s*(.*)$", fm)
+    return m.group(1).strip() if m else ""
+
+
+def list_field(fm, key):
+    m = re.search(r"(?m)^" + re.escape(key) + r":\s*\[([^\]]*)\]", fm)
+    if not m:
+        return []
+    return REF_RE.findall(m.group(1))
+
+
+def relation_section(text):
+    m = re.search(r"(?ms)^## 相关 skills\s*\n(.*?)(?=^## 审计信息\s*$)", text)
+    return m.group(1) if m else ""
+
+
+def graph_components(nodes, edges):
+    adj = {n: set() for n in nodes}
+    for a, b in edges:
+        if a in adj and b in adj:
+            adj[a].add(b)
+            adj[b].add(a)
+    seen, components = set(), []
+    for node in nodes:
+        if node in seen:
+            continue
+        stack, comp = [node], []
+        seen.add(node)
+        while stack:
+            cur = stack.pop()
+            comp.append(cur)
+            for nxt in adj[cur] - seen:
+                seen.add(nxt)
+                stack.append(nxt)
+        components.append(comp)
+    isolated = [n for n in nodes if not adj[n]]
+    return components, isolated
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("root", nargs="?", default=".", help="仓库根目录")
+    ap.add_argument("--strict", action="store_true", help="存在结构错误时返回非零退出码")
+    args = ap.parse_args()
+    root = os.path.abspath(args.root)
+    skills_root = os.path.join(root, "skills")
+    catalog_path = os.path.join(root, "catalog.json")
+    manifest_path = os.path.join(root, "manifest.json")
+    readme_path = os.path.join(root, "README.md")
+    index_path = os.path.join(root, "SKILL-INDEX.md")
+
+    problems = []
+    warnings = []
+    if not os.path.isdir(skills_root):
+        raise SystemExit("找不到 skills/；请将仓库根目录作为参数传入。")
+    catalog = json.loads(read_text(catalog_path))
+    manifest = json.loads(read_text(manifest_path))
+    readme = read_text(readme_path)
+    index = read_text(index_path)
+
+    expected = {}
+    duplicate_ids = []
+    for book, entry in catalog.items():
+        for raw in entry.get("skills", []):
+            full = raw if raw.startswith("cangjie-") else f"cangjie-{book}-{raw}"
+            if full in expected:
+                duplicate_ids.append(full)
+            expected[full] = book
+    actual = {}
+    sizes = {}
+    for name in os.listdir(skills_root):
+        path = os.path.join(skills_root, name, "SKILL.md")
+        if name.startswith("cangjie-") and os.path.isfile(path):
+            actual[name] = path
+            sizes[name] = os.path.getsize(path)
+
+    missing_files = sorted(set(expected) - set(actual))
+    extra_files = sorted(set(actual) - set(expected))
+    if duplicate_ids:
+        problems.append(("catalog duplicate IDs", sorted(set(duplicate_ids))))
+    if missing_files:
+        problems.append(("catalog IDs missing files", missing_files))
+    if extra_files:
+        problems.append(("files missing from catalog", extra_files))
+
+    manifest_books = {x.get("model") for x in manifest}
+    catalog_books = set(catalog)
+    if manifest_books != catalog_books:
+        problems.append(("manifest/catalog book mismatch",
+                         {"manifest_only": sorted(manifest_books - catalog_books),
+                          "catalog_only": sorted(catalog_books - manifest_books)}))
+
+    readme_books = set(re.findall(r"(?m)^\|\s*(m\d{3})\s*\|", readme))
+    if readme_books != catalog_books:
+        problems.append(("README/catalog book mismatch",
+                         {"README_only": sorted(readme_books - catalog_books),
+                          "catalog_only": sorted(catalog_books - readme_books)}))
+
+    # 校验索引按册表与字母表；两处都必须与 catalog 一致。
+    per_book = {}
+    for m in re.finditer(r"(?m)^\|\s*(m\d{3})\s*\|([^|]*)\|\s*(\d+)\s*\|([^|]*)\|", index):
+        book, title, count, ids = m.groups()
+        per_book[book] = set(x.strip() for x in ids.split(",") if x.strip())
+    if set(per_book) != catalog_books:
+        problems.append(("SKILL-INDEX book mismatch",
+                         {"index_only": sorted(set(per_book) - catalog_books),
+                          "catalog_only": sorted(catalog_books - set(per_book))}))
+    for book, entry in catalog.items():
+        expected_ids = {x if x.startswith("cangjie-") else f"cangjie-{book}-{x}"
+                        for x in entry.get("skills", [])}
+        if per_book.get(book, set()) != expected_ids:
+            problems.append((f"SKILL-INDEX per-book mismatch {book}",
+                             {"missing": sorted(expected_ids - per_book.get(book, set())),
+                              "extra": sorted(per_book.get(book, set()) - expected_ids)}))
+
+    alpha = index.split("## 按主题词索引", 1)[-1].split("## 待续书目", 1)[0]
+    alpha_map = {}
+    for slug, book in re.findall(r"([a-z0-9][a-z0-9-]+)\s*→\s*(m\d{3})", alpha):
+        if slug in alpha_map:
+            problems.append(("duplicate alphabetical slug", slug))
+        alpha_map[slug] = book
+    expected_alpha = {}
+    for book, entry in catalog.items():
+        for raw in entry.get("skills", []):
+            full = raw if raw.startswith("cangjie-") else f"cangjie-{book}-{raw}"
+            prefix = f"cangjie-{book}-"
+            slug = full[len(prefix):] if full.startswith(prefix) else full
+            expected_alpha[slug] = book
+    if alpha_map != expected_alpha:
+        problems.append(("SKILL-INDEX alphabetical mismatch",
+                         {"missing": sorted(set(expected_alpha) - set(alpha_map)),
+                          "extra": sorted(set(alpha_map) - set(expected_alpha)),
+                          "wrong_book": sorted((s, expected_alpha[s], alpha_map[s])
+                                               for s in set(alpha_map) & set(expected_alpha)
+                                               if alpha_map[s] != expected_alpha[s])}))
+
+    directed = collections.defaultdict(set)
+    all_edges = set()
+    isolated_by_book = {}
+    components_by_book = {}
+    label_counts = collections.Counter()
+    missing_body_labels = []
+    duplicate_targets = []
+    for name, path in actual.items():
+        text = read_text(path)
+        fm = frontmatter(text)
+        book = expected.get(name, "")
+        if not fm:
+            problems.append((name, "missing or malformed frontmatter"))
+            continue
+        for field in REQUIRED_FIELDS:
+            if not re.search(r"(?m)^" + re.escape(field) + r":", fm):
+                problems.append((name, "missing field " + field))
+        declared_name = field_value(fm, "name")
+        if declared_name != name:
+            problems.append((name, "name mismatch", declared_name))
+        for heading in HEADINGS:
+            if heading not in text:
+                problems.append((name, "missing heading " + heading))
+        if not re.search(r"蒸馏时间\**：\s*20\d{2}-\d{2}-\d{2}", text):
+            warnings.append((name, "missing distillation date marker"))
+        if "语言信号" not in text or not re.search(r"英文", text):
+            warnings.append((name, "description/trigger language markers need review"))
+
+        refs = list_field(fm, "related_skills")
+        if len(refs) != len(set(refs)):
+            duplicate_targets.append(name)
+        for target in refs:
+            if target == name:
+                problems.append((name, "self reference"))
+            if target not in actual:
+                problems.append((name, "dangling target", target))
+            elif expected.get(target) != book:
+                problems.append((name, "cross-book target", target))
+            directed[name].add(target)
+            all_edges.add((name, target))
+
+        section = relation_section(text)
+        body_refs = REF_RE.findall(section)
+        if set(body_refs) != set(refs):
+            problems.append((name, "body/frontmatter relation mismatch",
+                             {"frontmatter_only": sorted(set(refs) - set(body_refs)),
+                              "body_only": sorted(set(body_refs) - set(refs))}))
+        for line in section.splitlines():
+            if REF_RE.search(line):
+                label = REL_LABEL_RE.match(line)
+                if label:
+                    label_counts[label.group(1)] += 1
+                else:
+                    missing_body_labels.append((name, line.strip()))
+
+    for book in sorted(catalog):
+        nodes = [n for n in actual if expected.get(n) == book]
+        edges = [(a, b) for a, b in all_edges
+                 if expected.get(a) == book and expected.get(b) == book]
+        comps, isolated = graph_components(nodes, edges)
+        components_by_book[book] = len(comps)
+        isolated_by_book[book] = isolated
+
+    sizes_list = list(sizes.values())
+    print(f"books: {len(catalog)}; catalog skills: {len(expected)}; actual SKILL.md: {len(actual)}")
+    print(f"index alphabetical entries: {len(alpha_map)}; related declarations: {sum(map(len, directed.values()))}")
+    print(f"unique typed-label counts: {dict(label_counts)}")
+    print(f"file bytes: <6KB={sum(x < 6144 for x in sizes_list)}, 6-9KB={sum(6144 <= x <= 9216 for x in sizes_list)}, >9KB={sum(x > 9216 for x in sizes_list)}")
+    print(f"books with disconnected relation graph: {sum(n > 1 for n in components_by_book.values())}")
+    print(f"books with isolated nodes: {sum(bool(v) for v in isolated_by_book.values())}")
+    print(f"problems: {len(problems)}; warnings: {len(warnings)}")
+    for item in problems[:100]:
+        print("ERROR:", item)
+    for item in warnings[:100]:
+        print("WARN:", item)
+    if duplicate_targets:
+        print("duplicate relation targets:", sorted(duplicate_targets))
+    if missing_body_labels:
+        print("relation lines requiring label review:", missing_body_labels[:100])
+    if args.strict and problems:
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
