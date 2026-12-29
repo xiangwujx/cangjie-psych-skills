@@ -10,7 +10,9 @@ related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-fact
 
 # 遗传与环境：群体方差估计的推断边界
 
-## R — 原著方法与外部方法学争议
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著方法与外部方法学争议
 
 【转述·推断】1965年本书第二章讨论人格形成中的遗传与环境影响。现有可得正文不足以逐页核对该章全部论证，因此本卡不复述未经核实的具体遗传率数值。MAVA（Multiple Abstract Variance Analysis，多重抽象方差分析）是Cattell发展的一种方差成分分析方案，试图利用不同亲缘结构和养育环境资料区分遗传、环境及其相关成分；其方法细节可追溯至Cattell 1960年论文。
 
