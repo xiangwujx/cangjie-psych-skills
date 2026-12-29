@@ -118,6 +118,7 @@ related_skills: [cangjie-m187-middle-zone-liveness-check, cangjie-m187-complianc
 - composes-with: `cangjie-m187-middle-zone-liveness-check`（体检第 5 格「看玩」的展开）
 - contrasts-with: `cangjie-m187-good-enough-failure-calibration`（观察判据 vs 动手调环境）
 - contrasts-with: `cangjie-m187-compliance-cost-screen`（玩 vs 配合）
+- composes-with: `cangjie-m187-object-survival-trust-test`（关系中的安全与自发游戏共同作为活感观察线索）
 - audited-by: `cangjie-m187-paradox-holding-check`（不促成：让事情自己出现）
 
 ## 审计信息
