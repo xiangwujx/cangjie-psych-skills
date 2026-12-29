@@ -92,6 +92,8 @@ related_skills: [cangjie-m238-concept-attribution-audit, cangjie-m238-metaphor-a
 
 ## E — 可执行步骤 (Execution)
 
+> 以下步骤是本Skill对原著思想的操作化整理，属于蒸馏者设计的执行流程；除非另有明确原著引文，不应表述为Kaufman规定的标准程序、量表或固定剂量。
+
 1. **写待核断言**：一句话版本。
    - 完成标准：一句。
 2. **查最早出处**：人、年、载体、用途。
