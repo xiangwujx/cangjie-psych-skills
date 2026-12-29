@@ -3,7 +3,7 @@ name: cangjie-m234-context-dossier
 description: |
   当你读旧作者或旧文献时，无法理解其论证为何如此展开，或准备评价其结论时使用：建立三栏语境档案——①作者面对的问题②作者回应或反驳的对象③当时可用的概念、方法、材料与制度；再列出当时可知与不可知的信息边界。语言信号：「他在说什么」「这结论当时有什么意义」「不知道他为什么纠结这个」。适用于经典原著、旧论文和文献综述；不适用于纯数据型材料，也不能把档案写成人物生平。英文触发：context dossier / historical context reconstruction.
 source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
-source_chapter: Chapter 1, “The Historiography of Psychology,” pp.21–23; Chapter 2, “The Past Is Another Country,” pp.32–33
+source_chapter: Chapter 1, “Understanding History” / “Historiography of Psychology,” pp.23–27; Chapter 2, “The Past Is Another Country,” p.36
 tags: [context, reading, history, interpretation, method]
 related_skills: [cangjie-m234-anachronism-check, cangjie-m234-attribution-matrix, cangjie-m234-concept-drift-trace]
 ---
@@ -12,9 +12,9 @@ related_skills: [cangjie-m234-anachronism-check, cangjie-m234-attribution-matrix
 
 ## R — 原文依据 (Reading)
 
-> Leahey介绍“新历史”取向时，强调历史叙述应超越单纯的思想史和伟人传记，进入某一时代的思维方式，理解当时的问题与观念，而不是从当下学科状态倒推过去（第1章，pp.21–23）。
+> Leahey介绍“新历史”取向时，强调历史叙述应超越单纯的思想史和伟人传记，进入某一时代的思维方式，理解当时的问题与观念，而不是从当下学科状态倒推过去（第1章，“Understanding History”及“Historiography of Psychology”，pp.23–27）。
 >
-> 第2章以“过去是另一个国度”为题，说明历史学者必须努力理解过去人们如何看待世界，同时承认史料残缺，不能完整复原过去（第2章，pp.32–33）。
+> 第2章以“过去是另一个国度”为题，说明历史学者必须努力理解过去人们如何看待世界，同时承认史料残缺，不能完整复原过去（第2章，“The Past Is Another Country”，p.36）。
 >
 > 本卡的“问题—对手—工具”三栏档案，是将上述语境化要求转化为阅读操作的应用工具，不是作者原文给出的固定表格。
 
@@ -43,11 +43,11 @@ related_skills: [cangjie-m234-anachronism-check, cangjie-m234-attribution-matrix
 ## A1 — 原著依据与应用定位 (Source & Application)
 
 ### 原著论述：新历史的语境要求
-- **文本位置**：第1章，pp.21–23。
+- **文本位置**：第1章，“Understanding History”及“Historiography of Psychology”，pp.23–27。
 - **核心内容**：新历史强调从时代内部理解问题，避免只讲伟人和观念，或从当前学科状态倒推历史。
 
 ### 原著论述：过去是另一个国度
-- **文本位置**：第2章，pp.32–33。
+- **文本位置**：第2章，“The Past Is Another Country”，p.36。
 - **核心内容**：作者以帕特农神庙浮雕的解释困难说明历史意义常无法完全复原；历史学者应谨慎处理证据空白。
 
 ### 应用迁移
