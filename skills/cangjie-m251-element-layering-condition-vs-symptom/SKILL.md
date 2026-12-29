@@ -120,7 +120,7 @@ related_skills: [cangjie-m251-three-voice-separation, cangjie-m251-challenge-ski
 
 ## 相关 skills
 
-- composes-with: `cangjie-m251-three-voice-separation`（声音分层）
+- related-to: `cangjie-m251-three-voice-separation`（两者均做层次区分，但对象分别为心流条件／征候与研究／理论／劝喻声音；仅概念邻接，不构成同一操作流程）
 - composes-with: `cangjie-m251-challenge-skill-band-shift`（难度带）
 - composes-with: `cangjie-m251-feedback-loop-milestone`（反馈切段）
 
