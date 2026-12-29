@@ -7,7 +7,7 @@ tags: [patterns, observation, children, relationships, analysis]
 related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-low-intensity-interpretation, cangjie-m240-symbol-channel-check]
 ---
 
-# 三次才叫模式
+# 重复材料观察与记录
 
 ## R — 原文 (Reading)
 
