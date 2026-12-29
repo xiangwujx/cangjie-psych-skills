@@ -8,7 +8,7 @@ tags: [psychology, cbt, communication, emotion, method]
 related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-find-the-must-sentence, cangjie-m272-separate-behavior-from-global-rating]
 ---
 
-# 镜头拍不到的部分，都是你的评价
+# 区分触发情境与评价信念，别把主观体验都扔进B
 
 ## R — 原著理论与操作化边界（章节级转述；页码待核）
 
@@ -18,14 +18,14 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-find-the-must-
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**拍得到的是 A，拍不到的是 B。**
+一句口诀：**A写触发情境，B写评价解释；内在体验也可能是A。**
 
 | 词 | 归属 |
 |---|---|
-| "他说这是垃圾" | A |
-| "他羞辱我" | B |
-| "他故意" | B（动机猜测） |
-| "我脸热" | C |
+| "他说这是垃圾" | A（外部事件） |
+| "我想起上次被批评" | A（内部记忆） |
+| "他一定看不起我" | B（评价推断） |
+| "我脸热并开始回避" | C（身体与行为反应） |
 
 两条纪律：
 - **一个词一个词剥**。
