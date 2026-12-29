@@ -7,7 +7,7 @@ tags: [splitting, relationships, judgment, teams, observation]
 related_skills: [cangjie-m240-symbol-channel-check, cangjie-m240-harsh-inner-judge-trace, cangjie-m240-terminology-time-slice]
 ---
 
-# 天使与魔鬼，是同一个人
+# 极端评价的事实核对
 
 ## R — 原文 (Reading)
 
