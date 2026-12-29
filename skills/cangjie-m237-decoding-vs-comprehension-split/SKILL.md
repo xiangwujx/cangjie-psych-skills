@@ -2,7 +2,7 @@
 name: cangjie-m237-decoding-vs-comprehension-split
 description: |
   当一个学生"读得挺流利却什么也没看懂"，或者反过来"听讲都懂、一读就卡"，需要判断该补哪一块时使用：把阅读拆成四栏分别看——①准确性与流畅性（读得对不对、快不快）②词汇与口头语言（这些词他懂不懂）③句篇与背景知识（能不能连起来、有没有相关知识）④理解监控（困惑时会不会回读和校正）；成绩相近的两个孩子可能瓶颈完全相反，干预方向也就相反。语言信号：「读得挺顺但一问三不知」「字都认识就是不懂」「听故事都明白，自己读就不行」「多读就会了」。适用于学习困难分诊、教学方案选择、家长自查、评估"速读课""阅读课"是否对症；不适用于用单一总分判断阅读水平，也不能把解码自动化当作阅读理解的充分条件。英文触发：decoding vs comprehension。
-source_book: 《脑与阅读》 斯坦尼斯拉斯·迪昂
+source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
 source_chapter: 第 2.4 节；第 3.5 节（解码自动化×阅读理解）
 tags: [reading, assessment, diagnosis, education, comprehension]
 related_skills: [cangjie-m237-decode-meaning-loop, cangjie-m237-intervention-three-layer-test, cangjie-m237-script-specific-mapping]
