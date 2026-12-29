@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-edition-and-theory-boundary, cangjie-m278-controll
 
 【转述·推断】1975年原著以反应—结果不可控预期解释无助；1978年 Abramson、Seligman 与 Teasdale 对人类习得性无助作归因修正，引入内在／外在、稳定／不稳定、全局／特定等维度。
 
-— 原著锚点：1978 Journal of Abnormal Psychology 论文《Learned Helplessness in Humans: Critique and Reformulation》；与1975年Chapter 4理论陈述对照。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：1978 Journal of Abnormal Psychology 论文《Learned Helplessness in Humans: Critique and Reformulation》；与1975年Chapter 4理论陈述对照；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m278-edition-and-theory-boundary, cangjie-m278-controll
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（1978 Journal of Abnormal Psychology 论文《Learned Helplessness in Humans: Critique and Reformulation》；与1975年Chapter 4理论陈述对照。；正文转述已对照1975年英文全文转录）／V2 ✓（用于个人复盘、心理教育和论文引用时，先标明模型年代，再按事实评估原因的内外、稳定性和范围；将可改变的因素转化为可检验行动，而不是只换积极措辞。）／V3 ✓（反直觉判据：归因风格与抑郁的关系受到测量、文化和因果方向争议影响；相关研究不能单独证明归因风格导致抑郁。严重抑郁或自伤风险不适合仅靠自助归因练习处理。）。
+- **三重验证**：V1 ✓（1978 Journal of Abnormal Psychology 论文《Learned Helplessness in Humans: Critique and Reformulation》；与1975年Chapter 4理论陈述对照；正文转述已对照1975年英文全文转录）／V2 ✓（用于个人复盘、心理教育和论文引用时，先标明模型年代，再按事实评估原因的内外、稳定性和范围；将可改变的因素转化为可检验行动，而不是只换积极措辞。）／V3 ✓（反直觉判据：归因风格与抑郁的关系受到测量、文化和因果方向争议影响；相关研究不能单独证明归因风格导致抑郁。严重抑郁或自伤风险不适合仅靠自助归因练习处理。）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
