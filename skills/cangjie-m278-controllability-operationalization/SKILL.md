@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-contingency-expectation-mediator, cangjie-m278-tri
 
 【转述·推断】塞利格曼把不可控事件界定为：结果不依赖个体的自愿反应；分析时必须区分自愿反应、反应与结果之间的依存关系。
 
-— 原著锚点：Chapter 2 对 voluntary responding、response independence 与 response contingency 的定义；急诊室例子；电梯例子。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：Chapter 2 对 voluntary responding、response independence 与 response contingency 的定义；急诊室例子；电梯例子；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m278-contingency-expectation-mediator, cangjie-m278-tri
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 2 对 voluntary responding、response independence 与 response contingency 的定义；急诊室例子；电梯例子。；正文转述已对照1975年英文全文转录）／V2 ✓（适用于个人目标管理、教育反馈、组织制度和服务流程。把“失控”拆成可控环节、不可控环节、未知环节；在不可控部分停止无效消耗，把资源转向可影响的过程和可获得的支持。）／V3 ✓（反直觉判据：作者的操作性定义建立在自愿反应和结果依存关系上，主要针对可通过学习改变的行为反应。不能把结构性压迫、资源不平等或真实危险简化为个人认知问题，也不能把“接受不可控”变成要求受害者停止）。
+- **三重验证**：V1 ✓（Chapter 2 对 voluntary responding、response independence 与 response contingency 的定义；急诊室例子；电梯例子；正文转述已对照1975年英文全文转录）／V2 ✓（适用于个人目标管理、教育反馈、组织制度和服务流程。把“失控”拆成可控环节、不可控环节、未知环节；在不可控部分停止无效消耗，把资源转向可影响的过程和可获得的支持。）／V3 ✓（反直觉判据：作者的操作性定义建立在自愿反应和结果依存关系上，主要针对可通过学习改变的行为反应。不能把结构性压迫、资源不平等或真实危险简化为个人认知问题，也不能把“接受不可控”变成要求受害者停止）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
