@@ -42,22 +42,18 @@ related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-group-not-sum
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原始研究与方法化加工 (Source & Method Development)
 
-### 案例 1：线段判断实验（从众研究）
-- **问题**：答案如此明确，为何仍有人跟着说错。
-- **方法论的使用**：清空「能力不足」这一混淆，使偏差只能归于社会压力。
-- **结论**：压力可覆盖感知证据。
-- **结果**：从众成为可测量的实验对象。
+### 原始研究：阿希从众实验
+- **文本依据**：Asch, *Social Psychology*（1952），第16章 “Group Forces in the Modification and Distortion of Judgments”, pp.450–501；Asch（1955）“Opinions and Social Pressure”；Asch（1956）“Studies of Independence and Conformity”。
+- **研究问题**：个体在明确知觉任务中面对一致多数时，何时保持独立、何时顺从；伙伴条件如何改变反应。
+- **可支持结论**：多数一致性和支持者条件会影响公开判断；实验结果须连同任务与程序条件解释。
 
-### 案例 2：一个盟友的效果（从众研究）
-- **问题**：如何降低顺从。
-- **方法论的使用**：操纵一致性（一致 vs 有盟友）。
-- **结论**：盟友显著削弱从众。
-- **结果**：结构性支持优于个人勇气。
+### 方法化加工：三个诊断维度
+- **维度**：任务可核验性、多数一致性、公开表达及其代价。
+- **性质**：对多个实验条件的蒸馏者综合，不是阿希原著提出的统一「三开关模型」，也不是可直接计算假共识概率的公式。
 
 ---
-
 ## A2 — 触发场景 (Future Trigger) ★
 
 ### 用户会在什么情境下需要这个 skill？
