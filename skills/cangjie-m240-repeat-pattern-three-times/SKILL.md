@@ -1,7 +1,8 @@
 ---
 name: cangjie-m240-repeat-pattern-three-times
 description: |
-  当某种行为、事件或关系结果反复出现，而你需要避免过早归因时使用。记录事件、情境、差异与反例；重复出现只提示值得继续了解，不自动证明存在固定心理机制。本卡不设置固定次数阈值。适用于行为复盘和非临床观察；不得据此诊断他人。英文触发：repetition as pattern.
+  当某种行为、事件或关系结果反复出现，而你需要避免过早归因时使用。记录事件、情境、差异与反例；重复出现只提示值得继续了解，不自动证明存在固定心理机制。本卡不设置固定次数阈值。适用于行为复盘和非临床观察；不得据此诊断他人。语言信号：「同一模式反复出现」「重复是否有意义」「怎样区分偶然与模式」；英文触发：repetition as pattern.
+source_book: 《儿童精神分析》 梅兰妮·克莱因
 source_chapter: Chapter II, pp.45–52（Peter游戏中反复出现的材料、变式与情绪强度）；Chapter I, pp.29–31（游戏材料与整体情境）
 tags: [patterns, observation, children, relationships, analysis]
 related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-low-intensity-interpretation, cangjie-m240-symbol-channel-check]
