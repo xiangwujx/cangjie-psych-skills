@@ -5,7 +5,7 @@ description: |
 source_book: 《游戏与现实》 D.W.温尼科特
 source_chapter: 第3节 认知迁移建构·模型1「中间地带模型」；第4节 解析本书方法论·四「五步『中间地带』诊断流程」；第2节 表2-1 三个区域对照
 tags: [potential-space, liveness, self-observation, creative-living, play]
-related_skills: [cangjie-m187-transitional-bridge-guard, cangjie-m187-compliance-cost-screen, cangjie-m187-play-criterion-check, cangjie-m187-good-enough-failure-calibration]
+related_skills: [cangjie-m187-transitional-bridge-guard, cangjie-m187-compliance-cost-screen, cangjie-m187-play-criterion-check, cangjie-m187-good-enough-failure-calibration, cangjie-m187-paradox-holding-check]
 ---
 
 # 中间地带体检：功能完好却觉得没活过——先查那块「不为任何目的」的地方还在不在
