@@ -171,7 +171,7 @@ Lieberman在前言与第一章提出，人类具有三项重要的社会适应�
 - composes-with: cangjie-m281-fairness-reward-neural-analogy
 - composes-with: cangjie-m281-mentalizing-recursive-inference
 - composes-with: cangjie-m281-self-harmonizing-group-influence
-- audits: cangjie-m281-reverse-inference-neuroimaging-audit
+- audits: cangjie-m281-reverse-inference-neuroimaging-audit（检查三项社会适应的脑区解释是否发生反向推断）
 
 ## 审计信息
 
