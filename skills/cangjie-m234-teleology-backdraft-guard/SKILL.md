@@ -10,7 +10,9 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-anachronism-
 
 # 目的论刹车：别把两千年写成伏笔
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Leahey指出，心理学史并非只能沿着一条预定路线发展；他同时在第7版序言中说明，本书以现代化作为理解前现代世界的观察透镜（第1章，“Understanding History”相关讨论，pp.23–26；第7版序言，p.XIV）。
 >
@@ -41,7 +43,9 @@ Leahey强调历史可能采取不同路径，并以现代化作为理解前现�
 
 ---
 
-## A1 — 原著依据与批判性应用 (Source & Critical Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著依据与批判性应用 (Source & Critical Application)
 
 ### 原著论述：历史没有单一方向
 - **文本位置**：第1章，“Understanding History”相关讨论，pp.23–26。
@@ -98,7 +102,9 @@ Leahey强调历史可能采取不同路径，并以现代化作为理解前现�
 
 形成一份目的论风险清单：目的性措辞、早期阶段自身成就、真实条件与事后意义、被省略的岔路、事前目标证据及改写版本。
 
-## B — 边界与失效风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与失效风险
 
 ### 不要在以下情况使用此 skill
 - 因为有目的，就否认真实的条件积累。
