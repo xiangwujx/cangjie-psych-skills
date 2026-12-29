@@ -115,6 +115,7 @@ related_skills: [cangjie-m189-empowerment-author-check, cangjie-m189-safety-firs
 - composes-with: `cangjie-m189-empowerment-author-check`（耗竭者更易越权）
 - contrasts-with: `cangjie-m189-safety-first-sequencing`（助人者负荷 vs 幸存者安全）
 - composes-with: `cangjie-m189-fragmented-memory-narrative`（处理被当事人叙事侵入）
+- related-to: `cangjie-m189-three-stage-recovery-compass`（恢复阶段变化也会改变助人者的支持需求）
 
 ## 审计信息
 
