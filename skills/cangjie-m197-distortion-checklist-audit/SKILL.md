@@ -115,6 +115,8 @@ related_skills: [cangjie-m197-fact-interpretation-split, cangjie-m197-adversity-
 
 - part-of: `cangjie-m197-adversity-first-triage`（先看证据、再看处境、最后才谈信念）
 - contrasts-with: `cangjie-m197-collaborative-session-six-steps`（平等假设 vs 含裁决标签）
+- composes-with: `cangjie-m197-fact-interpretation-split`（先区分事实与解释，再判断认知歪曲标签是否适用）
+- related-to: `cangjie-m197-negative-triad-location`（歪曲标签需放回自我、世界与未来的内容范围审查）
 
 ## 审计信息
 
