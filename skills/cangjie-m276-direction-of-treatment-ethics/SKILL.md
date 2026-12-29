@@ -1,7 +1,7 @@
 ---
 name: cangjie-m276-direction-of-treatment-ethics
 description: |
-  帮助者、咨询者或专家把自己的价值判断当成对方真实目标，或利用专业权威替对方决定。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
+  当帮助者、咨询者或专家把自己的价值判断当成对方真实目标，或利用专业权威替对方决定时使用。语言信号：「帮助者是否替当事人设定目标」「专业权威如何影响治疗方向」。适用于精神分析伦理与助人关系反思；不构成治疗技术或临床督导意见。英文触发：direction of the treatment; analytic ethics; desire of the analyst.
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: La direction de la cure et les principes de son pouvoir (1958)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
