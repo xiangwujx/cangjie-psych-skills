@@ -12,6 +12,8 @@ related_skills: [cangjie-m284-observer-is-product, cangjie-m284-language-as-orie
 
 ## R — 原文 (Reading)
 
+### 原文
+
 本卡所说的“三类误读”是蒸馏者对不同原文段落的归纳，不是1980年汇编中某个“第VII章7.4”小节。引用时必须回到各自原文位置，并区分作者文本：
 
 1. **“没有知识对象”不等于作者宣称外部世界不存在。** Maturana在1970年单著“Biology of Cognition”Section VI中写道，知识对象这一问题在其框架下失去意义；紧接着明确说，这不意味着陷入唯我论或形而上学唯心主义（1980年重印本pp. 52–53）。他进一步讨论认知者在描述域中互动及现实概念的重构（pp. 53–56）。这是一种特定认识论立场，不能简化成朴素实在论，也不能简化成“世界纯由个人想象”。
@@ -38,6 +40,8 @@ related_skills: [cangjie-m284-observer-is-product, cangjie-m284-language-as-orie
 4. **允许有效批评**：若批评针对原文真实主张或证据不足，不得以“误读”回避。
 
 ## A1 — 书中的应用 (Past Application)
+
+### 书中的应用
 
 ### 案例一：知识对象与唯我论（“Biology of Cognition”, Section VI, pp. 52–56）
 
@@ -145,7 +149,7 @@ related_skills: [cangjie-m284-observer-is-product, cangjie-m284-language-as-orie
 - “沟通有效”需按具体互动结果检验，不可只凭理论立场预设。
 - “无目的性”与现代生物学中的功能、适应和目的性术语之间仍有争论，应另行分析。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m284-observer-is-product（观察者）
 - composes-with: cangjie-m284-language-as-orientation（语言互动）
@@ -158,4 +162,4 @@ related_skills: [cangjie-m284-observer-is-product, cangjie-m284-language-as-orie
 - **来源归属**：第一、三项主要来自Maturana 1970年单著；第二项来自Maturana与Varela合著论文。
 - **方法归属**：三类误读分类、两栏重写及六步纠偏流程均为蒸馏者归纳，不是作者列出的正式清单。
 - **证据边界**：页码采用1980年D. Reidel版；引用应按对应文本单元分别标注。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
