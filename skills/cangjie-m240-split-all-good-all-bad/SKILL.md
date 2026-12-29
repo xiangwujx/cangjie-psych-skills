@@ -1,8 +1,7 @@
 ---
 name: cangjie-m240-split-all-good-all-bad
 description: |
-  当某人对同一个人、同一个团队、同一个产品在两个极端间剧烈摆动——此刻全是优点、彼刻全是缺点，且切换常由小挫折触发时使用：先识别是否为"分裂"（好坏不能共存于同一对象），再问功能（切割坏的部分是为了保住好的部分，还是为了发泄），然后做整合练习（在一句话里同时说出三条优点与三条缺点而不焦虑）；同时守住两条边界：不得用"你在分裂"堵住对方合理批评，也不得在事实确有极端差异时套用此判断。语言信号：「他简直完美」「这种人渣」「之前多好，现在彻底完了」「要么全信要么全断」。适用于亲密关系与团队评价、公共舆论的造神与毁神、用户对产品的极端评价、自己对他人的判断摆动；不适用于确有事实依据的极端差异，也不能把分裂当道德缺陷。英文触发：splitting good and bad。
-source_book: 《儿童精神分析》 梅兰妮·克莱因
+  当自己对同一对象的评价在极端正负之间变化时，用于检查事实、情境和判断是否被遗漏。区分真实伤害与一般失望，允许复杂评价并保留现实边界。不得据此诊断他人存在“分裂”，也不得用整合练习劝人容忍欺骗、暴力或权力胁迫。适用于自我反思、团队评价与文本分析；临床概念仅作理论背景。英文触发：splitting good and bad.
 source_chapter: Chapter VIII, pp.193–209（早期客体关系与发展论述）；Chapter IX, pp.210–244（好／坏母亲意象分裂及超我关系）；later terminology: Klein 1935 and 1946 papers
 tags: [splitting, relationships, judgment, teams, observation]
 related_skills: [cangjie-m240-symbol-channel-check, cangjie-m240-harsh-inner-judge-trace, cangjie-m240-terminology-time-slice]
@@ -116,7 +115,7 @@ related_skills: [cangjie-m240-symbol-channel-check, cangjie-m240-harsh-inner-jud
 - 把分裂当道德缺陷或幼稚。
 - 在创伤急性期做整合练习。
 
-### 作者在书中警告的失败模式
+### 原著依据与蒸馏者风险（按来源区分）
 
 - 若评价极端有充分事实依据，不应以“分裂”概念否定合理批评。
 - 常见误用：用“你在分裂”堵住对方的合理批评。
