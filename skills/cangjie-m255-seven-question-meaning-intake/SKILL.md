@@ -76,6 +76,9 @@ related_skills: [cangjie-m255-three-sources-of-meaning-locate, cangjie-m255-exis
 
 ---
 
+### 跨书方法分工
+- 与跨书M257 `five-question-intake-safety-first` 的区别：本卡用于探索意义、存在空虚和价值方向；M257用于亲密关系评估，并把人身安全问题置于首位。关系求助若出现恐惧、胁迫或暴力线索，先按M257做安全筛查；安全允许且议题转向意义时再考虑本卡，不能用意义追问替代风险评估。
+
 ## E — 可执行步骤 (Execution)
 
 1. **开场声明**：只说"我问几个问题，你慢慢答"。
