@@ -2951,3 +2951,43 @@ M203其余关系分别表达三层框架的组成部分、体验三分与心流�
 - **social-field-reading**：source_book改为跨理论应用模型，明确社会场概念主要关联Lewin场论传统，避免将其未经核验地归入阿希1952年著作。
 
 - 回读复核后，进一步将central-trait-recheck的source_chapter明确标为「非《社会心理学》（1952）书内章节定位」，避免外部1946年论文被误认为该书章节内容。修订提交：fb6b894。
+
+
+### M233原著机制、执行输出与跨书关系第三轮验收（2026-12-29）
+
+#### 本轮原著核验与实质修订
+
+1. **群体影响的关系结构**：依据Asch（1952）第16章及Asch（1951）相关论文，补入群体影响的实际条件：刺激情境、群体力量、个体差异；群体力量包括多数一致性与多数规模；任务清晰度下降会增强多数影响；正确作答的伙伴会提高独立性。明确「角色、规范、共同目标、信息关系」四变量是本卡的组织应用编码，不是阿希原著量表。
+2. **屈从类型**：在verifiability-consistency-ally补入阿希对知觉扭曲、判断扭曲、行动扭曲的区分；公开跟随多数不等于私人信念已经改变。现实表达代价被明确标为应用扩展，不冒充实验操纵变量。
+3. **外推证据**：修正Perrin与Spencer研究的书目信息和解释边界。1980年英国工程专业学生重复研究几乎未出现顺从；1981年研究显示在不顺从个人代价较高的情境中可观察到相近水平。Bond与Smith（1996）元分析覆盖17国133项研究。不得简化为「英国人不从众」或「文化决定从众」。
+4. **声望与语义**：补入Lorge与Curtiss（1936）原始研究的准确书目信息；澄清阿希（1948）是对其理论解释作再解释，而非阿希本人完成署名替换实验。来源剥离流程新增「先记录原始理解」步骤，避免把来源引发的语义变化误判为声望偏差。
+5. **理论与实验分层**：naming-is-not-explaining将Asch（1948）理论批评与Asch（1952）群体影响实验分开；删除未经证实的「前提三」和伪章节定位。minority-influence-route补入Doms与Van Avermaet（1980）对Moscovici与Personnaz（1980）转化行为实验的复制争议，并明确该研究不是对1969年蓝绿颜色实验的直接复制。
+6. **会议流程**：会前提交从一概「匿名」改为独立／保密提交；异议呈现去标识化；反方机制改为轮换、志愿或独立审查；领导最后表态改为结合议题与权力结构判断；增加访问权限、记录期限与反报复边界。
+7. **社会场卡**：继续明确为Lewin场论背景下的跨理论应用模型，不归为阿希原著专属方法；「位置—评价权—功能」是本卡分析框架，不是标准量表。
+8. **命名与解释**：将「命名不是解释」明确标为蒸馏者概括，不作为阿希原文直接引句；删除无可靠出处的章节编号与框架编号。
+9. **执行输出**：九张卡均增加「最终交付」要求，使实际调用结果可复核，而不止停留在步骤描述。
+10. **跨书关系**：为四张高相关卡增加M232正式关联：中心特质—情境归因；会议异议—群体极化；从众机制—信息性／规范性动机；社会场阅读—情境优先归因。
+
+#### 回读验收状态
+
+- M233目录仍为9张Skill。
+- 九张卡均具备R、I、A1、A2、E、B主要结构区块。
+- 当前已回读的关系字段共27条，均指向catalog.json中存在的Skill；另增加4条跨书关联，待下一轮回读确认。
+- 本轮已清理伪章节定位、来源混淆和把应用流程归为原著实验的表述。
+- 仍需最后回读确认本轮新提交的九张文件、四条跨书关联、最终交付区块与日志；随后对九张卡作最终实用性抽查。未完成前不宣布M233最终验收通过。
+
+#### 本轮主要原始及后续依据
+
+- Asch, S. E. (1946). “Forming Impressions of Personality”, *Journal of Abnormal and Social Psychology*, 41(3), 258–290, DOI: 10.1037/h0055756.
+- Asch, S. E. (1948). “The Doctrine of Suggestion, Prestige and Imitation in Social Psychology”, *Psychological Review*, 55(5), 250–276, DOI: 10.1037/h0057270.
+- Asch, S. E. (1952). *Social Psychology*, 第16章 “Group Forces in the Modification and Distortion of Judgments”, pp.450–501.
+- Asch, S. E. (1955). “Opinions and Social Pressure”, *Scientific American*, 193(5), 31–35.
+- Asch, S. E. (1956). “Studies of Independence and Conformity: I. A Minority of One Against a Unanimous Majority”, *Psychological Monographs*, 70(9), 1–70, DOI: 10.1037/h0093718.
+- Lorge, I., & Curtiss, C. C. (1936). “Prestige, Suggestion, and Attitudes”, *The Journal of Social Psychology*, 7(4), 386–402, DOI: 10.1080/00224545.1936.9919891.
+- Perrin, S., & Spencer, C. (1980). “The Asch Effect—A Child of Its Time?”, *Bulletin of the British Psychological Society*, 33, 405–406.
+- Perrin, S., & Spencer, C. (1981). “Independence or Conformity in the Asch Experiment as a Reflection of Cultural and Situational Factors”, *British Journal of Social Psychology*, 20(3), 205–209.
+- Bond, R., & Smith, P. B. (1996). “Culture and Conformity”, *Psychological Bulletin*, 119(1), 111–137, DOI: 10.1037/0033-2909.119.1.111.
+- Moscovici, S., Lage, E., & Naffrechoux, M. (1969). “Influence of a Consistent Minority on the Responses of a Majority in a Color Perception Task”, *Sociometry*, 32(4), 365–380, DOI: 10.2307/2786541.
+- Moscovici, S. (1980). “Toward a Theory of Conversion Behavior”, *Advances in Experimental Social Psychology*, 13, 209–239.
+- Doms, M., & Van Avermaet, E. (1980). “Majority Influence, Minority Influence and Conversion Behavior: A Replication”, *Journal of Experimental Social Psychology*, 16(3), 283–292, DOI: 10.1016/0022-1031(80)90071-2.
+
