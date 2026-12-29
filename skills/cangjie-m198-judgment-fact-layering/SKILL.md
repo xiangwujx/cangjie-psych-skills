@@ -5,7 +5,7 @@ description: |
 source_book: 《认知疗法与情绪障碍》 亚伦·贝克
 source_chapter: 二、总纲与学术坐标·（四）四个方面第4项「把『评断』与『事实』分栏」；四、认知迁移建构·（一）可迁移的思维模型（七要素版）；五、解析本书方法论·（二）六步还原：一次会谈如何变成一次检验
 tags: [thought-record, evidence, layering, downgrade, operationalize]
-related_skills: [cangjie-m198-behavioral-experiment-design, cangjie-m198-distortion-reference-audit, cangjie-m198-collaborative-empiricism, cangjie-m198-mediation-lens]
+related_skills: [cangjie-m198-behavioral-experiment-falsifiable-homework, cangjie-m198-distortion-reference-audit, cangjie-m198-collaborative-empiricism, cangjie-m198-mediation-lens]
 ---
 
 # 判断与事实分栏：把刚才那句话从事实的位子上拿下来
@@ -59,7 +59,7 @@ related_skills: [cangjie-m198-behavioral-experiment-design, cangjie-m198-distort
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m198-behavioral-experiment-design` 的区别：分栏停在纸上（前五步），实验卡负责第六步「去生活里做一次」；没有它前五步都只是谈话。
+- 与 `cangjie-m198-behavioral-experiment-falsifiable-homework` 的区别：分栏停在纸上（前五步），实验卡负责第六步「去生活里做一次」；没有它前五步都只是谈话。
 - 与 `cangjie-m198-distortion-reference-audit` 的区别：分栏不命名歪曲、不评判谁准确；参照系审计专查「准确」由谁给出。
 
 ---
@@ -109,7 +109,7 @@ related_skills: [cangjie-m198-behavioral-experiment-design, cangjie-m198-distort
 
 ## 相关 skills
 
-- composes-with: `cangjie-m198-behavioral-experiment-design`（第六步必须落到生活里）
+- composes-with: `cangjie-m198-behavioral-experiment-falsifiable-homework`（第六步必须落到生活里）
 - contrasts-with: `cangjie-m198-distortion-reference-audit`（分层不等于判定歪曲）
 - part-of: `cangjie-m198-collaborative-empiricism`（同一张表在协作姿态下才成立）
 
