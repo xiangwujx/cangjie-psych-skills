@@ -5,7 +5,7 @@ description: |
 source_book: 《创伤与复原》 朱迪斯·刘易斯·赫尔曼（Judith Lewis Herman）
 source_chapter: 三、哲学总论与核心观点·（二）八条核心论点「论点六」；六、全书框架与论证结构审计·（二）章节论证表「记忆与哀悼」行；七、理性批判反思·（一）理论局限「第三，记忆与叙事争议」
 tags: [trauma-memory, narrative, mourning, flashback, accuracy]
-related_skills: [cangjie-m189-safety-first-sequencing, cangjie-m189-three-stage-recovery-compass, cangjie-m189-empowerment-author-check, cangjie-m189-trauma-evidence-boundary-audit]
+related_skills: [cangjie-m189-safety-first-sequencing, cangjie-m189-three-stage-recovery-compass, cangjie-m189-empowerment-author-check, cangjie-m189-trauma-evidence-boundary-audit, cangjie-m189-vicarious-trauma-support-check]
 ---
 
 # 碎片到叙事：把闪回与碎片放回「过去的事」，同时守住记忆准确性边界
