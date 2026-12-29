@@ -140,9 +140,9 @@ Maturana与Varela在西班牙语第VI章“行为域”中明确区分扰动（p
 ## 相关 skills
 
 - composes-with: cangjie-m283-structural-coupling
-- applied-in: cangjie-m283-education-as-perturbation
+- applied-in: `cangjie-m283-education-as-perturbation` （目标卡提供本卡概念的应用场景）
 - related-to: cangjie-m283-communication-no-transmission
-- used-in: cangjie-m283-five-step-maturana-loop
+- used-in: `cangjie-m283-five-step-maturana-loop` （目标卡是本卡方法的应用场景）
 
 ## 审计信息
 
