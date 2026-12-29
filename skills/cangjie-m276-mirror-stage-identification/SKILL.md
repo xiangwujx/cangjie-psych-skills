@@ -1,7 +1,7 @@
 ---
 name: cangjie-m276-mirror-stage-identification
 description: |
-  把外部形象、身份标签或他人评价当作完整自我，形象受挫时出现强烈防御。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
+  当个体把外部形象、身份标签或他人评价当作完整自我，形象受挫时出现强烈防御时使用。语言信号：「我是不是被自己的形象绑住」「他人评价为何影响自我完整感」。适用于镜像阶段理论阅读与身份认同分析；不把镜像阶段当作成人行为的单一病因。英文触发：mirror stage; ego identification; specular image.
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: Le stade du miroir comme formateur de la fonction du Je telle qu'elle nous est révélée dans l'expérience psychanalytique (1949)；L'agressivité en psychanalyse (1948)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
