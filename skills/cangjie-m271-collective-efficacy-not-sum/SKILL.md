@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-f
 
 # "我们行不行"不是把每个人加起来
 
-## R — 原著理论依据（转述；正文页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（转述；正文页码待核）
 
 原著 **Chapter 11: Collective Efficacy** 专门讨论集体效能；Chapter 6、9、10也分别涉及学校、团队和组织情境中的集体效能。核心概念是成员对群体能否共同组织并执行所需行动的共享信念。
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-f
 
 ---
 
-## A1 — 群体层级应用示例（正文案例待核）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 群体层级应用示例（正文案例待核）
 
 ### 示例：跨部门项目团队
 - **问题**：成员个体能力较强，但团队难以协同完成项目。
