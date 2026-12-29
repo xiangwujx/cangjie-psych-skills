@@ -116,6 +116,8 @@ related_skills: [cangjie-m197-distortion-checklist-audit, cangjie-m197-behaviora
 
 - composes-with: `cangjie-m197-distortion-checklist-audit`（预检门禁与认知歪曲标签审计衔接；本卡负责决定是否进入核查）
 - audited-by: `cangjie-m197-behavioral-experiment-design`（成分分析的实证修正）
+- precedes: `cangjie-m197-collaborative-session-six-steps`（先完成适用性与安全预检，再进入协作会谈）
+- composes-with: `cangjie-m197-negative-triad-location`（预检后可定位问题是否落在负性认知三联征）
 
 ## 审计信息
 
