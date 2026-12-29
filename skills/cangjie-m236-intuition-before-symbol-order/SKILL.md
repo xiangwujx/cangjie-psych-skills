@@ -2,7 +2,6 @@
 name: cangjie-m236-intuition-before-symbol-order
 description: |
   当教学直接从符号规则和机械算法开始，学生却无法把数字与数量联系起来时使用：先检查学生已有的近似数感，再用具体材料、数轴和直观模型建立数量意义，随后引入符号规则和精确算法。Dehaene在第5章讨论数感教学和具体直观模型；本卡的教学顺序是蒸馏者建议，不是适用于所有年龄与内容的固定阶段律。适用于小学算术和教学设计；不适用于延迟必要的符号训练。英文触发：teaching number sense / intuitive models / concrete representations.
-source_book:
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
 source_chapter: Chapter 5 “Small Heads for Big Calculations,” pp.104–128, especially “Teaching Number Sense,” pp.120–128; Chapter 10, pp.237–278
 tags: [teaching, curriculum, sequence, learning, design]
