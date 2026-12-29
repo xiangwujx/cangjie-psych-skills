@@ -2,23 +2,25 @@
 name: cangjie-m238-sail-three-check
 description: |
   当一个人基础生活已经"过得去"却长期提不起劲、觉得日子在重复，或团队稳定但停止生长时使用：查三面帆各自是否张着——探索（好奇、开放、接触新异）、爱（能对无强联结关系者给出善意，不只对熟人）、目标（把生命导向大于自己的方向）；三面分别记录具体表现，找出当前最需要关注的一面，先设计一个真实的张帆动作；若多面同时受阻，可按依赖关系安排，不把单一动作当硬规则。语言信号：「什么都不缺就是没意思」「稳定了但很空」「混日子」「我不想社交也不想学新东西」「干这行就是为了钱」。适用于职业倦怠与停滞、团队活力诊断、个人年度复盘、教育与家长谈话；不适用于基础安全仍严重缺失者（先修船体），也不能把"没有目标"简单归为懒惰或心态问题。英文触发：three sails / exploration love purpose。
-source_book: 《自我超越》 斯科特·巴里·考夫曼
-source_chapter: 第三章 3.1（成长需要三帆）；第十章 10.1 模型三
+source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
+source_chapter: "Chapters 1–3 “Security”; Chapter 4 “Exploration”; Chapter 5 “Love”; Chapter 6 “Purpose”; author’s official excerpt “The Sailboat Metaphor”.
 tags: [growth, motivation, coaching, review, wellbeing]
 related_skills: [cangjie-m238-hull-leak-inspection, cangjie-m238-love-vs-belonging-cut, cangjie-m238-byproduct-relocation]
 ---
+
+> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
 
 # 三面帆：哪一面长期没张
 
 ## R — 原文 (Reading)
 
-> 探索＝一切成长的驱动，由好奇、发现、开放、扩展激发；爱＝**不同于**联结，能爱没有强烈联结感的人、甚至从未谋面者；目标＝把生命导向超越自我的方向。（第三章 3.1，作者官网 A 级）
+> 探索＝一切成长的驱动，由好奇、发现、开放、扩展激发；爱＝**不同于**联结，能爱没有强烈联结感的人、甚至从未谋面者；目标＝把生命导向超越自我的方向。（作者官网“帆船隐喻”节选，摘自 *Transcend*；成长需要分别对应 Chapters 4–6）
 >
-> "Growth is a direction, not a destination." 关键在于"not which level you reach, but the harmonious *integration* that you have within yourself"。（作者官网，A 级）
+> "Growth is a direction, not a destination." 关键在于"not which level you reach, but the harmonious *integration* that you have within yourself"。（作者官网“帆船隐喻”节选，摘自 *Transcend*）
 >
-> 帆船的隐含判断：一艘船可以结构完好却永不出发；**安全是出发的条件，不是出发的理由**。（第三章；第十章 10.1）
+> 帆船的隐含判断：一艘船可以结构完好却永不出发；**安全是出发的条件，不是出发的理由**。（作者官网“帆船隐喻”节选；“安全是条件而非理由”为蒸馏者的解释性概括）
 
-— 第三章；第十章
+— Chapters 1–6; author’s official “The Sailboat Metaphor” excerpt
 
 ---
 
@@ -46,13 +48,13 @@ related_skills: [cangjie-m238-hull-leak-inspection, cangjie-m238-love-vs-belongi
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：目标矮化（第二章 2.1）
+### 案例 1：目标矮化（Chapter 6 “Purpose”）
 - **问题**：把"成为最好的自己"当终点。
 - **方法论的使用**：检视目标是否只指向自己。
 - **结论**：目标需指向大于自己的部分。
 - **结果**：自我实现之上接上自我超越。
 
-### 案例 2：回退与节律（第八章 8.1；第五章 E2）
+### 案例 2：回退与节律（作者官网“帆船隐喻”节选）
 - **问题**：帆时张时不张是否异常。
 - **方法论的使用**：把回退视为节律。
 - **结论**：成长非"突然跃迁"，是进两步退一步。
