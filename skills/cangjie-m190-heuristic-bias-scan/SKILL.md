@@ -115,6 +115,7 @@ related_skills: [cangjie-m190-substitution-question-card, cangjie-m190-intuition
 - contrasts-with: `cangjie-m190-fourfold-frame-switch`（素材层 vs 参照与表述层）
 - contrasts-with: `cangjie-m190-intuition-credibility-test`（一次判断排查 vs 经验资格）
 - composes-with: `cangjie-m190-claim-repro-audit`（给清单每条标证据强弱）
+- related-to: `cangjie-m190-two-selves-ledger`（启发式偏差也会影响体验自我与记忆自我的判断）
 
 ## 审计信息
 
