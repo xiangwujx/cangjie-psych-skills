@@ -27,7 +27,7 @@ related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-memory-as-i
 | 假设 | 他的目的是…… |
 | 反例 | 若错，会看到什么 |
 | 替代 | 生理／习惯／创伤／情境 |
-| 检验 | 哪条更省事 |
+| 比较 | 哪条更符合证据，仍有哪些不确定 |
 
 两条纪律：
 - **无失败信号不作检验**。
