@@ -3877,3 +3877,48 @@ https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-th
 - 删除未核到原文的“退到基本需要对有机体完整性绝对必要”引文。
 - 将幸福副产品完整引文从较确定的转述降为待核，不影响保留Chapter 6主题定位与Skill的应用性流程。
 - 本轮仍不构成M238最终验收；英文原著完整逐页核验、Maslow 1962原始录音／逐字稿及部分具体案例页码仍有缺口。
+
+
+## M238原著证据续审：三面帆、爱与联结、图像归属校正（2026-12-29）
+
+### 一、三面帆卡：将分析者示例与原著案例分开
+
+- 复核 `m238-sail-three-check`：作者官方节选直接支持探索、爱、目标三项成长需要及其基本含义；出版社正式目录确认安全域章节为Chapters 1–3、成长域为Chapters 4–6。
+- 原卡“目标矮化”案例不是已核实的原著具名案例，已改标为“概念应用示例：蒸馏者构造”，并明确说明它借用Chapter 6主题作应用，不是Kaufman讲述的具体个案。
+- 三面自评、优先项选择、每周动作和复检均继续标记为Skill操作化流程，不冒充作者标准量表或程序。
+- 已更新并回读：`skills/cangjie-m238-sail-three-check/SKILL.md`。提交：`dd0ef451963a98501e246c407e31a9ba9495b122`。
+
+### 二、爱与联结卡：清除错误章节挂靠
+
+- 作者官方节选直接支持爱与联结属于不同需要域：联结属于安全域，爱属于成长域；爱可以延伸至缺少强联结甚至未曾谋面的人。
+- 原卡把“美国个人主义语境下的给予内涵”挂靠“第七章”，但第七章实际为“Peak Experiences”。已删除该错误章节定位，改标为分析者提出的跨文化审查问题。
+- 对“爱的定义偏宽”“控制式给予／牺牲式索取”等内容，已明确标注为分析者提出的理论或风险边界，不伪称作者原著诊断。
+- 已更新并回读：`skills/cangjie-m238-love-vs-belonging-cut/SKILL.md`。提交：`4c39758eae2465d9a5227e19723304b35c04ff86`。
+
+### 三、隐喻立场卡：区分作者表达与分析者解释
+
+- 原卡“帆船是更好的教学装置”“作者自认为图像伦理”缺乏直接作者原话支持，已改为：作者使用帆船强调安全、成长、风险与整合；“教学装置”是本Skill的分析性解释，不宣称作者称其更科学或更有预测效度。
+- 原卡把跨文化适用问题错误挂靠第七章，已改为分析者提出的跨文化审查问题。
+- 对金字塔与层级理论的区别，补入Maslow 1943年原始论文精确页码，见下一节。
+- 已更新并回读：`skills/cangjie-m238-metaphor-as-stance/SKILL.md`。提交：`aa7edb69f0052a599af67ac6b2fa50144c76c416`。
+
+### 四、金字塔溯源卡：用Maslow原始论文精确界定理论边界
+
+- York University收录的Maslow 1943年原始论文明确提出“hierarchies of pre-potency”（p.372），同时指出层级顺序并非固定，存在个体差异与逆转（pp.386–387）；单一行为可同时表达或满足多项基本需要（pp.370–371）；普通人通常同时部分满足、部分未满足各项需要（p.389）。
+- 这组一手证据说明：需要层次理论属于Maslow本人；流行的几何金字塔图像来源则是另一条传播史问题。不能因金字塔图非Maslow所画，就否认其理论提出；也不能把理论的相对优先性改写成固定几何闯关。
+- 原卡“前言第2条”这一模糊章节锚点已删除，改用1943年论文页码。
+- 已更新并回读：`skills/cangjie-m238-pyramid-provenance-check/SKILL.md`。提交：`f90170bf1c3c56bd92d88e9274854ddc73c4e181`。
+
+### 五、本轮结论
+
+- 本轮修正三类问题：蒸馏者示例误标为书中案例；分析者批评错误挂靠原著章节；作者解释性表达被夸大为作者自述。
+- 未改变四张卡的核心方法；修订重点是来源归属、章节定位与证据等级。
+- 本轮没有重复结构字段审计。
+- M238仍未完成原著全文逐页验收；Maslow 1962年日记原始录音／逐字稿、若干研究案例和Kaufman原著页码仍有缺口。不得宣告M238最终通过，不进入M239。
+
+来源：
+- Maslow, A. H. (1943). “A Theory of Human Motivation.” *Psychological Review*, 50, 370–396. https://psychclassics.yorku.ca/Maslow/motivation
+- Kaufman官方书籍页面及目录信息：https://scottbarrykaufman.com/transcend/
+- Kaufman官方帆船节选：https://scottbarrykaufman.com/transcend/sailboat-metaphor.html
+- Penguin Random House正式版本信息：https://www.penguinrandomhouse.com/books/552566/transcend-by-scott-barry-kaufman-phd/9781524704988/
+- Miles Raymer, “Review: Scott Barry Kaufman’s ‘Transcend’.” https://www.words-and-dirt.com/words/review-scott-barry-kaufmans-transcend/
