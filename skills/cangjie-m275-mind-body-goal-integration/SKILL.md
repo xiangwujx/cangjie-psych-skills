@@ -61,6 +61,7 @@ related_skills: [cangjie-m275-whole-style-case-formulation, cangjie-m275-inferio
 - 与 `cangjie-m275-whole-style-case-formulation` 的区别：整体生活风格个案建构整合长期行为与关系资料；本卡专门记录同一情境中的身体、情绪、思维和行动联动。
 - 与 `cangjie-m275-inferiority-compensation-analysis` 的区别：自卑补偿个案分析追踪不足感与补偿策略；本卡不预设身体反应源于自卑，而先区分生理与情境线索。
 - 与 `cangjie-m275-life-meaning-revision` 的区别：生活意义修正比较对经历的解释及行动后果；本卡关注身体状态与心理活动的同步变化。
+- 与跨书M273 `mind-body-one-process` 的区别：M273优先排查医学风险并作非目的论的身心观察；本卡在不替代医疗检查的前提下，进一步探索身体、情绪、行动和可能目标之间的关系。不得以目标解释跳过医学评估。
 
 ## E — 可执行步骤 (Execution)
 
