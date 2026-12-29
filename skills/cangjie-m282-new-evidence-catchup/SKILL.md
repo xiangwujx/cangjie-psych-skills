@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-textbook-edition-awareness, cangjie-m282-method-qu
 
 # 新证据补课：从2005年第2版更新到当前研究
 
-## R — 版本依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 版本依据 (Reading)
 
 M282目标底本为Mark H. Johnson单著的英文第2版（Blackwell, 2005）；书目所列2007年徐芬译本与该版内容框架高度匹配，但中文版权页仍待取得，最终版次对应关系不在本轮冒称已确认。
 
@@ -38,7 +40,9 @@ M282目标底本为Mark H. Johnson单著的英文第2版（Blackwell, 2005）；
 - 教材更新不能替代持续文献检索。
 - 版本目录可确认章节存在，不能替代正文论证核验。
 
-## A1 — 版本演化案例 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 版本演化案例 (Past Application)
 
 ### 案例：Methods and Populations章节的版次变化
 
