@@ -3,7 +3,7 @@ name: cangjie-m241-extensional-intensional-split
 description: |
   当讨论中出现一个日常词与其科学测量定义混用的情况时使用：先区分**指称概念**（denotative concept，能够通过指向或直接经验说明的日常概念）与**内涵概念**（connotative concept，由理论的基本假设和公设规定、再通过可观察事实检验的理论概念）；随后写清二者之间的联系与差异，防止把日常词义直接当成技术构念。语言信号：「这个词大家都懂」「量表测的就是日常说的那种性格」「名称一样，意思应该一样」。适用于研究术语、量表构念、指标定义与跨部门沟通；不适用于纯宣传表达，也不能用技术定义吞掉日常经验。英文触发：denotative vs connotative concepts.
 source_book: 《人格的维度》 汉斯·艾森克
-source_chapter: Chapter I, §6, pp.17–18 (denotative and connotative concepts; factor terminology)
+source_chapter: Chapter I, §4, pp.17–18 (denotative and connotative concepts; factor terminology)
 tags: [definition, metrics, communication, concepts, method]
 related_skills: [cangjie-m241-dimension-over-type, cangjie-m241-score-is-not-diagnosis, cangjie-m241-factor-label-circularity-guard]
 ---
