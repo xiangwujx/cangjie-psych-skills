@@ -46,7 +46,7 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-attribution-
 - **核心内容**：Leahey将Boring的《实验心理学史》描述为具有自由主义、内史和传统辩护倾向的学科史。
 
 ### 原著例子：作者对自身史学位置的说明
-- **文本位置**：第1章，“Historiography of Psychology”后段，p.30附近。
+- **文本位置**：第1章，“Historiography of Psychology”末段；具体页码以第7版正文核对，不以目录页推定。
 - **核心内容**：Leahey承认自己受新历史影响，但仍更接近思想史传统，未完全采用社会科学式因果分析。
 - **应用意义**：作者对自身位置的明示，可用于示范如何检查史书的取舍，而不把有立场直接判为不可信。
 
