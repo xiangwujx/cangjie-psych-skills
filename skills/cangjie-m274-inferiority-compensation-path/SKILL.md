@@ -1,7 +1,7 @@
 ---
 name: cangjie-m274-inferiority-compensation-path
 description: |
-  当一个人因不足感而过度竞争、回避挑战、追求认可或控制他人时使用。语言信号：「我不能输」「必须证明自己」「我怕被看不起」「一遇到挑战就躲」。适用于自我反思、教育观察和关系理解；不适用于把普通自卑感病理化或仅凭表现诊断自卑情结。英文触发：inferiority and compensation.
+  当你需要从阿德勒《理解人性》的理论层面，解释不足感如何发展为追求认可、优越或过度补偿时使用。重点是区分客观不足、主观评价、补偿方向和支配性目标，建立机制假设。语言信号：「不足感如何变成竞争」「补偿和过度补偿有什么区别」「追求优越从何而来」。适用于理论阅读、教育观察和关系机制分析；不用于直接制定个案干预方案，不把普通自卑感病理化，也不凭单一行为诊断自卑情结。英文触发：inferiority feelings / compensation / striving for superiority.
 source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
 source_chapter: V. Kapitel. Minderwertigkeitsgefühl und Geltungsstreben — 1. Die frühkindliche Situation; 2. Ausgleich des Minderwertigkeitsgefühls, Streben nach Geltung und Überlegenheit
 tags: [adlerian, inferiority, compensation, motivation, self-evaluation]
@@ -34,6 +34,8 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-soc
 
 ## A2 — 触发场景 (Future Trigger) ★
 ### 用户会在什么情境下需要这个 skill？
+
+本卡定位为理论机制识别：分析不足感如何组织目标与补偿，不负责把个案材料直接转成干预计划。
 1. 识别“必须赢”“必须被看见”的驱动力。
 2. 分析失败回避和自我设限。
 3. 理解过度竞争、控制和贬低他人的行为。
@@ -46,6 +48,8 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-soc
 - 英文：how is inferiority being compensated?
 
 ### 与相邻 skill 的区分
+
+- 本卡回答「不足感如何形成补偿目标」；涉及具体个案的事实记录、行动成本和支持方案时，应另做个案结构化，不把理论机制识别当作干预完成。
 - 与 cangjie-m274-goal-directed-behavior-inference 的区别：本技能聚焦不足感—补偿路径；后者可分析其他目标。
 - 与 cangjie-m274-social-interest-practice 的区别：本技能分析动机路径；后者检查行为是否顾及共同体。
 
