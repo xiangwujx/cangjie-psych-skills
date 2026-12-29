@@ -2,8 +2,8 @@
 name: cangjie-m235-slippery-slope-breakpoint
 description: |
   当一件事「不知不觉就滑到了这一步」——合规红线被一点点突破、产品质量被一批批降级、关系里的退让一次次加深——时使用：用渐进承诺机制复盘——把授权时间线还原出来，量出每一步的增量，找出「越界第一步」，在那里设悬崖点（明确、与考核脱钩、且被事前写下的红线）。语言信号：「一开始只是个小调整」「慢慢就变成这样了」「回过头看不知道哪步错了」「和上一步差不多」。适用于合规滑坡与财务造假复盘、产品降级、项目范围膨胀、谈判让步、个人底线失守；不适用于一次性大幅越界的情形（那时人会立即拒绝，不需要渐进分析），也不能把渐进读成"被骗"——当事人每一步都在做判断，也都有机会停。英文触发：sequential commitment / slippery slope / boiling frog。
-source_book: 《服从权威》 斯坦利·米尔格拉姆
-source_chapter: 电压梯度设计；第 3 节模型 3
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_chapter: Chapter 1, pp.1–12; Chapter 2, pp.13–26; Chapter 11 “Sequential Nature of the Action,” pp.149–150
 tags: [escalation, commitment, compliance, risk, review]
 related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-dimensions, cangjie-m235-just-following-orders-check]
 ---
