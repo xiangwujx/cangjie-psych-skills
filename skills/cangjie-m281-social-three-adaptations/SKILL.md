@@ -5,7 +5,7 @@ description: |
 source_book: Matthew D. Lieberman, Social: Why Our Brains Are Wired to Connect (Crown Publishers, 2013; ISBN 9780307889096).
 source_chapter: Preface; Chapter 1: Who Are We?; Figure 1.1; Parts II–IV introductions (Chapters 3–9).
 tags: [social-neuroscience, social-cognition, connection, mentalizing, group-influence, methodology]
-related_skills: [cangjie-m281-default-network-social-cognition-boundary, cangjie-m281-social-pain-neural-overlap-caution, cangjie-m281-fairness-reward-neural-analogy, cangjie-m281-mentalizing-recursive-inference, cangjie-m281-self-harmonizing-group-influence]
+related_skills: [cangjie-m281-default-network-social-cognition-boundary, cangjie-m281-social-pain-neural-overlap-caution, cangjie-m281-fairness-reward-neural-analogy, cangjie-m281-mentalizing-recursive-inference, cangjie-m281-self-harmonizing-group-influence, cangjie-m281-reverse-inference-neuroimaging-audit]
 ---
 
 # 三大社会适应：连接、心智解读与协调
@@ -171,6 +171,7 @@ Lieberman在前言与第一章提出，人类具有三项重要的社会适应�
 - composes-with: cangjie-m281-fairness-reward-neural-analogy
 - composes-with: cangjie-m281-mentalizing-recursive-inference
 - composes-with: cangjie-m281-self-harmonizing-group-influence
+- audits: cangjie-m281-reverse-inference-neuroimaging-audit
 
 ## 审计信息
 
