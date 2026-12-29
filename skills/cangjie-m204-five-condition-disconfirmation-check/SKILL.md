@@ -5,7 +5,7 @@ description: |
 source_book: 《当预言失败时》 利昂·费斯廷格、亨利·里肯、斯坦利·沙赫特
 source_chapter: 第3节「认知迁移建构」·模型 1「五条件加固模型（作者原有模型）」；第2节「总纲与学术坐标」·核心命题（六句）；表 6-1 核心命题表
 tags: [dissonance, disconfirmation, five-conditions, sunk-cost, prediction]
-related_skills: [cangjie-m204-reinterpretation-proselytizing-loop, cangjie-m204-five-step-disconfirmation-audit, cangjie-m204-precommit-falsification-exit, cangjie-m204-social-support-switch]
+related_skills: [cangjie-m204-reinterpretation-proselytizing-loop, cangjie-m204-five-step-disconfirmation-audit, cangjie-m204-precommit-falsification-exit, cangjie-m204-social-support-switch, cangjie-m204-conditional-claim-crucial-case]
 ---
 
 # 五条件加固核对：别问「他会认错吗」，问五条是否同时满足
@@ -114,6 +114,7 @@ related_skills: [cangjie-m204-reinterpretation-proselytizing-loop, cangjie-m204-
 - part-of: `cangjie-m204-five-step-disconfirmation-audit`（本核对是五步流程的骨架）
 - contrasts-with: `cangjie-m204-precommit-falsification-exit`（诊断既有处境 vs 事前拆条件）
 - audited-by: `cangjie-m204-conditional-claim-crucial-case`（审计「五条件」的条件式表述与事后归纳风险）
+- composes-with: `cangjie-m204-social-support-switch`（第五条件的群体支持、隔离与分裂开关）
 
 ## 审计信息
 
