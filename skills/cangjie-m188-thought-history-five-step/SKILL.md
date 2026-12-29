@@ -5,7 +5,7 @@ description: |
 source_book: 《实验心理学史》 E.G.波林
 source_chapter: 第4节「解析本书方法论」·三「五步阅读/史学分析流程」；第4节 一「波林实际使用的研究方法」、二「还原本书核心问题解决完整过程」
 tags: [intellectual-history, genealogy, method, literature-review, source-tracing]
-related_skills: [cangjie-m188-dual-origin-convergence-map, cangjie-m188-zeitgeist-greatperson-attribution, cangjie-m188-presentism-misreading-check, cangjie-m188-sq3r-five-layer-recall]
+related_skills: [cangjie-m188-dual-origin-convergence-map, cangjie-m188-zeitgeist-greatperson-attribution, cangjie-m188-presentism-misreading-check, cangjie-m188-sq3r-five-layer-recall, cangjie-m188-eight-question-field-template, cangjie-m188-framework-evidence-audit]
 ---
 
 # 五步思想史分析：划界—双向溯源—个体与时代—学派比较—带局限的综合叙事
