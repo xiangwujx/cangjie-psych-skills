@@ -1,7 +1,7 @@
 ---
 name: cangjie-m271-efficacy-not-confidence
 description: |
-  有人说"他就是缺自信"时使用：效能≠自信≠自尊——效能是"这件事我能不能做成"的领域化能力判断，自信常指泛化感受，自尊是"我这个人好不好"的自我评价。三者可背离：一个人可以自尊很高却在公开演讲上效能极低。四步：锁定具体任务；问"你有多确信能完成这一级难度"（0—100）；再问"你觉得自己这个人怎么样"（对照自尊）；若两者背离，说明是领域问题而非人格问题。适用于招聘测评、绩效面谈、亲子沟通、自我诊断"我是不是不行"。不适用于把低效能当病理，也不能用"这是领域问题"掩盖真实的能力缺口。语言信号：「我没自信」「我不行」「我这个人就是差」。英文触发：self-efficacy vs self-esteem。
+  当有人把具体任务中的困难概括为"缺自信"或"我这个人不行"时使用：区分任务特定的自我效能（我能否完成这项任务）、泛化自信感受与自尊评价。先锁定具体任务和难度，再分别记录完成信念、实际技能证据与自我评价，判断问题来自能力缺口、效能判断还是泛化自我评价。适用于招聘测评、绩效面谈、亲子沟通和个人任务困难分析；不用于判断某位讲者或顾问是否可信、其表达信心是否预测准确，也不把低效能当病理或用"这是领域问题"掩盖真实能力缺口。语言信号：「我没自信」「我不行」「我这个人就是差」「我怕这件事做不成」。英文触发：task-specific self-efficacy / self-efficacy vs self-esteem。
 source_book: 《自我效能：控制的实施》 阿尔伯特·班杜拉
 source_chapter: Chapter 1: Theoretical Perspectives（Related Views of Personal Efficacy）；Chapter 2: The Nature and Structure of Self-Efficacy
 tags: [psychology, assessment, management, self-management, concept]
@@ -109,6 +109,7 @@ related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-s
 ### 容易混淆的邻近方法论
 
 - 与「核心自我评价（Judge）」互补：那给人格层，本 skill 给领域层。
+- 与M262《刺猬与狐狸》的「信心不等于证据」区分：M262判断说话者的表达信心能否预测其判断准确度；本卡判断当事人对某项具体任务的效能信念是否与技能证据、自尊评价混淆。一个审说话者可信度，一个审行动者的任务能力信念。
 - 与「成长型心态（Dweck）」互补：那给能力可变信念，本 skill 给任务判断。
 - 与「自我决定理论」互补：那给需求，本 skill 给可行性。
 
