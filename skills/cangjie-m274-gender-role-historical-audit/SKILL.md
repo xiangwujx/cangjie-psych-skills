@@ -48,6 +48,7 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-observation-t
 ### 与相邻 skill 的区分
 - 与 cangjie-m274-social-context-reading 的区别：本技能专门审查性别角色论述及其历史前提；后者用于一般关系与制度结构。
 - 与 cangjie-m274-family-constellation-context 的区别：本技能分析性别制度和角色期待；后者分析家庭内部的成长位置。
+- 与跨书M273 `gender-role-1920s-bias` 的区别：本卡直接审读《理解人性》德文原著第三版的性别关系章节；M273处理阿德勒中文选编本，重点是编译来源、篇章归属和外部女性主义批评。原作章节判断用本卡；涉及选编本引文时先转M273核查版本与归属。
 
 ## E — 可执行步骤 (Execution)
 1. **摘出主张**：区分作者对男女能力、角色和分工的具体判断。
