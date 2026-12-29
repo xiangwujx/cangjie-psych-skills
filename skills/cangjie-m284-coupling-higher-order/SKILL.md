@@ -10,7 +10,9 @@ related_skills: [cangjie-m284-individual-precedes-species, cangjie-m284-autopoie
 
 # 结构耦合与高阶统一体：互动何时形成新的自创生单位
 
-## R — 原著依据与作者归属 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据与作者归属
 
 1980年汇编中的两篇论文分别提供相关论述，必须区分：
 
@@ -38,7 +40,9 @@ related_skills: [cangjie-m284-individual-precedes-species, cangjie-m284-autopoie
 - 组成单位保持各自自创生，不排斥它们同时成为更高阶系统的组成部分。
 - 不能用“配合得好”“共同目标”或“整体涌现”代替组织判据。
 
-## A1 — 原著中的理论线索 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的理论线索
 
 ### 案例 1：蜂群作为第三阶自指系统（Maturana, 1970）
 
@@ -147,4 +151,4 @@ related_skills: [cangjie-m284-individual-precedes-species, cangjie-m284-autopoie
 - **方法归属**：耦合—新统一体—高阶自创生的分层判定为蒸馏者操作化。
 - **纠错说明**：删除不存在的“定理八”；纠正“结构耦合只在附录出现”的错误；修正“耦合绝不产生新统一体”的错误；区分Maturana 1970年的self-referring与1980年合著论文的autopoietic术语。
 - **证据边界**：已核对1970年BCL报告及1980年Reidel英文全文；不将社会系统的高阶自创生可能性扩展为作者对人类社会的既定结论。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
