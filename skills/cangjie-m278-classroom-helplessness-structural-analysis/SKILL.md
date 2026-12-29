@@ -1,7 +1,7 @@
 ---
 name: cangjie-m278-classroom-helplessness-structural-analysis
 description: |
-  当你遇到学生持续失败、被贴上“教不会”标签，或课堂参与度下降却被简单归因为能力或态度。时使用。语言信号：「“他就是不想学”」「“这孩子教不会”」「“测出来不适合普通班”」。适用于研究分析、教育支持、心理沟通和证据审查；不适用于替代临床诊断或把结构性问题归咎于个人。英文触发：classroom helplessness structural analysis.
+  当你遇到学生持续失败、被贴上“教不会”标签，或课堂参与度下降却被简单归因为能力或态度时使用。语言信号：「“他就是不想学”」「“这孩子教不会”」「“测出来不适合普通班”」。适用于研究分析、教育支持、心理沟通和证据审查；不适用于替代临床诊断或把结构性问题归咎于个人。英文触发：classroom helplessness structural analysis.
 source_book: 《习得性无助》 马丁·E·P·塞利格曼（Martin E. P. Seligman，1975）
 source_chapter: Chapter 7: Emotional Development and Education — The classroom
 tags: [psychology, seligman, learned-helplessness, research-method, evidence-audit]
@@ -31,13 +31,13 @@ related_skills: [cangjie-m278-cross-species-translation-audit, cangjie-m278-deat
 ## A1 — 书中的应用 (Past Application)
 
 ### 案例 1：Victor阅读失败（原著案例）
-- **问题**：需要解释的现象是：孩子起初努力但无法把文字与语言对应，连续失败后对阅读任务形成消极反应；研究者更换表征方式后。
+- **问题**：孩子起初努力却无法把文字与语言对应，连续失败后逐渐退缩；更换教学表征后表现改善，提示教学方式和反馈条件必须纳入解释。
 - **方法论的使用**：将该材料放回本卡所界定的理论环节，不把案例当作单独证明。
 - **结论**：案例支持的是有限的机制假设，需结合其他实验、观察和反例。
 - **结果**：形成可复核的来源归属和适用边界。
 
 ### 案例 2：Kozol描述的特殊学生（原著案例）
-- **问题**：需要解释的现象是：学生因智商标签被认定不适合普通课堂，特殊班又没有空位，跨校安置又被制度阻挡，最终长期缺乏有。
+- **问题**：学生因智商标签被认定不适合普通课堂，特殊班又没有空位，跨校安置也受制度阻挡，最终长期缺乏有质量的学习机会；该案例凸显制度安排可能制造无助。
 - **方法论的使用**：将该材料放回本卡所界定的理论环节，不把案例当作单独证明。
 - **结论**：案例支持的是有限的机制假设，需结合其他实验、观察和反例。
 - **结果**：形成可复核的来源归属和适用边界。
