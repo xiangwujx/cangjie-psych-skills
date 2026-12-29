@@ -48,6 +48,7 @@ related_skills: [cangjie-m274-whole-pattern-synthesis, cangjie-m274-observation-
 ### 与相邻 skill 的区分
 - 与 cangjie-m274-whole-pattern-synthesis 的区别：本技能处理记忆材料的证据边界；后者整合更广泛的生命史材料。
 - 与 cangjie-m274-family-constellation-context 的区别：本技能关注回忆的意义和可靠性；后者调查家庭关系结构。
+- 与跨书M275 `early-memory-interpretation` 的区别：本卡优先区分记忆原话、当前解释与可核历史事实；若要在明确保留史实不确定性的前提下探索记忆的主观意义和生活风格假设，使用M275。
 
 ## E — 可执行步骤 (Execution)
 1. **原样记录**：尽量保留叙述者原话和时间背景。
