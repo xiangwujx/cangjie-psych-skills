@@ -79,6 +79,7 @@ related_skills: [cangjie-m215-evidence-density-count, cangjie-m215-concept-root-
 - 与 `cangjie-m215-evidence-density-count` 的区别：本 skill 判**声音归属**（这句话是谁在说），那张数**证据配比**（这一段有几条硬料）。先分声，再计数。
 - 与 `cangjie-m215-concept-root-trace` 的区别：本 skill 指出「讲解者段在此」，追根负责把这段挖到源头。
 - 与 `cangjie-m215-form-self-reflection` 的区别：本 skill 看单段文字，那张看整本书的体例与主张是否自相矛盾。
+- 与M251的three-voice-separation不同：本卡处理自助文本中的作者自述、科学讲解和教练建议；M251处理研究结果、理论构念与劝喻的证据资格。
 
 ---
 
