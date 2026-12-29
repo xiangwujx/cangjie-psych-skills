@@ -108,6 +108,7 @@ related_skills: [cangjie-m242-selection-effect-audit, cangjie-m242-brier-two-sid
 - composes-with: `cangjie-m242-score-treadmill-guard`（行为扭曲）
 
 ## 审计信息
+- **蒸馏/审计时间**：2026-12-29
 - **原著核验**：Chapter 2以Cochrane随机试验解释对照设计；Chapter 4和Chapter 8讨论IARPA训练试验、随机分配、训练与反馈。
 - **实质纠偏**：旧版把随机分配与随机抽样混为一谈，并将A/B/C/D证据表写成作者标准；现拆分内部效度与外部效度，证据挂牌标为蒸馏者框架。
 - **证据边界**：随机分配可帮助识别研究样本内的处理效应；志愿者招募的选择性仍限制总体推广。
