@@ -117,6 +117,8 @@ P2 把「偏差在三个内容域同时出现：对自我、对世界、对未�
 
 - audited-by: `cangjie-m197-adversity-first-triage`（逆境与未来域风险预检）
 - composes-with: `cangjie-m197-fact-interpretation-split`（归因核查靠五栏兑现）
+- composes-with: `cangjie-m197-downward-arrow-core-belief`（定位三联征后，向下追问其核心信念）
+- composes-with: `cangjie-m197-behavioral-experiment-design`（将负性预测转成可观察、可证伪的实验）
 
 ## 审计信息
 
