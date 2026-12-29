@@ -19,6 +19,8 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-diversity
 > Chapter 6在讨论奥巴马顾问对本·拉登藏身地的概率判断时指出，若顾问之间的视角具有差异，极端化可能把中位数判断从75%推至90%，从而越过行动阈值；注释6明确把效果与顾问视角多样性联系起来。（Chapter 6, "Superquants?", note 6）
 >
 > Chapter 6注释19进一步警告，若算法不能识别波动性、适时降低推移幅度，盲目把每个75%都改成90%，可能遭受严重Brier惩罚；在历史波动期，超预测者相对优势也会缩小。（Chapter 6, note 19）
+>
+> Chapter 9讨论团队独立判断、信息分享和建设性挑战，为理解聚合池中信息是否仍有差异提供团队层面的背景；该章没有给出统一的极端化系数。（Chapter 9, "Superteams"）
 
 — 原著章节：Chapter 4、Chapter 6（注释6、19）；Chapter 9提供团队互动背景。
 
@@ -103,6 +105,6 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-diversity
 - composes-with: `cangjie-m242-brier-two-sided-score`（校准数据）
 
 ## 审计信息
-- **原著核验**：Chapter 4描述IARPA算法的加权与极端化；Chapter 9明确将效果与团队多样性和信息分享程度联系；注释19警告盲目推移会损害Brier分数。
+- **原著核验**：Chapter 4描述IARPA算法的加权与极端化；Chapter 6注释6把极端化与顾问视角多样性联系，注释19警告盲目推移会损害Brier分数；Chapter 9提供团队独立判断与信息分享的背景。
 - **实质纠偏**：旧版把“群体校准良好”当成极端化的核心门槛；现改为检查信息多样性、共享程度和样本外历史表现，校准作为结果检验而非唯一条件。
 - **证据边界**：原著给出算法案例和机制解释，没有给适用于所有团队的固定推移系数。
