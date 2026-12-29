@@ -5,7 +5,7 @@ description: |
 source_book: 《人格的维度》 汉斯·艾森克
 source_chapter: Chapter I, §4, pp.17–18 (denotative/connotative concepts); Chapter II, §3, pp.45–50 (terminology risks and neutral factor label P); Chapter VII, pp.244–246 (operational meanings and population limits)
 tags: [naming, bias, factors, segmentation, method]
-related_skills: [cangjie-m241-extensional-intensional-split, cangjie-m241-discover-then-verify, cangjie-m241-dimension-over-type]
+related_skills: [cangjie-m241-denotative-connotative-split, cangjie-m241-discover-then-verify, cangjie-m241-dimension-over-type]
 ---
 
 # 名字是你起的，不是数据给的
@@ -80,7 +80,7 @@ related_skills: [cangjie-m241-extensional-intensional-split, cangjie-m241-discov
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m241-extensional-intensional-split` 的区别：那张管词的两种含义，本 skill 管名字如何被起出来。
+- 与 `cangjie-m241-denotative-connotative-split` 的区别：那张管词的两种含义，本 skill 管名字如何被起出来。
 - 与 `cangjie-m241-discover-then-verify` 的区别：那张管验证独立，本 skill 管命名独立。
 - 与 `cangjie-m241-dimension-over-type` 的区别：那张反对标签化表达，本 skill 处理"必须起名时怎么办"。
 
@@ -134,7 +134,7 @@ related_skills: [cangjie-m241-extensional-intensional-split, cangjie-m241-discov
 
 ## 相关 skills
 
-- composes-with: `cangjie-m241-extensional-intensional-split`（词义两半）
+- composes-with: `cangjie-m241-denotative-connotative-split`（词义两半）
 - composes-with: `cangjie-m241-discover-then-verify`（独立验证）
 - composes-with: `cangjie-m241-dimension-over-type`（表达结构）
 
