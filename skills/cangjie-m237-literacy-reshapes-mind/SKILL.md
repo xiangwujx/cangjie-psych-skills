@@ -3,7 +3,7 @@ name: cangjie-m237-literacy-reshapes-mind
 description: |
   当你要评估"识字／受教育"到底改变了什么，或要给成人扫盲、老年学习、跨群体比较下判断时使用：分三层看阅读带来的改变——①外在层（文字扩展记忆、交流与知识积累）②表征层（口语被切成可操作的音素等单元，元语言意识增强）③执行层（视觉搜索、注意分配、自动化程序被重组）；同时守住一条：识字带来的优势不等于未识字者认知低下，比较必须控制教育、社会经济、语言环境与任务熟悉度。语言信号：「读书人就是不一样」「没文化就是笨」「识字了脑子就更好」「扫盲能让人变聪明」。适用于成人扫盲与继续教育、跨群体能力比较、设计与评估素养类项目、理解长辈与自己的认知差异；不适用于把识字当智力量表，也不能用"阅读改变脑"推出"所有传统能力都提高"。英文触发：literacy reshapes the brain / literacy effects。
 source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
-source_chapter: 第 2.5 节；第 4.4 节（文盲与前文盲研究）
+source_chapter: Dehaene (2009)第2.5、4.4节；外部原始研究：Dehaene et al. (2010), “How Learning to Read Changes the Cortical Networks for Vision and Language,” Science, 330(6009), 1359–1364, DOI 10.1126/science.1194140
 tags: [literacy, cognition, education, comparison, brain]
 related_skills: [cangjie-m237-evidence-layer-tagging, cangjie-m237-decoding-vs-comprehension-split, cangjie-m237-brain-to-classroom-bridge]
 ---
@@ -53,11 +53,11 @@ related_skills: [cangjie-m237-evidence-layer-tagging, cangjie-m237-decoding-vs-c
 - **结论**：部分由文字技术反哺。
 - **结果**：元语言能力不是口语成熟的自动产物。
 
-### 案例 2：前文盲组设计（第 4.4 节）
-- **问题**：如何排除童年教育差异。
-- **方法论的使用**：成人后来识字的前后比较。
-- **结论**：文字反应增强不能仅由教育选择解释。
-- **结果**：为"文化学习重组脑"提供更强证据。
+### 外部研究：成人识字与脑网络（Dehaene et al., 2010）
+- **问题**：识字程度是否与视觉、语音和文字加工网络差异相关。
+- **研究设计**：比较10名未识字成人、22名成年后识字者和31名童年识字者；这是横断面组间比较，不是同一批人的前后测或随机干预。
+- **发现**：识字程度与左梭状回文字反应、语音加工及视觉网络变化相关。
+- **证据边界**：成年后识字组有助于减少部分童年教育差异，但不能完全排除自我选择、生活经历和社会经济因素；不能仅凭该设计作强因果结论。
 
 ---
 
