@@ -1,7 +1,7 @@
 ---
 name: cangjie-m276-speech-language-field
 description: |
-  对话内容看似清楚，但说话者真正要求的回应、承认或关系位置并不清楚。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
+  当对话内容看似清楚，但说话者真正要求的回应、承认或关系位置并不清楚时使用。语言信号：「他说的话和真正想要的回应为何不同」「语言如何组织说话者与听者的位置」。适用于拉康语言理论和沟通文本分析；不把每次沟通误解都解释为无意识冲突。英文触发：speech and language; Other; demand and recognition.
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: Fonction et champ de la parole et du langage en psychanalyse (1953)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
