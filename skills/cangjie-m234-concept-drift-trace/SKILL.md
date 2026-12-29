@@ -2,7 +2,7 @@
 name: cangjie-m234-concept-drift-trace
 description: |
   当你和对方使用同一个词却在谈不同对象，或怀疑一个概念在不同时期发生变化时使用：追踪术语在具体作者、年代和问题中的实际用法，判断同名同实、同名不同实或旧瓶新酒；先固定当下所指，再回到原文。语言信号：「我们说的不是一回事」「这个概念很模糊」「心理学／教育／管理里都讲这个」「古人也讲过这个」。适用于跨学科对话、读经典、术语混用和概念界定；不适用于无需考据的日常口语。英文触发：concept drift / same word different referent.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
 source_chapter: Chapter 1, “Science, History, and Psychology,” pp.24–26; Leahey's discussion draws on Bruno Snell, *The Discovery of the Mind*; tracing steps are this Skill's application method
 tags: [concept, semantics, history, clarification, method]
 related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-history, cangjie-m234-anachronism-check]
@@ -121,7 +121,7 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 
 ## 审计信息
 
-- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2013（英文原版）。
+- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2012, ISBN 9780132438490（英文原版）；2013年西班牙语版为授权译本。
 - **本轮正文核验范围**：章节标题与页码以英文第7版为基准；具体段落定位使用同版授权西班牙语译本辅助核对。当前未取得英文原版全书正文，因此不宣称完成英文原文逐页核验。
 - **来源归属规则**：原著明确论述与本Skill的蒸馏者操作化已分开标注；本卡步骤和应用案例不得反向归为Leahey原文流程。
 - **原蒸馏来源记录**：此前记录为《心理学史》SY.md；本轮未独立回读该源文件，故不以其内部章节编号作为原著定位。
