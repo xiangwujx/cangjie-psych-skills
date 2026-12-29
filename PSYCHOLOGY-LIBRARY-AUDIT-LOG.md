@@ -3123,3 +3123,37 @@ M233《社会心理学》（所罗门·E.阿希）9张Skill完成本轮方法、
 #### 当前状态
 - 已完成版本固定、重大来源错配修正、执行流程第一轮修订和内部关系闭合。
 - 尚需对十张卡进行最后回读，检查A1案例与执行输出是否一致、触发边界是否过宽、正文是否仍残留旧版审计语句；完成后再决定是否关闭M234。
+
+
+### M234《心理学史》（Leahey）首轮来源与方法审查进展（2026-12-29）
+
+#### 版本与书目
+
+当前十张卡以Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2012, ISBN 9780132438490为主要书目；M234「mythical-revolution-test」另以Leahey（1992）“The Mythical Revolutions of American Psychology”, *American Psychologist*, 47(2), 308–318, DOI 10.1037/0003-066X.47.2.308为独立原始论文来源，不伪装成该书章节。
+
+#### 发现并修正的来源问题
+
+第7版目录显示：第1章始于p.8，“The Nature of Scientific Change”约从p.16展开，“Understanding History”始于p.23，“Historiography of Psychology”始于p.26，“Psychology in History”始于p.27；第2章始于p.35，“The Past Is Another Country”位于p.36。旧版卡片将若干相关章节标在pp.20–23、pp.31–33等位置，存在目录定位偏差。
+
+已对anachronism-check、attribution-matrix、civilization-frame-outline、concept-drift-trace、context-dossier、falsifiable-history-claim、historiography-four-questions、long-past-short-history、teleology-backdraft-guard九张卡的source_chapter及R/A1页码锚点进行校正；mythical-revolution-test保留其1992年论文的独立页码。无法从目录直接确认的精确页码不再伪造，改用章节标题与较宽定位。
+
+#### 方法质量修订
+
+1. **attribution-matrix**：删除「换人／提前二十年」直接决定个人与社会权重的二元推断。反事实改为明确替代行动者及具体制度／知识／资源条件；反事实只暴露假设，权重须回到同期史料和可比案例。
+2. **concept-drift-trace**：不再强制至少两个漂移节点；无证据时记录检索范围与「目前未发现漂移」，避免为了完成表格制造概念史。
+3. **falsifiable-history-claim**：将「反例比支持例更有信息量」改为按命题类型评估挑战性材料；避免把历史解释机械压成单条史料即可证伪的实验模型。
+4. **civilization-frame-outline**：第一阶由「对象何时被看见」改为「在何种条件下成为明确问题」，避免把最早可检索记录误当绝对起源；三阶仍明确是蒸馏者写作框架，不是Leahey提出的普遍阶段论。
+5. **long-past-short-history**：方法闸改为比较当时的证据标准、观察方式和研究方法，不以现代实验可重复性作为古代思想的唯一门槛；专业化判断纳入研究共同体与制度路径。
+6. **context-dossier、anachronism-check**：允许直接对手、回应对象或可用工具在史料中未知；不得为填满档案而推定。
+7. **historiography-four-questions**：移除未经目录支持的近似页码，不以目录页推定正文具体页码。
+
+#### 当前结构检查
+
+- M234目录登记10张Skill，十张均已回读。
+- 十张均具备R、I、E、B、A1、A2区块；执行步骤均有完成标准、判停条件和最终交付。
+- 目录内相关Skill引用未发现悬空目标。
+- 触发边界初步分工：单项评价的时代错置（anachronism）、作者语境档案（context dossier）、个人／社会归因（attribution matrix）、概念所指变化（concept drift）、历史主张证据纪律（falsifiable claim）、整部史书的史学取舍（historiography）、学科形成时间尺度（long past / short history）、革命断裂判定（mythical revolution）、目的论叙事风险（teleology）、长时段背景写作（civilization frame）。
+
+#### 当前状态
+
+**M234尚未最终验收。** 当前完成版本／页码锚点纠偏和第一轮方法修订；接下来继续核对十张卡的原著论断、执行步骤和跨卡触发边界，重点审查反事实归因是否可用、三阶背景模型与双时间尺度模型是否重复，以及革命判据是否被过度外推到非科学领域。
