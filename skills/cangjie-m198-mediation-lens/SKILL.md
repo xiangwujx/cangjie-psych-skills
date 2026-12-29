@@ -111,6 +111,7 @@ related_skills: [cangjie-m198-judgment-fact-layering, cangjie-m198-cognitive-spe
 - composes-with: `cangjie-m198-judgment-fact-layering`（先定位层，再分栏降级）
 - audited-by: `cangjie-m198-injustice-vs-distortion-redline`（防止把处境读成解释）
 - contrasts-with: `cangjie-m198-distortion-reference-audit`（不评判准确性）
+- composes-with: `cangjie-m198-cognitive-specificity-triage`（中介方式应匹配具体认知困难，不以单一方法覆盖所有问题）
 
 ## 审计信息
 
