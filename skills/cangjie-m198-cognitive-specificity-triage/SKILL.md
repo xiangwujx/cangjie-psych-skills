@@ -111,6 +111,7 @@ related_skills: [cangjie-m198-mediation-lens, cangjie-m198-distortion-reference-
 
 - composes-with: `cangjie-m198-mediation-lens`（通用图式之后进入解释层内部选靶）
 - audited-by: `cangjie-m198-distortion-reference-audit`（特异性重叠与参照系须一并审计）
+- composes-with: `cangjie-m198-behavioral-experiment-falsifiable-homework`（认知问题选靶后，将干预假设转成可证伪的家庭作业）
 
 ## 审计信息
 
