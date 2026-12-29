@@ -2,7 +2,7 @@
 name: cangjie-m234-context-dossier
 description: |
   当你读旧作者或旧文献时，无法理解其论证为何如此展开，或准备评价其结论时使用：建立三栏语境档案——①作者面对的问题②作者回应或反驳的对象③当时可用的概念、方法、材料与制度；再列出当时可知与不可知的信息边界。语言信号：「他在说什么」「这结论当时有什么意义」「不知道他为什么纠结这个」。适用于经典原著、旧论文和文献综述；不适用于纯数据型材料，也不能把档案写成人物生平。英文触发：context dossier / historical context reconstruction.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
 source_chapter: Chapter 1, “The Historiography of Psychology,” pp.21–23; Chapter 2, “The Past Is Another Country,” pp.32–33
 tags: [context, reading, history, interpretation, method]
 related_skills: [cangjie-m234-anachronism-check, cangjie-m234-attribution-matrix, cangjie-m234-concept-drift-trace]
@@ -121,7 +121,7 @@ related_skills: [cangjie-m234-anachronism-check, cangjie-m234-attribution-matrix
 
 ## 审计信息
 
-- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2013（英文原版）。
+- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2012, ISBN 9780132438490（英文原版）；2013年西班牙语版为授权译本。
 - **本轮正文核验范围**：章节标题与页码以英文第7版为基准；具体段落定位使用同版授权西班牙语译本辅助核对。当前未取得英文原版全书正文，因此不宣称完成英文原文逐页核验。
 - **来源归属规则**：原著明确论述与本Skill的蒸馏者操作化已分开标注；本卡步骤和应用案例不得反向归为Leahey原文流程。
 - **原蒸馏来源记录**：此前记录为《心理学史》SY.md；本轮未独立回读该源文件，故不以其内部章节编号作为原著定位。
