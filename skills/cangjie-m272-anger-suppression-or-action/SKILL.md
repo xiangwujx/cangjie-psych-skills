@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-four-pairs-emotion-grading, cangjie-m272-rational-
 
 # 别急着"管理情绪"，先看愤怒在说什么
 
-## R — 原著理论与外部批评分层（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论与外部批评分层（章节级转述；页码待核）
 
 原著 **Chapter 3: Theory** 讨论健康与不健康负性情绪的区分，**Chapter 4: The Therapy Process** 介绍认知、情绪和行为改变方法。REBT关注的是情绪反应是否由僵化要求、灾难化或整体贬低等信念维持；它不能被简化为“愤怒都是不健康的”，也不要求个体压抑对不公的判断或放弃合理行动。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m272-four-pairs-emotion-grading, cangjie-m272-rational-
 
 ---
 
-## A1 — 迁移示例（外部批判视角，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 迁移示例（外部批判视角，非原著案例）
 
 ### 示例：员工被要求“先管理好情绪”
 - **问题**：员工对不公正安排表达愤怒，管理者只要求其冷静。
