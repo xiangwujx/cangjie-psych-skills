@@ -63,6 +63,7 @@ related_skills: [cangjie-m278-predictability-controllability-separation, cangjie
 - 与 `cangjie-m278-predictability-controllability-separation` 的区别：本卡聚焦“状态与特质区分：防止抑郁状态污染人格测评”的具体方法边界；相邻卡处理其前后相连的另一理论环节。
 - 与 `cangjie-m278-safety-signal-anxiety` 的区别：本卡不替代相邻卡的测量或实验设计；需要时两卡串联调用。
 - 与 `cangjie-m278-developmental-mastery-synchrony` 的区别：本卡输出的是本主题的判断；相邻卡用于检查相邻条件或外推风险。
+- 与跨书M277 `trait-state-role-context` 的区别：本卡聚焦重大生活事件／抑郁状态对人格测评的污染；M277进一步区分稳定特质、短时状态与社会角色。先用本卡判定状态污染风险，再按需要用M277作完整构念拆分；不得将本卡当作人格测量总框架。
 
 ## E — 可执行步骤 (Execution)
 
