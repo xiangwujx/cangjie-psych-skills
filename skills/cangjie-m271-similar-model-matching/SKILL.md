@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-mastery-first
 
 # 榜样要"像自己"，否则反而打击人
 
-## R — 原著理论依据（转述；正文页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（转述；正文页码待核）
 
 原著 **Chapter 3: Sources of Self-Efficacy** 讨论替代经验（vicarious experience）：观察他人完成任务，可以为观察者提供有关自身可能性的间接信息。榜样的相似性、观察者对榜样能力和情境的判断，以及榜样成功的可解释性，都会影响这种信息的作用。
 
@@ -34,7 +36,9 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-mastery-first
 
 ---
 
-## A1 — 榜样匹配示例（非原著案例，正文待核）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 榜样匹配示例（非原著案例，正文待核）
 
 ### 示例：新手观察同伴完成一项技能
 - **问题**：展示顶尖专家的示范，学习者仍觉得自己无法做到。
