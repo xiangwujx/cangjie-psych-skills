@@ -5,7 +5,7 @@ description: |
 source_book: "Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage (Leipzig: S. Hirzel, 1929; Erstauflage 1927); 中文书名：《理解人性》"
 source_chapter: Einleitung
 tags: [adlerian, observation, evidence, hypothesis, critical-thinking]
-related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-whole-pattern-synthesis, cangjie-m274-social-context-reading]
+related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-whole-pattern-synthesis, cangjie-m274-social-context-reading, cangjie-m274-inferiority-compensation-path, cangjie-m274-family-constellation-context, cangjie-m274-emotion-as-directed-action, cangjie-m274-early-memory-context, cangjie-m274-play-attention-development]
 ---
 
 # 从观察到假设：防止把解释误当事实
@@ -89,6 +89,13 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-who
 - composes-with: cangjie-m274-goal-directed-behavior-inference
 - composes-with: cangjie-m274-whole-pattern-synthesis
 - composes-with: cangjie-m274-social-context-reading
+- audits: cangjie-m274-goal-directed-behavior-inference
+- audits: cangjie-m274-social-context-reading
+- audits: cangjie-m274-inferiority-compensation-path
+- audits: cangjie-m274-family-constellation-context
+- audits: cangjie-m274-emotion-as-directed-action
+- audits: cangjie-m274-early-memory-context
+- audits: cangjie-m274-play-attention-development
 
 ## 审计信息
 - **三重验证**：V1 ✓（Einleitung；德文第三版1929，初版1927）／V2 ✓（教育记录、关系复盘、自我观察）／V3 ✓（判断必须可修订，证据不足时明确保留未知）
