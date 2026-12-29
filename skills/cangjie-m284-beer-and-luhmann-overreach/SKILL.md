@@ -10,7 +10,9 @@ related_skills: [cangjie-m284-coupling-higher-order, cangjie-m284-criteria-and-s
 
 # 社会自创生争论：区分序言主张、作者搁置与后续理论扩展
 
-## R — 原著与外部来源 (Reading)
+## R — 原文 (Reading)
+
+### 原著与外部来源
 
 1980年汇编中的社会自创生相关内容至少有四个不同来源，必须分开：
 
@@ -42,7 +44,9 @@ related_skills: [cangjie-m284-coupling-higher-order, cangjie-m284-criteria-and-s
 - 这是严格的本体论主张、结构类比，还是启发式隐喻？
 - 是否将不同空间或不同层级的过程混合成一个系统？
 
-## A1 — 原著与外部理论对照 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著与外部理论对照
 
 ### 案例：Beer对社会制度的扩展（1980, Preface）
 
@@ -157,4 +161,4 @@ related_skills: [cangjie-m284-coupling-higher-order, cangjie-m284-criteria-and-s
 - **方法归属**：五步来源和概念迁移审查为蒸馏者工具。
 - **纠错说明**：删除未经证实的“Maturana 2002只适用于分子域”断言；删除“Mingers认为社会自创生只能作隐喻”的过度概括；将Luhmann明确标为后续理论扩展。
 - **证据边界**：Beer序言与作者正文均已核对1980年英文全文；Mingers文献按各自论文摘要与可检索文本标注，未将其争论压缩成单一立场。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
