@@ -5,7 +5,7 @@ description: |
 source_book: External theoretical supplement: Ezequiel A. Di Paolo (2005), *Autopoiesis, Adaptivity, Teleology, Agency*, *Phenomenology and the Cognitive Sciences*, 4(4), 429–452, DOI 10.1007/s11097-005-9002-y. Related background: Maturana & Varela, *El árbol del conocimiento* (1984).
 source_chapter: Not a chapter in the 1984 original; external critique and elaboration of autopoiesis and enaction.
 tags: [adaptivity, autopoiesis, sense-making, agency, enactivism, external-theory]
-related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-autopoiesis-overreach, cangjie-m283-natural-drift, cangjie-m283-five-step-maturana-loop]
+related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-autopoiesis-overreach, cangjie-m283-natural-drift, cangjie-m283-five-step-maturana-loop, cangjie-m283-ai-autonomy-ruler]
 ---
 
 # 适应性补充：自创生、稳健性与意义生成的区分
@@ -143,7 +143,8 @@ Di Paolo的适应性概念不是Maturana与Varela 1984年原著提出的术语�
 
 - complements: `cangjie-m283-autopoiesis-judge` （目标卡补充本卡未覆盖的分析维度）
 - contrasts-with: cangjie-m283-autopoiesis-overreach
-- related-to: cangjie-m283-natural-drift
+- contrasts-with: cangjie-m283-ai-autonomy-ruler
+- contrasts-with: cangjie-m283-natural-drift
 - composes-with: cangjie-m283-five-step-maturana-loop
 
 ## 审计信息
