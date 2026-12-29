@@ -110,6 +110,8 @@ P3 是本书最锋利处：自我结构由评价性互动形成，其中大量�
 
 - part-of: `cangjie-m207-threat-lowering-five-steps`（对应步骤 5 还评价权）
 - composes-with: `cangjie-m207-internal-reference-check`（先还参照系，再还判断）
+- composes-with: `cangjie-m207-incongruence-crack-map`（先识别内外评价冲突，再恢复内部评价依据）
+- related-to: `cangjie-m207-relationship-sufficiency-boundary`（评价权回归需要足够安全的关系条件）
 
 ## 审计信息
 
