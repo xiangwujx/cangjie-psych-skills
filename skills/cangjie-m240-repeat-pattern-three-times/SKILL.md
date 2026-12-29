@@ -58,23 +58,25 @@ related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-low-intensit
 
 ### 用户会在什么情境下需要此 skill？
 
-1. 孩子反复玩同一情节或画同一内容。
-2. 自己在关系里反复遇到同一种结局。
-3. 同事反复在同一环节出错。
-4. 用户在产品的同一步反复流失。
-5. 家庭里同一场争吵反复上演。
+1. 某类工作错误在相似条件下反复出现。
+2. 家庭或团队中同一类事件多次发生，需要整理事实。
+3. 产品或服务流程中出现重复的用户行为。
+4. 自己发现某种应对方式反复带来相似结果。
+5. 需要避免只挑选支持自己判断的案例。
 
 ### 语言信号（出现这些就应激活）
 
-- 「他老是这样」「怎么每次都这样收场」「她总找同一类人」「这个用户每次都在同一步流失」
-- 「又来了」
-- 英文：repetition as pattern
+- “这个问题又出现了”
+- “为什么总在同一环节出错”
+- “每次发生前有什么共同条件”
+- “有没有不符合这个规律的例子”
+- 英文：repeated event review / pattern observation
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m240-play-setting-discipline` 的区别：那张建场，本 skill 记内容。
-- 与 `cangjie-m240-low-intensity-interpretation` 的区别：那张给解释句，本 skill 给解释的前提。
-- 与 `cangjie-m240-symbol-channel-check` 的区别：那张查通道是否通，本 skill 查内容在重复什么。
+- 与 `cangjie-m240-play-setting-discipline` 的区别：那张改善观察条件，本卡整理事件材料。
+- 与 `cangjie-m240-low-intensity-interpretation` 的区别：那张用于倾听，本卡不推断动机，只记录重复现象。
+- 与 `cangjie-m240-interpretation-validity-guard` 的区别：那张审查解释结论，本卡提供可核对的观察基础。
 
 ---
 
