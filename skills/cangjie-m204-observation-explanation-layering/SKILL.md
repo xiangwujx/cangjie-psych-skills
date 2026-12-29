@@ -109,7 +109,7 @@ related_skills: [cangjie-m204-five-step-disconfirmation-audit, cangjie-m204-rein
 
 ## 相关 skills
 
-- audited-by: `cangjie-m204-reinterpretation-proselytizing-loop`（审计「以行为代确信」）
+- audits: `cangjie-m204-reinterpretation-proselytizing-loop`（本卡审查宣教回路中的行为指标能否支持确信推断，并防止贬低化解读）
 - composes-with: `cangjie-m204-five-step-disconfirmation-audit`（分层是取证的前置约束）
 - composes-with: `cangjie-m204-conditional-claim-crucial-case`（通则层的表述规范）
 - contrasts-with: `cangjie-m204-five-condition-disconfirmation-check`（证据分层 vs 条件预测）
