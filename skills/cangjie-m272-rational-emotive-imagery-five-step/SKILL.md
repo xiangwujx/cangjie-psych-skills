@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-three-channels-cbt, cangjie-m272-four-pairs-emotio
 
 # 只在纸上改信念，情绪不会动
 
-## R — 原著技术与外部来源分层（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著技术与外部来源分层（章节级转述；页码待核）
 
 原著 **Chapter 4: The Therapy Process: Primary Change Mechanisms** 讨论情绪/体验技术。理性情绪意象（rational-emotive imagery, REI）是REBT相关的情绪技术，要求个体在想象困难情境时识别并改变维持不健康情绪的信念，同时练习形成较健康的情绪反应。
 
@@ -34,7 +36,9 @@ Maultsby在1971年发表了理性情绪意象论文；Maultsby与Ellis于1974年
 
 ---
 
-## A1 — 练习示例（操作化方案，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 练习示例（操作化方案，非原著案例）
 
 ### 示例：面对公开表达的紧张
 - **准备**：明确安全、可控的想象情境和练习目标。
