@@ -2,23 +2,25 @@
 name: cangjie-m238-regression-normalization
 description: |
   当一个人（或团队、项目）在一段进步之后退回原点，并因此判定"我失败了／我不行／前功尽弃"时使用：先用三问把回退去病理化——①这是节律还是崩盘（是否进两步退一步）②退的是哪一层（安全域回退与成长域回退性质不同）③退回去是在恢复什么（身体、关系、秩序）；再区分"必要的回退"与"危险的回退"（后者伴随功能持续下降、自我攻击、关系破裂），前者照常推进，后者需要支援。语言信号：「又回到原点了」「坚持了一个月白搭了」「我怎么总是这样」「减肥／学习／早睡又失败了」。适用于习惯养成、康复与戒断、项目复盘、带教与家长沟通、自我评价；不适用于把一切功能退化都当"正常波动"（危险回退须识别），也不能用"节律"掩盖需要外部干预的问题。英文触发：regression is normal / two steps forward one step back。
-source_book: 《自我超越》 斯科特·巴里·考夫曼
-source_chapter: 第二章 2.1；第五章 E2；第十章 10.1 模型七
+source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
+source_chapter: "Author’s official excerpt “The Sailboat Metaphor” (quotes Maslow on growth as a continuing process); Maslow (1943), “A Theory of Human Motivation”, as external primary context.
 tags: [habits, setback, resilience, coaching, assessment]
 related_skills: [cangjie-m238-hull-leak-inspection, cangjie-m238-sail-three-check, cangjie-m238-integration-over-attainment]
 ---
+
+> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
 
 # 回退不是失败，是不能病理化的节律
 
 ## R — 原文 (Reading)
 
-> 人的成熟是持续过程，成长 "**not a sudden, saltatory phenomenon**"，常是**进两步退一步**。（第二章 2.1，作者官网逐字引马斯洛，A 级）
+> 人的成熟是持续过程，成长 "**not a sudden, saltatory phenomenon**"，常是**进两步退一步**。（作者官网“帆船隐喻”节选，逐字引马斯洛；A 级网页来源）
 >
-> 各需要相互依存、同时被体验，**回退不必然是病理**（BPS 书评与《经理人》引文互证，B 级；第五章 E2）。
+> 各需要相互依存、同时被体验，**回退不必然是病理**（BPS 书评与《经理人》引文互证，B 级；需要回到原著与马斯洛原文进一步核页）。
 >
-> 退到基本需要"对有机体的完整性是绝对必要的"（B 级引马斯洛；第十章 10.1 模型七）。
+> 退到基本需要"对有机体的完整性是绝对必要的"（B 级引马斯洛；原著章号和页码待核）。
 
-— 第二章 2.1；第五章 E2；第十章
+— Author’s official “The Sailboat Metaphor” excerpt; Maslow (1943); BPS review
 
 ---
 
@@ -48,16 +50,16 @@ related_skills: [cangjie-m238-hull-leak-inspection, cangjie-m238-sail-three-chec
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：成长非跃迁（第二章 2.1）
+### 案例 1：成长非跃迁（作者官网“帆船隐喻”节选）
 - **问题**：大众以为成长是逐级解锁。
 - **方法论的使用**：引马斯洛"非突然跃迁"。
 - **结论**：回退属常态。
 - **结果**：破除闯关式自我评价。
 
-### 案例 2：回退的必要性（第十章 10.1 模型七）
+### 案例 2：回退与基本需要（帆船隐喻的安全需要框架；具体应用为分析者提炼）
 - **问题**：退回基本需要是否退步。
 - **方法论的使用**：区分层次性质。
-- **结论**：对有机体完整性是必要的。
+- **结论**：基本需要受挫时，人会把更多能量用于恢复稳定；“回退是必要的”是应用性概括，不能推广成所有回退都健康。
 - **结果**：把回退写进路线图而非失败清单。
 
 ---
@@ -99,7 +101,7 @@ related_skills: [cangjie-m238-hull-leak-inspection, cangjie-m238-sail-three-chec
 5. **改叙述**：把"我总是"改成"这次因为……"。
    - 完成标准：一句重写。
 6. **定下一步**：可恢复波动则调整标准与节奏；持续恶化则列出所需支持（人、机构、资源）。
-   - 判停条件：出现自伤念头、即时安全风险或显著持续功能恶化 → 立即转专业支持，停止本流程；发现回退因制度性压力（工时、贫困）→ 议题从"我"转到"条件"。
+   - 判停条件：出现自伤念头、即时安全风险或显著持续功能恶化 → 立即寻求适当的专业支持或紧急帮助，停止本流程；若功能持续显著下降，也应及时寻求支持，不设固定“两周”诊断门槛。发现回退因制度性压力（工时、贫困）→ 议题从"我"转到"条件"。
 
 ---
 
