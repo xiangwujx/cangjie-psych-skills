@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-three-kinds-of-musts, cangjie-m272-three-disputati
 
 # 团队也会有一条"必须"在后台运行
 
-## R — 蒸馏者的群体情境扩展
+## R — 原文 (Reading)
+
+**本节来源说明：** 蒸馏者的群体情境扩展
 
 原著 **Chapter 3: Theory** 与 **Chapter 4: The Therapy Process** 主要讨论个体信念及其治疗改变。将REBT中的绝对化要求分析用于团队或组织，是本卡的应用扩展；不能把团队当成一个拥有单一心理状态的“集体患者”，也不能仅凭管理者总结就断言所有成员共享同一信念。
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m272-three-kinds-of-musts, cangjie-m272-three-disputati
 
 ---
 
-## A1 — 组织情境示例（自建扩展，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 组织情境示例（自建扩展，非原著案例）
 
 ### 示例：团队形成“必须零投诉”的文化
 - **观察**：团队把投诉数字作为唯一绩效指标，成员因此不愿上报问题。
