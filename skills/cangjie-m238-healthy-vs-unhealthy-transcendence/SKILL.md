@@ -49,6 +49,16 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-love-vs-belongi
 
 ---
 
+## 外部研究旁证：统一感与自我消融需要区分
+
+Kaufman在2018年发表的实证研究（*Self-Actualizing People in the 21st Century*, DOI: 10.1177/0022167818809187）以522名Amazon Mechanical Turk参与者完成的在线问卷，检验其30题Characteristics of Self-Actualization Scale（CSAS）与人格、幸福感及自我超越体验的关系。研究使用Yaden当时正在开发的Self-Transcendent Experience Scale，分别测量self-loss与unity两个维度。自我实现特征与unity显著相关（r = .62, p < .001），与self-loss几乎无相关（r = .001, p = .98）；剔除CSAS中与STE量表概念重叠的三个高峰体验题项后，unity相关仍为r = .56（p < .001）。
+
+**对本Skill的意义**：这项研究为“与更大整体产生联结”与“自我感消失”不能混为一谈提供了经验旁证；它与Maslow关于保持强健身份同时超越自我的论述相呼应。它并未直接测量健康／不健康超越，也不能验证本Skill的四分水岭。
+
+**研究限制**：样本来自MTurk，属于横断面自陈问卷；不能据此推断因果、临床状态或跨文化普遍性。Kaufman本人在论文Future Directions中明确要求用更大样本、纵向研究和更多元文化重复验证，并进一步检验量表结构与可靠性。该论文是本书作者的先行研究，不应误称为已确认的《Transcend》Chapter 7原著案例或章节引文。
+
+— Kaufman (2018), pp. 1–23; external primary research, not a verified in-book case.
+
 ## A1 — 书中的应用 (Past Application)
 
 ### 概念应用示例：涌现命题的实践含义（作者官网节选；蒸馏者解释）
