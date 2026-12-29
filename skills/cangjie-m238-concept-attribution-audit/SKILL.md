@@ -14,11 +14,11 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 ## R — 原文 (Reading)
 
-> **安静自我（quiet ego）**：知识库列为核心概念并写"爱是最小剂量的自我消融练习"，未标来源。核查结果：该概念由 **Jack J. Bauer 与 Heidi A. Wayment 于2008年作为概念线索提出**，用于连接超越自我利益的相关人格特征；四特征及Quiet Ego Scale的操作化来自 **Wayment、Bauer与Sylaska（2015）**，包括超脱觉察、包容性认同、观点采择与成长心态。考夫曼若在书中引用，属**转介**而非原创。（第三章 3.2 第 1 条）
+> **安静自我（quiet ego）**：知识库列为核心概念并写"爱是最小剂量的自我消融练习"，未标来源。核查结果：该概念由 **Jack J. Bauer 与 Heidi A. Wayment 于2008年作为概念线索提出**，用于连接超越自我利益的相关人格特征；四特征及Quiet Ego Scale的操作化来自 **Wayment、Bauer与Sylaska（2015）**，包括超脱觉察、包容性认同、观点采择与成长心态。考夫曼若在书中引用，属**转介**而非原创。（Chapter 5 “Love”；Bauer & Wayment, 2008；Wayment et al., 2015）
 >
 > **心理熵（psychological entropy）**：旧审计称本书未出现该术语，判断错误。英文原著第1章“Safety”设有明确小节“Psychological Entropy”。理论来源应追溯至 Hirsh, Mar & Peterson（2012），其论文提出 Entropy Model of Uncertainty（EMU）并定义 psychological entropy；Kaufman 在本书中转介、概述和应用该框架，不能归为概念原创者，也不能标为“未出现”。（Chapter 1 “Safety”；Hirsh, Mar & Peterson, 2012）
 >
-> 知识库写"首次系统整理并公开发表马斯洛晚年未竟的超越理论……文献学奠基性"——**这个定位过强**。马斯洛的超越思想已于1969年在《Journal of Transpersonal Psychology》公开发表（“Various Meanings of Transcendence”及“Theory Z”），并收入1971年 *The Farther Reaches of Human Nature*；考夫曼的贡献应写为**普及、重构与整合**，材料归马斯洛，重构归考夫曼。（第二章 2.2；第八章 8.3）
+> 知识库写"首次系统整理并公开发表马斯洛晚年未竟的超越理论……文献学奠基性"——**这个定位过强**。马斯洛的超越思想已于1969年在《Journal of Transpersonal Psychology》公开发表（“Various Meanings of Transcendence”及“Theory Z”），并收入1971年 *The Farther Reaches of Human Nature*；考夫曼的贡献应写为**普及、重构与整合**，材料归马斯洛，重构归考夫曼。（Introduction；Chapter 8 “Theory Z”；Maslow, 1969, 1971）
 
 — Chapter 1 “Safety”；Chapter 5 “Love”；Introduction；Chapter 8 “Theory Z”；Hirsh, Mar & Peterson (2012)
 
@@ -48,7 +48,7 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：安静自我的归属（第三章 3.2 第 1 条）
+### 案例 1：安静自我的归属（Chapter 5 “Love”）
 - **问题**：它是否本书原创。
 - **方法论的使用**：查到2008年概念提出者，并将四特征的2015年量表操作化分开归属。
 - **结论**：属转介。
@@ -121,7 +121,7 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 ### 作者的盲点 / 时代局限
 
 - 本书自身即是"二手重构"，其归属梳理本应由文献学承担，而非由一本大众书完成。
-- 简中／繁中译本术语差异（"全人"/"完人"）会导致二次误引（第七章版本条件）。
+- 简中／繁中译本术语差异（"全人"/"完人"）会导致二次误引（英文原版 *Transcend* 与2023年简中译本的版本条件）。
 - 本 skill 的四档标签属分析者整理，作者未提出该框架。
 
 ### 容易混淆的邻近方法论
@@ -140,6 +140,6 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三章 3.2 三条归属纠偏原文；第二章 2.2 定位过强与日记待核；第八章 8.3 三处过度断言；第九章 9.2 附录归属；第七章版本条件；第三章 3.1 帆船为原创隐喻 A 级）／V2 ✓（可外推至二手材料核查、讲义写作、知识库编目、大师话术鉴别）／V3 ✓（「材料归谁、重构归谁要分开写」，与"引用即归属"的抄录习惯相反）
+- **三重验证**：V1 ✓（Chapter 1 “Safety”；Chapter 5 “Love”；Introduction；Chapter 8 “Theory Z”；Appendix I–II；相关外部来源另列）／V2 ✓（可外推至二手材料核查、讲义写作、知识库编目、大师话术鉴别）／V3 ✓（「材料归谁、重构归谁要分开写」，与"引用即归属"的抄录习惯相反）
 - **来源文件**：斯科特·巴里·考夫曼《自我超越》.md（解析稿，非全文；页码待核）
 - **蒸馏时间**：2026-12-23
