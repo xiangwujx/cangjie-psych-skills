@@ -3773,3 +3773,22 @@ https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-th
 7. healthy-vs-unhealthy-transcendence：健康超越是涌现现象有直接节选支持；不健康超越的作者本人补充例证来自Mindscape访谈；四分水岭仍为分析者启发式，不是临床工具。
 
 本轮未发现上述Skill需要因帆船核心命题而作实质性内容撤销；继续保留各卡对自拟步骤、观察框架与临床边界的标识。具体书中案例和研究细节仍须独立核验，不能以作者节选代替整章。
+
+
+### M238金字塔图像史与Maslow原始理论边界核验（2026-12-29）
+
+本轮取得Bridgman、Cummings与Ballard（2019）论文的可读公开副本、McDermid原始期刊书目记录，以及论文作者John Ballard对档案检索范围的公开说明。
+
+1. **Davis（1957）**：Bridgman等论文Figure 1将Keith Davis, Human Relations in Business（1957）第41页的图称为早期呈现。它是阶梯式直角三角形，并非今日常见的等边金字塔。图中使用“self-realization”等标签，不能误写成Maslow本人原始术语完全照搬。
+2. **McDermid（1960）**：Bridgman等论文指出，今日熟悉的金字塔式图形可追溯到Charles D. McDermid在Business Horizons发表的“How Money Motivates Men”，Vol. 3, Issue 4, pp. 93–100；论文摘要与正文说明其第94页将Maslow理论安排为金字塔，并把图形用于管理者设计薪酬与激励。ScienceDirect书目页独立确认期刊、卷期、页码及DOI 10.1016/S0007-6813(60)80034-1。
+3. **档案检索边界**：Bridgman等作者报告，他们在Maslow已发表作品及档案材料中没有找到Maslow本人绘制金字塔的证据。准确表述应是“作者在其检索范围内未发现Maslow绘制该图的证据”，而不是逻辑上绝对证明所有私人材料中都不可能存在任何图形。
+4. **Maslow原始需要理论**：Maslow 1943年原文的同时满足／部分满足论述，在Bridgman等论文中被引用并核对：多数正常人会同时部分满足、部分未满足各项基本需要；行为通常由多项基本需要共同决定。此处支持“金字塔图像容易制造刚性逐级解锁的误读”，但不意味着Maslow否认需要之间存在相对优先性。
+
+来源：
+- Bridgman, T., Cummings, S., & Ballard, J. (2019). “Who Built Maslow’s Pyramid? A History of the Creation of Management Studies’ Most Famous Symbol and Its Implications for Management Education.” Academy of Management Learning & Education, 18(1), 81–98. DOI: 10.5465/amle.2017.0351. https://pdfs.semanticscholar.org/d977/63e81597777531795dd1b596d3f1824ff459.pdf
+- McDermid, C. D. (1960). “How Money Motivates Men.” Business Horizons, 3(4), 93–100. DOI: 10.1016/S0007-6813(60)80034-1. https://www.sciencedirect.com/science/article/abs/pii/S0007681360800341
+- John Ballard作者说明及参考文献：https://www.johnballardphd.com/blog/archives/08-2020
+
+卡片判断：pyramid-provenance-check当前将Davis（1957）与McDermid（1960）标为“研究者追溯到的最早可核版本”，并保留“不是绝对无争议的全球第一”这一边界；metaphor-as-stance将图像作为教学装置的三问框架标为分析者提炼。两张卡在本轮外部史料核对中未发现需要撤销的核心结论。应持续区分：Maslow的需要理论、后来的图像化表达、Kaufman的帆船重构，以及Skill自行提出的图像审查方法。
+
+**本轮完成范围**：补强金字塔图像史的原始文献和作者档案检索证据；不重复结构与关联网络检查。M238仍未完成全部原著案例和逐页证据核验，不启动M239。
