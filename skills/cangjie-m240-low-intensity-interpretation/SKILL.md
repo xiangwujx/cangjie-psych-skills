@@ -1,7 +1,8 @@
 ---
 name: cangjie-m240-low-intensity-interpretation
 description: |
-  当日常沟通中容易把自己的猜测强加给对方时使用。先描述事实，询问对方是否愿意谈，再用开放问题了解其自述；只反映对方明确表达的感受，并允许其纠正或拒绝。不得推断无意识、创伤、依恋类型或深层动机，也不得把此卡当作儿童精神分析技术。适用于亲子、师生、同事和亲密关系中的一般倾听；涉及临床问题或安全风险时寻求合格专业支持。英文触发：low-intensity interpretation.
+  当日常沟通中容易把自己的猜测强加给对方时使用。先描述事实，询问对方是否愿意谈，再用开放问题了解其自述；只反映对方明确表达的感受，并允许其纠正或拒绝。不得推断无意识、创伤、依恋类型或深层动机，也不得把此卡当作儿童精神分析技术。适用于亲子、师生、同事和亲密关系中的一般倾听；涉及临床问题或安全风险时寻求合格专业支持。语言信号：「先不要过度解释」「是否需要降低解释强度」「材料不足时怎么说」；英文触发：low-intensity interpretation.
+source_book: 《儿童精神分析》 梅兰妮·克莱因
 source_chapter: Chapter II, pp.46–59（及时、深入解释与焦虑逐步释放）；Chapter II, pp.60–61（解释语言须符合儿童具体思维方式）
 tags: [interpretation, communication, children, feedback, timing]
 related_skills: [cangjie-m240-repeat-pattern-three-times, cangjie-m240-interpretation-validity-guard, cangjie-m240-harsh-inner-judge-trace]
