@@ -2,7 +2,7 @@
 name: cangjie-m237-script-specific-mapping
 description: |
   当你要把一套在英语（或其他拼音文字）里有效的教法、评估或课程，搬到中文或其他文字系统时使用：先重设"什么算解码"——拼音文字可测假词命名与字母—音素对应，汉字则要拆成部件意识、整字识别、声旁与形旁的线索可靠性、语音与语义判断、书写；把映射单位、规则透明度、视觉复杂度与教学负荷逐项对照，再决定哪些环节可移植、哪些必须重做。语言信号：「国外那套自然拼读搬过来就行」「中文不也是拼读吗」「同样的测验比一比就行」「别人用这个课效果很好」。适用于引进课程与教材、跨语言比较研究、双语与对外汉语教学、评估工具迁移；不适用于把汉字当"纯表意文字"也没必要（汉字同时关联语素、音节与视觉部件），也不能因为文字不同就否定共同网络的存在。英文触发：script-specific mapping。
-source_book: 《脑与阅读》 斯坦尼斯拉斯·迪昂
+source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
 source_chapter: 第 3.3 节（拼音文字×中文）；第 7.7 节
 tags: [chinese, reading, transfer, assessment, design]
 related_skills: [cangjie-m237-decoding-vs-comprehension-split, cangjie-m237-letter-name-trap, cangjie-m237-decode-meaning-loop]
