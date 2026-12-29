@@ -10,7 +10,9 @@ related_skills: [cangjie-m235-agentic-state-audit, cangjie-m235-exit-channel-des
 
 # 「我只是在执行」五问
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Milgram在序言中将服从的核心描述为：个体把自己看作执行他人意志的工具，并因此不再把自己视为行动的责任来源（序言，pp.xii–xiii）。
 >
@@ -41,7 +43,9 @@ related_skills: [cangjie-m235-agentic-state-audit, cangjie-m235-exit-channel-des
 
 ---
 
-## A1 — 原著依据与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著依据与应用定位 (Source & Application)
 
 ### 原著现象：价值判断与行动脱节
 - **文本位置**：第1章，pp.5–8。
@@ -100,7 +104,7 @@ related_skills: [cangjie-m235-agentic-state-audit, cangjie-m235-exit-channel-des
 
 形成一份服从自查记录：命令、权威条件、责任体验、binding factors、strain信号、不服从阶段和安全行动；不输出代理状态分数。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 把它当作自我审判或给他人定罪的量表。
@@ -118,6 +122,13 @@ related_skills: [cangjie-m235-agentic-state-audit, cangjie-m235-exit-channel-des
 - structure-explain-not-excuse用于区分机制解释与规范归责；本卡不替代正式问责。
 
 ---
+
+
+## 相关 skills
+
+- composes-with: `cangjie-m235-agentic-state-audit`（将个人“只是执行”叙述放回权威系统模型中核查。）
+- composes-with: `cangjie-m235-exit-channel-design`（识别退出成本后，转入组织层面的停止与升级通道设计。）
+- composes-with: `cangjie-m235-distance-restore`（将后果距离作为个人责任感受与行动选择的情境条件。）
 
 ## 审计信息
 
