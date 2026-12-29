@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-predictability-controllability-separation, cangjie
 
 【转述·推断】Mel案例显示，抑郁状态会影响测验表现；测验结果可能反映当下无能感、兴趣下降和退缩，而不代表稳定人格。
 
-— 原著锚点：Chapter 5 开篇 Mel 职业测验案例；Nancy 案例回指Chapter 1。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：Chapter 5 开篇 Mel 职业测验案例；Nancy 案例回指Chapter 1；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m278-predictability-controllability-separation, cangjie
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 5 开篇 Mel 职业测验案例；Nancy 案例回指Chapter 1。；正文转述已对照1975年英文全文转录）／V2 ✓（用于招聘、晋升、教育评估和自我测评时，记录测量时点的重大事件、睡眠、情绪和功能状态；必要时在状态稳定后复测。）／V3 ✓（反直觉判据：状态—特质区分不代表所有不良结果都只是暂时状态。需要结合长期记录和多来源证据；严重抑郁症状应交由专业人员评估。）。
+- **三重验证**：V1 ✓（Chapter 5 开篇 Mel 职业测验案例；Nancy 案例回指Chapter 1；正文转述已对照1975年英文全文转录）／V2 ✓（用于招聘、晋升、教育评估和自我测评时，记录测量时点的重大事件、睡眠、情绪和功能状态；必要时在状态稳定后复测。）／V3 ✓（反直觉判据：状态—特质区分不代表所有不良结果都只是暂时状态。需要结合长期记录和多来源证据；严重抑郁症状应交由专业人员评估。）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
