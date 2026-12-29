@@ -94,6 +94,8 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 ## E — 可执行步骤 (Execution)
 
+> 以下步骤是本Skill对原著思想的操作化整理，属于蒸馏者设计的执行流程；除非另有明确原著引文，不应表述为Kaufman规定的标准程序、量表或固定剂量。
+
 1. **列清单**：待核的概念与断言（一次 3–5 个）。
    - 完成标准：一份清单。
 2. **查最早命名与定义**：名字来源、定义来源。
