@@ -144,5 +144,5 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-hull-leak-inspect
 - **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020。
 - **原著依据**：作者官网“The Sailboat Metaphor”节选直接表述“关键不在到达哪一层，而在内部的和谐整合”；原著结构同时包含安全需要与成长需要。
 - **方法归属**：把评估从“达标／排名”改为“内部关系与协作状态”是本Skill的应用性提炼；“协作图”不是作者给出的标准化测量工具。
-- **执行边界**：6±2数量不再作为限制；分块数量应按评估对象调整。合规、安全与硬性权利底线不能被“整合”讨论取代。
+- **执行边界**：分块数量应按评估对象调整。合规、安全与硬性权利底线不能被“整合”讨论取代。
 - **证据限制**：英文原著全文尚未取得逐页核验；作者官网节选可支持核心整合命题，具体案例页码待核。
