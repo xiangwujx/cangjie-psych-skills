@@ -3,7 +3,7 @@ name: cangjie-m235-agentic-state-audit
 description: |
   当有人说“我只是按流程办”“上面让我这么做的”，而行为后果落在别人身上时使用：分层检查权威服从的背景条件、四项即时先行条件（感知到合法权威、进入权威系统、命令与权威功能相协调、正当化意识形态；自愿进入是本实验中强化承诺的重要方式），以及维持服从的binding factors。它们是分析线索，不是任一项缺失就自动免责或自动恢复责任的二元诊断。适用于组织授权链、官僚行为与责任转移分析；不适用于人格诊断或法律归责。英文触发：agentic state / antecedent conditions / binding factors.
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
-source_chapter: Chapters 10–12, pp.123–164; especially Chapter 11 “The Process of Obedience: Applying the Analysis to the Experiment,” pp.135–155
+source_chapter: Chapters 10–12, pp.123–164; especially Chapter 11 “The Process of Obedience: Applying the Analysis to the Experiment,” pp.135–152; Chapter 12 “Strain and Disobedience,” pp.153–164
 tags: [authority, responsibility, organization, compliance, audit]
 related_skills: [cangjie-m235-just-following-orders-check, cangjie-m235-structure-explain-not-excuse, cangjie-m235-exit-channel-design]
 ---
