@@ -60,23 +60,25 @@ related_skills: [cangjie-m240-repeat-pattern-three-times, cangjie-m240-interpret
 
 ### 用户会在什么情境下需要此 skill？
 
-1. 孩子发脾气后想跟他谈。
-2. 下属情绪低落又不说原因。
-3. 伴侣反复为小事爆发。
-4. 学生突然拒绝上学。
-5. 危机事件后第一句安慰。
+1. 对方表达困难，自己容易替对方解释。
+2. 亲子、师生或伴侣沟通中，谈话逐渐变成追问。
+3. 同事或下属只给出简短回答，自己想确认其真实想法。
+4. 对方拒绝谈论某件事，需要尊重其边界。
+5. 自己发现正在把猜测包装成问题要求对方承认。
 
 ### 语言信号（出现这些就应激活）
 
-- 「你就是怕被抛弃」「我早就看透你了」「你就是想引起注意」「说中了吧」
-- 「我跟他说了三次他就是不听」
-- 英文：low-intensity interpretation
+- “你就是害怕”
+- “我早就看透你了”
+- “你就是想引起注意”
+- “说中了吧”
+- 英文：open listening / non-leading question
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m240-repeat-pattern-three-times` 的区别：那张提供前提（模式），本 skill 提供表达。
-- 与 `cangjie-m240-interpretation-validity-guard` 的区别：那张查"变化能否证明说对"，本 skill 管怎么说。
-- 与 `cangjie-m240-harsh-inner-judge-trace` 的区别：那张处理严酷自责者，本 skill 是通用说话法。
+- 与 `cangjie-m240-repeat-pattern-three-times` 的区别：那张整理观察记录，本卡规范日常倾听。
+- 与 `cangjie-m240-interpretation-validity-guard` 的区别：那张审查解释证据，本卡避免在沟通中预设答案。
+- 与 `cangjie-m240-harsh-inner-judge-trace` 的区别：那张用于自我评价复盘，本卡用于双方沟通。
 
 ---
 
