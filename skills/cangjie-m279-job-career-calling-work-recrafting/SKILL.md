@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-love-relationships-strengths-attachment, cangjie-m
 
 【转述·推断】第十章区分job、career和calling，并提出通过调整任务，让个人标志性优势经常服务于工作目标和更大价值，可以把例行工作转化为使命体验。
 
-— 原著锚点：Chapter 10: Work and Personal Satisfaction；job/career/calling distinction；job recrafting。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：Chapter 10: Work and Personal Satisfaction；job/career/calling distinction；job recrafting。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
