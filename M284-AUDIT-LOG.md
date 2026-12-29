@@ -233,3 +233,10 @@ catalog.json登记26张Skill：
 
 - 本次完成：24/26张。
 - 文件已写回GitHub；Skill commit：c40b80bdbde92df79d2aea40feeeab68b02c41c8。
+
+
+
+25. three-misreadings-1980：重写三类误读纠偏卡。确认原著不存在“第VII章7.4”这一三误读清单，删除解析稿内部4.1、6.4、6.5等伪原著编号；将三类误读明确标注为蒸馏者跨文本归纳。分别回到Maturana 1970年单著Section VI pp.50、52–56，以及Maturana—Varela合著论文Chapter II pp.85–86。修正“无知识对象＝外部世界不存在”“无目的＝无方向或无组织”“语言不传递信息＝沟通无效”三种扩大推论，并要求纠偏后仍保留对原著有效批评的空间。
+
+- 本次完成：25/26张。
+- 文件已写回GitHub；Skill commit：e0da827ab1410cce9265fc8044d3b8159c88d218。
