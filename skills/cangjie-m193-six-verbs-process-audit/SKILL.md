@@ -5,7 +5,7 @@ description: |
 source_book: 《认知心理学》 乌尔里克·奈瑟
 source_chapter: 1.2 核心立论·立论一（六动词定义论）；4.2 六动词定义；第五部分 问题一（六动词审计）；4.1 第1章 应用启示
 tags: [cognitive-process, instructional-design, audit, transfer, six-verbs]
-related_skills: [cangjie-m193-chunk-anchor-recoding, cangjie-m193-reconstructive-memory-freeze, cangjie-m193-preattentive-conflict-hook, cangjie-m193-ecological-validity-audit]
+related_skills: [cangjie-m193-chunk-anchor-recoding, cangjie-m193-reconstructive-memory-freeze, cangjie-m193-preattentive-conflict-hook, cangjie-m193-ecological-validity-audit, cangjie-m193-schema-entry-diagnosis]
 ---
 
 # 六动词工序审计：拿到任何认知任务，先问「转换、缩减、阐述、存储、恢复、使用，哪一环缺席」
