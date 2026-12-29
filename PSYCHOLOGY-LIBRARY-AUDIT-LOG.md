@@ -4920,3 +4920,11 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 
 
 - 复核补正：\`hedgehog-fox-style-check\` 的R段除Chapter 3风格研究外，也引用Chapter 4对超预测者开放、分析与自我修正特征的补充说明；source_chapter与R段现统一标为Chapter 3、Chapter 4。原先纠正的是错误的Chapter 2归属，并非删除R段实际引用的Chapter 4。
+
+
+### M242严格验证定向修复（2026-12-29）
+
+- 检查run #1137完整错误清单后，确认M242本册还有3项真实验证错误：新命名的extremizing卡、selection-effect-audit、independent-then-aggregate缺少显式中文语言信号；现已补齐，不以英文触发词代替中文信号。
+- SKILL-INDEX存在旧slug残留，已清除并同步新slug；README与目录清单一并回归检查。
+- run #1137还暴露了M234、M235、M236、M240、M241等其他书目的既存结构／索引问题，以及全库大量日期标记警告；这些属于跨书全库问题，本轮不扩大整改范围。
+- 已提交上述M242定向修复，触发GitHub Actions run #1157（当前排队中）；等待该轮结果确认本册定向修复是否通过。
