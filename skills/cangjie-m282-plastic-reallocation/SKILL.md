@@ -130,7 +130,7 @@ Bedny等人2012年的研究比较先天失明、后天失明和视力正常成�
 ## 相关 skills
 
 - composes-with: cangjie-m282-adult-vs-infant-plasticity
-- uses-theory: cangjie-m282-interactive-specialization
+- uses-theory: cangjie-m282-interactive-specialization（以交互式特异化解释跨模态功能重组的条件和限制）
 - audited-by: cangjie-m282-cross-level-transfer
 - audited-by: cangjie-m282-evidence-level-discipline
 
