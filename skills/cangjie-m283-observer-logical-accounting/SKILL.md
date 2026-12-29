@@ -141,7 +141,7 @@ Maturana与Varela在西班牙语第I章提出“所说的一切都是某人所�
 - composes-with: cangjie-m283-generative-explanation
 - composes-with: cangjie-m283-certainty-suspension
 - related-to: cangjie-m283-languaging-recursive
-- audited-by: cangjie-m283-love-normative-gap
+- related-to: cangjie-m283-love-normative-gap
 
 ## 审计信息
 
