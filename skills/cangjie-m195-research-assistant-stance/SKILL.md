@@ -5,7 +5,7 @@ description: |
 source_book: 《个人构念心理学》 乔治·凯利
 source_chapter: 第 2 节·2.3 三个维度的总结；第 5 节·5.1 费曼学习法；第 7 节·7.1 本书建构的思维模型；第 7 节·7.2 跨场景思维模型⑤
 tags: [helping, collaboration, counseling-stance, authority, questions]
-related_skills: [cangjie-m195-fixed-role-experiment, cangjie-m195-repertory-grid-interview, cangjie-m195-dashboard-emotion-readout, cangjie-m195-cpc-decision-audit]
+related_skills: [cangjie-m195-fixed-role-experiment, cangjie-m195-repertory-grid-interview, cangjie-m195-dashboard-emotion-readout, cangjie-m195-cpc-decision-audit, cangjie-m195-bipolar-construct-audit]
 ---
 
 # 研究助理姿势：把「你应该」换成「你想验证什么」
