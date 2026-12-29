@@ -2,7 +2,7 @@
 name: cangjie-m234-teleology-backdraft-guard
 description: |
   当你把长时段历史、项目或个人发展写成“一步一步走到今天”时使用：检查是否把后来的结果倒写成早期阶段的存在目的；区分真实条件、当事人事先目标与事后赋予的意义。该程序是本Skill对Leahey历史观的批判性应用，不是作者自述的固定方法。适用于学科史、企业史、项目复盘和个人成长叙事；不适用于否认真实的条件积累或事先明确的目标。英文触发：teleological narrative / hindsight in history.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
 source_chapter: Preface to 7th edition, p.XIV; Chapter 1, “Understanding History” / “History of Science,” pp.23–26; applied critique of the book’s long-range narrative
 tags: [teleology, hindsight, narrative, history, writing]
 related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-anachronism-check, cangjie-m234-falsifiable-history-claim]
