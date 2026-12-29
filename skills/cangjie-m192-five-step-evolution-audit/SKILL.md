@@ -5,7 +5,7 @@ description: |
 source_book: 《道德的起源：一种进化论解释》 丹尼斯·L·克雷布斯
 source_chapter: 第5节 5.3「专属五步流程〔模型·重建〕」；第10节「极简现场提问模板」；第6节 6.1 五个底层框架
 tags: [evolutionary-psychology, functional-analysis, argument-audit, just-so-story, moral-origins]
-related_skills: [cangjie-m192-selfish-gene-splitter, cangjie-m192-function-over-content-definition, cangjie-m192-function-to-duty-boundary-audit, cangjie-m192-motive-audit-of-moral-talk]
+related_skills: [cangjie-m192-selfish-gene-splitter, cangjie-m192-function-over-content-definition, cangjie-m192-function-to-duty-boundary-audit, cangjie-m192-motive-audit-of-moral-talk, cangjie-m192-provisional-reason-dominance, cangjie-m192-situation-function-stage-reframe]
 ---
 
 # 进化解释五步审计：辨层次→定功能→找前体→判支配→查越界
