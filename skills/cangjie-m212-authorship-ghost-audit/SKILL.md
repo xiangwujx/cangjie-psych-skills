@@ -125,11 +125,10 @@ related_skills: [cangjie-m212-fable-truth-switch, cangjie-m212-rhizome-filter, c
 ---
 
 ## 相关 skills
-
-- contrasts-with: `cangjie-m211-three-layer-reading`（同作者三层 vs 跨作者归属）
 - contrasts-with: `cangjie-m212-fable-truth-switch`（谁说的 vs 用什么标准评）
 - composes-with: `cangjie-m212-rhizome-filter`（读别人的稿时也用得上筛子）
 - audited-by: `cangjie-m212-averages-guard`（"据调查显示"类转述同样需追问来源）
+- composes-with: `cangjie-m212-symbol-leap-audit`（作者归属与解释跳跃分开审查，避免把叙述声音直接当作论证）
 
 ## 审计信息
 
