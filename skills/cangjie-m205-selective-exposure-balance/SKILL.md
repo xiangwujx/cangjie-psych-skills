@@ -111,6 +111,7 @@ related_skills: [cangjie-m205-reduction-path-triage, cangjie-m205-five-step-diss
 - contrasts-with: `cangjie-m205-reduction-path-triage`（预防性回避 vs 冲突后削减出口）
 - composes-with: `cangjie-m205-five-step-dissonance-workup`（步骤 5「提供新信息、引入外部视角」的展开）
 - contrasts-with: `cangjie-m205-post-decision-spreading-guard`（信息筛选 vs 选项重评污染）
+- related-to: `cangjie-m205-consequence-inference-audit`（决策后果推断会影响选择性接触，但两者不可互相替代）
 
 ## 审计信息
 
