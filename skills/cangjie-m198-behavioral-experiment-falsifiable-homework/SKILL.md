@@ -107,6 +107,8 @@ related_skills: [cangjie-m198-judgment-fact-layering, cangjie-m198-collaborative
 
 ## 相关 skills
 
+- composes-with: `cangjie-m198-mediation-lens`（把中介解释转成可被生活结果检验的预测）
+
 - composes-with: `cangjie-m198-judgment-fact-layering`（前五步之后接第六步）
 - part-of: `cangjie-m198-collaborative-empiricism`（家课须共同商定）
 
