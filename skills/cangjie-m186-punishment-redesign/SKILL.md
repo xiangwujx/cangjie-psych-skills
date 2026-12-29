@@ -5,7 +5,7 @@ description: |
 source_book: 《超越自由与尊严》 B.F.斯金纳
 source_chapter: 第3节「认知迁移建构」·模型二「把'惩罚'换成'重塑相倚'」；表3-2 惩罚与重塑的对照；第5节 表5-1 第4章审计意见；第7节 具名反方（Staddon、Deci）
 tags: [punishment, reinforcement, aversive-control, behavior-redesign, parenting]
-related_skills: [cangjie-m186-abc-functional-analysis, cangjie-m186-countercontrol-preflight, cangjie-m186-small-step-design-test, cangjie-m186-claim-evidence-layering]
+related_skills: [cangjie-m186-abc-functional-analysis, cangjie-m186-countercontrol-preflight, cangjie-m186-small-step-design-test, cangjie-m186-claim-evidence-layering, cangjie-m186-credit-dignity-check]
 ---
 
 # 惩罚替换：把「怎么罚」改写成「重建后果结构」
