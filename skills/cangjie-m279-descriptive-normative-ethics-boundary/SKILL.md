@@ -65,7 +65,7 @@ related_skills: [cangjie-m279-five-step-happiness-practice-synthesis]
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-five-step-happiness-practice-synthesis` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
+- 与 `cangjie-m279-five-step-happiness-practice-synthesis` 的区别：五步整合卡负责把多个章节编排成个人实践计划；本卡只负责审查幸福主张的证据来源和伦理正当性，不能由实践完成替代伦理论证。
 
 ## E — 可执行步骤 (Execution)
 
