@@ -118,6 +118,7 @@ related_skills: [cangjie-m191-emotion-naming-checkin, cangjie-m191-explanatory-s
 - composes-with: `cangjie-m191-explanatory-style-rewrite`（事后重评，把全责改成可控下一步）
 - contrasts-with: `cangjie-m191-relearning-rehearsal-loop`（现场急救 vs 长期练成新默认）
 - composes-with: `cangjie-m191-dual-channel-empathy`（先稳自己，再接对方频道）
+- composes-with: `cangjie-m191-delay-gratification-ladder`（暂停冲动后，进一步安排延迟与替代行动）
 
 ## 审计信息
 
