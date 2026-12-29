@@ -2,7 +2,7 @@
 name: cangjie-m237-letter-name-trap
 description: |
   当孩子会背字母表、会念字母名，却拼不出一个词（"知道 s 叫 ess、k 叫 kay，还是读不出 ski"），或成人学外语/编程时"背下了术语却不会用"时使用：诊断是否把**名称**误当**原料**——真正的连接是符号与音素（或符号与操作）之间的对应，而不是符号的社会称呼；做法是把命名练习换成拆解—混合练习，并回到真实词或真实任务里验证。语言信号：「字母都认识了怎么还不会拼」「术语背得挺熟，一上手就懵」「这不就是 XX 吗，怎么不会用」。适用于低年级拼读教学、外语发音入门、专业术语学习、任何"命名替代理解"的情形；不适用于把这条推广成"不必教名称"——名称在交流与检索中仍有用，只是不能当作解码原料。英文触发：letter names vs phonemes。
-source_book: 《脑与阅读》 斯坦尼斯拉斯·迪昂
+source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
 source_chapter: 第 5 章 p.200；第 6.5 节
 tags: [reading, teaching, phoneme, misconception, learning]
 related_skills: [cangjie-m237-decode-meaning-loop, cangjie-m237-recycling-not-blank-slate, cangjie-m237-script-specific-mapping]
