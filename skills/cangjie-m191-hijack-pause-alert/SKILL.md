@@ -5,7 +5,7 @@ description: |
 source_book: 《情商：为什么情商比智商更重要》 丹尼尔·戈尔曼
 source_chapter: 第四节「关键核心概念」·第二章「情绪失控」；第五节「问题与操作化」·五步闭环②「暂停」；第八节「认知迁移体系」·模型①「劫持警报」
 tags: [amygdala-hijack, self-regulation, pause, anger, de-escalation]
-related_skills: [cangjie-m191-emotion-naming-checkin, cangjie-m191-explanatory-style-rewrite, cangjie-m191-dual-channel-empathy, cangjie-m191-relearning-rehearsal-loop]
+related_skills: [cangjie-m191-emotion-naming-checkin, cangjie-m191-explanatory-style-rewrite, cangjie-m191-dual-channel-empathy, cangjie-m191-relearning-rehearsal-loop, cangjie-m191-delay-gratification-ladder]
 ---
 
 # 劫持警报：情绪上冲的那几秒，先让理性脑追上杏仁核
