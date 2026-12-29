@@ -20,7 +20,7 @@ related_skills: [cangjie-m238-integration-over-attainment, cangjie-m238-concept-
 >
 > 最强辩护不是"帆船比金字塔更科学"，而是：**任何理论图像都是教学装置，选择图像就是选择强调什么**。金字塔强调顺序与层级，帆船强调整合与方向。（作者官网“帆船隐喻”节选；图像作为教学装置属本Skill的分析性提炼）
 
-— 第二章；Chapter 6 “Purpose”（旧稿子节号未核）；第十章
+— Introduction; Chapter 8 “Theory Z”; author’s official “The Sailboat Metaphor” excerpt
 
 ---
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m238-integration-over-attainment, cangjie-m238-concept-
 
 - 批"金字塔"打成稻草人：把它当马斯洛原创来批过火；但把它当"纯粹骗局"也过火——层级序列确为马斯洛本人所设（前言第 2 条）。
 - 帆船"远比阶梯式金字塔复杂，大概不太可能像旧图那样'征服世界'"（Łódź 书评，B 级）。
-- 书名中的 "New Science" 更多是出版语汇，尚无相应预测效度支撑（Chapter 5 “Love”（旧稿子节号未核）、第十章总评）。
+- 书名副标题中的 “New Science” 是出版定位表述，不能单独视为该框架已具有预测效度的证据；若要评估效度，应逐项检查相关实证研究。
 
 ### 作者的盲点 / 时代局限
 
