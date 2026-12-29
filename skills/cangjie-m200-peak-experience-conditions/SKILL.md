@@ -112,7 +112,7 @@ related_skills: [cangjie-m200-d-b-motivation-split, cangjie-m200-need-hierarchy-
 
 ## 相关 skills
 
-- audited-by: `cangjie-m200-d-b-motivation-split`（「追求即 D-动机」的判据来源）
+- grounded-in: `cangjie-m200-d-b-motivation-split`（以D/B动机区分作为「追求即D-动机」的理论判据来源）
 - part-of: `cangjie-m200-need-hierarchy-audit`（五步流程③→④的衔接）
 - contrasts-with: `cangjie-m200-healthy-specimen-lens`（特征对照镜 vs 条件设计）
 - composes-with: `cangjie-m200-eupsychia-floor-check`（高峰体验的发生条件需与日常环境底线分开评估）
