@@ -127,9 +127,9 @@ Maturana与Varela在西班牙语第II章“生命的组织”中区分**组织�
 
 ## 相关 skills
 
-- uses-concepts: cangjie-m283-autopoiesis-judge
+- uses-concepts: `cangjie-m283-autopoiesis-judge` （本卡以目标卡界定的概念为前提）
 - related-to: cangjie-m283-trigger-not-instruct
-- clarified-by: cangjie-m283-three-misreadings
+- clarified-by: `cangjie-m283-three-misreadings` （目标卡进一步澄清本卡的关键论点）
 
 ## 审计信息
 
