@@ -51,6 +51,7 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-goal-directed
 ### 与相邻 skill 的区分
 - 与 cangjie-m274-social-context-reading 的区别：本技能评估面向共同体的行动取向；后者分析外部关系结构。
 - 与 cangjie-m274-character-as-adaptation 的区别：本技能关注合作和共同利益；后者解释性格特征的适应功能。
+- 与跨书M275 `social-interest-evidence-check` 的区别：本卡是围绕一个共同任务观察实际行动的轻量检查；若需要多来源证据，并区分合作、服从、讨好、边界维护和制度条件，使用M275作深入审查。
 
 ## E — 可执行步骤 (Execution)
 1. **定义共同任务**：写清需要共同完成的目标。
