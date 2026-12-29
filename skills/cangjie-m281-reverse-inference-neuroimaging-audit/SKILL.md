@@ -5,7 +5,7 @@ description: |
 source_book: Matthew D. Lieberman, Social: Why Our Brains Are Wired to Connect (Crown Publishers, 2013; ISBN 9780307889096).
 source_chapter: Whole-book neuroimaging argument audit; external methodological reference: Poldrack (2006), DOI 10.1016/j.tics.2005.12.004.
 tags: [social-neuroscience, neuroimaging, reverse-inference, methodology, evidence]
-related_skills: [cangjie-m281-social-three-adaptations, cangjie-m281-social-pain-neural-overlap-caution, cangjie-m281-weird-sample-cultural-validity]
+related_skills: [cangjie-m281-social-three-adaptations, cangjie-m281-social-pain-neural-overlap-caution, cangjie-m281-weird-sample-cultural-validity, cangjie-m281-default-network-social-cognition-boundary, cangjie-m281-fairness-reward-neural-analogy, cangjie-m281-mirror-neuron-explanatory-boundary]
 ---
 
 # 神经影像反向推断审计：脑区激活不等于心理过程
@@ -144,6 +144,10 @@ Lieberman在书中多处引用神经影像研究解释社会认知、疼痛、�
 
 - audited-by: cangjie-m281-social-three-adaptations
 - composes-with: cangjie-m281-social-pain-neural-overlap-caution
+- audits: cangjie-m281-default-network-social-cognition-boundary
+- audits: cangjie-m281-social-pain-neural-overlap-caution
+- audits: cangjie-m281-fairness-reward-neural-analogy
+- audits: cangjie-m281-mirror-neuron-explanatory-boundary
 - composes-with: cangjie-m281-weird-sample-cultural-validity
 
 ## 审计信息
