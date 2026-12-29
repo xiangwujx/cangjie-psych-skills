@@ -38,7 +38,9 @@ related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-minor
 
 ---
 
-## A1 — 原始机制与应用迁移 (Evidence & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原始机制与应用迁移 (Evidence & Application)
 
 ### 原始机制：多数一致性与伙伴条件
 - **依据**：Asch（1955）“Opinions and Social Pressure”；Asch（1956）“Studies of Independence and Conformity”；以及1952年《社会心理学》第16章相关讨论。
@@ -96,7 +98,9 @@ related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-minor
 
 形成一份会议异议保护方案：议题类型、提交与保密安排、分歧呈现方式、反方检验机制、领导表态顺序、异议留档权限及报复风险处置办法。
 
-## B — 边界与应用风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与应用风险
 
 ### 不要在以下情况使用此 skill
 
