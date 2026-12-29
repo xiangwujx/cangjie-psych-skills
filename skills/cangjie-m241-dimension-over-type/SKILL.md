@@ -5,7 +5,7 @@ description: |
 source_book: 《人格的维度》 汉斯·艾森克
 source_chapter: Chapter I, §§3–4, 6–7, pp.10–18, 22–31 (historical typologies, generality/specificity, concepts, trait/type hierarchy); Chapter II, §1, pp.33–37 (factorial analysis); Chapter VII, pp.244–251 (two factors and interpretive limits)
 tags: [personality, typology, assessment, hiring, framing]
-related_skills: [cangjie-m241-four-layer-structure, cangjie-m241-score-is-not-diagnosis, cangjie-m241-extensional-intensional-split]
+related_skills: [cangjie-m241-four-layer-structure, cangjie-m241-score-is-not-diagnosis, cangjie-m241-denotative-connotative-split]
 ---
 
 # 从类型标签转向连续维度
@@ -85,7 +85,7 @@ related_skills: [cangjie-m241-four-layer-structure, cangjie-m241-score-is-not-di
 
 - 与 `cangjie-m241-four-layer-structure` 的区别：那张给从行为到类型的归并阶梯，本 skill 给坐标表达。
 - 与 `cangjie-m241-score-is-not-diagnosis` 的区别：那张管分数的解释边界，本 skill 管标签的替换。
-- 与 `cangjie-m241-extensional-intensional-split` 的区别：那张管术语精度，本 skill 管表达结构。
+- 与 `cangjie-m241-denotative-connotative-split` 的区别：那张管术语精度，本 skill 管表达结构。
 
 ---
 
@@ -139,7 +139,7 @@ related_skills: [cangjie-m241-four-layer-structure, cangjie-m241-score-is-not-di
 
 - composes-with: `cangjie-m241-four-layer-structure`（层级归并）
 - composes-with: `cangjie-m241-score-is-not-diagnosis`（分数解释）
-- composes-with: `cangjie-m241-extensional-intensional-split`（术语精度）
+- composes-with: `cangjie-m241-denotative-connotative-split`（术语精度）
 
 ## 审计信息
 
