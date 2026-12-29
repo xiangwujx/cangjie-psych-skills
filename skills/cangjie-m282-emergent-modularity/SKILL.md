@@ -4,7 +4,7 @@ description: |
   当解释认知功能的相对模块化如何在发展过程中形成，而不是预先假定成熟脑区已固定承担单一功能时使用。语言信号：「模块化是天生的吗」「脑区功能如何逐渐分化」「功能专门化何时出现」。适用于发展认知神经科学理论分析；不把“涌现模块化”当作所有发展障碍的统一病因解释。英文触发：emergent modularity; developmental functional specialization.
 source_book: Mark H. Johnson, Developmental Cognitive Neuroscience: An Introduction, 2nd ed. (Blackwell, 2005, ISBN 9781405126298). This card interprets the book's interactive-specialization framework; the analysis workflow is curator-developed.
 source_chapter: Chapter 10: Interactive Specialization; Chapter 11: Toward an Integrated Developmental Cognitive Neuroscience. Specific section wording requires confirmation against the full 2nd edition text.
-tags: [emergent-modularity, functional-specialization, developmental-neuroscience]
+tags: [emergent-modularity, functional-specialization, developmental-neuroscience, brain-development]
 related_skills: [cangjie-m282-interactive-specialization, cangjie-m282-innate-constraint-not-blueprint, cangjie-m282-pruning-window, cangjie-m282-atypical-developmental-trajectory]
 ---
 
