@@ -111,6 +111,8 @@ related_skills: [cangjie-m189-disempowerment-disconnection-map, cangjie-m189-thr
 
 - composes-with: `cangjie-m189-disempowerment-disconnection-map`（透镜可借用，结论须分层）
 - composes-with: `cangjie-m189-three-stage-recovery-compass`（阶段可用，时长与疗效需限定）
+- audits: `cangjie-m189-fragmented-memory-narrative`（核查叙事整理是否被误写成事实确认）
+- composes-with: `cangjie-m189-empowerment-author-check`（证据边界与当事人解释权共同约束叙事工作）
 
 ## 审计信息
 
