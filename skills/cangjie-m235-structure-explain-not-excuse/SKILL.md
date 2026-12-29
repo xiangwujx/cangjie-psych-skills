@@ -2,7 +2,7 @@
 name: cangjie-m235-structure-explain-not-excuse
 description: |
   当你用「环境使然」「制度问题」「人在那个位置都会这样」解释一件事，而听者开始觉得"那就不怪他了"时使用：把两件事分开——**解释行为如何发生**用结构，**分配责任**用规范与法律；机制说明不构成免责，结构分析的目的不是摘清个人，而是改掉结构。语言信号：「换谁都会这样」「都是体制的问题」「环境逼的」「这不能怪个人」。适用于事故与失职的复盘、组织问责、公共事件的公共讨论、写检讨与调查报告、防止"结构决定论"被滥用；不适用于纯自然事件归因，也不能反向使用——不能因为要追责就拒绝承认结构作用，两者不可互相取消。英文触发：explain vs excuse / structure is not a defense。
-source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 1, pp.1–12; Chapters 10–12, pp.123–164; ethical distinction is a distiller application
 tags: [responsibility, ethics, explanation, organization, accountability]
 related_skills: [cangjie-m235-agentic-state-audit, cangjie-m235-just-following-orders-check, cangjie-m235-obedience-three-dimensions]
