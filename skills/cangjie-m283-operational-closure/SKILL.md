@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-knowing-is-effective-action, cangjie-m283-experien
 
 # 操作闭合：神经系统与环境互动，但不由环境指令内部变化
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 Maturana与Varela在西班牙语第VII章“神经系统与认识”讨论神经系统的操作闭合（clausura operacional）。神经系统是由相互作用的神经元构成的网络；网络内部的状态变化取决于其自身的运作关系。来自环境的事件通过感觉表面和神经通路构成扰动（perturbaciones），但不会像指令一样规定神经网络内部发生何种变化。
 
@@ -39,7 +41,9 @@ Maturana与Varela在西班牙语第VII章“神经系统与认识”讨论神经
 - 不应从操作闭合直接推出“外部世界不存在”或“知觉完全主观”。
 - 不应把神经系统的操作闭合与细胞自创生组织混为一谈。
 
-## A1 — 原著中的理论线索 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著中的理论线索 (Past Application)
 
 ### 案例：神经系统与知觉（Chapter VII）
 
