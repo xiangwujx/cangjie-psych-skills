@@ -4302,3 +4302,38 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - 任何同期评注、作者回应和后续研究均须标出作者、文章标题、年份与页码；不得把评论者观点写成P&W作者结论。
 - 1978年论文的实验结果、作者提出但尚未实施的实验方案、评论者提出的判据、1983年后儿童假信念任务及2016年猿类研究必须分别标注证据层级。
 - 原始目标论文全文公开可读；本书的主要证据障碍已显著低于M238。继续完成其余卡片的实质性来源和方法审计。
+
+## M239九张Skill首轮原著锚点与方法内容纠偏（2026-12-29）
+
+### 一、原著真实结构与定位规则
+
+- 已对照Cambridge正式全文逐项检查9张现有Skill。P&W 1978目标论文是期刊论文，不是章节式专著；原文没有解析稿所标注的“第1.2节、第2.2节、第3.1节、第4.3节、第5.3节、第7.1节、第8.3节”等编号。
+- 已将九张卡的source_chapter改为原文真实标题、页码或同期评注出处；凡属于审计者归纳的前提清单、残差算法、三件套、低成本解释清单、主动受审流程等，明确标为蒸馏者综合／操作化，不再伪装成作者原文。
+- 真实的核心锚点包括：P&W开篇定义与范围限定p.515；三类解释比较pp.516–518；扩展问题与物理匹配控制pp.518–520；“Agent-specific knowledge and belief” pp.520–522；“Epistemic states”及guess/know、pretend/real、自我知识讨论pp.522–524；结论与参考文献pp.525–526。
+- BBS同期特刊目录将P&W论文列为Target Article，另列Open Peer Commentary及Author's Response。Harman的“Studying the chimpanzee's theory of mind”在pp.576–577；Dennett的“Beliefs about beliefs”在pp.568–570；P&W后续回应／扩展文章另列pp.616–629。不同文本不得合并为单一作者观点。
+
+### 二、已修订卡片
+
+1. `false-belief-gate`：纠正关键归属。香蕉移罐范式出自Gilbert Harman, “Studying the chimpanzee's theory of mind”, pp.576–577；Dennett p.569是Punch and Judy误信例。Flavell（2000）将香蕉移罐引文标为Dennett p.557的二手引文存在误归属，现已停止沿用。另将P&W的embedded videotape方案与Harman的物体位置错误信念范式分开。
+2. `deception-two-dimension`：纠正“理解错误信念是欺骗前提”的过强结论。P&W pp.523–524区分false negatives/false positives，并报告四只未成熟黑猩猩在生产／理解方面的不同表现；作者明确说“lying”只是方便用语，尚不能确认其真正推断接收者知识并有意误导。强化、试错、模仿等解释明确标为蒸馏者竞争解释。
+3. `mind-reading-definition-test`：将定义与范围限定锚定到p.515；把“有无归因”与“准确／完整程度”分开判的内容保留为基于作者范围限定的解释，不再引用虚构的第3.1节。
+4. `beyond-reality-match`：将物理匹配、联想主义、共情与心理归因的比较锚定到pp.516–520；将“实况残差算法”明确标为蒸馏者操作化；Harman错误信念范式单独归属同期评注。
+5. `low-cost-rival-check`：将竞争解释比较锚定到pp.516–518；说明联想与心智理论并非必然互斥，作者反对的是将联想主义视为充分且排他的机制；五类低成本解释清单标为蒸馏者扩展。
+6. `single-case-boundary`：将Sarah单一受试与训练史锚定到pp.516–517；成人／儿童演员任务的12次试验、难度分级不足及作者称结果不确定锚定到pp.521–522；“生态效度双重限制”明确标为审计者推断。
+7. `assumption-audit`：五类承重前提清单标为蒸馏者自建；以p.515范围限定、pp.516–518竞争解释、pp.520–523演员身份与知识归因任务为依据，不再称作者在第7.2节逐条列出五项前提。
+8. `one-word-one-field`：明确“定义＋判据＋范式”三件套是跨文本蒸馏：P&W提供定义和主实验范式，Harman提供错误信念判据；不得声称P&W在原论文中亲自提出完整三件套。
+9. `adversarial-forum-submit`：锚定BBS特刊的Target Article、Open Peer Commentary、Author's Response制度结构及P&W p.526编辑说明；“主动受审”是蒸馏者迁移，不是原论文的第5步。更正Harman与Dennett的评注页码及分工。
+
+### 三、回读验证
+
+- 九张Skill均已重新读取；对`第X节`类伪原著章节锚点进行回归检索，已清除这些卡片中的错误编号引用。
+- 本轮关键写回均已回读验证：false-belief-gate、deception-two-dimension、mind-reading-definition-test、beyond-reality-match、low-cost-rival-check、single-case-boundary、assumption-audit、one-word-one-field、adversarial-forum-submit。
+- M239仍处于方法内容和原著证据验收中；结构字段通过不等于全书验收完成。下一步继续逐项核对外部研究归属、论证强度、卡片触发边界与跨卡关系，不启动M240。
+
+### 四、主要公开来源
+
+- Premack, D. & Woodruff, G. (1978). “Does the chimpanzee have a theory of mind?” *Behavioral and Brain Sciences*, 1(4), 515–526. DOI: 10.1017/S0140525X00076512. https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1E96B02CD9850016B7C93BC6D2FEF1D0/S0140525X00076512a.pdf
+- Cambridge Core, BBS Volume 1 Issue 4 (1978) contents: https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/issue/E7C03C97D42CE3CD7014BFD538402670
+- Harman, G. (1978). “Studying the chimpanzee's theory of mind.” *Behavioral and Brain Sciences*, 1(4), 576–577.
+- Dennett, D. C. (1978). “Beliefs about beliefs.” *Behavioral and Brain Sciences*, 1(4), 568–570. Tufts Digital Library final draft: https://dl.tufts.edu/concern/pdfs/r207v163n
+- Krupenye, C., Kano, F., Hirata, S., Call, J., & Tomasello, M. (2016). “Great apes anticipate that other individuals will act according to false beliefs.” *Science*, 354(6308), 110–114. DOI: 10.1126/science.aaf8110. https://pubmed.ncbi.nlm.nih.gov/27846501/
