@@ -65,6 +65,9 @@ related_skills: [cangjie-m191-hijack-pause-alert, cangjie-m191-emotion-naming-ch
 
 ---
 
+### 跨书方法分工
+- 与跨书M263 `deindividuation-dehumanization-dual-channel` 的区别：本卡处理面对面或直接沟通中的情绪接收、反映与核对；M263审查制度如何通过施动者去个体化和受动者去人性化切断共情。沟通误解用本卡；若冷漠来自匿名化、编号化流程，先改制度条件，不能用共情训练替代制度整改。
+
 ## E — 可执行步骤 (Execution)
 
 1. **先查自己频道**：开口前四秒自检——我脸上、语速、姿态在传出什么（不耐烦？审问？焦虑）？需要先降温吗？
