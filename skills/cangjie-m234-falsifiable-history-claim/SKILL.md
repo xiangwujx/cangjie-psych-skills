@@ -3,7 +3,7 @@ name: cangjie-m234-falsifiable-history-claim
 description: |
   当你写完历史解释、趋势判断或因果结论，准备提交前使用：把主张限定到对象、时段和材料范围，写出什么新史料或反例会迫使你改判。这里的“可反驳”是历史证据纪律，不等同于把Popper的科学理论标准机械套用于史学。适用于研究结论、综述、复盘和政策历史论证；不适用于纯描述记录，也不能把命题缩到毫无内容。英文触发：evidence-responsive historical claim / what would change my mind.
 source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
-source_chapter: Chapter 1, “The Nature of Scientific Change,” pp.14–17 (Popper and falsification); historical-claim procedure is an application extension
+source_chapter: Chapter 1, “The Nature of Scientific Change,” p.16 ff. (Popper and falsification); historical-claim procedure is an application extension
 tags: [falsifiability, argument, writing, claim, rigor]
 related_skills: [cangjie-m234-mythical-revolution-test, cangjie-m234-attribution-matrix, cangjie-m234-historiography-four-questions]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m234-mythical-revolution-test, cangjie-m234-attribution
 
 ## R — 原文依据 (Reading)
 
-> Leahey在第1章介绍Popper的可证伪性标准，讨论它如何区分科学理论与无法接受经验检验的理论主张（第1章，pp.14–17）。
+> Leahey在第1章介绍Popper的可证伪性标准，讨论它如何区分科学理论与无法接受经验检验的理论主张（第1章，“The Nature of Scientific Change”，p.16 ff.）。
 >
 > 该标准原本针对科学理论，不等同于历史学的全部证据方法。历史叙述通常无法像实验理论一样进行直接重复检验，但仍可把具体主张写成会受到新史料、反例或年代证据挑战的形式。
 >
@@ -46,7 +46,7 @@ related_skills: [cangjie-m234-mythical-revolution-test, cangjie-m234-attribution
 ## A1 — 原著依据与应用定位 (Source & Application)
 
 ### 原著论述：Popper与可证伪性
-- **文本位置**：第1章，pp.14–17。
+- **文本位置**：第1章，“The Nature of Scientific Change”，p.16 ff.。
 - **核心内容**：作者介绍Popper以理论能否面对可能反例来讨论科学理论的可检验性。
 - **证据边界**：这是科学哲学标准的介绍，不是历史写作方法的直接规定。
 
