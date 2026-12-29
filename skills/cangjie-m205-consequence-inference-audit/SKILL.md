@@ -108,7 +108,7 @@ related_skills: [cangjie-m205-five-step-dissonance-workup, cangjie-m205-dissonan
 
 ## 相关 skills
 
-- audited-by: `cangjie-m205-five-step-dissonance-workup`（互为镜像：流程 vs 流程审计）
+- audits: `cangjie-m205-five-step-dissonance-workup`（本卡审查五步流程中后果反推的替代解释排除与构念可证伪性）
 - contrasts-with: `cangjie-m205-dissonance-magnitude-estimate`（工作构念 vs 构念可测性审计）
 - composes-with: `cangjie-m205-triple-lock-unlock`（用批评 3、4 收紧自愿／责任判据）
 - composes-with: `cangjie-m205-post-decision-spreading-guard`（决策后果判断需与事后态度扩散分开检查）
