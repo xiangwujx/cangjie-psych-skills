@@ -250,6 +250,7 @@ def main():
                                                if alpha_map[s] != expected_alpha[s])}))
 
     directed = collections.defaultdict(set)
+    typed_directed = collections.defaultdict(lambda: collections.defaultdict(set))
     all_edges = set()
     isolated_by_book = {}
     components_by_book = {}
@@ -319,6 +320,7 @@ def main():
                 problems.append((name, "missing typed relation label", line))
             else:
                 label_counts[label] += 1
+                typed_directed[name][label].add(target)
                 if label not in STANDARD_RELATIONS and not relation_has_reason(line):
                     problems.append((name, "custom relation label missing parenthetical rationale", line))
 
@@ -329,7 +331,10 @@ def main():
         comps, isolated = graph_components(nodes, edges)
         components_by_book[book] = len(comps)
         isolated_by_book[book] = isolated
-        local_graph = {n: directed.get(n, set()) for n in nodes}
+        # Only sequence and containment relations are treated as strict structural dependencies.
+        # Composes-with, contrasts-with and audited-by may legitimately form reciprocal links.
+        local_graph = {n: (typed_directed[n].get("follows", set()) |
+                           typed_directed[n].get("part-of", set())) for n in nodes}
         cycles_by_book[book] = cyclic_components(set(nodes), local_graph)
 
     sizes_list = list(sizes.values())
@@ -339,7 +344,7 @@ def main():
     print(f"file bytes: <6KB={sum(x < 6144 for x in sizes_list)}, 6-9KB={sum(6144 <= x <= 9216 for x in sizes_list)}, >9KB={sum(x > 9216 for x in sizes_list)}")
     print(f"books with disconnected relation graph: {sum(n > 1 for n in components_by_book.values())}")
     print(f"books with isolated nodes: {sum(bool(v) for v in isolated_by_book.values())}")
-    print(f"books with directed cycles (SCC>1; manual review required): {sum(bool(v) for v in cycles_by_book.values())}")
+    print(f"books with structural dependency cycles (follows/part-of; manual review required): {sum(bool(v) for v in cycles_by_book.values())}")
     print(f"problems: {len(problems)}; warnings: {len(warnings)}")
     for item in problems[:100]:
         print("ERROR:", item)
