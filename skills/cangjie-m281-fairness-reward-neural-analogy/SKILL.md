@@ -5,7 +5,7 @@ description: |
 source_book: Matthew D. Lieberman, Social: Why Our Brains Are Wired to Connect (Crown Publishers, 2013; ISBN 9780307889096).
 source_chapter: Chapter 4: Fairness Tastes Like Chocolate.
 tags: [social-neuroscience, fairness, reward, cooperation, evidence-boundary]
-related_skills: [cangjie-m281-social-three-adaptations, cangjie-m281-cooperation-prosocial-behavior, cangjie-m281-reverse-inference-neuroimaging-audit]
+related_skills: [cangjie-m281-social-three-adaptations, cangjie-m281-cooperation-prosocial-behavior, cangjie-m281-reverse-inference-neuroimaging-audit, cangjie-m281-social-pain-neural-overlap-caution]
 ---
 
 # 公平与奖赏：理解神经类比的边界
@@ -147,6 +147,7 @@ Lieberman在第四章以“Fairness Tastes Like Chocolate”为题，讨论公�
 
 - composes-with: cangjie-m281-cooperation-prosocial-behavior
 - audited-by: cangjie-m281-reverse-inference-neuroimaging-audit
+- contrasts-with: cangjie-m281-social-pain-neural-overlap-caution
 - composes-with: cangjie-m281-social-three-adaptations
 
 ## 审计信息
