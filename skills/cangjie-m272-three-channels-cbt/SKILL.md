@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-rational-emotive-imagery-five-step, cangjie-m272-t
 
 # 认知、情绪、行为三类技术，按需组合
 
-## R — 原著治疗技术分类（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著治疗技术分类（章节级转述；页码待核）
 
 原著 **Chapter 4: The Therapy Process: Primary Change Mechanisms** 讨论认知、情绪/体验和行为方法如何参与改变。REBT具有多模态特征：认知方法用于识别和质疑信念；情绪/体验方法帮助新信念在情绪层面得到练习；行为方法通过行动、练习和家庭作业检验改变。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m272-rational-emotive-imagery-five-step, cangjie-m272-t
 
 ---
 
-## A1 — 技术示例（概念应用，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 技术示例（概念应用，非原著案例）
 
 ### 示例：害怕在公共场合表达
 - **认知**：识别“我绝不能出错”的绝对要求并加以质疑。
