@@ -3233,3 +3233,5 @@ M234《心理学史》10张Skill完成当前范围内的版本、来源归属、
 - M235目录登记10张Skill，均已完成第一轮R／I／E／A1／A2回读与实质修订。
 - 关键原著章节已有可访问文本核对：Milgram第4章、第9章、第11章、第12章及第14章；Perry等（2019 online／2020 issue）全文可访问，Table 3与原始Table 7分母问题已重新核算。
 - 仍需进行十张卡的最终逐卡回读、相邻Skill触发边界复核，以及A1案例来源归属的完整检查；本条不代表M235最终验收通过。
+
+- **M235绑定因素概念再校正**：回读Milgram第11章“Binding Factors”与第12章“Strain and Disobedience”后，确认行动连续性、情境义务、礼貌规范、初始承诺与退出尴尬属于binding factors；焦虑／紧张属于strain信号，不应列为同一类维持因素。已修订agentic-state-audit与just-following-orders-check的R、I、A1／E表述，并将二者分开记录。
