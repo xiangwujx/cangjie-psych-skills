@@ -132,7 +132,7 @@ related_skills: [cangjie-m211-three-layer-reading, cangjie-m211-two-spirits-chec
 - composes-with: `cangjie-m211-three-layer-reading`（先辨声音归属，再论推广）
 - contrasts-with: `cangjie-m211-hero-murder-check`（审主张 vs 审身份）
 - contrasts-with: `cangjie-m211-abraxas-binary-check`（收紧证据 vs 松开二分）
-- composed-with: `cangjie-m211-two-spirits-check`（"我的失衡经历"不得直接升格为普遍诊断）
+- composes-with: `cangjie-m211-two-spirits-check`（"我的失衡经历"不得直接升格为普遍诊断）
 
 ## 审计信息
 
