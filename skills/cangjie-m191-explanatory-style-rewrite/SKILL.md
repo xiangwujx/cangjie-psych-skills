@@ -116,6 +116,7 @@ related_skills: [cangjie-m191-emotion-naming-checkin, cangjie-m191-hijack-pause-
 - composes-with: `cangjie-m191-hijack-pause-alert`（事前预演与事后复盘）
 - composes-with: `cangjie-m191-delay-gratification-ladder`（重评后落到小步行动与等待）
 - contrasts-with: `cangjie-m191-eq-claim-audit`（自我重评 vs 审查「正能量」宣称）
+- composes-with: `cangjie-m191-relearning-rehearsal-loop`（新解释风格需要通过重复练习形成稳定反应）
 
 ## 审计信息
 
