@@ -117,6 +117,9 @@ related_skills: [cangjie-m189-safety-first-sequencing, cangjie-m189-fragmented-m
 - contrasts-with: `cangjie-m189-safety-first-sequencing`（全景定位 vs 单点闸门）
 - composes-with: `cangjie-m189-fragmented-memory-narrative`（第二阶段的做法）
 - audited-by: `cangjie-m189-trauma-evidence-boundary-audit`（证据边界与线性化风险）
+- composes-with: `cangjie-m189-disempowerment-disconnection-map`（先定位失权与失联，再安排恢复阶段）
+- composes-with: `cangjie-m189-empowerment-author-check`（每一阶段均检查决定权是否归还当事人）
+- related-to: `cangjie-m189-vicarious-trauma-support-check`（恢复过程也需纳入助人者与照护系统的支持）
 
 ## 审计信息
 
