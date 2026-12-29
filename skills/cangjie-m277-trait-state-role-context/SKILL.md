@@ -104,6 +104,7 @@ related_skills: [cangjie-m277-trait-taxonomy, cangjie-m277-heritability-environm
 
 - composes-with: `cangjie-m277-trait-taxonomy`
 - composes-with: `cangjie-m277-heritability-environment-boundary`
+- composes-with: `cangjie-m277-personality-learning-mechanisms`（先区分稳定特质与短期状态，再分析人格变化的学习机制）
 
 ## 审计信息
 - **版本校正**：本卡对应 *The Scientific Analysis of Personality*（1965），不是1957年 *Personality and Motivation: Structure and Measurement*。
