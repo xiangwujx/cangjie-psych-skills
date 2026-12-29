@@ -145,8 +145,8 @@ Maturana与Varela在西班牙语第VIII章“社会现象”中讨论由生命�
 - uses-interaction-concept: `cangjie-m283-structural-coupling` （本卡采用目标卡界定的互动概念）
 - applied-to-ai: `cangjie-m283-ai-autonomy-ruler` （目标卡将本卡概念用于AI场景）
 - contrasts-with: cangjie-m283-adaptivity-patch
-- audits: `cangjie-m283-autopoiesis-judge`
-- audits: `cangjie-m283-ai-autonomy-ruler`
+- audits: `cangjie-m283-autopoiesis-judge`（核查社会系统外推是否仍符合生物学自创生的严格定义）
+- audits: `cangjie-m283-ai-autonomy-ruler`（核查将自创生概念用于AI时是否越过生命组织边界）
 
 ## 审计信息
 
