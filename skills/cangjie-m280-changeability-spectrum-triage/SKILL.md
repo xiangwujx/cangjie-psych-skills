@@ -92,11 +92,11 @@ related_skills: [cangjie-m280-depth-model-biology-evidence-power, cangjie-m280-t
 
 ## 相关 skills
 
-- `cangjie-m280-depth-model-biology-evidence-power`
-- `cangjie-m280-treatment-effect-evidence-boundary`
-- `cangjie-m280-mechanism-treatment-matching`
-- `cangjie-m280-individual-difference-normalization-neurodiversity`
-- `cangjie-m280-five-step-change-decision-workflow`
+- related-to: `cangjie-m280-depth-model-biology-evidence-power`（与本卡在改变决策和证据边界上存在概念关联；不表示可以互相替代。）
+- related-to: `cangjie-m280-treatment-effect-evidence-boundary`（与本卡在改变决策和证据边界上存在概念关联；不表示可以互相替代。）
+- related-to: `cangjie-m280-mechanism-treatment-matching`（与本卡在改变决策和证据边界上存在概念关联；不表示可以互相替代。）
+- related-to: `cangjie-m280-individual-difference-normalization-neurodiversity`（与本卡在改变决策和证据边界上存在概念关联；不表示可以互相替代。）
+- related-to: `cangjie-m280-five-step-change-decision-workflow`（与本卡在改变决策和证据边界上存在概念关联；不表示可以互相替代。）
 
 ## 审计信息
 
