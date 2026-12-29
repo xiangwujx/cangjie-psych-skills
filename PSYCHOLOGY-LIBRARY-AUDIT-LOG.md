@@ -3623,3 +3623,55 @@ M236十一个Skill现统一标注原著英文版：Stanislas Dehaene, *The Numbe
 证据限制：Quiet Ego、心理熵、Maslow出版史与金字塔图像史均已补入外部原始来源或学术考据；作者官网摘录与BPS书评作为辅助来源使用，不替代原著。健康／不健康超越的四维观察、船体三板与三帆自评均是蒸馏者的反思工具，不是经过验证的心理测量量表或临床诊断标准。
 
 主要原著：Kaufman, S. B. (2020). *Transcend: The New Science of Self-Actualization*. TarcherPerigee, ISBN 978-1-5247-0498-8；中文译本：班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8。
+
+
+## M238原著证据核验续记：证据分级与前次结论纠偏（2026-12-29）
+
+### 一、重要纠偏：撤销过早的“原著与方法质量验收通过”
+
+本日志前文存在两种互相冲突的结论：一处明确记载“原著全文尚未取得、M238继续中”，后文却写成“原著与方法质量验收通过，可以进入M239”。后者超出了现有证据，现予撤销。M238继续保持**原著证据核验中**，不得据此启动M239。
+
+特别纠正以下不应继续沿用的断言：
+
+- “Maslow幸福副产品引语已由Kaufman原书第193页完成原著核验”：目前可访问的Google Books试读只显示目录及有限页面，未开放该页正文；本轮没有取得合法、可逐页核验的原书第193页。因此页码与原书引文仍标待核。公开网络出现的非官方整本扫描／镜像不作为本次原著证据。
+- “Psychological entropy确切位于Chapter 1某小节”：作者本人访谈明确把psychological entropy列为讨论主题，访谈中也直接谈及该概念；这能确认作者在讨论《Transcend》时使用该概念，但不能单独证明书内精确章节、小节和页码。章节定位仍需原书正文核验。
+- “Quiet Ego确切位于Chapter 5某小节”：目前只有既有解析稿的章节定位线索及概念外部来源，缺少可直接核验的英文原著正文页。章节、小节和页码继续待核。
+- 任何由作者官方节选或课程练习反推出来的原著页码，均不得视为直接原书页码证据。
+
+### 二、本轮新增的可用公开证据
+
+1. **作者官方原著节选**：Scott Barry Kaufman, “The Sailboat Metaphor”，作者官网明确标注“From Transcend, 2020”。该节选直接支持安全需要三项（safety、connection、self-esteem）、成长需要三项（exploration、love、purpose）、爱与联结的区分、整合命题、成长并非线性跃迁，以及健康超越是涌现现象等主张。
+   - https://scottbarrykaufman.com/sailboat-metaphor/
+2. **Google Books英文原版有限试读**：确认2020年英文版书目信息、432页及部分目录锚点（Safety p.7、Connection p.35、Love p.118、Purpose p.149等）；目前显示的选页不足以核验11张卡的全部正文论断。
+   - https://books.google.com/books?id=JimrDwAAQBAJ
+3. **作者官方配套课程材料**：*Transcend! Course: Growth Challenges*，由Scott Barry Kaufman与Jordyn Feingold编制。可用于核验配套练习的实际内容和作者团队归属，但必须与2020年图书正文分开标注，不能将课程材料直接冒充书中章节或原书页码。
+   - https://library.scottbarrykaufman.com/uploads/2020/12/Transcend-Course-Growth-Challenges.pdf
+4. **作者本人访谈**：2020-04-09《The Psychology Podcast》节目页把psychological entropy列为《Transcend》讨论主题；Sean Carroll的Mindscape访谈文字记录亦保留Kaufman关于该概念的直接讨论。访谈只能证明作者公开讨论过该概念，不能替代原著逐页证据。
+   - https://scottbarrykaufman.com/podcast/transcend-with-scott-barry-kaufman/
+   - https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-the-psychology-of-transcendence/
+5. **金字塔图像史外部学术证据**：Bridgman, Cummings & Ballard (2019), “Who Built Maslow’s Pyramid?”, *Academy of Management Learning & Education*, 18(1), 81–98, DOI: 10.5465/amle.2017.0351。此为外部学术考据，不属于Kaufman原著本身的档案研究。
+   - https://journals.aom.org/doi/full/10.5465/amle.2017.0351
+
+### 三、11张卡的原著证据状态（本轮复核）
+
+| Skill | 当前可支持的部分 | 尚未完成的原著核验 |
+|---|---|---|
+| byproduct-relocation | 第6章Purpose的目录锚点可由Google Books目录确认；作者官方书页概述本书不以追逐幸福为路径 | “幸福是副产品”整段在Kaufman原书中的准确页码、引文上下文及Maslow 1962年录音原始载体未取得；不得再写成已核实p.193 |
+| concept-attribution-audit | 作者访谈确认psychological entropy为《Transcend》讨论主题；Hirsh、Mar、Peterson（2012）及Quiet Ego外部文献可用于概念归属 | 心理熵在书内的精确章节、小节、页码；Quiet Ego在书内的精确位置均待原书页核验 |
+| emergence-discipline | 作者官方节选直接支持健康超越不可直接追求、属于涌现现象 | “只对条件负责”等三步流程属于Skill操作化；不得归为作者原文方法。课程挑战与原著正文须分源 |
+| healthy-vs-unhealthy-transcendence | 作者官方节选支持健康超越的定义；作者公开访谈可作补充 | 四分水岭不是作者提供的正式工具；书内关于不健康超越的具体论断、案例及页码仍需核验 |
+| hull-leak-inspection | 作者官方节选直接支持船体三项及其安全需要定位；Google Books目录提供部分章节锚点 | 各章具体案例、量表或研究的样本与效度论断，不能仅由节选确认 |
+| integration-over-attainment | 作者官方节选直接支持“关键在内部和谐整合，而非到达哪一层” | 协作图、关系诊断步骤属于Skill应用设计；书中具体案例和页码待核 |
+| love-vs-belonging-cut | 作者官方节选直接区分安全域Connection与成长域Love，并给出可爱陌生人的例子 | 量表区分、判别效度等研究问题不是原著已证结论；书内案例页码待核 |
+| metaphor-as-stance | 作者官方节选支持金字塔可能造成的阶梯式误读，以及帆船作为替代隐喻 | “模型是教学装置”的三步审查流程属于Skill的分析者方法，不是已核实的Kaufman原著程序 |
+| pyramid-provenance-check | 作者官方节选明确称Maslow未制作需要层次金字塔；Bridgman等（2019）提供独立历史考据 | Davis（1957）、McDermid（1960）的详细图像史细节应以该论文原文为依据，不归为Kaufman原著独立考证 |
+| regression-normalization | 作者官方节选直接支持成长是持续过程、存在两步前进一步后退 | “必要回退／危险回退”的判别流程属于Skill应用设计；不能归为作者原著诊断方法 |
+| sail-three-check | 作者官方节选直接列出探索、爱、目标三项成长需要 | “三帆检查”的具体提问、优先级与行动设计属于Skill操作化，不是作者原著标准量表 |
+
+### 四、本轮验收判断
+
+- 11张卡的结构、关联和关系语义不在本轮重复检查范围内。
+- 目前最强的一手原著证据是作者本人明确标注摘自《Transcend》的“The Sailboat Metaphor”节选；它足以核验帆船模型的核心概念与主要关系，但不足以替代全书正文。
+- 作者官方课程PDF只能核验配套练习；访谈只能核验作者公开谈及的内容；外部学术论文只能支持其自身研究结论。三类证据均不得互相替代。
+- 本轮没有取得合法、完整、可逐页检索的英文原著。因此11张卡中凡涉及具体案例、连续引文、研究细节、精确页码及书内小节归属的部分，仍需逐项核验或降级为“公开证据不足”。
+- **当前状态：M238继续进行；不重复结构检查；不启动M239。**
