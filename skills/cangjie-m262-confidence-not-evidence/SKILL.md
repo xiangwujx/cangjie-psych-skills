@@ -76,6 +76,9 @@ related_skills: [cangjie-m262-hedgehog-fox-style-diagnosis, cangjie-m262-calibra
 
 ---
 
+### 跨书方法分工
+- 与跨书M271 `efficacy-not-confidence` 的区别：本卡判断讲者、专家或顾问的自信表达是否被误当作准确性证据；M271区分行动者对某项具体任务的自我效能判断、泛化自信和自尊。前者评估“听谁的”，后者分析“我能否完成这件事”；不要用讲者语气推断任务效能，也不要把任务效能分数当作专家准确率。
+
 ## E — 可执行步骤 (Execution)
 
 1. **记下语气**：他说得有多确定。
