@@ -112,6 +112,7 @@ related_skills: [cangjie-m198-behavioral-experiment-falsifiable-homework, cangji
 
 - composes-with: `cangjie-m198-behavioral-experiment-falsifiable-homework`（家课是协作与实验的交接处）
 - composes-with: `cangjie-m198-judgment-fact-layering`（协作姿态为分栏检验提供关系条件，分栏表则提供共同检验对象）
+- composes-with: `cangjie-m198-injustice-vs-distortion-redline`（协作检验需先区分真实不公与认知歪曲，避免把结构问题个人化）
 
 ## 审计信息
 
