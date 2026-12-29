@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-five-channel-performance-diagnosis, cangjie-m271-t
 
 # 目标、反馈、调整：三环断一环就做不成
 
-## R — 原著理论依据与操作化边界（转述；正文页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据与操作化边界（转述；正文页码待核）
 
 原著 **Chapter 4: Mediating Processes** 讨论自我效能信念如何通过认知、动机、情感和选择过程影响行动；**Chapter 1: Theoretical Perspectives** 则将个体、行为与环境置于相互作用的能动性框架中。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m271-five-channel-performance-diagnosis, cangjie-m271-t
 
 ---
 
-## A1 — 自我调节示例（后设操作化，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 自我调节示例（后设操作化，非原著案例）
 
 ### 示例：建立每周运动习惯
 - **目标**：明确每周频次、时长和强度。
