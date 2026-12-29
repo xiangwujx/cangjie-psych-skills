@@ -79,6 +79,7 @@ related_skills: [cangjie-m232-bias-checklist-selfcheck, cangjie-m232-bystander-f
 - 与 `cangjie-m232-bias-checklist-selfcheck` 的区别：那张查自己判断的偏差，本 skill 查对他人的归因结构。
 - 与 `cangjie-m232-bystander-five-step` 的区别：那张拆「没帮忙」的步骤，本 skill 拆「做错了」的处境。
 - 与 `cangjie-m232-prejudice-three-source` 的区别：那张看群体偏见，本 skill 看个体归因。
+- 与跨书M263 `three-layer-attribution-disposition-situation-system` 的区别：本卡聚焦基本归因错误，拆解五类情境因素与个体倾向；若事故或严重失误还涉及制度设计、监督与系统责任，使用M263补上系统层，不能把情境层当作系统层。
 
 ---
 
