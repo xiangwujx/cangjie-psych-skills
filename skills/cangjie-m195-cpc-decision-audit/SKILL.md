@@ -117,6 +117,8 @@ CPC 循环是凯利给「一个决定怎样做成」画的三段程序解剖：*
 - composes-with: `cangjie-m195-dashboard-emotion-readout`（先读状态，再查程序）
 - composes-with: `cangjie-m195-repertory-grid-interview`（先用方格补出评估维度）
 - audited-by: `cangjie-m195-bipolar-construct-audit`（检查是否只用一条构念看问题）
+- composes-with: `cangjie-m195-fixed-role-experiment`（决策审计后可用固定角色实验检验新构念）
+- related-to: `cangjie-m195-research-assistant-stance`（非指导式研究助理立场有助于准确引出个人构念）
 
 ## 审计信息
 
