@@ -94,6 +94,10 @@ related_skills: [cangjie-m233-group-not-sum, cangjie-m233-verifiability-consiste
 
 ---
 
+### 最终交付
+
+形成一份情境分析记录：可观察行为、参与者位置与评价权结构、至少三个竞争性功能假设、支持与反对证据、待验证观察点及责任判断边界。
+
 ## B — 边界与应用风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
