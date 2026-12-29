@@ -103,6 +103,7 @@ related_skills: [cangjie-m277-school-social-assessment-ethics, cangjie-m277-rese
 ## 相关 skills
 
 - composes-with: `cangjie-m277-school-social-assessment-ethics`
+- composes-with: `cangjie-m277-behavior-situation-personality-equation`（整体人格解释需要同时考虑个体倾向与情境行为）
 - composes-with: `cangjie-m277-research-method-choice`
 
 ## 审计信息
