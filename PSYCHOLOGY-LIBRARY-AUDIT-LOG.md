@@ -5319,3 +5319,9 @@ M243的12张Skill已完成当前可取得公开资料范围内的版本、目录
 - 修订已写回GitHub并回读；未改动两卡的理论主体、原著章节锚点或本书内related_skills字段。
 
 **本轮结论：** 术语近似但理论构念不同；双向路由说明已补齐，无需合并Skill。
+
+## 一百八十九、M268/M278概念区分后CI回归（2026-12-29）
+
+- GitHub Actions run #1322（run id `52528189213`，head commit `8a1833fb26b5b45e7a60ff47cc5d8ab45b6e09f3`）失败；208条ERROR，67张不同Skill，仍集中于M232—M241八本书。
+- M268 `anxiety-as-signal-not-result` 与M278 `safety-signal-anxiety` 均未出现在错误清单；本轮修订未引入可见的卡片级结构错误。
+- 错误数量和涉及书目与run #1301、#1318相同；当前全库strict仍未通过，待后续单独修复M232—M241回归。
