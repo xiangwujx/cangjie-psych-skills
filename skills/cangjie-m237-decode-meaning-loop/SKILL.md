@@ -3,7 +3,7 @@ name: cangjie-m237-decode-meaning-loop
 description: |
   当你设计阅读或任何"符号→意义"类训练（拼音、汉字、乐谱、代码、外语），要做"练技术还是重意义"的选择时使用：让解码与意义双向回流——每次解码练习都要通向真实词义与句篇理解，每次理解活动都要落回具体符号的连接；既不能只让孩子靠语境猜词（掩盖解码不足），也不能把训练停在不求意义的假词拼读（制造"会读不懂"的技术熟练）。语言信号：「先把音读准再讲意思」「多读多猜就会了」「别管意思先练熟」「背下来自然会用」。适用于语文与英语教学设计、乐器识谱、编程入门、外语培训、家长选课；不适用于已具备高度自动化且理解正常的成人阅读维持（那时以真实文本为主），也不能把"双向回流"当作"每节课都要两件事各占一半"。英文触发：decoding-meaning loop。
 source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
-source_chapter: 第 3.2 节（双通路对读）；第 7.3 节（Ehri 正字法映射）
+source_chapter: Dehaene (2009)第3.2、7.3节；外部理论：Ehri (2014), “Orthographic Mapping in the Acquisition of Sight Word Reading, Spelling Memory, and Vocabulary Learning,” Scientific Studies of Reading, 18(1), 5–21, DOI 10.1080/10888438.2013.819356；Castles, Rastle & Nation (2018), “Ending the Reading Wars,” Psychological Science in the Public Interest, 19(1), 5–51, DOI 10.1177/1529100618772271
 tags: [reading, teaching, design, phonics, meaning]
 related_skills: [cangjie-m237-decoding-vs-comprehension-split, cangjie-m237-letter-name-trap, cangjie-m237-intervention-three-layer-test]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m237-decoding-vs-comprehension-split, cangjie-m237-lett
 
 ## R — 原文 (Reading)
 
-> 教学中既不能以「整体语言」之名让儿童靠语境猜词，也不能把训练停在**不求意义的假词拼读**。前者可能掩盖解码不足，后者可能制造**会读不懂**的「技术熟练」。**每次解码练习都应有通向真实词义和句篇理解的回路**。（第 3.2 节应用）
+> 教学中既不能以「整体语言」之名让儿童靠语境猜词，也不能把训练停在**不求意义的假词拼读**。前者可能掩盖解码不足，后者可能制造**会读不懂**的「技术熟练」。**课程整体应为解码建立通向真实词义和句篇理解的回路**；孤立项目可以专练音素或字形，但不能长期与意义脱节。（第 3.2 节应用）
 >
 > Ehri 的正字法映射理论：熟练视觉词识别并非未经解码的整词照相记忆，而是读者利用已知形音、形义连接，把词的拼写、发音和意义**牢固绑定**。（第 7.3 节）
 >
@@ -44,15 +44,15 @@ related_skills: [cangjie-m237-decoding-vs-comprehension-split, cangjie-m237-lett
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著论点与应用迁移 (Source & Application)
 
-### 案例 1：语境猜词的隐患（第 7.3 节）
+### 应用迁移：语境猜词的隐患
 - **问题**：儿童反复猜对同一个词。
 - **方法论的使用**：检查他是否分析了拼写。
 - **结论**：可能未形成形音连接。
 - **结果**：需要正字法训练。
 
-### 案例 2：假词拼读的局限（第 3.2 节）
+### 应用迁移：假词拼读与意义连接
 - **问题**：能读假词却不理解。
 - **方法论的使用**：引入真词与句篇回路。
 - **结论**：解码须接意义。
