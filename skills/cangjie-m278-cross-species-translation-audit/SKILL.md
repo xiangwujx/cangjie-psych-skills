@@ -47,22 +47,28 @@ related_skills: [cangjie-m278-death-helplessness-speculation-boundary, cangjie-m
 ## A2 — 触发场景 (Future Trigger) ★
 
 ### 用户会在什么情境下需要这个 skill？
-1. 需要解释个人或他人的退缩、失败、焦虑和行动困难。
-2. 需要审查教育、组织或服务系统是否提供真实有效的行动机会。
-3. 需要核对研究模型、版本来源和理论适用范围。
+
+1. 阅读习得性无助动物实验，准备判断它能否解释人类抑郁、退缩或行动困难。
+2. 看到“动物实验已经证明某种心理治疗有效”或“实验模型就是疾病本身”时，核对模型证据与临床结论之间缺少哪些桥接环节。
+3. 将不可控经历、反应—结果关系或控制感机制用于解释学校、工作或家庭中的行为时，检查人类情境是否有独立证据支持。
+4. 评估某项干预是否真正恢复了可行动机会与反应效能，还是只改变了主观解释。
+5. 撰写研究综述、教育支持方案或心理沟通材料，需要把动物实验、人类研究、临床观察和治疗证据分层呈现。
+
 ### 语言信号（出现这些就应激活）
 
-- “狗也这样，所以人也一定这样”
-- “动物实验已经证明治疗有效”
+- “动物实验已经证明人会抑郁”
+- “习得性无助模型能直接解释这个人吗”
 - “实验模型就是疾病本身”
-- 英文：cross-species generalization
-- 英文检索词：cross species translation audit；learned helplessness；response-outcome contingency。
+- “恢复控制感就能治疗抑郁吗”
+- 英文：animal model translation / learned helplessness / cross-species generalization / clinical translation
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m278-death-helplessness-speculation-boundary` 的区别：本卡聚焦“跨物种外推：从动物实验到人类心理问题的证据阶梯”的具体方法边界；相邻卡处理其前后相连的另一理论环节。
-- 与 `cangjie-m278-animal-research-ethics-historical-critique` 的区别：本卡不替代相邻卡的测量或实验设计；需要时两卡串联调用。
-- 与 `cangjie-m278-attributional-reformulation-1978-boundary` 的区别：本卡输出的是本主题的判断；相邻卡用于检查相邻条件或外推风险。
+- 与 `cangjie-m278-death-helplessness-speculation-boundary` 的区别：本卡审查动物模型向人类心理与临床结论的证据桥接；相邻卡处理死亡与无助之间的推测边界。
+- 与 `cangjie-m278-animal-research-ethics-historical-critique` 的区别：本卡审查模型结论能否迁移；相邻卡审查动物实验的伦理与历史条件。
+- 与 `cangjie-m278-attributional-reformulation-1978-boundary` 的区别：本卡判断跨物种证据资格；相邻卡限定归因重构方法的年代与适用范围。
+
+---
 
 ## E — 可执行步骤 (Execution)
 
@@ -105,6 +111,7 @@ related_skills: [cangjie-m278-death-helplessness-speculation-boundary, cangjie-m
 
 ### 容易混淆的邻近方法论
 - **行为分析**关注行为与后果；本书进一步强调个体对反应—结果关系的学习和预期。
+- 与M254《依恋关系的形成》的「跨物种外推检查」区分：M254是通用外推纪律，同时覆盖物种、样本与方法差异；本卡专门审查习得性无助模型向人类抑郁、临床与干预结论的转译，不重复执行通用外推清单。
 - **认知重评／压力应对**不能替代对客观控制条件、资源和制度限制的核查。
 - **临床诊断**需要专业评估，本技能不提供诊断。
 ## 相关 skills
