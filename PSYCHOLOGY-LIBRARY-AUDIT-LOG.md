@@ -4935,3 +4935,10 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - run #1157的Unit tests通过；Strict whole-library validation仍失败。该次运行时M242仍有5张卡缺少被验证器识别的中文触发语：extremizing-requires-diversity、selection-effect-audit、independent-then-aggregate、brier-two-sided-score、settle-able-proposition-card。现已在5张卡description中补入带引号的中文触发短语，并回读确认验证器所需的中英文信号均存在。
 - run #1157的SKILL-INDEX mismatch同时包含M241两项旧slug及M242旧slug；M242旧slug已从SKILL-INDEX清除并回读确认，M241索引问题不属于本书范围。
 - 上述修复发生在run #1157之后；尚无包含这些最终修复的成功CI结果。M242本册结构的本地／接口回归检查通过，等待下一次CI或独立验证确认。全库严格校验仍不能标记为通过。
+
+
+### M242训练试验外部原始研究交叉核验（2026-12-29）
+
+- \`randomized-evidence-gate\` 的训练试验来源进一步分层：原著Chapter 4、Chapter 8叙述IARPA训练指南的随机分配与训练、练习、反馈；Mellers et al. (2014), *Psychological Science* 25(5), “Psychological Strategies for Winning a Geopolitical Forecasting Tournament”是正式同行评审论文，报告training、teaming、tracking对校准和分辨力的影响。
+- Chang et al. (2016), *Judgment and Decision Making* 11(5), “Developing Expert Political Judgment: The Impact of Training and Practice on Judgmental Accuracy in Geopolitical Forecasting Tournaments”是出版后续四年研究，报告训练组Brier表现相对对照组改善；明确标为后续研究，不倒写成2015年原著内容。
+- 已将两项研究的来源层级、发表时间和边界写入 \`randomized-evidence-gate\`，避免将后续证据与原著叙述混为一谈。
