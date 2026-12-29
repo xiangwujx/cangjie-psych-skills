@@ -135,8 +135,8 @@ Maturana与Varela在西班牙语第I章提出，认识应从生命体在其存�
 
 - composes-with: cangjie-m283-operational-closure
 - related-to: cangjie-m283-certainty-suspension
-- applied-in: cangjie-m283-education-as-perturbation
-- uses-explanation-test: cangjie-m283-generative-explanation
+- applied-in: `cangjie-m283-education-as-perturbation` （目标卡提供本卡概念的应用场景）
+- uses-explanation-test: `cangjie-m283-generative-explanation` （本卡采用目标卡的解释检验标准）
 
 ## 审计信息
 
