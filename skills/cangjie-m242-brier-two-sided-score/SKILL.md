@@ -103,6 +103,7 @@ related_skills: [cangjie-m242-score-treadmill-guard, cangjie-m242-selection-effe
 - composes-with: `cangjie-m242-settle-able-proposition-card`（题目可结算）
 
 ## 审计信息
+- **蒸馏/审计时间**：2026-12-29
 - **原著核验**：Chapter 3确认本书Brier尺度为0–2，随机猜测0.5，完全反向2.0；并区分校准与分辨力。
 - **实质纠偏**：撤销旧版0–1／0.25作为本书尺度的说法；Murphy (1973)三项分解明确标为外部扩展，注明尺度需整体换算。
 - **证据边界**：出版社正式页面确认2015年Crown版书目、作者、352页及目录；正文细节另以公开可读文本副本交叉核对，该副本非出版社托管。
