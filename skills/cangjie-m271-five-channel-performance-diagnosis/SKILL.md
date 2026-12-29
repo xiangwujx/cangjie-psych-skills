@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-arousal-reint
 
 # 信念低不是一句话，它在五条通道上表现
 
-## R — 原著理论依据与蒸馏者命名
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据与蒸馏者命名
 
 原著 **Chapter 4: Mediating Processes** 分别讨论自我效能影响行为的认知、动机、情感和选择过程。Bandura的理论也涉及效能信念对行动选择、努力投入、坚持程度、思维活动和情绪反应的影响。
 
@@ -34,7 +36,9 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-arousal-reint
 
 ---
 
-## A1 — 机制转译示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 机制转译示例（非原著案例）
 
 ### 示例：员工面对高难度任务时表现下降
 - **选择**：是否回避任务或只选择低难度任务。
