@@ -5,7 +5,7 @@ description: |
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 5: Evaluation; David et al. (2018) meta-analysis is post-2011 external research, not part of the first edition
 tags: [psychology, evidence, method, critical-thinking, management]
-related_skills: [cangjie-m272-claim-strength-audit,  cangjie-m272-rebt-vs-ct-division, cangjie-m272-half-learned-rebt-risk]
+related_skills: [cangjie-m272-rebt-proposition-evidence-audit,  cangjie-m272-rebt-vs-ct-division, cangjie-m272-half-learned-rebt-risk]
 ---
 
 # 中等效应是"有效但不神奇"
@@ -64,7 +64,7 @@ related_skills: [cangjie-m272-claim-strength-audit,  cangjie-m272-rebt-vs-ct-div
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m272-claim-strength-audit` 的区别：那张给全书主张分级，本 skill 专读疗效证据。
+- 与 `cangjie-m272-rebt-proposition-evidence-audit` 的区别：那张给全书主张分级，本 skill 专读疗效证据。
 - 与 `cangjie-m272-rebt-vs-ct-division` 的区别：那张讲分工。
 - 与 `cangjie-m272-half-learned-rebt-risk` 的区别：那张查实施质量。
 
@@ -118,7 +118,7 @@ related_skills: [cangjie-m272-claim-strength-audit,  cangjie-m272-rebt-vs-ct-div
 
 ## 相关 skills
 
-- composes-with: `cangjie-m272-claim-strength-audit`（主张分级）
+- composes-with: `cangjie-m272-rebt-proposition-evidence-audit`（主张分级）
 - composes-with: `cangjie-m272-rebt-vs-ct-division`（疗法分工）
 - composes-with: `cangjie-m272-half-learned-rebt-risk`（实施质量）
 
