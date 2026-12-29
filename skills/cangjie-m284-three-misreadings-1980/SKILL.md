@@ -91,6 +91,7 @@ related_skills: [cangjie-m284-observer-is-product, cangjie-m284-language-as-orie
 - cangjie-m284-language-as-orientation：分析语言互动机制；本卡处理“不传递信息＝沟通无效”的误读。
 - cangjie-m284-purposeless-not-directionless：分析无目的性；本卡只处理无目的被推成无组织或无意义的误读。
 - cangjie-m284-criteria-and-scope-disputes：分析理论争议；本卡先区分误读和有效批评。
+- 与跨书M283 `three-misreadings` 的区别：M283限定《知识之树》文本；本卡限定1980年《自创生与认知》汇编中的Maturana单著、合著论文及其他文本，不能只凭相似术语互相代替。
 
 ## E — 可执行步骤 (Execution)
 
