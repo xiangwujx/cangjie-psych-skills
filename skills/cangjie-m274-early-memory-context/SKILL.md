@@ -2,7 +2,7 @@
 name: cangjie-m274-early-memory-context
 description: |
   当使用童年记忆解释当前行为，或当事人提出“我小时候发生过这件事，所以我现在才这样”时使用。语言信号：「最早的记忆说明什么」「这段记忆对我意味着什么」「回忆能不能证明人格」。适用于自我叙事整理和专业访谈中的辅助提问；不适用于把记忆当作客观录像、创伤事实鉴定或独立诊断依据。英文触发：early memory contextualization.
-source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_book: "Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage (Leipzig: S. Hirzel, 1929; Erstauflage 1927); 中文书名：《理解人性》"
 source_chapter: IV. Kapitel. Eindrücke der Außenwelt — 2. Elemente der Entwicklung des Weltbildes — b) Erinnerungen
 tags: [adlerian, memory, development, narrative, evidence]
 related_skills: [cangjie-m274-whole-pattern-synthesis, cangjie-m274-observation-to-hypothesis, cangjie-m274-family-constellation-context]
@@ -91,6 +91,7 @@ related_skills: [cangjie-m274-whole-pattern-synthesis, cangjie-m274-observation-
 - composes-with: cangjie-m274-family-constellation-context
 
 ## 审计信息
-- **三重验证**：V1 ✓（第一编第四章Memory小节页44–49；梦相关章节页57–60）／V2 ✓（自我叙事、访谈和记忆材料整理）／V3 ✓（记忆的意义与历史事实准确性必须分开）
+- **三重验证**：V1 ✓（IV. Kapitel. Eindrücke der Außenwelt — 2. Elemente der Entwicklung des Weltbildes — b) Erinnerungen；补充对照：4. Träume (Allgemeines)；德文第三版1929，初版1927）／V2 ✓（自我叙事、访谈和记忆材料整理）／V3 ✓（记忆的意义与历史事实准确性必须分开）
+- **页码说明**：此前记录的中文页码未注明译本版次，不能作为1929年德文原版页码；本轮改用可核对的德文章节锚点。
 - **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
