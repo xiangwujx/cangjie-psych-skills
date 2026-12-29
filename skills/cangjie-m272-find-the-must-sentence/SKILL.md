@@ -18,7 +18,7 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-kinds-of
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**五个硬词一出现，B 就现形。**
+一句口诀：**硬词是线索，隐含要求也要追；合理义务不自动判B。**
 
 | 硬词 | 例 |
 |---|---|
@@ -29,7 +29,7 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-kinds-of
 | 绝不 | 我绝不能再犯 |
 
 两条纪律：
-- **"我希望"不是 B**。
+- **"我希望"通常表达偏好；仍要结合完整语境判断**。
 - **补全主语与对象**。
 
 ---
