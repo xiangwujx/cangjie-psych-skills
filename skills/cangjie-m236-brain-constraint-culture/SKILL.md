@@ -2,7 +2,6 @@
 name: cangjie-m236-brain-constraint-culture
 description: |
   当你分析数学符号、计数工具或教育制度为何在不同文化中形成不同样貌时使用：从人类共有的近似数感出发，检查语言、记数法和工具如何利用并扩展大脑已有能力。Dehaene讨论文化发明受脑结构约束，但不主张文化由生物决定；“神经再利用”作为完整理论需另查其专著。适用于数制、数学教育和文化认知比较；不适用于生物决定论。英文触发：cerebral constraints / cultural inventions / number sense.
-source_book:
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
 source_chapter: Introduction, pp.xvii–xxi; Chapter 4 “The Language of Numbers,” pp.79–103; Chapter 5 “Small Heads for Big Calculations,” pp.104–128; Chapter 10, pp.237–278
 tags: [design, culture, cognition, usability, framework]
