@@ -12,6 +12,8 @@ related_skills: [cangjie-m284-cognitive-domain-two-sides, cangjie-m284-criteria-
 
 ## R — 原文 (Reading)
 
+### 原文
+
 > 【自译】Maturana在“Biology of Cognition”中将认知系统界定为：其组织规定一个相互作用域，系统能够在其中以与自身维持相关的方式行动；认知过程则是系统在该域中的实际行动或行为（1980年D. Reidel版重印，p. 13）。
 
 同页提出“活系统是认知系统，活着的过程就是认知过程”。这一论述出自Maturana单著“Biology of Cognition”（1970年），不能不加区分地归为Maturana与Varela共同提出的1980年合著文本。1980年汇编中的“Autopoiesis: The Organization of the Living”是另一篇合著论文，相关论述需分别标注。
@@ -41,6 +43,8 @@ related_skills: [cangjie-m284-cognitive-domain-two-sides, cangjie-m284-criteria-
 3. **定义不自动裁定人工系统**：人工系统是否符合某种认知定义，需单独说明系统边界、组织、自主维持及相互作用域，不能仅凭“有功能”或“无生物细胞”下结论。
 
 ## A1 — 书中的应用 (Past Application)
+
+### 书中的应用
 
 ### 案例：无神经系统的生命行为（Maturana, “Biology of Cognition”, p. 13）
 
@@ -157,4 +161,4 @@ related_skills: [cangjie-m284-cognitive-domain-two-sides, cangjie-m284-criteria-
 - **来源归属**：1970年“Biology of Cognition”为Maturana单著；1980年合著论文为Maturana与Varela共同署名。不得混为同一作者来源。
 - **方法归属**：认知域与有效应付定义来自Maturana；六步审查流程及概念边界表为蒸馏者操作化。
 - **来源文件**：马图拉纳、瓦雷拉《自创生与认知：生命的实现》解析稿；1980年D. Reidel版文本记录。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
