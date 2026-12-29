@@ -2,7 +2,7 @@
 name: cangjie-m274-emotion-as-directed-action
 description: |
   当愤怒、悲伤、恐惧或焦虑反复出现，并可能影响互动或决策时使用。语言信号：「情绪在推动我做什么」「这次发火改变了什么」「我为什么用这种方式表达」。适用于情绪反思和沟通复盘；不适用于把情绪一律解释为操纵或有意识策略，也不替代心理健康评估。英文触发：emotion as goal-directed movement.
-source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_book: "Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage (Leipzig: S. Hirzel, 1929; Erstauflage 1927); 中文书名：《理解人性》"
 source_chapter: Die Lehre vom Charakter — V. Kapitel. Die Affekte
 tags: [adlerian, emotion, behavior, self-regulation, relationships]
 related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-observation-to-hypothesis, cangjie-m274-social-interest-practice]
@@ -91,6 +91,7 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-obs
 - composes-with: cangjie-m274-social-interest-practice
 
 ## 审计信息
-- **三重验证**：V1 ✓（第二编第五章页183–191）／V2 ✓（情绪反思、关系复盘、亲子沟通）／V3 ✓（情绪功能不能直接等同有意识操纵，须与生理和情境解释竞争）
+- **三重验证**：V1 ✓（Die Lehre vom Charakter — V. Kapitel. Die Affekte；德文第三版1929，初版1927）／V2 ✓（情绪反思、关系复盘、亲子沟通）／V3 ✓（情绪功能不能直接等同有意识操纵，须与生理和情境解释竞争）
+- **页码说明**：此前记录的中文页码未注明译本版次，不能作为1929年德文原版页码；本轮改用可核对的德文章节锚点。
 - **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
