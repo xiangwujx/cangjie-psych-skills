@@ -5,7 +5,7 @@ description: |
 source_book: 《创伤与复原》 朱迪斯·刘易斯·赫尔曼（Judith Lewis Herman）
 source_chapter: 四、认知迁移建构·（一）四个思维模型「模型一：三阶段复原模型（报告原有）」；三、哲学总论与核心观点·（二）八条核心论点「论点四」；六、全书框架与论证结构审计·（一）框架三「三阶段复原框架」
 tags: [trauma, recovery-stages, safety, mourning, reconnection]
-related_skills: [cangjie-m189-safety-first-sequencing, cangjie-m189-fragmented-memory-narrative, cangjie-m189-disempowerment-disconnection-map, cangjie-m189-trauma-evidence-boundary-audit]
+related_skills: [cangjie-m189-safety-first-sequencing, cangjie-m189-fragmented-memory-narrative, cangjie-m189-disempowerment-disconnection-map, cangjie-m189-trauma-evidence-boundary-audit, cangjie-m189-empowerment-author-check, cangjie-m189-vicarious-trauma-support-check]
 ---
 
 # 三阶段复原定位盘：用「安全—记忆与哀悼—重新联结」看当下，而不是考进度
