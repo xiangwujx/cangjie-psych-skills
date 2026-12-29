@@ -3,7 +3,7 @@ name: cangjie-m235-behavior-not-belief-guard
 description: |
   当你准备从服从行为推断被试信念，或把实验结果推广成普遍人性结论时使用：区分行为记录、当事人对实验真实性的信念、独立访谈与后续档案解释；再审查样本和情境外推。Milgram本人报告的问卷数据存在正文概述与表格合计不一致，外部研究也有争论。适用于研究引用、实验效度评估和论文讨论；不适用于把方法争议当作否定全部局部实验结果的理由。英文触发：behavior versus belief / believability / demand characteristics.
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
-source_chapter: Chapter 14 “Problems of Method,” pp.169–178; external critiques: Orne & Holland (1968), Perry (2013)
+source_chapter: Chapter 14 “Problems of Method,” pp.169–178; external critiques: Orne & Holland (1968), Perry (2013), Perry et al. (2019 online / 2020 issue), DOI 10.1177/0190272519861952
 tags: [method, inference, validity, evidence, critique]
 related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-explain-not-excuse, cangjie-m235-obedience-three-dimensions]
 ---
@@ -14,9 +14,11 @@ related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-
 
 > Milgram在第14章回应三类常见质疑：样本是否特殊、被试是否相信自己正在给学习者施加痛苦电击、实验室结果能否推广到更广泛的社会情境（pp.169–178）。
 >
-> 关于信念，他报告的追访问卷中，56.1%表示完全相信学习者受到痛苦电击，24.0%表示虽有疑虑但认为“很可能”是真的；表7两项合计80.1%，但正文称前两类约为四分之三，存在表格与概述数字不完全一致的问题。6.1%表示不确定，11.4%认为可能没有电击，2.4%确信没有电击（p.172）。
+> 关于信念，Milgram在Table 7报告了五级信念类别。Perry等（2019 online／2020 issue）重新整理其分母后指出：56.1%与24.0%是全体问卷回覆者中「完全相信」与「有疑虑但认为很可能真实」的比例；Milgram正文所说约四分之三，指的是完全服从者中的前两类比例（47.9%＋25.9%=73.8%），两者分母不同，不能据此认定表格与正文算术矛盾（Milgram, 1974, p.172；Perry et al., 2020）。
 >
 > Milgram还引述Rosenhan的独立访谈复制：按严格标准，60%充分接受实验真实性；其中85%表现为完全服从（pp.172–173）。但这仍不能证明每位被试都相信，也不能仅凭服从行为反推信念。
+>
+> Perry等（2020）根据Murata未发表数据重建信念与服从的交叉表：在最高信念组，62.3%被试选择中止、37.7%继续到最高等级；信念较低时，服从比例总体上升。作者同时提醒，问卷回覆率、回忆与事后解释仍限制结论。
 >
 > 后续批评提出需求特征、实验者暗示与实验真实性问题（Orne & Holland, 1968）；Perry（2013）根据档案和访谈质疑Milgram对部分被试信念及实验过程的呈现。Perry等（2019）对Murata未发表数据的再分析又发现，在23个条件中的18个条件里，完全相信电击真实的被试平均施加的电击水平更低。证据因此需要按条件和测量方法拆分，不能简单判定“所有人相信”或“多数人都识破”。
 
@@ -34,7 +36,7 @@ related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-
 3. **外部解释**：需求特征、实验者暗示、档案材料和后续再分析；须区分批评者的主张与可复核数据。
 
 ### 结论纪律
-- Milgram表7中56.1%完全相信、24.0%有疑虑但认为很可能真实，两项合计80.1%；正文却概述为约四分之三。引用时保留表格数字并注明差异。
+- 不要把总体比例与服从者子样本比例混比：56.1%与24.0%是总体回覆者比例；47.9%与25.9%是服从者中的前两类比例，合计73.8%，对应Milgram正文的「约四分之三」。Perry等指出的核心问题是原表呈现方向容易掩盖信念与服从的条件关系，不是简单的80.1%对75%算术冲突。
 - Rosenhan独立访谈复制报告60%充分接受真实性；这不是“所有被试都相信”的证明。
 - Perry等后续研究对档案和未发表数据提出不同解释；不应把争论简化成“多数人都识破”。
 - 任何结论都要标明样本、条件和测量方法。
@@ -46,7 +48,7 @@ related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-
 ### 原著数据：Milgram的信念问卷
 - **文本位置**：第14章，pp.171–174，Table 7。
 - **数据**：56.1%完全相信，24.0%有疑虑但认为很可能真实，6.1%不确定，11.4%认为可能不真实，2.4%确信不真实。
-- **核查提醒**：表格前两类合计80.1%，正文却概述为“三分之四”；引用时应报告表格原数并注明文本概述差异。
+- **核查提醒**：区分总体分布与服从者子样本。总体前两类合计80.1%；服从者中的前两类为47.9%＋25.9%=73.8%，与正文「约四分之三」相符。不能将不同分母当作原文矛盾。
 
 ### 原著数据：Rosenhan访谈复制
 - **文本位置**：第14章，pp.172–173。
