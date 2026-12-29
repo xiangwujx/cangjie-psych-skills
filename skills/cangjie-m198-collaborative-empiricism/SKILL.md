@@ -5,7 +5,7 @@ description: |
 source_book: 《认知疗法与情绪障碍》 亚伦·贝克
 source_chapter: 二、总纲与学术坐标·（四）四个方面第3项「把『治疗关系』重新定义」；三、总论与核心观点·表3 九个核心概念及其功能边界；五、解析本书方法论·（一）八种实际使用的方法之6「引导性发现」、之8「家课与复发预防」
 tags: [collaboration, guided-discovery, questioning, alliance, homework]
-related_skills: [cangjie-m198-behavioral-experiment-design, cangjie-m198-judgment-fact-layering, cangjie-m198-injustice-vs-distortion-redline, cangjie-m198-distortion-reference-audit]
+related_skills: [cangjie-m198-behavioral-experiment-falsifiable-homework, cangjie-m198-judgment-fact-layering, cangjie-m198-injustice-vs-distortion-redline, cangjie-m198-distortion-reference-audit]
 ---
 
 # 协作经验主义：不做权威解释者，做共同检验的第二位研究者
@@ -60,7 +60,7 @@ related_skills: [cangjie-m198-behavioral-experiment-design, cangjie-m198-judgmen
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m198-behavioral-experiment-design` 的区别：本 skill 管关系姿态与提问方式，实验卡管「设计一个能区分两种解释、且可失败的动作」；家课是两者的交接处。
+- 与 `cangjie-m198-behavioral-experiment-falsifiable-homework` 的区别：本 skill 管关系姿态与提问方式，实验卡管「设计一个能区分两种解释、且可失败的动作」；家课是两者的交接处。
 - 与 `cangjie-m198-judgment-fact-layering` 的区别：分栏是一张纸的格式，协作卡决定这张表由谁填、以什么语气填；表由权威填就退化成说服。
 
 ---
@@ -108,7 +108,7 @@ related_skills: [cangjie-m198-behavioral-experiment-design, cangjie-m198-judgmen
 
 ## 相关 skills
 
-- composes-with: `cangjie-m198-behavioral-experiment-design`（家课是协作与实验的交接处）
+- composes-with: `cangjie-m198-behavioral-experiment-falsifiable-homework`（家课是协作与实验的交接处）
 - part-of: `cangjie-m198-judgment-fact-layering`（分栏表在协作姿态下才成立）
 
 ## 审计信息
