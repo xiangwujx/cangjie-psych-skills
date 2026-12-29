@@ -4,7 +4,7 @@ description: |
   当你讨论AI是否能够成为观察者，或需要区分语言生成、递归自描述与生物学意义上的观察者时使用。语言信号：「AI能不能成为观察者」「会描述自己就有自我意识吗」「观察者一定是生命系统吗」。适用于AI哲学、认知科学和技术伦理分析；不把Maturana 1970年的定义直接当作对所有未来人工系统的终局判决。英文触发：AI observer; observer as living system; recursive self-description.
 source_book: Maturana, “Biology of Cognition” (1970, BCL Research Report 9.0; reprinted in Maturana & Varela, *Autopoiesis and Cognition*, 1980, pp. 5–58); related autopoietic-machine theory in the coauthored 1971/72 essay, pp. 73–141.
 source_chapter: “Biology of Cognition”, Section III.A “The Observer”; Sections III and VI; related definition in the 1980 volume glossary and “Autopoiesis: The Organization of the Living”.
-tags: [AI, observer, cognition, autopoiesis, self-description, artificial-systems]
+tags: [ai, observer, cognition, autopoiesis, self-description, artificial-systems]
 related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-living-is-cognition, cangjie-m284-recursive-description-self, cangjie-m284-neural-closure-no-encoding]
 ---
 
