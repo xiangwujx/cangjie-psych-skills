@@ -4974,3 +4974,10 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - 本轮新增实质内容纠偏：训练×实践与及时反馈的概念区分；Renzetti基准率例题的假设性质；刺猬／狐狸隐喻的Archilochus—Isaiah Berlin来源谱系及连续谱边界；Brier组间差异的抽样不确定性与题目依赖结构。
 - GitHub Actions run #1175：Unit tests通过；Strict whole-library validation失败，错误清单仍显示M241索引slug不匹配（missing: denotative-connotative-split、neutral-factor-labeling-guard；extra: extensional-intensional-split、factor-label-circularity-guard）。本次日志中无M242卡片级ERROR。故M242本册结构与本轮定向验证通过，但全库严格校验仍未通过。
 - M242仍未结案：待完成13张卡全部原著证据逐项终审，以及更完整的跨书触发协作检查。
+
+
+### M242随机训练卡原文逐句核对（2026-12-29）
+
+- 对照公开可读英文文本副本Chapter 8核实：原文先称随机对照实验显示training guidelines知识与practice相互促进（读指南者从实践中获益更多，实践者也从指南中获益更多）；紧接着另起一句称有效实践还需要clear and timely feedback。
+- 原卡R段把两段邻接论述压成“训练与实践、及时反馈之间的交互”，属于统计关系扩大。现改为准确区分“训练指南×实践交互”与“反馈是有效实践的必要条件”。A1段及外部研究部分同步保持区分。
+- 来源等级：该逐句核验依赖非出版社托管英文文本副本；出版社正式页面仅确认版本、书目与目录，未将副本标记为授权文本。
