@@ -5,7 +5,7 @@ description: |
 
 
 source_book: 《超预测》 菲利普·泰特洛克 & 丹·加德纳
-source_chapter: Chapter 3 "Keeping Score"；Chapter 12 "What's Next?"
+source_chapter: Chapter 3 "Keeping Score"；Chapter 4 "Superforecasters"；Chapter 12 "What's Next?"
 tags: [forecasting, judgment, decision, metrics, communication]
 related_skills: [cangjie-m242-outside-view-base-rate, cangjie-m242-failed-to-settle-fallback, cangjie-m242-score-treadmill-guard]
 ---
