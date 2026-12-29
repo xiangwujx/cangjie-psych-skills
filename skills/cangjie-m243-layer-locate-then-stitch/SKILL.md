@@ -80,7 +80,7 @@ related_skills: [cangjie-m243-six-perspective-toolbox, cangjie-m243-stress-chain
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m243-six-perspective-toolbox` 的区别：那张管"视角怎么用不滥用"，本 skill 给定位与接缝的具体动作。
+- 与 `cangjie-m243-six-perspective-toolbox` 的区别：当问题是选择生物、认知、行为、整体人格、发展或社会文化等理论解释视角时，使用六视角工具箱；当问题是定位生物、个体或社会层级并说明跨层机制时，使用本Skill。视角与层次是两个维度。
 - 与 `cangjie-m243-stress-chain-diagnosis` 的区别：那张是应激这一条具体链条。
 - 与 `cangjie-m243-design-then-claim-strength` 的区别：那张管证据强度。
 
