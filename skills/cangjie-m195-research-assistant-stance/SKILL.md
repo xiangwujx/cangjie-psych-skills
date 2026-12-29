@@ -115,6 +115,7 @@ related_skills: [cangjie-m195-fixed-role-experiment, cangjie-m195-repertory-grid
 - contrasts-with: `cangjie-m195-repertory-grid-interview`（对话站位 vs 测绘工具）
 - composes-with: `cangjie-m195-dashboard-emotion-readout`（先读数，再提问）
 - audited-by: `cangjie-m195-cpc-decision-audit`（对方卡在决策程序时，问「你想验证什么」定位）
+- composes-with: `cangjie-m195-bipolar-construct-audit`（研究助理立场支持非诱导地引出构念两极）
 
 ## 审计信息
 
