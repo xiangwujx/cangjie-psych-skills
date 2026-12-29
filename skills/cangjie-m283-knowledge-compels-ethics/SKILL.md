@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-love-normative-gap, cangjie-m283-observer-logical-
 
 # 知知与伦理责任：认识者不能把自己排除在世界之外
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+> 本节定位：原著依据
 
 Maturana与Varela在西班牙语第X章“知识之树”（章内标题“Conocer y conocedor”）的“El conocimiento del conocimiento obliga”一节，将认识论反思与伦理责任联系起来。作者指出，认识者必须持续警惕确定性的诱惑，承认自己的确信并非真理证明；每个人所见的是自己与他人共同带到手边的一个世界，而不是可以不经反思地宣称为唯一、绝对的世界。
 
@@ -38,7 +40,9 @@ Maturana与Varela在西班牙语第X章“知识之树”（章内标题“Conoc
 - 伦理结论应明确标出其价值前提，不冒充纯生物学定律。
 - 原著提出的是伦理取向和责任呼吁，不是完整的冲突调解或制度正义程序。
 
-## A1 — 原著中的伦理收束 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+> 本节定位：原著中的伦理收束
 
 ### 案例：从认识者参与到伦理责任（Chapter X）
 
