@@ -1,8 +1,7 @@
 ---
 name: cangjie-m240-play-setting-discipline
 description: |
-  当你要观察一个人如何自发表达，且反复追问无效时使用：先建立相对稳定、可自由支配的观察条件，再记录其自发选择与重复内容。固定房间或角落、固定时间、个人材料及成人少主导等，是本Skill从Klein游戏分析设置中抽取的日常沟通适配，不是Klein原著对一般亲子或管理关系的通用规定。语言信号：「你倒是说啊」「问什么都不讲」「他就是不肯表达」「我都问了八百遍了」。适用于亲子沟通、儿童心理工作、带教沉默的下属、陪伴创伤者、设计一对一谈话；不适用于需要紧急信息核实的场合（安全、健康、纪律问题必须直接问），也不能把"建场"当"不干预"的借口——场建好后仍需有人负责。英文触发：play technique setting。
-source_book: 《儿童精神分析》 梅兰妮·克莱因
+  当你希望改善自愿表达或观察活动的条件时使用。提供相对稳定、可退出、少评价的环境，并允许对方选择表达方式；记录可观察行为与当事人自述，不从游戏、绘画或沉默推断无意识意义。固定空间、时间和个人材料是可选的沟通适配，不是Klein对一般亲子或管理关系的通用规定。不得将本卡用于诊断或治疗。英文触发：play technique setting.
 source_chapter: Chapter I, pp.29–39（游戏作为儿童表达媒介）；Chapter II, pp.40–59（游戏分析技术与玩具材料）；Chapter XI, p.287 n.（儿童个人玩具抽屉）
 tags: [play, communication, children, setting, listening]
 related_skills: [cangjie-m240-repeat-pattern-three-times, cangjie-m240-analysis-not-education-role-split, cangjie-m240-low-intensity-interpretation]
@@ -112,7 +111,7 @@ related_skills: [cangjie-m240-repeat-pattern-three-times, cangjie-m240-analysis-
 - 把不指导理解为完全不作为。
 - 在有多人在场、互相干扰的环境里期待自由展开。
 
-### 作者在书中警告的失败模式
+### 原著依据与蒸馏者风险（按来源区分）
 
 - 环境不安全或频繁中断会影响观察质量；这是本Skill的情境控制原则，不是原著逐字规定。
 - 原著个案记录并非现代标准化逐次编码数据，不能据此计算观察者信度。
