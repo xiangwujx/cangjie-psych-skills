@@ -4962,3 +4962,6 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 
 
 - **比喻来源补充**：\`hedgehog-fox-style-check\` 的R段补明思想谱系：阿基洛科斯古希腊诗句，经Isaiah Berlin 1953年文章发展为思想风格隐喻；Tetlock将其操作化用于专家预测研究。并补明原著强调该模型是连续谱，不是固定二分人格。
+
+
+- **Brier评分统计边界补充**：M242 \`brier-two-sided-score\` 新增抽样不确定性与题目相关性提醒。外部依据：Bradley, Schwartz & Hashino (2008), “Sampling Uncertainty and Confidence Intervals for the Brier Score and Brier Skill Score”；Daniel Buncic (2016), *Risks* 4(3), 24 对本书的评论指出，书中组间Brier分数主要报告点估计，且题目之间的相关性会使独立观测假设下的置信区间计算失效。卡片现要求组间比较尽可能报告不确定性，并检查预测题目是否共享事件链、时间窗或宏观冲击；该统计审查明确标为外部扩展。
