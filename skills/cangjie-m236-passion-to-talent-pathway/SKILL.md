@@ -8,7 +8,7 @@ tags: [talent, practice, expertise, motivation, education]
 related_skills: [cangjie-m236-two-component-split, cangjie-m236-intuition-before-symbol-order, cangjie-m236-number-sense-foundation]
 ---
 
-# 当激情产生天赋
+# 激情、投入与数学才能
 
 ## R — 原文依据 (Reading)
 
