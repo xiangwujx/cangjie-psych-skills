@@ -142,6 +142,8 @@ related_skills: [cangjie-m241-four-layer-structure, cangjie-m241-score-is-not-di
 - composes-with: `cangjie-m241-extensional-intensional-split`（术语精度）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 3.1 节两轴四象限表与"关键跃迁"原文；第 3.5 节特质／维度对照；第 1.2 节积弊判断；第 5.2 节弱点四；第 7.1 节开放性；第 4.2 节样本）／V2 ✓（可外推至招聘、团队、自我认识、分群、教育）／V3 ✓（「四类型是四象限」，与"人分几类"的直觉相反）
-- **来源文件**：汉斯·艾森克《人格的维度》LY.md（解析稿，命题式转述，无页码）
-- **蒸馏时间**：2026-12-23
+
+- **三重验证**：V1 ✓（Chapter I §§3–4 pp.10–18：类型学、一般性与特殊性；§§6–7 pp.22–31：概念、特质与类型层级；Chapter II §1 pp.33–37及Chapter VII pp.244–251：两因素及解释边界）／V2 ✓（将原著方法迁移到数据审查、测量设计、指标治理或人群推广等明确场景，并标明迁移边界）／V3 ✓（保留原著中反直觉的限制：因素不是因果实体、样本外推有限、命名不能替代定义、概括层级越高具体预测越弱等；各卡按自身主题选取）
+- **来源文件**：H. J. Eysenck, *Dimensions of Personality* (London: Kegan Paul, Trench, Trübner, 1947). 核验文本：1998 Transaction Publishers再版全文PDF（含作者新增的Transaction Edition Introduction）；正文页码按原书印刷页码，1998年新增序言单独标识。<https://hanseysenck.com/wp-content/uploads/2019/12/1947_eysenck_-_dimensions_of_personality_transaction_pub.pdf>
+- **来源边界**：LY.md解析稿仅作旧版导航，不作为原著证据；1932/1947等原著主张与1998作者回顾、后期研究史及蒸馏者方法分别标注。
+- **蒸馏时间**：2026-12-29
