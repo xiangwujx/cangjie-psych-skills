@@ -141,7 +141,7 @@ fNIRS等技术应按后续方法学文献更新；不得把第3版以后增加�
 - composes-with: cangjie-m282-evidence-level-discipline
 - composes-with: cangjie-m282-cross-level-transfer
 - audited-by: cangjie-m282-erp-component-caution
-- updates-with: cangjie-m282-textbook-edition-awareness
+- updates-with: cangjie-m282-textbook-edition-awareness（方法清单随教材版次和后续技术进展更新）
 
 ## 审计信息
 
