@@ -2,8 +2,8 @@
 name: cangjie-m233-social-field-reading
 description: |
   当你需要解释某个具体互动场景中的单次行为或局部事件时使用：先界定当时的社会场（social field），再问行为者处于什么位置、谁拥有评价权、该动作在此结构中发挥什么功能，并用“换一个结构会怎样”检验解释。语言信号：「他为什么偏偏在这次会议沉默」「谁在场时他才不说」「同一句话换个场合是什么意思」。适用于会议沉默、群体互动、单次沟通误读和明确场景中的行为功能分析；不用于跨时间的关系模式、家庭／组织制度的整体归因或个案干预方案设计。情境结构模糊或剧烈变动时，只记录行为，不强行推断功能。英文触发：social field / field position / evaluative power / action function。
-source_book: 跨理论应用模型；社会场概念主要关联Kurt Lewin的场论传统，未确认为阿希1952年著作中的专属方法
-source_chapter: 社会场／行为功能框架需与Kurt Lewin场论区分；本卡为跨理论应用模型，阿希文本页码待核
+source_book: 跨理论应用模型；主要理论依据为Kurt Lewin, *Field Theory in Social Science: Selected Theoretical Papers*（1951），并参照*Principles of Topological Psychology*（1936）
+source_chapter: Lewin（1951）“Constructs in Field Theory”（起始页30）、“Defining the Field at a Given Time”（起始页43）、“Frontiers in Group Dynamics”（起始页188）；本卡「位置—评价权—功能」为应用性加工，非Lewin或Asch原著的现成流程
 tags: [situation, interpretation, group, organization, culture]
 related_skills: [cangjie-m233-group-not-sum, cangjie-m233-verifiability-consistency-ally, cangjie-m233-naming-is-not-explaining, cangjie-m232-situation-first-attribution]
 ---
@@ -12,11 +12,11 @@ related_skills: [cangjie-m233-group-not-sum, cangjie-m233-verifiability-consiste
 
 ## R — 原文 (Reading)
 
-> 行为须放回具体情境及其关系结构中解释，是社会心理学的重要方法论要求；「行为的意义＝行为在结构中的功能」则是本卡为分析单次互动提出的操作化表达，不应当作阿希原文引句。
+> Lewin的场论将行为理解为个体与其心理环境构成的生活空间（life space）中相互依存因素的函数；场应被描述为特定时点共同存在、相互依存的事实整体，而非孤立变量的简单拼接（Lewin, 1951, *Field Theory in Social Science*, “Constructs in Field Theory”及“Defining the Field at a Given Time”；Lewin, 1936, *Principles of Topological Psychology*）。
 >
-> 社会场（field）作为系统概念与Kurt Lewin的场论传统密切相关；若未核对阿希《社会心理学》具体版本及页码，不将其归属为阿希独创命题。
+> 本卡将这一情境化思路转化为「位置—评价权—功能」三问，用于分析单次互动；这三个分析项是本卡的应用性编码，不是Lewin或Asch原著中的标准程序。
 
-— 理论背景：Lewin场论与社会心理学情境分析；本卡为应用模型
+— 理论来源：Lewin场论；本卡为跨理论应用模型
 
 ---
 
@@ -41,10 +41,11 @@ related_skills: [cangjie-m233-group-not-sum, cangjie-m233-verifiability-consiste
 
 ## A1 — 理论来源与应用定位 (Source & Application)
 
-### 理论来源：社会场与情境化解释
-- **理论脉络**：社会场（field）作为系统概念主要关联Kurt Lewin的场论传统；不能未经文本核验便归为阿希的原创概念。
-- **本 Skill 的命题**：单次行为须放回具体关系、权力和任务结构中解释；行为功能应作为可证伪假设，而非直接读心。
-- **证据边界**：本卡目前没有足够证据将「沉默在抗议与恐惧中功能相反」标为阿希《社会心理学》的原著案例。
+### 理论来源：Lewin场论与生活空间
+- **文本**：Lewin, *Field Theory in Social Science: Selected Theoretical Papers*（1951），包括“Constructs in Field Theory”“Defining the Field at a Given Time”及“Frontiers in Group Dynamics”；另参照Lewin, *Principles of Topological Psychology*（1936）。
+- **理论要点**：行为须放在特定时点的生活空间中理解；生活空间包含个体及其心理环境，场由相互依存的事实构成。
+- **应用加工**：本卡将其转化为「位置—评价权—功能」分析框架，用于单次互动；该三项框架并非Lewin或Asch原著的标准流程。
+- **证据边界**：不将「沉默在抗议与恐惧中功能相反」等应用示例标为阿希原著案例。
 
 ### 应用迁移：会议中的沉默
 - **应用方法**：先记录行为，再还原参与者位置、评价权和互动规则，提出多个竞争性功能假设并寻找验证观察。
@@ -109,7 +110,7 @@ related_skills: [cangjie-m233-group-not-sum, cangjie-m233-verifiability-consiste
 
 ### 主要失效风险
 
-- 本卡是跨理论应用模型，社会场概念主要关联Lewin场论传统；不能未经文本核验就归为阿希的专属方法。
+- 本卡是Lewin场论背景下的跨理论应用模型，不归为阿希专属方法；「位置—评价权—功能」是蒸馏者加工，不等同于Lewin完整的生活空间分析。
 - 「位置—评价权—功能」是本卡的分析框架，不是已验证的标准量表或阿希原著流程。
 - 同一行为可能有多个功能；行为者对处境的理解、可观察后果和替代解释都需要核验。
 - 情境分析不能取消个体责任，也不能只凭观察者推测行为者动机。
