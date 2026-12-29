@@ -149,7 +149,7 @@ related_skills: [cangjie-m284-coupling-higher-order, cangjie-m284-criteria-and-s
 - composes-with: cangjie-m284-coupling-higher-order
 - composes-with: cangjie-m284-criteria-and-scope-disputes
 - uses-definition: `cangjie-m284-autopoiesis-three-clauses` （本卡使用目标卡提供的定义）
-- audits: `cangjie-m284-coupling-higher-order`
+- audits: `cangjie-m284-coupling-higher-order`（核查社会系统外推是否把高阶结构耦合误写成生物自创生）
 
 ## 审计信息
 
