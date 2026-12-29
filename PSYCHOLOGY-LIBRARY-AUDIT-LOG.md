@@ -4108,3 +4108,17 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - Rudd et al. (2012), PubMed: https://pubmed.ncbi.nlm.nih.gov/22886132/
 - Piff et al. (2015), PubMed: https://pubmed.ncbi.nlm.nih.gov/25984788/
 - Valdesolo & Graham (2014), PubMed: https://pubmed.ncbi.nlm.nih.gov/24247728/
+
+
+## M238量表来源补核：Awe Experience Scale（AWE-S）（2026-12-29）
+
+- Yaden, D. B., Kaufman, S. B., Hyde, E., Chirico, A., Gaggioli, A., Zhang, J. W., & Keltner, D. (2019). “The Development of the Awe Experience Scale (AWE-S): A Multifactorial Measure for a Complex Emotion.” *The Journal of Positive Psychology*, 14(4), 474–488. DOI: 10.1080/17439760.2018.1484940。Kaufman是共同作者之一。
+- 研究1样本N=501，参与者回忆强烈敬畏经历并完成问卷，探索性因素分析得出六因素；研究2样本N=636，确认六因素结构。六维为：时间感改变、自我缩小感、联结感、感知广阔性、生理反应、认知调适需要。分量表内部一致性α≥.80；研究2报告CFI=.905、RMSEA=.054。
+- AWE-S是状态性敬畏体验测量工具，不等于高峰体验／高原体验量表，不测量整体自我超越水平，也不是健康超越诊断工具。测量维度的信效度不能自动证明敬畏导致亲社会行为、生活满意度或长期人格改变。
+- 2026年Graziosi等人的六项复现研究使用AWE-S等工具检查敬畏操纵；前五项能够在量表上测得敬畏，但多数下游结果仍未复现。这进一步支持区分“体验被成功诱发／测量”与“体验产生特定结果”。
+- 已在 `cangjie-m238-healthy-vs-unhealthy-transcendence` 新增AWE-S来源和测量边界说明。该论文为Kaufman共同作者的外部原始研究，但目前仍未取得《Transcend》参考文献页逐项核验，故不宣称已确认其在书中如何引用。
+
+来源：
+- Yaden et al. (2019), author-hosted full text: https://library.scottbarrykaufman.com/uploads/2019/05/The-development-of-the-Awe-Experience-Scale-AWE-S-A-multifactorial-measure-for-a-complex-emotion.pdf
+- Journal record: https://www.tandfonline.com/doi/abs/10.1080/17439760.2018.1484940
+- Graziosi et al. (2026): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0356728
