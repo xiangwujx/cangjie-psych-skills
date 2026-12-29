@@ -1,7 +1,8 @@
 ---
 name: cangjie-m240-interpretation-validity-guard
 description: |
-  当你需要审查一项关于他人动机、情绪或行为原因的解释是否超出证据时使用。区分直接观察、当事人自述与解释者推测；列出替代原因、独立证据和可推翻条件。沉默、点头、哭泣或放松都不能单独证明解释正确。适用于文本、报告和自我推理审查；不用于指导非专业者对儿童或他人实施临床解释。英文触发：interpretation validity check.
+  当你需要审查一项关于他人动机、情绪或行为原因的解释是否超出证据时使用。区分直接观察、当事人自述与解释者推测；列出替代原因、独立证据和可推翻条件。沉默、点头、哭泣或放松都不能单独证明解释正确。适用于文本、报告和自我推理审查；不用于指导非专业者对儿童或他人实施临床解释。语言信号：「这段解释有证据吗」「是不是把象征当成诊断」「同一个符号是否可能有多种意义」；英文触发：interpretation validity check.
+source_book: 《儿童精神分析》 梅兰妮·克莱因
 source_chapter: Chapter II, pp.46–59（解释的时机、深度、焦虑变化及游戏反应）；Chapter IV, pp.115–117（解释与材料推进）
 tags: [validity, interpretation, method, critique, coaching]
 related_skills: [cangjie-m240-low-intensity-interpretation, cangjie-m240-repeat-pattern-three-times, cangjie-m240-analysis-not-education-role-split]
