@@ -62,6 +62,7 @@ related_skills: [cangjie-m198-judgment-fact-layering, cangjie-m198-collaborative
 
 - 与 `cangjie-m198-judgment-fact-layering` 的区别：分栏是前五步的纸上作业，本卡专管第六步；没有行为验证，前五步都只是谈话。
 - 与 `cangjie-m198-collaborative-empiricism` 的区别：协作卡管「谁设计、以什么姿态设计」，本卡管「设计出来的动作能否被结果否定」；家课须由双方共同商定而非指派。
+- 与跨书M197 `behavioral-experiment-design` 的区别：M197是完整行为实验设计与预测命中记录；本卡聚焦将会谈中的解释转为可失败、可完成的家课，并处理执行记录、强度校准和复发预防。
 
 ---
 
