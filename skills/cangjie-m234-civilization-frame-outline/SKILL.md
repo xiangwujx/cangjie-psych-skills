@@ -97,6 +97,10 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-teleology-ba
 
 ---
 
+### 最终交付
+
+形成一份三阶背景提纲：对象成为问题、结构变得可分析、方法与制度条件形成；每阶附代表文本、页码和当时未知项，并注明该框架为本Skill综合。
+
 ## B — 边界与失效风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
