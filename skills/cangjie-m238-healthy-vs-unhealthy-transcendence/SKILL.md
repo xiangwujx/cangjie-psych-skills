@@ -172,6 +172,19 @@ Kaufman在2018年发表的实证研究（*Self-Actualizing People in the 21st Ce
 
 — Kaufman (2018), pp. 1–23; external primary research, not a verified in-book case.
 
+## 作者配套课程中的高峰体验练习：可核内容与原著边界
+
+作者与Jordyn Feingold编写的官方《Transcend》配套课程材料将Growth Challenge #13命名为“Create a Peak Experience & Live in the B-Realm”。练习要求参与者回顾既往高峰体验，或回顾敬畏／心流经历，并检查体验条件。材料列出的体验特征包括：感知广阔、自我缩小、认知调适需要、联结感、时空感变化、整体和谐、较少恐惧与自我批评，以及身体感受；随后要求参与者识别促进／阻碍条件，并在安全前提下尝试安排一次体验。
+
+**证据边界**：
+- 这是作者参与编写的配套课程练习，可作为作者实践设计的直接材料。
+- 它不能替代《Transcend》第七章“Peak Experiences”的原著正文，也不能据此推断书内章节逐字采用相同清单。
+- 练习中对敬畏、心流与高峰体验的并列使用，是课程设计上的引导方式，不代表三者在理论或测量上完全同义。
+- 练习鼓励尝试创造体验，不等于保证体验必然发生，更不证明体验会带来持久人格或幸福感改变；相关下游效果须按外部研究证据分别判断。
+
+来源：Scott Barry Kaufman & Jordyn Feingold, Transcend Course: Growth Challenges, Growth Challenge #13, pp. 30–32（作者官方课程材料，非原著章节文本）：https://library.scottbarrykaufman.com/uploads/2020/12/Transcend-Course-Growth-Challenges.pdf
+
+---
 ## A1 — 书中的应用 (Past Application)
 
 ### 概念应用示例：涌现命题的实践含义（作者官网节选；蒸馏者解释）
