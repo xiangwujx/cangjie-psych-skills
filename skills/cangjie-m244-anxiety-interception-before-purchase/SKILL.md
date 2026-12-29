@@ -3,7 +3,7 @@ name: cangjie-m244-anxiety-interception-before-purchase
 description: |
   当你要给他人（孩子、下属、自己）追加一项投入——报班、买课、加练、买设备——之前使用：先做一次焦虑归属判定，写下三行，①这个决定来自对方的需要，还是来自我的恐惧（落后、被比较、失控）②如果不投入，最坏会发生什么，概率多大③我真正想要的是"他变好"，还是"我不焦虑"。判定为焦虑驱动时，改用"环境供给"替代"购买行为"：把课时费换成时间、材料与同伴。语言信号：「别人都在学」「我心里不踏实」「花了钱我才安心」「先把名额占上」。适用于教育消费决策、团队工具采购、个人课程囤积、家长群焦虑传染；不适用于确有明确需求与专业建议支撑的投入（那按需求走），也不能把"焦虑"当道德污点——焦虑是正常信号，问题只在它替代了判断。英文触发：whose need is this。
 source_book: "《啟動孩子的大腦》（2016，ISBN 9789861615394）；《情緒和品格》（2015，ISBN 9789861615318）"
-source_chapter: "《啟動孩子的大腦》序与第一部“腦力開發的迷思”；《情緒和品格》作者序对高价脑力开发班、右脑开发宣传的批评。焦虑拦截流程为蒸馏者操作化。"
+source_chapter: "信谊基金会官方文章《你忙著開發孩子的大腦嗎？》（反对以脑力开发补习班制造焦虑，强调正常脑与正常家庭环境）；《情緒和品格》作者序对高价脑力开发班、右脑开发宣传的批评。焦虑拦截流程为蒸馏者操作化。"
 tags: [decision, anxiety, consumption, parenting, reflection]
 related_skills: [cangjie-m244-demystify-three-questions, cangjie-m244-maturation-vs-experience-axis, cangjie-m244-connection-compounding]
 ---
