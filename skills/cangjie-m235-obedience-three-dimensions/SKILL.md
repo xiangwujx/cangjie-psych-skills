@@ -5,7 +5,7 @@ description: |
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapters 4, 7, 8 and 9, pp.32–122; dimensions are a distiller synthesis of separate experimental variations
 tags: [risk, organization, structure, prediction, design]
-related_skills: [cangjie-m235-distance-restore, cangjie-m235-peer-dissent-lever, cangjie-m235-agentic-state-audit]
+related_skills: [cangjie-m235-distance-restore, cangjie-m235-peer-dissent-lever, cangjie-m235-agentic-state-audit, cangjie-m235-one-factor-variant-design, cangjie-m235-behavior-not-belief-guard]
 ---
 
 # 三维结构：距离、权威、同伴
