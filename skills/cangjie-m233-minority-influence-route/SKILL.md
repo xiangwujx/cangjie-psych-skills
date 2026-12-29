@@ -3,7 +3,7 @@ name: cangjie-m233-minority-influence-route
 description: |
   当你在群体里是少数派——一个人坚持方案有问题、一个人反对惯例、一个人提出新做法——时使用：先区分研究证据与实践策略：Moscovici等（1969）直接研究少数派一致性；自主、灵活等行为风格来自后续理论讨论，不能当作一套经单一实验验证的固定三条件。实践中应保持证据标准连贯、允许证据驱动修正，并选择适当表达路径；同时给对方留退路、争取第二个同盟者、把主张落到可核验的证据上。语言信号：「就我一个人反对」「说了也没人听」「反正我改变不了」「算了，随他们」。适用于组织内的异议与改革推动、评审中的少数意见、团队规范改良、家庭中的长期说服；不适用于安全与合规必须立即制止的情形（那要直接上报而非影响策略），也不能把「少数派」当成道德优越的身份。英文触发：minority influence / consistency in minority influence。
 source_book: 外部理论补充：Serge Moscovici、E. Lage、M. Naffrechoux（1969）少数派影响研究；阿希《社会心理学》（1952）仅作为多数影响研究的对照背景
-source_chapter: Moscovici, Lage & Naffrechoux (1969), Sociometry, 32(4), 365–380, DOI: 10.2307/2786541；Moscovici (1980), “Toward a Theory of Conversion Behavior”, Advances in Experimental Social Psychology, 13, 209–239, DOI: 10.1016/S0065-2601(08)60133-1；Gardikiotis (2011)综述
+source_chapter: Moscovici, Lage & Naffrechoux (1969), Sociometry, 32(4), 365–380, DOI: 10.2307/2786541；Moscovici (1980), “Toward a Theory of Conversion Behavior”, Advances in Experimental Social Psychology, 13, 209–239, DOI: 10.1016/S0065-2601(08)60133-1；Gardikiotis (2011)综述；Doms & Van Avermaet (1980), *Journal of Experimental Social Psychology*, 16(3), 283–292, DOI: 10.1016/0022-1031(80)90071-2
 tags: [minority, influence, dissent, change, persuasion]
 related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-verifiability-consistency-ally, cangjie-m233-group-not-sum]
 ---
@@ -14,7 +14,7 @@ related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-verifiability
 
 > Moscovici、Lage 与 Naffrechoux 的实验研究了少数派的一致性：两名少数派成员持续将蓝色刺激报告为绿色；一致的少数派比不一致条件更能影响多数成员的口头判断及后续辨别表现（1969, Sociometry, 32(4), 365–380）。
 >
-> 1969年实验直接检验并支持的是少数派一致性。Moscovici（1980）进一步发展一致少数派与转化行为的理论；自主、灵活等行为风格属于更广的后续理论与综述，不是1969年该实验一次性验证的三项条件（Gardikiotis, 2011）。
+> 1969年实验直接检验并支持的是少数派一致性。Moscovici（1980）进一步发展一致少数派与转化行为的理论；自主、灵活等行为风格属于更广的后续理论与综述，不是1969年该实验一次性验证的三项条件（Gardikiotis, 2011）。少数派影响的后续理论也存在复制争议：Doms与Van Avermaet（1980）对Moscovici与Personnaz的转化行为实验进行复制时，没有得到原研究所报告的顺从／转化模式；这不是对1969年蓝绿颜色实验的直接复制，不能混为一谈。
 
 — 外部原始研究：Moscovici, Lage & Naffrechoux (1969), DOI: 10.2307/2786541
 
@@ -52,7 +52,7 @@ related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-verifiability
 
 ### 后续理论：Moscovici（1980）转化行为理论
 - **理论推进**：区分顺从与转化，讨论一致少数派如何引发更深层的判断变化。
-- **限制**：后续研究并非全部得到相同结果；不得把理论命题写成无条件规律。
+- **复制边界**：Doms与Van Avermaet（1980）对Moscovici与Personnaz（1980）的转化行为实验进行复制，未得到原研究所报告的结果模式。该研究不是对1969年蓝绿颜色实验的直接复制，但提醒我们不能把转化理论写成无条件规律。
 
 ### 应用迁移：少数意见进入组织议程
 - **应用方法**：保持证据标准连贯、允许证据驱动修正、寻求独立复核。
