@@ -5,7 +5,7 @@ description: |
 source_book: 《生理心理学原理》 威廉·冯特
 source_chapter: 第一节「问题意识的限度」（默认前提与「知所不为」）；第三节模型 ⑤「知所不为清单」及其边界；第七节前提审计；第八节实操（课堂观察先写知所不为）
 tags: [boundary, method, design, honesty, scope]
-related_skills: [cangjie-m219-direct-experience-audit, cangjie-m219-procedure-before-introspection, cangjie-m219-measurement-three-questions]
+related_skills: [cangjie-m219-direct-experience-audit, cangjie-m219-element-analyze-synthesis-awe, cangjie-m219-measurement-three-questions]
 ---
 
 # 知所不为清单：先写不能做什么
