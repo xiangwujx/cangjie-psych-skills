@@ -139,5 +139,5 @@ related_skills: [cangjie-m240-repeat-pattern-three-times, cangjie-m240-analysis-
 ## 审计信息
 
 - **三重验证**：V1 ✓（Klein 1932, Chapter I pp.29–31；Chapter II p.40；Chapter XI p.287注：游戏表达、分析室玩具材料与个人材料抽屉；固定时间地点等为蒸馏者设置管理）／V2 ✓（亲子沟通、带教、观察环境设计）／V3 ✓（「先建观察条件，再解释行为」）
-- **来源文件**：梅兰妮·克莱因《儿童精神分析》LY.md（解析稿；未逐字核对全书，标【转述·推断】处已避开）
+- **来源文件**：Klein, *The Psycho-Analysis of Children* (1932), authorized English translation; German first-edition text not fully accessed in this audit.
 - **蒸馏时间**：2026-12-23
