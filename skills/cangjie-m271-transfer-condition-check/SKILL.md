@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-six-step-efficacy-intervention, cangjie-m271-simil
 
 # 搬方法之前，四条前提先过一遍
 
-## R — 蒸馏者自建的理论迁移审查
+## R — 原文 (Reading)
+
+**本节来源说明：** 蒸馏者自建的理论迁移审查
 
 本卡把Bandura关于能动性、效能来源和中介过程的理论，转译为跨情境迁移检查。理论背景涉及 **Chapter 1: Theoretical Perspectives**、**Chapter 3: Sources of Self-Efficacy**、**Chapter 4: Mediating Processes**，并可参照 **Chapters 6–10** 中教育、健康、临床、运动和组织领域的应用。
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m271-six-step-efficacy-intervention, cangjie-m271-simil
 
 ---
 
-## A1 — 跨领域迁移示例（后设分析，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 跨领域迁移示例（后设分析，非原著案例）
 
 ### 示例：把临床中的渐进掌握方法迁移到课堂
 - **目标机制**：让教师在真实课堂任务中获得可归因的掌握经验。
