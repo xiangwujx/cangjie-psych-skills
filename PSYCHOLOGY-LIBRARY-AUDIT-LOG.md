@@ -3729,3 +3729,22 @@ M236十一个Skill现统一标注原著英文版：Stanislas Dehaene, *The Numbe
 - 不重复结构检查和关联网络检查。
 - 本轮只更新证据链及归属判断；没有因证据不完整而伪造页码，也没有把二手摘要提升为原著直接证据。
 - **M238继续进行；原著全文与若干具体案例、页码尚未完成核验；不启动M239。**
+
+
+### M238心理熵原著讨论定位补充（2026-12-29）
+
+本轮回到Sean Carroll访谈逐字记录，核对Kaufman对psychological entropy的原话语境：
+
+- 约24:15起，Kaufman说明船体第一项Safety，将生理与安全需要合并讨论。
+- 约24:41，Kaufman明确说个体可能陷入psychological entropy，即环境中不确定性和不可预测性过高，导致大脑充满恐惧与焦虑；他以缺少食物、住所等情境举例。
+- 约50:03，Kaufman再次将psychological entropy解释为对未知的强烈恐惧，并与探索（excited by the unknown）作对照。
+- 约50:13起，访谈主持人转入对psychological entropy概念的追问，进一步展开其与不确定性管理的关系。
+
+来源：Sean Carroll, “Scott Barry Kaufman on the Psychology of Transcendence,” Mindscape #91, 2020-04-06：
+https://preposterousuniverse.com/podcast/2020/04/06/91-scott-barry-kaufman-on-the-psychology-of-transcendence/
+
+理论原始来源：Hirsh, Mar & Peterson（2012）, Psychological Review, 119(2), 304–320, DOI 10.1037/a0026767。原始论文将psychological entropy界定为感知与行为可能性冲突所形成的经验，并提出Entropy Model of Uncertainty（EMU）；不能将该框架归为Kaufman原创。
+
+卡片修订：cangjie-m238-concept-attribution-audit 已将过强的“本书第1章确有Psychological Entropy正式小节”改为“作者访谈明确将该概念置于Safety讨论；Chapter 1章节锚点保留，但正式小节标题与页码待合法原文核验”。修改已写回GitHub并回读确认。
+
+本项结论：Kaufman确实在介绍《Transcend》时以psychological entropy解释Safety需要受威胁时的不确定性、恐惧和焦虑；原始理论归属明确为Hirsh、Mar与Peterson（2012）。目前还不能声称已核实该术语在英文原著中的具体页码或正式小节标题。
