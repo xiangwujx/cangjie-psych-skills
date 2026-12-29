@@ -5,7 +5,7 @@ description: |
 source_book: 《进化心理学》 勒达·科斯米德斯（科斯米德斯—托比纲领，非巴斯教材）
 source_chapter: 3. 认知迁移建构·模型 3：错配模型；3. 认知迁移建构·二、两个迁移演示（含失效条件）
 tags: [mismatch, eea, frequency-format, risk-communication, presentation-design]
-related_skills: [cangjie-m206-content-swap-test, cangjie-m206-falsifiability-guard, cangjie-m206-social-contract-audit, cangjie-m206-task-analysis-five-steps]
+related_skills: [cangjie-m206-content-swap-test, cangjie-m206-evolutionary-just-so-story-guard, cangjie-m206-social-contract-audit, cangjie-m206-task-analysis-five-steps]
 ---
 
 # 错配重排：找到原始输入特征，改呈现比改人更有效
@@ -60,7 +60,7 @@ related_skills: [cangjie-m206-content-swap-test, cangjie-m206-falsifiability-gua
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m206-content-swap-test` 的区别：换内容检验负责诊断「是否同一结构、仅内容不同」并排除熟悉度等混淆；本 skill 在诊断成立后执行第 ③ 步重排。
-- 与 `cangjie-m206-falsifiability-guard` 的区别：反故事化审计判定「这条错配解释是否指出了原始输入特征、是否只是修辞」；本 skill 负责产出可行方案。
+- 与 `cangjie-m206-evolutionary-just-so-story-guard` 的区别：反故事化审计判定「这条错配解释是否指出了原始输入特征、是否只是修辞」；本 skill 负责产出可行方案。
 
 ---
 
@@ -74,7 +74,7 @@ related_skills: [cangjie-m206-content-swap-test, cangjie-m206-falsifiability-gua
 3. **选一项重排**：概率→频次、抽象条款→具体场景（迁移场景 1 的两个现成改法）。
    - 完成标准：一项小到可执行的改动，写明改前／改后文字。
 4. **排除主因混淆**：检查失灵是否主要来自制度与权力（模型 3 失效条件）或数学训练不足（迁移场景 1 类比失效处）。
-   - 完成标准：写出一条非错配解释及其检验方式；若它更成立，转 `cangjie-m206-falsifiability-guard` 或制度分析，停止重排。
+   - 完成标准：写出一条非错配解释及其检验方式；若它更成立，转 `cangjie-m206-evolutionary-just-so-story-guard` 或制度分析，停止重排。
 
 ---
 
@@ -104,7 +104,7 @@ related_skills: [cangjie-m206-content-swap-test, cangjie-m206-falsifiability-gua
 ## 相关 skills
 
 - composes-with: `cangjie-m206-content-swap-test`（先诊断同结构内容落差，再重排）
-- audited-by: `cangjie-m206-falsifiability-guard`（判定错配是否只是修辞、是否单层归因）
+- audited-by: `cangjie-m206-evolutionary-just-so-story-guard`（判定错配是否只是修辞、是否单层归因）
 - contrasts-with: `cangjie-m206-social-contract-audit`（改呈现格式 vs 改规则与流程）
 
 ## 审计信息
