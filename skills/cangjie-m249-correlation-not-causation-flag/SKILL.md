@@ -73,6 +73,9 @@ related_skills: [cangjie-m249-evidence-chain-five-links, cangjie-m249-significan
 
 ---
 
+### 跨书方法分工
+- 与跨书M271 `causal-direction-check` 的区别：本卡提供跨主题的一般相关—因果筛查；M271专门分析自我效能、实际能力、资源与表现之间的反向因果和共同原因。涉及效能—绩效关系时转用M271展开竞争路径。纵向研究虽可建立时间顺序，但不单独排除未测混杂；统计控制也依赖模型与识别假设，不能把“纵向／控制变量”直接当作因果证明。
+
 ## E — 可执行步骤 (Execution)
 
 1. **抄原句**。
