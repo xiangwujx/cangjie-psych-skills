@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-controllability-operationalization, cangjie-m278-c
 
 【转述·推断】1975年原著署名 Martin E. P. Seligman，副标题 On Depression, Development, and Death，八章；1992年为该书后续版本并含新导言；1993年 Learned Helplessness: A Theory for the Age of Personal Control 是 Peterson、Maier、Seligman 三人合著的另一部著作。1978年归因修正论文又是独立的后续研究。
 
-— 原著锚点：版权页与目录；Preface；Chapter 4 的理论陈述；1978年 Abramson, Seligman & Teasdale 期刊论文；1993年 OUP 合著书目。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：版权页与目录；Preface；Chapter 4 的理论陈述；1978年 Abramson, Seligman & Teasdale 期刊论文；1993年 OUP 合著书目；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m278-controllability-operationalization, cangjie-m278-c
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（版权页与目录；Preface；Chapter 4 的理论陈述；1978年 Abramson, Seligman & Teasdale 期刊论文；1993年 OUP 合著书目。；正文转述已对照1975年英文全文转录）／V2 ✓（写作时给每个观点标注“1975原著”“1992版新导言”“1978归因修正”或“1993三人合著”；同一术语在不同年代出现时，先比较定义和论证任务再讨论演化。）／V3 ✓（反直觉判据：1975年原著的理论框架以不可控性与反应—结果关系为中心。归因三维度（内在／外在、稳定／不稳定、全局／特定）来自 Abramson、Seligman、Teasdale 1978年的）。
+- **三重验证**：V1 ✓（版权页与目录；Preface；Chapter 4 的理论陈述；1978年 Abramson, Seligman & Teasdale 期刊论文；1993年 OUP 合著书目；正文转述已对照1975年英文全文转录）／V2 ✓（写作时给每个观点标注“1975原著”“1992版新导言”“1978归因修正”或“1993三人合著”；同一术语在不同年代出现时，先比较定义和论证任务再讨论演化。）／V3 ✓（反直觉判据：1975年原著的理论框架以不可控性与反应—结果关系为中心。归因三维度（内在／外在、稳定／不稳定、全局／特定）来自 Abramson、Seligman、Teasdale 1978年的）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
