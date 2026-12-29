@@ -2,7 +2,7 @@
 name: cangjie-m276-unconscious-signifier-structure
 description: |
   解释心理经验时，把无意识当作藏在意识背后的第二个实体或固定内容。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
-source_book: "Écrits, Jacques Lacan, Éditions du Seuil, 1966, première édition (French; BNF catalogue: 911 p.; accessible scan pagination differs, sommaire p.923; scan ISBN 2-02-002752-6)"
+source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: L'instance de la lettre dans l'inconscient ou la raison depuis Freud (1957)；Position de l'inconscient (1964)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-need-demand-desire, cangjie-m276-signifier-chain-reading]
