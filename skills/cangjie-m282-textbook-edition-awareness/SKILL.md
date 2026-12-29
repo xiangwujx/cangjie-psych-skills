@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-new-eviden
 
 # 教材版次审查：确认知识的时间边界
 
-## R — 版本依据与版本事实 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 版本依据与版本事实 (Reading)
 
 本卡不是Johnson原著中的方法，而是依据该书不同版本的出版记录和正式目录建立的版本审查工具。
 
@@ -48,7 +50,9 @@ related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-new-eviden
 - 书目对应关系应以版权页、出版社目录和馆藏记录交叉确认。
 - 临床或教育处方必须查当前指南和实证研究，不能只依赖旧教材。
 
-## A1 — 版本演化实例 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 版本演化实例 (Past Application)
 
 ### 案例：Methods and Populations章节
 
