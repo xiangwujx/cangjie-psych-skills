@@ -3,7 +3,7 @@ name: cangjie-m236-two-component-split
 description: |
   当你要回答"这个能力从哪来"——是天赋还是练出来的、是老本领还是新学的——时使用：先把能力拆成两个亚成分——可能具有较古老演化基础的成分（跨物种、前语言、较早出现）与依赖文化学习的成分（靠教学、符号和制度传播），两者用不同证据渠道查；这些指标是线索，不是二分标签，最后再谈合成；拆不开就说不清，说清了才知道该练哪一半。语言信号：「这到底是天赋还是后天」「有的人天生就会」「这个是不是练出来的」「说不清他为什么行」。适用于能力与天赋判断、招聘与选材、课程与训练设计、技能迁移分析、自我评估；不适用于两个成分高度耦合、无法在现实中分离的情境（只能做整体判断），也不能把"古老成分"读成"不可改变"——古老成分同样可测可练。英文触发：two components / ancient vs cultural。
 source_book: 《脑与数学》（中文译本）；原著：Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, revised and updated edition, Oxford University Press, 2011, ISBN 9780199753871
-source_chapter: 第 4.2 节分析路径；第 5.1 节双成分框架
+source_chapter: 中文译本第4.2、5.1节及第三部分第7章；英文2011修订版Chapter 3, “The Adult Number Line,” p.53 ff.；Chapter 4, “The Language of Numbers,” p.79 ff.；Chapter 7, “Losing Number Sense,” p.161 ff.
 tags: [analysis, ability, nature-nurture, decomposition, method]
 related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-double-dissociation-evidence, cangjie-m236-passion-to-talent-pathway]
 ---
