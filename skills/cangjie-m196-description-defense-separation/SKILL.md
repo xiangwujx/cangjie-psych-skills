@@ -5,7 +5,7 @@ description: |
 source_book: 《正义之心》 乔纳森·海特
 source_chapter: 3.2 定理式总结·定理 5「描述—规范隔离定理」；6.1 五个底层框架·F5；6.4 谬误检查表；7.3 具名反方
 tags: [is-ought, descriptive-normative, naturalistic-fallacy, audit, explain-away]
-related_skills: [cangjie-m196-symmetry-evidence-audit, cangjie-m196-six-receptor-tuning-map, cangjie-m196-hive-switch-double-edge, cangjie-m196-five-step-divide-dialogue]
+related_skills: [cangjie-m196-symmetry-evidence-audit, cangjie-m196-six-receptor-tuning-map, cangjie-m196-hive-switch-double-edge, cangjie-m196-five-step-divide-dialogue, cangjie-m196-intuition-first-reasoning-audit, cangjie-m196-moral-blindspot-four-questions]
 ---
 
 # 描述—规范隔离审计：解释机制不等于证成内容
