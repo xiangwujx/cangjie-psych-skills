@@ -346,9 +346,9 @@ def main():
     print(f"books with isolated nodes: {sum(bool(v) for v in isolated_by_book.values())}")
     print(f"books with structural dependency cycles (follows/part-of; manual review required): {sum(bool(v) for v in cycles_by_book.values())}")
     print(f"problems: {len(problems)}; warnings: {len(warnings)}")
-    for item in problems[:100]:
+    for item in problems:
         print("ERROR:", item)
-    for item in warnings[:100]:
+    for item in warnings:
         print("WARN:", item)
     if duplicate_targets:
         print("duplicate relation targets:", sorted(duplicate_targets))
@@ -356,7 +356,7 @@ def main():
         if cycles:
             print("CYCLE CANDIDATES", book, cycles)
     if missing_body_labels:
-        print("relation lines requiring label review:", missing_body_labels[:100])
+        print("relation lines requiring label review:", missing_body_labels)
     if args.strict and problems:
         return 1
     return 0
