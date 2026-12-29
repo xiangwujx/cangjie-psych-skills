@@ -3,7 +3,7 @@ name: cangjie-m234-civilization-frame-outline
 description: |
   当你要给一个领域写长时段背景，却只会罗列年份或直接跳到成立年份时使用：本卡提供一个蒸馏者的三阶写作框架——①对象何时成为可讨论的问题；②对象何时被拆成可分析的结构；③什么方法、制度与社会条件使研究成为可行的事业。三阶框架用于组织材料，不代表所有领域都按同一路径发展。适用于报告背景、开题综述和学科史写作；不适用于替代精确史实考据，也不能把历史写成“所有时代都在为今天做准备”。英文触发：civilization frame / long-run background.
 source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
-source_chapter: Preface to 7th edition, p.XIV; Introductory Essay, pp.1–6; Chapter 1, pp.20–27; Parts I–II, Chapters 2–7, pp.29–197
+source_chapter: Preface to 7th edition, p.XIV; Introductory Essay, pp.1–6; Chapter 1, pp.8–31; Chapters 2–7, pp.35–197
 tags: [narrative, background, writing, history, framework]
 related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-teleology-backdraft-guard, cangjie-m234-context-dossier]
 ---
@@ -12,9 +12,9 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-teleology-ba
 
 ## R — 原文依据 (Reading)
 
-> Leahey在第7版序言中说明，本版将心理学的史前适应背景与专业化历史结合起来，并以心理学如何受到社会经济变化影响、又如何反过来影响社会为叙事主线（序言，p.XIV）。
+> Leahey在第7版序言中说明，本版将心理学的史前适应背景与专业化历史结合起来，并以心理学如何受到社会经济变化影响、又如何反过来影响社会为叙事主线（第7版序言，p.XIV）。
 >
-> 第1章讨论心理学作为学科的思想前提；第2—7章依次展开古希腊、古代、前现代世界、科学革命、启蒙运动与科学兴起，为心理学成为科学提供长时段背景（第1章，pp.20–27；第2—7章，pp.31–197）。
+> 第1章讨论心理学作为学科的思想前提；第2—7章依次展开古希腊、古代、前现代世界、科学革命、启蒙运动与科学兴起，为心理学成为科学提供长时段背景（第1章，pp.8–31；第2—7章，pp.35–197）。
 >
 > 本卡的“对象被确立—结构被分析—方法被赋权”三阶框架，是蒸馏者对该书长时段叙事的写作化整理，不是Leahey明确提出的三阶段理论。
 
@@ -45,7 +45,7 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-teleology-ba
 ## A1 — 原著结构与应用定位 (Source & Application)
 
 ### 原著结构：从适应史到专业心理学
-- **文本位置**：第7版序言，p.XIV；第2章开篇，pp.31–33。
+- **文本位置**：第7版序言，p.XIV；第2章开篇，pp.35–36。
 - **核心内容**：作者把人类进化形成的心理适应与心理学专业化历史放在同一叙事中，扩展了学科史的时间范围。
 
 ### 原著结构：现代世界的形成
