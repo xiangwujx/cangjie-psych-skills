@@ -5,6 +5,7 @@ description: |
 source_book: 《人脑如何学数学》 戴维·A.苏泽
 source_chapter: 第 5 节（框架与论证审计）；第 7 章（理论局限、具名反方）
 tags: [evidence-audit, neuroscience, education, critical-thinking, marketing]
+related_skills: [cangjie-m230-working-memory-load-control, cangjie-m230-math-difficulty-triage]
 ---
 
 # 神经—教育推论防线：脑事实走不到教案
