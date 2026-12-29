@@ -95,10 +95,10 @@ related_skills: [cangjie-m280-mechanism-treatment-matching, cangjie-m280-changea
 
 ## 相关 skills
 
-- `cangjie-m280-mechanism-treatment-matching`
-- `cangjie-m280-changeability-spectrum-triage`
-- `cangjie-m280-weight-setpoint-dieting-evidence`
-- `cangjie-m280-five-step-change-decision-workflow`
+- related-to: `cangjie-m280-mechanism-treatment-matching`（与本卡在改变决策和证据边界上存在概念关联；不表示可以互相替代。）
+- related-to: `cangjie-m280-changeability-spectrum-triage`（与本卡在改变决策和证据边界上存在概念关联；不表示可以互相替代。）
+- related-to: `cangjie-m280-weight-setpoint-dieting-evidence`（与本卡在改变决策和证据边界上存在概念关联；不表示可以互相替代。）
+- related-to: `cangjie-m280-five-step-change-decision-workflow`（与本卡在改变决策和证据边界上存在概念关联；不表示可以互相替代。）
 
 ## 审计信息
 
