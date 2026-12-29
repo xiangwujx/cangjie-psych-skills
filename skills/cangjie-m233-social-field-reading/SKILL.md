@@ -39,7 +39,9 @@ related_skills: [cangjie-m233-group-not-sum, cangjie-m233-verifiability-consiste
 
 ---
 
-## A1 — 理论来源与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 理论来源与应用定位 (Source & Application)
 
 ### 理论来源：Lewin场论与生活空间
 - **文本**：Lewin, *Field Theory in Social Science: Selected Theoretical Papers*（1951），包括“Constructs in Field Theory”“Defining the Field at a Given Time”及“Frontiers in Group Dynamics”；另参照Lewin, *Principles of Topological Psychology*（1936）。
@@ -99,7 +101,9 @@ related_skills: [cangjie-m233-group-not-sum, cangjie-m233-verifiability-consiste
 
 形成一份情境分析记录：可观察行为、参与者位置与评价权结构、至少三个竞争性功能假设、支持与反对证据、待验证观察点及责任判断边界。
 
-## B — 边界与应用风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与应用风险
 
 ### 不要在以下情况使用此 skill
 
