@@ -114,6 +114,8 @@ related_skills: [cangjie-m197-fact-interpretation-split, cangjie-m197-adversity-
 
 - audited-by: `cangjie-m197-distortion-checklist-audit`（防止「歪曲」裁决破坏协作平等）
 - requires: `cangjie-m197-adversity-first-triage`（定议程前先完成适用预检）
+- composes-with: `cangjie-m197-fact-interpretation-split`（会谈中先将事实与解释分栏，减少争辩）
+- composes-with: `cangjie-m197-behavioral-experiment-design`（把协作议程转成可共同检验的行为实验）
 
 ## 审计信息
 
