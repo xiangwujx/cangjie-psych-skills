@@ -119,9 +119,9 @@ related_skills: [cangjie-m278-death-helplessness-speculation-boundary, cangjie-m
 - composes-with: `cangjie-m278-death-helplessness-speculation-boundary`
 - composes-with: `cangjie-m278-animal-research-ethics-historical-critique`
 - composes-with: `cangjie-m278-attributional-reformulation-1978-boundary`
-- audits: `cangjie-m278-safety-signal-anxiety`
-- audits: `cangjie-m278-developmental-mastery-synchrony`
-- audits: `cangjie-m278-classroom-helplessness-structural-analysis`
+- audits: `cangjie-m278-safety-signal-anxiety`（检查动物无助模型向人类焦虑机制外推时是否跨越证据层级）
+- audits: `cangjie-m278-developmental-mastery-synchrony`（核查动物模型的掌握经验机制能否迁移到人类发展情境）
+- audits: `cangjie-m278-classroom-helplessness-structural-analysis`（审查课堂无助分析是否把动物实验机制直接当成人类教育证据）
 
 ## 审计信息
 
