@@ -1,7 +1,7 @@
 ---
 name: cangjie-m276-psychic-causality-levels
 description: |
-  讨论心理现象时，把生物机制、社会条件、主体意义和精神分析结构混为一个因果层次。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
+  当你讨论心理现象的成因，发现生物机制、社会条件、主体意义和精神分析结构被混为同一因果层次时使用。语言信号：「心理问题究竟由哪个层次解释」「相关因素能否直接当作原因」。适用于跨层因果分析与理论比较；不替代临床鉴别诊断。英文触发：levels of psychic causality; multi-level explanation; causal reductionism.
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: Propos sur la causalité psychique (1946)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
