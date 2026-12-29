@@ -73,6 +73,7 @@ related_skills: [cangjie-m258-empty-profundity-test, cangjie-m258-borrowed-found
 - 与 `cangjie-m258-empty-profundity-test` 的区别：那张查空话，本 skill 查个案例证。
 - 与 `cangjie-m258-borrowed-foundation-audit` 的区别：那张查哲学地基。
 - 与 `cangjie-m258-three-worlds-split-diagnosis` 的区别：那张给诊断维度。
+- 与跨书M239 `single-case-boundary` 的区别：本卡审个案材料的来源、证据等级、伦理和从描述跳到通则的语言；若需要判断该案例是否能推广到更大人群或不同情境，再用M239检查外推条件。
 
 ---
 
