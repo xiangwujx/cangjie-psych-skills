@@ -65,6 +65,7 @@ related_skills: [cangjie-m190-substitution-question-card, cangjie-m190-intuition
 - 与 `cangjie-m190-substitution-question-card` 的区别：原题卡是自省第一步，问「我答的是不是原题」；本 skill 把审校外置给基率、公式、盲评与事前验尸。
 - 与 `cangjie-m190-intuition-credibility-test` 的区别：直觉资格检验判「人」——经验值不值得信；本 skill 管「事」——具体项目直接上外置程序。
 - 与 `cangjie-m190-claim-repro-audit` 的区别：证据审计审「一条研究结论或说法」可不可立；本 skill 审「我这份计划」会不会延期超支。
+- 与跨书M242 `outside-view-base-rate` 的区别：M242专注预测时建立参照类、基准率并按本案证据调整；本卡把外部视角嵌入计划审查，并增加公式、盲评、事前验尸和停损。单纯概率预测优先M242；项目方案、工期预算和团队计划风险审查使用本卡，可先接入M242的基准率。
 
 ---
 
