@@ -1,14 +1,14 @@
 ---
 name: cangjie-m272-four-pairs-emotion-grading
 description: |
-  分不清"我这是正常难过还是有病"、也怕"学 REBT 就把情绪压掉"时使用：四对健康/不健康负性情绪分级——面临威胁：担心 vs 焦虑；遭受损失：难过 vs 抑郁；被冒犯：恼火 vs 暴怒；做错事：懊悔 vs 罪疚。判据不在强度，而在"是否基于绝对化要求、是否还能行动、是否贬低整体自我"。四步：给当下情绪命名；分四对定位；用三条判据判健康与否；健康则保留，不健康才改。适用于情绪自评、咨询分级、家长回应孩子情绪、以及管理者判断"该不该压火"。不适用于把"健康"当道德评判，也不能用它要求别人"别生气"。语言信号：「我是不是太脆弱」「我这样正常吗」「是不是不该难过」。英文触发：healthy vs unhealthy negative emotion。
+  分不清"我这是正常难过还是有病"、也怕"学 REBT 就把情绪压掉"时使用：四对健康/不健康负性情绪分级——面临威胁：担心 vs 焦虑；遭受损失：难过 vs 抑郁；被冒犯：恼火 vs 暴怒；做错事：懊悔 vs 罪疚。初步判据包括信念是否绝对化、是否灾难化或整体贬低，以及情绪对判断与行动的功能影响；不能只凭情绪强度或单一指标分类。四步：给当下情绪命名；分四对定位；用三条判据判健康与否；健康则保留，不健康才改。适用于情绪自评、咨询分级、家长回应孩子情绪、以及管理者判断"该不该压火"。不适用于把"健康"当道德评判，也不能用它要求别人"别生气"。语言信号：「我是不是太脆弱」「我这样正常吗」「是不是不该难过」。英文触发：healthy vs unhealthy negative emotion。
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 3: Theory (healthy and unhealthy negative emotions); Chapter 4: The Therapy Process (emotive techniques); the four-pair chart is a clinical teaching aid, not a diagnostic instrument
 tags: [psychology, cbt, emotion, assessment, method]
 related_skills: [cangjie-m272-three-kinds-of-musts, cangjie-m272-separate-behavior-from-global-rating, cangjie-m272-anger-suppression-or-action]
 ---
 
-# 难过可以留，抑郁才要改
+# 区分健康与不健康的负性情绪
 
 ## R — 原著理论依据与临床使用边界（章节级转述；页码待核）
 
@@ -18,7 +18,7 @@ related_skills: [cangjie-m272-three-kinds-of-musts, cangjie-m272-separate-behavi
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**看它让你瘫了、贬了、还是还能动。**
+一句口诀：**看信念、功能与风险，不只看情绪名称或强度。**
 
 | 情境 | 健康 | 不健康 |
 |---|---|---|
