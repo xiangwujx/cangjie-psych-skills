@@ -1,7 +1,8 @@
 ---
 name: cangjie-m237-decoding-vs-comprehension-split
 description: |
-  当一个学生"读得挺流利却什么也没看懂"，或者反过来"听讲都懂、一读就卡"，需要判断该补哪一块时使用：把阅读拆成四栏分别看——①准确性与流畅性（读得对不对、快不快）②词汇与口头语言（这些词他懂不懂）③句篇与背景知识（能不能连起来、有没有相关知识）④理解监控（困惑时会不会回读和校正）；成绩相近的两个孩子可能瓶颈完全相反，干预方向也就相反。语言信号：「读得挺顺但一问三不知」「字都认识就是不懂」「听故事都明白，自己读就不行」「多读就会了」。适用于学习困难分诊、教学方案选择、家长自查、评估"速读课""阅读课"是否对症；不适用于用单一总分判断阅读水平，也不能把解码自动化当作阅读理解的充分条件。英文触发：decoding vs comprehension。
+  当学生朗读流畅却理解差，或口头理解好却读得慢时使用：把字词解码、口头语言理解、词汇背景知识和理解监控分别测量，定位真正瓶颈。Dehaene提供阅读路径与学习机制背景；Gough与Tunmer的Simple View of Reading是外部理论来源。四栏诊断表是本Skill的操作化工具，不是Dehaene原著提出的固定分类。适用于阅读评估和教学分流；不适用于用一次朗读或单篇理解测验作正式诊断。英文触发：decoding versus comprehension / Simple View of Reading / reading fluency.
+source_book:
 source_book: Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 978-0-670-02110-9
 source_chapter: Chapter 1 “How Do We Read?”, pp.11–52; Chapter 5 “Learning to Read,” pp.195–234; external model: Gough & Tunmer (1986), Simple View of Reading
 tags: [reading, assessment, diagnosis, education, comprehension]
@@ -10,15 +11,15 @@ related_skills: [cangjie-m237-decode-meaning-loop, cangjie-m237-intervention-thr
 
 # 解码不等于理解：四栏诊断
 
-## R — 原文 (Reading)
+## R — 原文依据 (Reading)
 
-> 识字量、解码速度与阅读理解相关，却**不是同一件事**。一个人能准确读出每个字，仍可能因词汇贫乏、句法困难、背景知识不足或推理薄弱而不懂文章。反之，口头语言理解强也不能替代文字解码。（第 2.4 节纠偏）
+> Dehaene第1章讨论视觉词识别、语音解码和语言理解之间的关系；第5章讨论儿童如何学习阅读（Chapter 1, pp.11–52; Chapter 5, pp.195–234）。
 >
-> 自动化释放注意与工作记忆，使读者能把资源用于句法整合、推理与监控；但**「有资源」不代表「会使用」**。（第 3.5 节）
+> “解码”与“语言理解”应分别考察的理论框架，直接来源之一是Gough与Tunmer（1986）的Simple View of Reading：阅读理解依赖解码与语言理解的共同作用。
 >
-> 本Skill将阅读评估整理为四栏：准确性与流畅性、词汇和口头语言、句篇与背景知识、理解监控；这是蒸馏者的诊断框架，不是迪昂原著提出的固定四分法。
+> 本Skill将阅读表现整理为解码准确性／流畅性、词汇与口头语言、句篇与背景知识、理解监控四栏；这是蒸馏者的评估框架，不是Dehaene原著提出的四分法。
 
-— 第 2.4、3.5 节
+— Dehaene (2009), Chapters 1 and 5; Gough & Tunmer (1986)
 
 ---
 
@@ -43,22 +44,20 @@ related_skills: [cangjie-m237-decode-meaning-loop, cangjie-m237-intervention-thr
 
 ---
 
-## A1 — 应用迁移 (Application)
+## A1 — 原著背景与外部模型 (Source & Application)
 
-### 应用迁移：朗读流畅却讲不出实验结论
-- **问题**：继续速读训练有没有用。
-- **方法论的使用**：定位瓶颈在变量与因果概念。
-- **结论**：瓶颈不在解码。
-- **结果**：干预方向改为知识与推理。
+### 原著背景：阅读路径与学习
+- **文本位置**：第1章，pp.11–52；第5章，pp.195–234。
+- **内容**：阅读涉及视觉词识别、语音解码和语言理解等不同过程，熟练阅读需要这些过程协调。
 
-### 应用迁移：口头讨论好但丢句首信息
-- **问题**：为何理解测验分低。
-- **方法论的使用**：定位瓶颈在解码速度。
-- **结论**：方向相反。
-- **结果**：须补解码而非补讲解。
+### 外部模型：Simple View of Reading
+- **来源**：Gough & Tunmer（1986），*Remedial and Special Education*, 7(1), 6–10。
+- **命题**：阅读理解不能由解码或口头语言理解单独代表；二者共同构成阅读理解的重要基础。
+
+### 应用迁移
+- 四栏评估表和“流利但不理解／理解好但读得慢”两类画像，是本Skill的诊断操作化，不是原著病例。
 
 ---
-
 ## A2 — 触发场景 (Future Trigger) ★
 
 ### 用户会在什么情境下需要这个 skill？
