@@ -61,7 +61,7 @@ related_skills: [cangjie-m242-selection-effect-audit, cangjie-m242-brier-two-sid
 
 - 「实践证明有效」「我们试过效果很好」「业内都这么做」「专家都说行」
 - 「先干起来，效果自然看得见」
-- 英文：evidence hierarchy
+- 英文：random assignment / causal evidence / external validity
 
 ### 与相邻 skill 的区分
 
@@ -108,6 +108,6 @@ related_skills: [cangjie-m242-selection-effect-audit, cangjie-m242-brier-two-sid
 - composes-with: `cangjie-m242-score-treadmill-guard`（行为扭曲）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 5.1 节方法二执行方式与"自愿参与使随机化不彻底"；第 4.3 节"未来需要的证据"三条；第 5.2 节第六步"最强也最弱"；第 6.3 节规范与事实混用；第 9 节否证条件；第 7.1 节能力迁移未证）／V2 ✓（可外推至培训采购、试点推广、项目申报、工具评估、紧急决策）／V3 ✓（「证据几级话就几级」，与"实践证明有效"的汇报语法相反）
-- **来源文件**：泰特洛克、加德纳《超预测》.md（解析稿；项目数值标【待核实】）
-- **蒸馏时间**：2026-12-23
+- **原著核验**：Chapter 2以Cochrane随机试验解释对照设计；Chapter 4和Chapter 8讨论IARPA训练试验、随机分配、训练与反馈。
+- **实质纠偏**：旧版把随机分配与随机抽样混为一谈，并将A/B/C/D证据表写成作者标准；现拆分内部效度与外部效度，证据挂牌标为蒸馏者框架。
+- **证据边界**：随机分配可帮助识别研究样本内的处理效应；志愿者招募的选择性仍限制总体推广。
