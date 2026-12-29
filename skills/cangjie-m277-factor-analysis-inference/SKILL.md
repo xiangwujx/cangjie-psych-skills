@@ -96,6 +96,7 @@ related_skills: [cangjie-m277-psychometric-source-triangulation, cangjie-m277-te
 
 - composes-with: `cangjie-m277-psychometric-source-triangulation`
 - composes-with: `cangjie-m277-test-validity-purpose-fit`
+- composes-with: `cangjie-m277-objective-test-method-effect`（因子结构可能受任务与测验方法效应影响，需独立排查）
 
 ## 审计信息
 - **版本校正**：本卡对应 *The Scientific Analysis of Personality*（1965），不是1957年 *Personality and Motivation: Structure and Measurement*。
