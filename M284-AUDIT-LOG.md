@@ -247,3 +247,13 @@ catalog.json登记26张Skill：
 
 - 本次完成：26/26张。
 - 文件已写回GitHub；Skill commit：5a3fcc615ae718982f7570847bfc2a2053db2b1a。
+
+
+
+## 九、全书关联与索引验收（2026-12-29）
+
+- 26个目录项与26个实际Skill文件逐项对应；无缺失文件、额外文件或重复slug。
+- SKILL-INDEX.md中的M284条目登记26张，slug集合与catalog.json登记一致。
+- 全量扫描Skill正文引用时发现第12张history-cannot-explain仍引用不存在的cangjie-m284-structural-coupling；已修正为实际存在的cangjie-m284-coupling-higher-order，commit：36ab98e2f9f6f01e8e12717ba2510c0b7765d31e。
+- 其余已扫描卡片中的M284内部关联均指向现存Skill；本轮未发现新的悬空引用。
+- 当前26张均已完成重蒸馏；本次验收重点为目录—文件—索引对应和关联闭合。跨学科索引、外部引用目标及运行时触发效果不由本次M284内部验收代替。
