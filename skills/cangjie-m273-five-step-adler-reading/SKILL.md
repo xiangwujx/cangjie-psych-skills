@@ -10,7 +10,9 @@ related_skills: [cangjie-m273-edition-provenance-audit, cangjie-m273-emotion-as-
 
 # 五步读法：每步都要出一件东西
 
-## R — 蒸馏者自建的选编本阅读流程
+## R — 原文 (Reading)
+
+### 蒸馏者自建的选编本阅读流程
 
 > 来源边界：本卡依据中文选编本相应编/篇。编译本未逐段标出阿德勒原作出处；source_chapter所列原作仅为主题候选，尚未逐段核对，不得视为已证实来源。中文措辞只代表选编本表述，不作为德文/英文原文直引。
 
@@ -36,7 +38,9 @@ related_skills: [cangjie-m273-edition-provenance-audit, cangjie-m273-emotion-as-
 
 ---
 
-## A1 — 阅读示例（自建流程，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+### 阅读示例（自建流程，非原著案例）
 
 > 案例边界：以下为现代构造或迁移示例，不声称是选编本或阿德勒原著中的原始案例。
 
