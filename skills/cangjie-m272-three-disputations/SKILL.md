@@ -27,7 +27,7 @@ related_skills: [cangjie-m272-find-the-must-sentence, cangjie-m272-abcde-write-c
 | 功能 | 得到什么 | 实用后果 |
 
 两条纪律：
-- **三问都要问一遍**。
+- **按信念疑点选择提问，可组合，不机械凑齐三问**。
 - **固执者先上功能**。
 
 ---
@@ -87,7 +87,7 @@ related_skills: [cangjie-m272-find-the-must-sentence, cangjie-m272-abcde-write-c
 
 - 把驳斥变成辩论赛求胜。
 - 用力过猛伤了关系。
-- 只问逻辑不问功能（对固执者无效）。
+- 只检查推理而忽略实际后果，可能遗漏功能层问题。
 - 驳"人"而不是驳"句"。
 
 ### 本卡需要防止的误读
