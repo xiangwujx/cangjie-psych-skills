@@ -1,7 +1,7 @@
 ---
 name: cangjie-m281-default-network-social-cognition-boundary
 description: |
-  当讨论默认网络、静息态脑活动与社会认知关系时使用。语言信号：「默认网络是不是社会脑」「大脑空闲时在做什么」「默认网络只负责理解他人吗」「静息态思维是否主要关于社会关系」。适用于神经科学研究解读与社会认知分析；禁止从网络活动反推某个具体心理内容。
+  当你讨论默认网络、静息态脑活动与社会认知之间的关系，需要限制从脑网络活动反推具体心理内容时使用。语言信号：「默认网络是不是社会脑」「静息态思维是否主要关于社会关系」。适用于神经科学研究解读与社会认知分析；不从网络激活直接推断个体正在思考的具体内容。英文触发：default mode network; social cognition; resting-state brain activity.
 source_book: Matthew D. Lieberman, Social: Why Our Brains Are Wired to Connect (Crown Publishers, 2013; ISBN 9780307889096).
 source_chapter: Chapter 2: The Brain's Passion.
 tags: [social-neuroscience, default-network, social-cognition, neuroimaging, inference-boundary]
