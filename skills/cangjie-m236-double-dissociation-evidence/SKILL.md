@@ -3,7 +3,7 @@ name: cangjie-m236-double-dissociation-evidence
 description: |
   当你要根据脑损伤病例推断两种认知能力是否依赖部分不同的神经网络时使用：先确认单一分离，再寻找相反方向的双重分离，并排除任务难度、恢复和策略差异。Dehaene在本书中明确用H.Y.与J.E.的数字读写病例展示双重分离；Mr. N的近似／精确能力差异属于单一分离。适用于神经心理学证据评估；不适用于凭一个病例定位单一脑区。英文触发：double dissociation / cognitive neuropsychology / lesion evidence.
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
-source_chapter: Chapter 7 “Losing Number Sense,” pp.161–163 (H.Y./J.E. double dissociation); pp.164–166 (Mr. N single dissociation); Chapter 3, pp.74–75 (simultanagnosia/subitizing case)
+source_chapter: Chapter 7 “Losing Number Sense,” pp.161–163 (H.Y./J.E. double dissociation); pp.164–166 (Mr. N single dissociation); Chapter 3, pp.58–59 (simultanagnosia/subitizing case)
 tags: [evidence, method, dissociation, modularity, diagnosis]
 related_skills: [cangjie-m236-two-component-split, cangjie-m236-subitizing-counting-triage, cangjie-m236-number-sense-foundation]
 ---
