@@ -1,8 +1,7 @@
 ---
 name: cangjie-m240-symbol-channel-check
 description: |
-  当一个人"学不进去、玩不起来、说不出话"，而你先要判断这是态度问题、智力问题还是表达通道被堵住时使用：查象征通道是否通畅——他能否把无法承受的东西放到一个替代物上（画、故事、玩具、积木、角色扮演、写作、代码）？若能，心智可继续工作；若不能，焦虑无处安放，语言与学习会一起停摆；处置顺序是先给替代物打开通道，再谈知识补差与纪律。语言信号：「他就是不肯学」「讲了多少遍都不会」「这孩子不爱说话」「一写作文就卡住」。适用于儿童学习困难、创伤后的表达障碍、艺术与写作治疗、员工无法表达困境、以及"讲了很多遍仍然不会"的教学场景；不适用于感官、神经发育或环境剥夺造成的困难（那需要专门评估与资源），也不能把"能象征"当治愈——通道通了只是恢复工作的前提。英文触发：symbol formation blocked。
-source_book: 《儿童精神分析》 梅兰妮·克莱因
+  当一个人在表达或学习任务中遇到困难时，用于检查是否提供了足够、合适的表达方式和学习支持。可尝试口头、书面、图像、动作或辅助沟通等通道，并记录表现差异；不得推断其“象征能力受阻”，也不得据此判断智力、创伤或学习困难病因。持续影响功能时应及时寻求学校、语言、感官、医疗或发展评估。英文触发：expression channel access check.
 source_chapter: Chapter I, pp.29–31（游戏、象征表达及整体情境）；Chapter VIII, pp.208–209（象征化与外部世界关系）；Dick个案不在1932年本书，见Klein, “The Importance of Symbol-Formation in the Development of the Ego” (1930), IJP 11:24–39, esp. pp.24–39
 tags: [symbol, learning, expression, children, trauma]
 related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-repeat-pattern-three-times, cangjie-m240-split-all-good-all-bad]
@@ -117,7 +116,7 @@ related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-repeat-patte
 - 要求替代物"做得好"。
 - 用本 skill 延后必要的专业评估。
 
-### 作者在书中警告的失败模式
+### 原著依据与蒸馏者风险（按来源区分）
 
 - 把“不会象征”直接当成智力问题，或把“能象征”当成治愈。
 - 单案例外推：不能用Dick一个临床个案推出象征与心智活动的普遍因果关系。
