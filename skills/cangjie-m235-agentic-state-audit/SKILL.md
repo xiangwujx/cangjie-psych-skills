@@ -10,7 +10,9 @@ related_skills: [cangjie-m235-just-following-orders-check, cangjie-m235-structur
 
 # 代理状态：责任是怎么被交出去的
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Milgram区分了三项背景性先行条件：家庭中的权威经验、以非人格化权威系统为基础的社会环境、以及奖惩结构对服从的长期强化；这些因素塑造行为习惯，但不直接触发某一次具体情境中的代理状态（第11章，pp.137–138）。
 >
@@ -40,7 +42,9 @@ related_skills: [cangjie-m235-just-following-orders-check, cangjie-m235-structur
 
 ---
 
-## A1 — 原著模型与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著模型与应用定位 (Source & Application)
 
 ### 原著模型：代理状态的先行条件
 - **背景条件**：家庭权威经验、非人格化权威社会结构、服从奖惩结构（pp.137–138）。
@@ -99,7 +103,7 @@ related_skills: [cangjie-m235-just-following-orders-check, cangjie-m235-structur
 
 形成一份代理状态审计表：背景条件、四项即时先行条件、代理状态证据、binding factors、strain信号、责任体验和可中断节点；未知项单独标注。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 把代理状态当作人格类型或“意识关机”。
@@ -117,6 +121,13 @@ related_skills: [cangjie-m235-just-following-orders-check, cangjie-m235-structur
 - 韦伯官僚制分析制度结构；本卡分析个体如何体验和执行权威命令。
 
 ---
+
+
+## 相关 skills
+
+- composes-with: `cangjie-m235-just-following-orders-check`（将权威状态模型用于个人层面的责任与退出自查。）
+- composes-with: `cangjie-m235-structure-explain-not-excuse`（模型解释服从机制后，仍需独立处理结构责任与个人责任。）
+- composes-with: `cangjie-m235-exit-channel-design`（识别权威服从条件后，可据此设计拒绝与升级通道。）
 
 ## 审计信息
 
