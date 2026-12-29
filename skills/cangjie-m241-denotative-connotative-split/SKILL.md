@@ -5,7 +5,7 @@ description: |
 source_book: 《人格的维度》 汉斯·艾森克
 source_chapter: Chapter I, §4, pp.17–18 (denotative and connotative concepts; factor terminology)
 tags: [definition, metrics, communication, concepts, method]
-related_skills: [cangjie-m241-dimension-over-type, cangjie-m241-score-is-not-diagnosis, cangjie-m241-factor-label-circularity-guard]
+related_skills: [cangjie-m241-dimension-over-type, cangjie-m241-score-is-not-diagnosis, cangjie-m241-neutral-factor-labeling-guard]
 ---
 
 # 指称概念与内涵概念分开使用
@@ -83,7 +83,7 @@ related_skills: [cangjie-m241-dimension-over-type, cangjie-m241-score-is-not-dia
 
 - 与 `cangjie-m241-dimension-over-type` 的区别：那张改表达结构，本 skill 改词的精度。
 - 与 `cangjie-m241-score-is-not-diagnosis` 的区别：那张管分数解释，本 skill 管定义来源。
-- 与 `cangjie-m241-factor-label-circularity-guard` 的区别：那张防命名被理论牵引，本 skill 防词义滑移。
+- 与 `cangjie-m241-neutral-factor-labeling-guard` 的区别：那张防命名被理论牵引，本 skill 防词义滑移。
 
 ---
 
@@ -136,7 +136,7 @@ related_skills: [cangjie-m241-dimension-over-type, cangjie-m241-score-is-not-dia
 
 - composes-with: `cangjie-m241-dimension-over-type`（坐标表达）
 - composes-with: `cangjie-m241-score-is-not-diagnosis`（分数解释）
-- composes-with: `cangjie-m241-factor-label-circularity-guard`（命名）
+- composes-with: `cangjie-m241-neutral-factor-labeling-guard`（命名）
 
 ## 审计信息
 
