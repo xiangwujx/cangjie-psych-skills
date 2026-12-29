@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-disputat
 
 # 新信念要更灵活，不是更消极
 
-## R — 原著理论依据与术语纠偏（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据与术语纠偏（章节级转述；页码待核）
 
 原著 **Chapter 3: Theory** 与 **Chapter 4: The Therapy Process** 强调把僵化、绝对化的要求转化为灵活、非绝对化的偏好。理性替代信念可以有很强的偏好和投入；改变的关键是放弃“必须如此，否则就彻底糟糕/我就毫无价值”的绝对要求。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-disputat
 
 ---
 
-## A1 — 改写示例（构造练习，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 改写示例（构造练习，非原著案例）
 
 ### 示例：他人必须认可我
 - **B**：他必须认可我；否则我就是失败者。
