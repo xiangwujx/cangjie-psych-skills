@@ -2,8 +2,8 @@
 name: cangjie-m236-estimation-thermometer
 description: |
   当你想快速评估一个人的数学底子、或想给日常练习找一个真实可用的测量工具时使用：把估算当数感的体温计——给一道没用过的估算题（"这一车大概有多少个""这顿饭大概多少钱""这段路大概多久"），看他能不能给出量级大致正确、且有依据的判断；估算对了说明数量直觉在，单次估算偏差可能来自背景知识、题目理解或任务熟悉度，须用多任务复测后再判断数感。语言信号：「算得挺快但答案差得离谱」「小数点老出错」「数字一多就没有概念」「不知道这数合不合理」。适用于数学能力快筛、招人时的数量感判断、儿童日常练习、培养"答案合不合理"的自检习惯、成人财务与数据分析；不适用于要求精确结果的任务（估算不能替代精算），也不能只测一次就定水平。英文触发：estimation as thermometer。
-source_book: 《脑与数学》（中文译本）；原著：Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, revised and updated edition, Oxford University Press, 2011, ISBN 9780199753871
-source_chapter: 中文译本第3章成人数轴与估算相关段落；英文2011修订版Chapter 3, “The Adult Number Line,” p.53 ff.
+source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
+source_chapter: Chapter 3 “The Adult Number Line,” pp.53–78; Chapter 7, pp.164–166 (Mr. N’s approximate number line presented as a thermometer)
 tags: [math, assessment, estimation, practice, everyday]
 related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-intuition-before-symbol-order, cangjie-m236-dyscalculia-triage]
 ---
