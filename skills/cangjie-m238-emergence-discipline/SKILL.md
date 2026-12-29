@@ -8,7 +8,7 @@ tags: [emergence, goals, design, management, discipline]
 related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-stance, cangjie-m238-healthy-vs-unhealthy-transcendence]
 ---
 
-> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
+> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／蒸馏稿内部索引（非原著章节）／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
 
 # 只对条件负责，不对涌现发誓
 
@@ -114,7 +114,7 @@ related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-sta
 
 ### 作者在书中警告的失败模式
 
-- "超越不可直求"与"练习／挑战／仪表盘"的张力：知识库把它做成"第六步·借风"的主动操作，即把涌现现象工具化（第八章 8.1 张力一）。
+- "超越不可直求"与"练习／挑战／仪表盘"的张力：知识库把它做成"第六步·借风"的主动操作，即把涌现现象工具化（Chapter 8 “Theory Z” 张力一）。
 - 若超越是涌现的，为什么还要设 19 项挑战？这些挑战是可证伪的干预，还是自我观察的提示？（Appendix II “Growth Challenges”；具体问题由蒸馏者提出）
 - E6：从自我超越到"共同人性／良善社会"是规范性信念，不是从数据推出的结论，当科学结论会犯自然主义跃迁（第五章 E6）。
 
@@ -140,6 +140,8 @@ related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-sta
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第三章 3.1 涌现原文 A 级；第四章 4.1 幸福副产品 B 级；第五章 E6；第八章 8.1 张力一、8.2 第 3、5 问；第十章 10.1 模型五标注为分析者建议）／V2 ✓（可外推至创新管理、文化建设、心流安排、爆款预期、个人修行）／V3 ✓（「条件极实、结果极松」，与"目标必须可考核"的管理直觉相反）
-- **来源文件**：斯科特·巴里·考夫曼《自我超越》.md（解析稿，非全文；页码待核）
-- **蒸馏时间**：2026-12-23
+- **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020。
+- **原著依据**：作者官网“ The Sailboat Metaphor”节选明确说明健康超越不能被直接追求，而是整合后的涌现现象；原著 Chapter 8 “Theory Z”讨论超越；Chapter 6 “Purpose”讨论目的与幸福副产品；Appendices I–II提供原则与成长挑战。
+- **方法归属**：“移除阻碍、只对条件负责”的三步法是本 Skill 的应用性蒸馏，不是作者在原著中明示的固定程序。练习与“不可直求”之间的张力也属于分析者提出的问题。
+- **证据限制**：未取得英文原著完整文本逐页核验；章节名依据作者／出版社目录，精确页码待核。
+- **版本说明**：原著正式结构为 Introduction、Chapters 1–8、Appendices I–II；旧稿10.x模型编号为内部标签，不是作者正式模型。
