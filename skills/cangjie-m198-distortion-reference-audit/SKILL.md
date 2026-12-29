@@ -112,6 +112,7 @@ related_skills: [cangjie-m198-injustice-vs-distortion-redline, cangjie-m198-judg
 - audited-by: `cangjie-m198-injustice-vs-distortion-redline`（红线是本卡的判停出口）
 - contrasts-with: `cangjie-m198-judgment-fact-layering`（分层是前置工序，清单是后置审计）
 - composes-with: `cangjie-m198-cognitive-specificity-triage`（内容选靶与形式命名互补）
+- composes-with: `cangjie-m198-mediation-lens`（完成歪曲参照系审查后，再决定是否进入中介解释）
 
 ## 审计信息
 
