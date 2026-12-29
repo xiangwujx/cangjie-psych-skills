@@ -155,9 +155,9 @@ related_skills: [cangjie-m284-observer-is-product, cangjie-m284-language-as-orie
 - composes-with: cangjie-m284-language-as-orientation（语言互动）
 - composes-with: cangjie-m284-purposeless-not-directionless（无目的性）
 - composes-with: cangjie-m284-criteria-and-scope-disputes（理论批评）
-- audits: cangjie-m284-is-ought-individual
-- audits: cangjie-m284-language-as-orientation
-- audits: cangjie-m284-observer-is-product
+- audits: cangjie-m284-is-ought-individual（检查无目的性或组织描述是否被直接转成个体伦理义务）
+- audits: cangjie-m284-language-as-orientation（检查“不传递信息”是否被误读为语言互动无效）
+- audits: cangjie-m284-observer-is-product（检查观察者依赖是否被扩大为外部世界不存在）
 
 ## 审计信息
 
