@@ -3,7 +3,7 @@ name: cangjie-m236-fact-to-prescription-guard
 description: |
   当有人从脑科学发现直接推出“课堂应该怎样教”或“某种教学法已被神经科学证明”时使用：拆开经验事实、机制解释、教育目标、桥接假设和干预证据，检查推论是否跨越了证据层级。Dehaene确实讨论脑与数学教育的联系，但本卡的事实—价值—处方审计是蒸馏者的方法，不是作者自承的理论漏洞。适用于教育政策、教学改革和神经教育学论证；不适用于否认脑科学对教育的启发价值。英文触发：neuroscience to education / is-ought gap / evidence-to-prescription.
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
-source_chapter: Preface to the Second Edition, pp.ix–x; Chapter 5, pp.104–128; Chapter 10, pp.237–278
+source_chapter: Preface to the Second Edition, pp.ix–x; Chapter 5 “Small Heads for Big Calculations,” pp.104–128
 tags: [ethics, inference, evidence, policy, critique]
 related_skills: [cangjie-m236-brain-constraint-culture, cangjie-m236-intuition-before-symbol-order, cangjie-m236-estimation-thermometer]
 ---
@@ -12,13 +12,13 @@ related_skills: [cangjie-m236-brain-constraint-culture, cangjie-m236-intuition-b
 
 ## R — 原文依据 (Reading)
 
-> Dehaene在第二版序言中指出，数学认知研究开始影响教育实践，并可能帮助有计算困难风险的儿童；第5章讨论算术教学、计算器和数感教学，第10章回顾十五年来的教育相关研究（序言pp.ix–x；第5章pp.104–128；第10章pp.237–278）。
+> Dehaene在第二版序言中指出，数学认知研究开始影响教育实践，并可能帮助有计算困难风险的儿童；第5章讨论算术教学、计算器和数感教学（序言pp.ix–x；第5章pp.104–128）。
 >
 > 这些内容提供了从认知研究走向教育应用的案例，但作者并未在本书中提出一套正式的“事实—价值—处方”审查法，也未将其描述为自己的理论漏洞。
 >
 > 本卡的任务是审查从经验发现到教育建议之间的桥接假设、价值目标和干预证据，属于蒸馏者的规范性方法。
 
-— 原始依据：Preface to the Second Edition; Chapter 5; Chapter 10
+— 原始依据：Preface to the Second Edition; Chapter 5
 
 ---
 
@@ -43,7 +43,7 @@ related_skills: [cangjie-m236-brain-constraint-culture, cangjie-m236-intuition-b
 ## A1 — 原著应用议题与方法边界 (Source & Application)
 
 ### 原著议题：脑与教育
-- **文本位置**：第二版序言pp.ix–x；第5章pp.104–128；第10章pp.237–278。
+- **文本位置**：第二版序言pp.ix–x；第5章pp.104–128。
 - **内容**：作者讨论脑对精确计算的限制、数感教学、乘法表记忆、计算器和教育研究。
 - **边界**：这些讨论提供研究与教学的联系，不意味着任何单项神经发现都能直接决定教学政策。
 
@@ -125,9 +125,9 @@ related_skills: [cangjie-m236-brain-constraint-culture, cangjie-m236-intuition-b
 ## 审计信息
 
 - **版本基准**：Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1。
-- **版本核验**：已直接核对2011年版题名页、版权页、ISBN、目录及第二版序言。作者说明第二版保留1997年原正文、补充参考文献，并新增最后一章“The Number Sense, Fifteen Years Later”（第10章）。
-- **当前原文可得范围**：目前可直接读取的2011年版授权预览包含题名／版权信息、完整目录、第二版序言、完整引言及第1章开头节选；该预览不是全书全文。当前未在资料库或本仓库定位到此前审计信息提及的《脑与数学》完整Markdown源文件。
-- **章节证据状态**：本卡所列章节页码与案例锚点保留为待逐项复核的定位信息；除上述已直接读取部分外，不将预览目录或二手书目资料等同于对应章节正文已核验。尚未取得足够原文的论断不得标记为逐页核验通过。
-- **版本使用纪律**：2011年版第1—9章据作者序言称沿用1997年原正文，但仍须取得可读原文后才能完成逐项正文核验；新增第10章单独处理，不以1997年版代替。
-- **方法归属**：原著实验、病例与作者论述应与蒸馏者的诊断流程、教学顺序、证据矩阵及应用框架分开标注。
-- **本轮复核**：2026-12-29。当前状态为原著证据复核进行中，不能据此单项审计信息宣布本书最终通过。
+- **2011版核验**：已直接核对2011年版题名页、版权页、ISBN、完整目录及第二版序言。作者明确说明第二版保留原版正文不变、补充新参考文献，并新增第10章“The Number Sense, Fifteen Years Later”。
+- **第1—9章原文核验依据**：已取得并逐项使用1997年英文初版全文对照正文。由于作者说明2011年版第1—9章原文未改，可用1997年全文核验这些章节的内容；卡片章节页码仍按2011年版目录和该版分页标注，不将1997年版页码直接套用。
+- **第10章证据边界**：目前直接核对到2011年版第二版序言与目录；未取得第10章完整正文。涉及第10章的具体研究、数据或结论，仍须标为待核，不以目录推断正文细节。
+- **本轮逐项核验**：已对照1997年全文核验与本卡相关的原著章节、案例及论点；未核验到的增订内容或外部诊断标准不冒充原著结论。
+- **方法归属**：原著实验、病例与作者论述，与蒸馏者提出的诊断流程、教学顺序、证据矩阵和应用框架分开标注。
+- **本轮复核**：2026-12-29。全书关闭仍以11张卡逐项证据、执行质量和关系网络验收完成为准。
