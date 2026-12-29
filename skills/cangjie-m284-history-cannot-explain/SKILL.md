@@ -12,6 +12,8 @@ related_skills: [cangjie-m284-explanation-as-reconstruction, cangjie-m284-purpos
 
 ## R — 原文 (Reading)
 
+### 原文
+
 > 【自译】“The history of a phenomenon cannot be used as an explanation of it.”（p. 102）——一个现象的历史不能直接充当对它的解释。
 
 原著在讨论生命组织、自创生与演化／繁殖关系时提出这一判断。它要求解释者说明生命系统当下由什么组织关系和过程实现，而不能只用“它在演化史中形成了”代替组织层面的说明。应将该句放回pp. 100–107的论证语境理解，不把它扩写成“历史研究没有解释力”或“历史因果一概不成立”。
@@ -40,6 +42,8 @@ related_skills: [cangjie-m284-explanation-as-reconstruction, cangjie-m284-purpos
 - 对作者的理论主张与现代学科中的历史因果解释，分别评价，不以一句格言替代方法论论证。
 
 ## A1 — 书中的应用 (Past Application)
+
+### 书中的应用
 
 ### 案例：演化史不能替代生命组织说明（pp. 100–107）
 
@@ -157,4 +161,4 @@ related_skills: [cangjie-m284-explanation-as-reconstruction, cangjie-m284-purpos
 - **来源边界**：本卡引句为英文原文自译；原著版本与页码据本书已核对文本记录。若后续取得不同版次，应重新核对页码，不直接移植。
 - **方法归属**：原著提出历史不能替代生命组织解释；三层分类、六步审查表和跨学科应用边界为蒸馏者操作化。
 - **来源文件**：马图拉纳、瓦雷拉《自创生与认知：生命的实现》解析稿；1980年D. Reidel版原文页码记录。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
