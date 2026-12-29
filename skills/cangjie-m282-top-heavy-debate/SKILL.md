@@ -5,7 +5,7 @@ description: |
 source_book: External research debate related to Johnson's 2nd ed. Chapter 5 topic, not a direct distillation of the 2005 textbook. Primary studies: Turati et al. (2002); Macchi Cassia et al. (2004); Turati et al. (2005); Chien (2011); review: Di Giorgio et al. (2015).
 source_chapter: Related context: Johnson 2nd ed. Chapter 5: Perceiving and Acting on the Social World. The top-heavy debate is grounded in external studies.
 tags: [newborn-face-preference, top-heavy-bias, infant-perception, competing-explanations, developmental-change]
-related_skills: [cangjie-m282-conspec-conlern-relay, cangjie-m282-three-views-triage, cangjie-m282-erp-component-caution, cangjie-m282-evidence-level-discipline]
+related_skills: [cangjie-m282-conspec-conlern-relay, cangjie-m282-method-question-pairing, cangjie-m282-erp-component-caution, cangjie-m282-evidence-level-discipline]
 ---
 
 # 新生儿面孔偏好与上重原则：检验特异线索和一般视觉偏向
