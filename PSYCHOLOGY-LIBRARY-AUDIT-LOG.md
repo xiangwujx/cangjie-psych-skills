@@ -4870,3 +4870,9 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - `selection-effect-audit`：复核原著Chapter 4–5后，纠正样本数字口径：书中报告数千人自愿报名，约3,200人通过初始心理测验并开始预测；后续绩效比较使用约2,800名参赛者口径。两组数字不再混写为同一筛选节点。
 - `diversity-not-headcount`：外部多样性预测定理的书目年份按《超预测》注释所列Scott Page, *The Difference* (Princeton University Press, 2008)统一。
 - 两项均已写回并回读。此项只修正样本口径与外部引文，不改变原著观点归属。
+
+
+### M242第一轮补充：极端化章节锚点复核（2026-12-29）
+
+- `extreme-only-when-calibrated`：进一步复核发现，极端化与奥巴马顾问视角多样性的直接联系位于Chapter 6 "Superquants?"的注释6；波动期应调低推移的警告位于同章注释19。Chapter 9 "Superteams"只作为团队独立判断、信息分享和建设性挑战的背景，不再声称该章直接给出极端化规则。
+- 已修订source_chapter、R、A1和审计信息；原著没有提供通用极端化系数。
