@@ -3,7 +3,7 @@ name: cangjie-m237-necessary-not-sufficient-node
 description: |
   当有人指着"某个脑区／某个部门／某个岗位被激活／被使用"来证明某功能就在这里、或某流程就该这样设计时使用：把必要与充分分开——受损后功能丧失只能说明该处有**必要贡献**（是接口、通路还是关键节点），不能说明它单独完成全部功能；再补三问：任务对照扣除了什么？其他部分是否也参与？在不同人群与不同任务下它怎么变？语言信号：「这块脑区负责阅读」「这个部门就是管审批的」「系统里这个模块就是干这个的」「它被激活了所以功能在这」。适用于评审"定位式"论断、组织职能梳理、系统模块设计、解读研究结论；不适用于资源极度受限时先抓关键节点（那时够用即可），也不能因此否定定位研究的价值——必要节点仍是干预的着力点。英文触发：necessary but not sufficient / node vs system。
 source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
-source_chapter: 第 2.3 节；第 4.3 节；表 4-1
+source_chapter: Dehaene (2009)第2.3、4.3节及表4-1；外部理论补充：Price & Devlin (2011), “The Interactive Account of Ventral Occipitotemporal Contributions to Reading,” Trends in Cognitive Sciences, 15(6), 246–253, DOI 10.1016/j.tics.2011.04.001
 tags: [inference, method, organization, brain, critique]
 related_skills: [cangjie-m237-brain-to-classroom-bridge, cangjie-m237-evidence-layer-tagging, cangjie-m237-recycling-not-blank-slate]
 ---
@@ -55,10 +55,10 @@ related_skills: [cangjie-m237-brain-to-classroom-bridge, cangjie-m237-evidence-l
 - **结论**：部分语言、物体识别或书写功能可保留，提示视觉词形通路对特定阅读任务有必要贡献；不能仅凭病例定位唯一负责区。
 - **结果**：排除"所有语言一起坏"的简单解释。
 
-### 案例 2：VWFA 的互动账户（第 7.1 节）
+### 外部理论补充：VWFA的互动账户（Price & Devlin, 2011）
 - **问题**：它是纯视觉盒子还是交互枢纽。
 - **方法论的使用**：改变刺激类型与任务要求。
-- **结论**：更像"有学习偏向的网络节点"。
+- **结论**：Price与Devlin提出vOT通过自下而上的视觉输入与自上而下的语音、语义预测交互形成文字专门化；这是对单一前馈盒子模型的外部理论补充，不属于Dehaene 2009原著内容。
 - **结果**：定位升级为机制。
 
 ---
