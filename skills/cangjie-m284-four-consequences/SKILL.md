@@ -10,7 +10,9 @@ related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-autopoiesi
 
 # 自创生组织的四项后果：自主、个体性、自我规定边界、无输入输出
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据
 
 Maturana与Varela在1980年合著论文《Autopoiesis: The Organization of the Living》Chapter I, Section 2“Living Machines”中，明确列出自创生机器组织的四项后果：
 
@@ -40,7 +42,9 @@ Maturana与Varela在1980年合著论文《Autopoiesis: The Organization of the L
 - “边界自我规定”指由生产网络实现，不等于外部观察者不能描述边界。
 - “无输入／输出”是组织层面的表述，不否认外部扰动和观察者I/O模型。
 
-## A1 — 原著中的理论线索 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的理论线索
 
 ### 案例：从自创生组织推出四项后果（Chapter I, Section 2）
 
@@ -146,4 +150,4 @@ Maturana与Varela在1980年合著论文《Autopoiesis: The Organization of the L
 - **纠错说明**：删除“无功能部件”作为第四后果；删除不存在的“定理三”；删除解析稿内部“6.4／6.5／4.1／4.4”等编号；将I/O限定为系统组织描述与外部观察描述的区别。
 - **方法归属**：四项后果来自作者正文；核验表和五步执行流程为蒸馏者操作化。
 - **证据边界**：已核对1980年D. Reidel英文全文；Maturana导言中的功能／描述论述与合著正文的四项后果分别标注。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
