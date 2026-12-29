@@ -5,7 +5,7 @@ description: |
 source_book: 《超越自由与尊严》 B.F.斯金纳
 source_chapter: 第3节「认知迁移建构」·模型一「把'他就是懒'改写成'功能分析三格'」；表3-1 功能分析（ABC）；第10节「极简现场提问模板」
 tags: [functional-analysis, abc, behavior-design, reframing, diagnosis]
-related_skills: [cangjie-m186-punishment-redesign, cangjie-m186-countercontrol-preflight, cangjie-m186-credit-dignity-check, cangjie-m186-claim-evidence-layering]
+related_skills: [cangjie-m186-punishment-redesign, cangjie-m186-countercontrol-preflight, cangjie-m186-credit-dignity-check, cangjie-m186-claim-evidence-layering, cangjie-m186-small-step-design-test]
 ---
 
 # 三格改写：把「他就是这样的人」改写成前因—行为—后果
