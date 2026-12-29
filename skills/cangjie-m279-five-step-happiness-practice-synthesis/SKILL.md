@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-three-pillars-of-positive-psychology, cangjie-m279
 
 【转述·推断】本书依次讨论幸福影响因素、过去／未来／当下的积极情绪、优势与美德、工作、爱情、养育和意义。本卡将这些章节整合为五步工作流程；该流程是蒸馏者设计，不是作者原文标准程序。
 
-— 原著锚点：综合Chapter 4–14；明确标记为蒸馏者后设整合。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：综合Chapter 4–14；明确标记为蒸馏者后设整合。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
