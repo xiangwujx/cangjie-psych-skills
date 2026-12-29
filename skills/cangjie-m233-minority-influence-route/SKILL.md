@@ -100,6 +100,10 @@ related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-verifiability
 
 ---
 
+### 最终交付
+
+形成一份少数意见推进方案：核心主张与证据、独立复核结果、可调整的表达路径、风险评估、下一次沟通动作及复核节点。
+
 ## B — 边界与应用风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
