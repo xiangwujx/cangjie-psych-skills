@@ -2323,3 +2323,21 @@ M203其余关系分别表达三层框架的组成部分、体验三分与心流�
 - M232《社会心理学》：9张卡分别处理偏差自检清单、旁观者五步、认知失调杠杆、冲突转合作、从众双动机、群体极化护栏、偏见三源、情境优先归因和双路径说服。个体判断、群体压力、助人行为、偏见机制、冲突结构、态度改变和说服路径各有职责；旁观者不作为与从众不发言的对照、说服自查与偏差自查的对照边界明确，未发现错误循环或需要合并的实质重复。
 
 **本轮结论：** M228—M232共40/40张正文关系段完成语义复核；未发现需要修正的关系类型／方向、错误循环或需要合并删除的实质重复方法。本结论限于本批次，不代表全库typed relations语义审计完成。
+
+## 一百三十四、协作型关系语义审计：M282《发展认知神经科学》（Johnson，第2版英文原著，2005；对应中译本2007，版次匹配待版权页最终确认）（2026-12-29）
+
+- 已逐张读取21/21张Skill完整正文，分两批核对方法骨架、触发场景、执行步骤、证据边界及typed关系。
+- 关系结构：21个节点、86条有向声明；所有目标均存在且属于M282，无自引用、重复目标或悬空引用；书内无向投影为单一连通分量。
+- 两批正文关系目标集合均与frontmatter `related_skills` 一致，86/86条均有类型标签；自定义关系动词的28条声明均已补充括号理由。
+- 本轮修正：
+  1. `conspec-conlern-relay` 对ERP成分解释卡的关系由 `uses-neural-evidence` 改为 `audited-by`，明确该卡提供证据解释审查，而非充当神经证据本身。
+  2. `emergent-modularity` 与 `interactive-specialization` 的解释方向纠正为前者 `elaborated-by` 后者，后者 `elaborates` 前者；同时补足两条关系理由。
+  3. 敏感期三层差异卡由错误的 `specialized-by` 改为 `specializes` 通用跨层转移框架；通用框架及教育转译边界保留 `specialized-by`，方向明确。
+  4. 对 `uses-methods`、`uses-evidence-discipline`、`uses-theory`、`uses-neural-context`、`compares-age-effects`、`applied-in`、`updates-with`、`clarified-by`、`elaborates／elaborated-by` 等自定义动词补充具体理由，避免只凭动词猜测方向。
+  5. `emergent-modularity` 与 `atypical-developmental-trajectory` 的 `contrasts-with` 补齐反向声明；与CONS​​PEC／CONLERN和top-heavy debate的对比关系原已双向。
+- 相关修订已写回并回读验证；其中非典型发展卡提交 `048dd828e3c997fdef4d8e4b68dab30035acaf82`。
+- 关系结构保留多种不同方向：`audited-by` 表示证据审查方向；`specialized-by／specializes`、`elaborates／elaborated-by` 表示一般框架与具体理论的方向；`applied-in`、`uses-methods`、`uses-theory` 等说明应用场景或工具调用；`contrasts-with` 两组均为双向。没有把所有关系强行改写成 `composes-with`。
+- 主要职责分工：三种发展观点及交互式特异化提供理论比较；涌现模块、先天约束、突触修剪和可塑性方法处理发展机制；CONS​​PEC／CONLERN与top-heavy debate处理婴儿面孔加工争论；敏感期、跨层转移及教育神经科学边界处理应用外推；ERP成分、证据等级、研究问题—方法配对、前提审查和版次更新构成证据治理链；非典型发展卡保留多层异质性和诊断边界。
+- **来源范围限制**：M282对应Johnson《发展认知神经科学》第2版英文原著；2007年中译本与英文版的版次匹配仍待版权页最终确认。部分外部理论（如Karmiloff-Smith、Westermann）已在卡片中单独标注，不冒充Johnson原著内容。
+
+**M282结论：21/21张关系段完成语义审查；纠正关系方向、补齐自定义关系理由及对称对比关系，结构、目标一致性和书内连通性通过。** 本结论仅覆盖M282，不替代原著逐页核验或跨书发展神经科学证据审查。
