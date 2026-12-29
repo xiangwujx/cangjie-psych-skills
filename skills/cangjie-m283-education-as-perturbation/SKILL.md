@@ -123,8 +123,8 @@ Maturana与Varela在《知识之树》中讨论结构决定、扰动、结构耦
 
 ## 相关 skills
 
-- uses-concept: cangjie-m283-structural-coupling
-- uses-concept: cangjie-m283-trigger-not-instruct
+- uses-concept: `cangjie-m283-structural-coupling` （本卡使用目标卡界定的概念）
+- uses-concept: `cangjie-m283-trigger-not-instruct` （本卡使用目标卡界定的概念）
 - composes-with: cangjie-m283-communication-no-transmission
 - contrasts-with: cangjie-m283-love-normative-gap
 
