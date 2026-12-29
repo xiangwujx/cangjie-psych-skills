@@ -116,6 +116,8 @@ related_skills: [cangjie-m191-hijack-pause-alert, cangjie-m191-explanatory-style
 - composes-with: `cangjie-m191-explanatory-style-rewrite`（命名后重评「永远／全都／怪我」）
 - composes-with: `cangjie-m191-relearning-rehearsal-loop`（重复复盘是再学习底座）
 - contrasts-with: `cangjie-m191-eq-claim-audit`（自我练习 vs 审查课程与测评宣称）
+- related-to: `cangjie-m191-delay-gratification-ladder`（情绪命名为延迟反应提供识别窗口，但不等同于自控训练）
+- composes-with: `cangjie-m191-dual-channel-empathy`（先辨识自身情绪，再区分理解他人与回应他人的双通道）
 
 ## 审计信息
 
