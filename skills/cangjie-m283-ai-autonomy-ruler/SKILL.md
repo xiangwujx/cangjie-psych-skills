@@ -4,7 +4,7 @@ description: |
   当你需要借助自创生、结构决定和结构耦合概念分析AI系统的自主性边界时使用。语言信号：「AI是否具有自主性」「大语言模型算不算生命」「AI和用户是否形成结构耦合」「AI能否自我维持」。适用于AI概念分析与技术伦理讨论；不把1984年原著当作已经给出AI判决的文本。英文触发：AI autonomy; autopoiesis and AI; structural coupling with AI.
 source_book: Contemporary application of concepts from Maturana & Varela, *El árbol del conocimiento* (1984); AI analysis is a distiller's extension, not a claim in the original.
 source_chapter: Conceptual reference: Spanish Chapters II, IV, V, VII and VIII; no AI chapter exists in the 1984 original.
-tags: [AI, autonomy, autopoiesis, structural-coupling, technology-ethics]
+tags: [ai, autonomy, autopoiesis, structural-coupling, technology-ethics]
 related_skills: [cangjie-m283-autopoiesis-judge, cangjie-m283-structural-coupling, cangjie-m283-trigger-not-instruct, cangjie-m283-autopoiesis-overreach, cangjie-m283-adaptivity-patch]
 ---
 
