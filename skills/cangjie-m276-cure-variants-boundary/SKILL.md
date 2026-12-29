@@ -1,7 +1,7 @@
 ---
 name: cangjie-m276-cure-variants-boundary
 description: |
-  读者把精神分析某种历史技术当成跨情境、跨时代的固定标准。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
+  当读者把精神分析某种历史技术当成跨情境、跨时代的固定标准，需要区分治疗方向原则与具体技术变体时使用。语言信号：「短时会谈是否违背精神分析」「某种技术能否适用于所有来访者」。适用于精神分析史与技术边界审查；不用于制定个体治疗方案。英文触发：variants of the analytic treatment; analytic technique; direction of treatment.
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: Variantes de la cure-type (1955)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
