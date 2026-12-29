@@ -2,7 +2,7 @@
 name: cangjie-m234-long-past-short-history
 description: |
   当有人问某学科何时真正成立，或你要判断一个领域的历史深度时使用：区分问题与思想的长期积累、可重复方法与专业建制的形成，以及两者如何接合。该双时间尺度模型是本Skill对Leahey第7版全书结构的综合，不是作者明列的普遍发展定律。适用于学科史、行业成熟度判断和综述开篇；不适用于把相似词语直接当作同一研究对象。英文触发：long past / short history / professionalization.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
 source_chapter: Preface to 7th edition, p.XIV; Introductory Essay, pp.1–6; Chapter 1, pp.20–27; Chapters 2–8, pp.31–234
 tags: [discipline, history, maturity, model, judgment]
 related_skills: [cangjie-m234-concept-drift-trace, cangjie-m234-teleology-backdraft-guard, cangjie-m234-historiography-four-questions]
@@ -123,7 +123,7 @@ related_skills: [cangjie-m234-concept-drift-trace, cangjie-m234-teleology-backdr
 
 ## 审计信息
 
-- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2013（英文原版）。
+- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2012, ISBN 9780132438490（英文原版）；2013年西班牙语版为授权译本。
 - **本轮正文核验范围**：章节标题与页码以英文第7版为基准；具体段落定位使用同版授权西班牙语译本辅助核对。当前未取得英文原版全书正文，因此不宣称完成英文原文逐页核验。
 - **来源归属规则**：原著明确论述与本Skill的蒸馏者操作化已分开标注；本卡步骤和应用案例不得反向归为Leahey原文流程。
 - **原蒸馏来源记录**：此前记录为《心理学史》SY.md；本轮未独立回读该源文件，故不以其内部章节编号作为原著定位。
