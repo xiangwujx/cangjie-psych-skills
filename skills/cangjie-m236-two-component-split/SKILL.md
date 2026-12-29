@@ -62,7 +62,7 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-double-disso
 
 - 「天赋还是后天」「有的人天生就会」「这是不是练出来的」
 - 「说不清他为什么行」
-- 英文：ancient vs cultural component
+- 英文：approximate versus exact number / symbolic arithmetic
 
 ### 与相邻 skill 的区分
 
