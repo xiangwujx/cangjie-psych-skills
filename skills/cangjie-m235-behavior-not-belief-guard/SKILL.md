@@ -102,6 +102,10 @@ related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-
 
 ---
 
+### 最终交付
+
+形成一份行为—信念证据表：行为指标、信念测量、原著表7分母、外部研究分析口径、争议和有限结论。
+
 ## B — 边界 (Boundary)
 
 ### 不要在以下情况使用此 skill
@@ -124,6 +128,9 @@ related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第 5 节最脆弱一环全文、谬误清单三条、表 5-1 理论行"解释为事后归纳且难以独立测量"；第 7 节批评 2、3、5 的内容与成立程度；第 1 节五层模型"不把 65% 当人性常数"；第 3 节"暂不接受"条目）／V2 ✓（可外推至研究引用、报告评估、论文讨论、试点推广判断）／V3 ✓（「行为≠信念」，与「做了就是信了」的常识推断相反）
-- **来源文件**：斯坦利·米尔格拉姆《服从权威》LY.md
-- **蒸馏时间**：2026-12-23
+- **版本基准**：Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974（英国初版，ISBN 0-422-74580-4）；美国Harper & Row版同年出版。
+- **原文范围**：本轮已读取1974年英文Tavistock版全文；文中页码按该版原书页码定位。
+- **来源归属**：实验程序、数据和理论概念按Milgram原文标注；组织治理、审计表、退出通道和研究设计流程均明确作为Skill的应用加工。
+- **本轮复核**：2026-12-29；修正来源章节、数据解释、方法边界与执行输出。
+
+- **外部争论**：Orne & Holland（1968）；Perry（2013）；Perry, Brannigan, Wanner & Stam（2020）；Doris, Niemi & Machery（2024）。这些研究对信念数据的分析并不完全一致，卡片已分别标注。
