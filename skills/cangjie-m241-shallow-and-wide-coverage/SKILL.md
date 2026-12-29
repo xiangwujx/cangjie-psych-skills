@@ -140,6 +140,8 @@ related_skills: [cangjie-m241-discover-then-verify, cangjie-m241-correlation-mec
 - composes-with: `cangjie-m241-four-layer-structure`（层级）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 2.3 节"浅而广"原文与"最具现代性的部分"；第 4.3 节逐章表；第 4.4 节张力三；第 5.2 节弱点三四；第 4.2 节样本）／V2 ✓（可外推至能力模型、指标体系、用户研究、测评效度）／V3 ✓（「换个领域也认得出才算基本」，与"单场景验证即可推广"的习惯相反）
-- **来源文件**：汉斯·艾森克《人格的维度》LY.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **三重验证**：V1 ✓（Chapter I §5 pp.19–21：shallow-broad策略、异质领域选择与测量深度不均；Chapters III–VI：实际跨域测量）／V2 ✓（将原著方法迁移到数据审查、测量设计、指标治理或人群推广等明确场景，并标明迁移边界）／V3 ✓（保留原著中反直觉的限制：因素不是因果实体、样本外推有限、命名不能替代定义、概括层级越高具体预测越弱等；各卡按自身主题选取）
+- **来源文件**：H. J. Eysenck, *Dimensions of Personality* (London: Kegan Paul, Trench, Trübner, 1947). 核验文本：1998 Transaction Publishers再版全文PDF（含作者新增的Transaction Edition Introduction）；正文页码按原书印刷页码，1998年新增序言单独标识。<https://hanseysenck.com/wp-content/uploads/2019/12/1947_eysenck_-_dimensions_of_personality_transaction_pub.pdf>
+- **来源边界**：LY.md解析稿仅作旧版导航，不作为原著证据；1932/1947等原著主张与1998作者回顾、后期研究史及蒸馏者方法分别标注。
+- **蒸馏时间**：2026-12-29
