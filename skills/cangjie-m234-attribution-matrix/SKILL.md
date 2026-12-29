@@ -1,7 +1,7 @@
 ---
 name: cangjie-m234-attribution-matrix
 description: |
-  当你要解释「为什么这件事发生／为什么是他做成／为什么这个方案被接受」时使用：同时考察行动者的理由、个人因素与社会条件，再用两个反事实测试辅助定权重——换成能力相近的人，事情还会发生吗？换到不同制度与知识条件下，这个想法还会被接受吗？反事实只用于明确权重假设，不能代替史料。语言信号：「全靠他一个人」「时代必然如此」「要不是某某」「大环境就是这样」。适用于人事与业绩复盘、创新与失败归因、历史事件与行业变迁分析；不适用于纯自然事件与个体心理诊断。英文触发：reasons and causes / individual action and social conditions / attribution matrix.
+  当你要解释“为什么这件事发生／为什么是他做成／为什么这个方案被接受”时使用：同时考察行动者的理由、个人因素与社会条件，再用两个反事实测试辅助定权重——换成能力相近的人，事情还会发生吗？换到不同制度与知识条件下，这个想法还会被接受吗？反事实只用于明确权重假设，不能代替史料。适用于人事与业绩复盘、创新与失败归因、历史事件与行业变迁分析；不适用于纯自然事件与个体心理诊断。英文触发：reasons and causes / individual action and social conditions / attribution matrix.
 source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
 source_chapter: Chapter 1, “Science, History, and Psychology,” pp.20–22 (reasons/causes; liberal/presentist history; internalism/externalism; Great Man/zeitgeist)
 tags: [attribution, causation, history, analysis, counterfactual]
@@ -34,7 +34,7 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 1. **换人测试**：换掉这个人（换一个同等能力的人），事情还会发生吗？
    - 会 → 社会条件权重大；不会 → 行动者因素权重大。
 2. **换时代测试**：把同样的想法挪到早二十年的时代，会被接受吗？
-   - 不会 → 自然式权重大（条件未成熟）；会 → 个人式权重大（早该有人做，是他做了）。
+   - 不会 → 社会条件权重大（条件未成熟）；会 → 行动者因素权重大（早该有人做，是他做了）。
 
 三条纪律：
 - **必须写权重**，不给权重的矩阵等于没做。
