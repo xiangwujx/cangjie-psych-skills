@@ -226,3 +226,10 @@ catalog.json登记26张Skill：
 
 - 本次完成：23/26张。
 - 文件已写回GitHub；Skill commit：205408fd97847a1fd159db5c4f51bb07c1d6d8fc。
+
+
+
+24. reproduction-copy-triad：重写繁殖机制卡。依据Chapter IV §3 pp.100–102恢复replication、copy、self-reproduction三种机制的严格区别；补入繁殖在操作上次于统一体成立、不是生命组织定义条件的原著论点。删除旧卡虚构“定理七”、将所有复制统一说成“复制组织可行性”以及“每次复制必然结构不同”的扩大结论；补充连续繁殖与变化共同构成演化历史网络的条件（§4 pp.103–107）。文化、文本和技艺迁移明确标为类比，不等同于生物自我繁殖。
+
+- 本次完成：24/26张。
+- 文件已写回GitHub；Skill commit：c40b80bdbde92df79d2aea40feeeab68b02c41c8。
