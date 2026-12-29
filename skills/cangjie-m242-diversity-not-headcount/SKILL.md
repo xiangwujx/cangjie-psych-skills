@@ -25,7 +25,7 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-extremizi
 > -
 > \frac{1}{n}\sum_{i=1}^{n}(x_i-\bar{x})^2
 > \]
-> 其中左侧是群体均值误差，第一项是个体平均平方误差，第二项是预测多样性。该形式化应归于Hong与Page / Page的相关研究，不应写成《超预测》原文中的定理。
+> 其中左侧是群体均值误差，第一项是个体平均平方误差，第二项是预测多样性。该平方误差恒等式通常称为Page的Diversity Prediction Theorem，可引用Scott E. Page, *The Difference*（2007初版；2008修订版）作为外部来源。Hong与Page（2004）关于多样化问题求解者群体的研究与此主题相关，但其群体组成结果不应与这条平方误差恒等式混为同一命题。该公式不是《超预测》原文中的定理。
 
 — 原著章节：Chapter 3、Chapter 9；外部理论：Page (2008)。
 
