@@ -114,6 +114,7 @@ related_skills: [cangjie-m197-downward-arrow-core-belief, cangjie-m197-distortio
 - audited-by: `cangjie-m197-distortion-checklist-audit`（审计「与证据不符」而非「消极」）
 - part-of: `cangjie-m197-collaborative-session-six-steps`（三栏卡是小而具体的作业）
 - contrasts-with: `cangjie-m197-behavioral-experiment-design`（纸面核查 vs 行动造新证据）
+- composes-with: `cangjie-m197-downward-arrow-core-belief`（分开事实与解释后，再追问其下层信念）
 
 ## 审计信息
 
