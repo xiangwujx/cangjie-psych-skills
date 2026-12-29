@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-overconfidence-slack-diagnosis, cangjie-m271-term-
 
 # 相关不等于因果：先列三条竞争解释
 
-## R — 理论依据与后续研究边界
+## R — 原文 (Reading)
+
+**本节来源说明：** 理论依据与后续研究边界
 
 原著 **Chapter 2: The Nature and Structure of Self-Efficacy** 讨论自我效能的因果作用及效能判断与行动之间的不一致。理论上需要区分效能信念、实际能力、行为表现与环境条件，不能只凭相关关系就确定因果方向。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m271-overconfidence-slack-diagnosis, cangjie-m271-term-
 
 ---
 
-## A1 — 后续研究与方法示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 后续研究与方法示例（非原著案例）
 
 ### 示例：自我效能与绩效的相关关系
 - **问题**：发现效能评分与绩效正相关，是否足以证明效能导致绩效提升。
