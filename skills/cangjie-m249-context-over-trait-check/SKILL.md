@@ -74,6 +74,7 @@ related_skills: [cangjie-m249-multi-level-attribution-weights, cangjie-m249-evid
 - 与 `cangjie-m249-multi-level-attribution-weights` 的区别：那张铺四层给权重，本 skill 只做"情境 vs 特质"二选并看一贯性。
 - 与 `cangjie-m249-consensus-tone-skepticism` 的区别：那张审教材口吻。
 - 与 `cangjie-m249-evidence-chain-five-links` 的区别：那张审结论可信度。
+- 与跨书M277 `trait-state-role-context` 的区别：本卡是快速比较一次行为的情境与跨情境特质一致性；若还需区分短时状态、社会角色要求及人格稳定性，使用M277的三／四因素框架。
 
 ---
 
