@@ -151,7 +151,7 @@ related_skills: [cangjie-m280-changeability-spectrum-triage, cangjie-m280-depth-
 - uses-model: `cangjie-m280-depth-model-biology-evidence-power`
 - audited-by: `cangjie-m280-treatment-effect-evidence-boundary`
 - composes-with: `cangjie-m280-mechanism-treatment-matching`
-- contrasts-with: `cangjie-m280-individual-difference-normalization-neurodiversity`
+- composes-with: `cangjie-m280-individual-difference-normalization-neurodiversity`
 
 ## 审计信息
 
