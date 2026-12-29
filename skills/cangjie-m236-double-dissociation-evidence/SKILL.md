@@ -8,7 +8,7 @@ tags: [evidence, method, dissociation, modularity, diagnosis]
 related_skills: [cangjie-m236-two-component-split, cangjie-m236-subitizing-counting-triage, cangjie-m236-number-sense-foundation]
 ---
 
-# 双分离：功能独立的黄金证据
+# 双重分离：功能可分离的强证据
 
 ## R — 原文依据 (Reading)
 
