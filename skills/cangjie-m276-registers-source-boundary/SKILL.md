@@ -24,7 +24,9 @@ related_skills: [cangjie-m276-speech-language-field, cangjie-m276-psychic-causal
 - 后期研讨班中的系统化、拓扑化重构；
 - 后来的解释者对不同阶段概念所作的统一化整理。
 
-## A1 — 概念应用示例（蒸馏者操作化，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+### 概念应用示例（蒸馏者操作化，非原著案例）
 
 > 来源边界：本段是对原著概念的现代应用示例或阅读练习，不是拉康原著中的真实案例或标准临床流程。
 
@@ -50,6 +52,12 @@ related_skills: [cangjie-m276-speech-language-field, cangjie-m276-psychic-causal
 ## B — 边界 (Boundary) ★
 
 不得将三界理论简化为“情绪、语言、现实”三个日常分类；不得将后期拓扑学图式直接投射到早期文章；不得把术语相似当成理论同一。此卡是文本史与概念边界检查工具，不是个案诊断模型。
+
+
+## 相关 skills
+
+- related-to: `cangjie-m276-speech-language-field`（同属拉康理论与文本概念网络；仅表示概念邻接，不代表临床方法可互换。）
+- related-to: `cangjie-m276-psychic-causality-levels`（同属拉康理论与文本概念网络；仅表示概念邻接，不代表临床方法可互换。）
 
 ## 审计信息
 
