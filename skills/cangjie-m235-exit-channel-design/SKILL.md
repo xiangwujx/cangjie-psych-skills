@@ -10,7 +10,9 @@ related_skills: [cangjie-m235-peer-dissent-lever, cangjie-m235-slippery-slope-br
 
 # 退出通道：让"停"变成可选动作
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Milgram将从服从走向不服从的过程概括为五步：内在怀疑、怀疑外显、异议、威胁拒绝、最终不服从（第12章，pp.161–164）。
 >
@@ -45,7 +47,9 @@ Milgram描述了从服从走向不服从的五步过程：
 
 ---
 
-## A1 — 原著过程与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著过程与应用定位 (Source & Application)
 
 ### 原著过程：从内在冲突到行动性不服从
 - **文本位置**：第12章，pp.161–164。
@@ -101,7 +105,7 @@ Milgram描述了从服从走向不服从的五步过程：
 
 形成一份不服从路径与组织通道方案：当前阶段、叫停主体、保护机制、升级路径、停止成本和演练记录。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 把异议表达等同于已经不服从。
@@ -120,6 +124,13 @@ Milgram描述了从服从走向不服从的五步过程：
 - M233会议异议设计聚焦会议中的意见表达；本卡聚焦对命令的暂停、拒绝和正式退出。
 
 ---
+
+
+## 相关 skills
+
+- composes-with: `cangjie-m235-peer-dissent-lever`（为集体异议提供受保护的表达与支持，退出通道提供制度化叫停路径。）
+- composes-with: `cangjie-m235-slippery-slope-breakpoint`（先定位渐进升级的中断点，再把中断点落实为可用退出通道。）
+- composes-with: `cangjie-m235-agentic-state-audit`（先识别权威服从的条件，再设计拒绝、停止与升级路径。）
 
 ## 审计信息
 
