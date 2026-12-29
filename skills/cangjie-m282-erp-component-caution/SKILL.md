@@ -132,6 +132,8 @@ Nelson与Monk（2001）是综述性来源，Webb等人（2005）是纵向实证�
 - audited-by: cangjie-m282-evidence-level-discipline
 - audited-by: cangjie-m282-cross-level-transfer
 - related-to: cangjie-m282-conspec-conlern-relay
+- audits: cangjie-m282-conspec-conlern-relay
+- audits: cangjie-m282-method-question-pairing
 
 ## 审计信息
 
