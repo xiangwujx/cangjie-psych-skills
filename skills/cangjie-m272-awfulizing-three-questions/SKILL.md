@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-four-pairs-emotion-grading, cangjie-m272-low-frust
 
 # "完了"是个判断，拆成三问就有限了
 
-## R — 原著理论与自建提问工具（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论与自建提问工具（章节级转述；页码待核）
 
 原著 **Chapter 3: Theory** 讨论awfulizing：个体把不利事件评价为绝对可怕、无法承受或彻底毁灭，并常与僵化要求和低挫折耐受相连。REBT的处理是检验这种极端评价是否符合事实、逻辑和实际后果，并恢复对困难程度与可承受性的区分。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m272-four-pairs-emotion-grading, cangjie-m272-low-frust
 
 ---
 
-## A1 — 迁移示例（自建三问工具，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 迁移示例（自建三问工具，非原著案例）
 
 ### 示例：担心一次面试失败就“人生完了”
 - **概率**：这次面试失败的可能性如何，有哪些依据？
