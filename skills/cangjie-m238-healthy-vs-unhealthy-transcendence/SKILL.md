@@ -91,6 +91,8 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-love-vs-belongi
 
 ## E — 可执行步骤 (Execution)
 
+> 以下步骤是本Skill对原著思想的操作化整理，属于蒸馏者设计的执行流程；除非另有明确原著引文，不应表述为Kaufman规定的标准程序、量表或固定剂量。
+
 1. **写事实**：具体行为三条（不写评价）。
    - 完成标准：三条。
 2. **过四分水岭**：对异己／对日常／对被看见／对体验。
