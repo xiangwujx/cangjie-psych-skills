@@ -3,7 +3,7 @@ name: cangjie-m239-false-belief-gate
 description: |
   当你要严格检验"某人是否真的在理解他人心理"——孩子、学生、同事、下属、AI 助手——时使用：设一道假信念关——让被试知道真相，同时让另一个角色掌握**错误**信息，然后要求被试预测"那个人会怎么做"；只有依据他人的错误信念（而非事实真相）作出预测，才算真正归了信念。语言信号：「他知道我知道吗」「她应该会去冰箱找吧」「它能不能察觉我搞错了」「这孩子是不是只按事实回答」。适用于儿童心理发展评估与教育设计、沟通类与协作类培训、产品可用性与 AI 的"心智"测试、判断误解发生在哪一侧；不适用于只需要事实核对的场合，也不能用一道题定论——要通过还要看是否稳定、是否跨情境、是否排除"跟着事实走也碰巧对"。英文触发：false belief test。
 source_book: 《黑猩猩有心理理论吗？》 普雷马克 & 伍德拉夫
-source_chapter: 第 2.2 节（丹内特评注判据，p.557）；第 3.1 节假信念判据模型；第 7.1 节
+source_chapter: 后续BBS评注：Gilbert Harman, “Thought”, pp.576–577（假信念罐子范式）；Daniel Dennett, “Beliefs about Beliefs”, pp.568–570（Punch and Judy误信例）；原论文“Agent-specific knowledge and belief”及“Epistemic states: a program for their experimental investigation”, pp.521–523
 tags: [false-belief, assessment, communication, test-design, mind]
 related_skills: [cangjie-m239-beyond-reality-match, cangjie-m239-mind-reading-definition-test, cangjie-m239-deception-two-dimension]
 ---
@@ -12,13 +12,13 @@ related_skills: [cangjie-m239-beyond-reality-match, cangjie-m239-mind-reading-de
 
 ## R — 原文 (Reading)
 
-> 丹内特评注金句："If the subject chimpanzee expects the second chimpanzee to reach into the pot which originally contains the manna, that would seem to show that it has a conception of mere belief."（评注 p.557，经 Flavell 2000 逐字引用核验）
+> Gilbert Harman在对该文的同期评注“Thought”中提出罐子范式：观察者看到香蕉先放入A罐，另一只黑猩猩离开后香蕉被移至B罐；若观察者预测离场者仍会去A罐寻找，才显示其能按他人的错误信念预测行为。（Harman, 1978, pp.576–577；此段不是Dennett原话）
 >
-> 真正的信念归因须经**假信念检验**——主体须依据他人"**错误**"的信念预测其行为。（第 2.2 节第 7 条；评注遗产）
+> Daniel Dennett在“Beliefs about Beliefs”中另以Punch and Judy戏剧说明误信理解：儿童知道Judy已离开盒子，却能预测Punch仍以为Judy在盒中（Dennett, 1978, p.569）。
 >
-> 贝内特与哈曼（1978）与丹尼特同期**独立**提出假信念式判据——说明严格的证据标准在发表当年已由学界自发逼近，作者的主实验实际上**落后于其时代的要求**。（第 7.3 节）
+> 这些是1978年目标论文之后的同期公开评注提出的判据，不是Premack与Woodruff主实验已完成的任务。原论文自己提出的“embedded videotape”是观察者O观看参与者P、再由Sarah预测O选择的高阶心理状态推断方案，不能与Harman的物体位置假信念范式直接混同。
 
-— 评注 p.557；第 2.2、3.1、7.3 节
+— Premack & Woodruff, 1978, pp.521–523；Harman, 1978, pp.576–577；Dennett, 1978, p.569
 
 ---
 
@@ -46,17 +46,17 @@ related_skills: [cangjie-m239-beyond-reality-match, cangjie-m239-mind-reading-de
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：丹内特的即时判据（评注 p.557）
-- **问题**：验证信念归因要什么条件。
-- **方法论的使用**：构造"罐子里的食物已被换走"的场景。
-- **结论**：预期对方伸手进原罐 → 有"纯粹信念"概念。
-- **结果**：判据成为此后四十年的共同判决书。
+### 案例 1：Harman的罐子假信念范式（同期评注，pp.576–577）
+- **问题**：如何区分主体知道的现实位置与另一角色所持的错误位置。
+- **方法论的使用**：主体看见香蕉放入A罐；另一角色离开后，香蕉被移到B罐；检验主体是否预测该角色会按其旧信息去A罐寻找。
+- **结论**：预测必须追随另一角色的错误表征，而不能只追随现实位置。
+- **结果**：成为后来假信念任务的重要思想来源；这是Harman的评注提案，不是P&W主实验结果。
 
-### 案例 2：判据的迟到兑现（第 7.1 节）
-- **问题**：猿类能否过此关。
-- **方法论的使用**：2016 年注视时—预期范式。
-- **结论**：《科学》宣布猿类可追踪假信念。
-- **结果**：本文正面答案获部分兑现。
+### 案例 2：后续猿类错误信念研究（外部研究，非1978原文）
+- **问题**：非语言猿类是否会根据他人的错误信念预测行动。
+- **方法论的使用**：Krupenye et al.（2016）采用预期性注视等非语言范式，研究类人猿对他人错误信念的预测。
+- **结论**：研究报告了与追踪他人错误信念相符的预期性注视证据。
+- **结果**：属于后续实证进展，不能写成对所有假信念能力的终局证明；该研究范式、解释和可重复性应单独审查。
 
 ---
 
@@ -110,11 +110,11 @@ related_skills: [cangjie-m239-beyond-reality-match, cangjie-m239-mind-reading-de
 - 在语言能力不足的被试身上用纯语言题。
 - 用此判据替代真实协作中的观察。
 
-### 作者在书中警告的失败模式
+### 原论文与同期评注指出的失败模式
 
-- 误读一："本文证明了黑猩猩有心智理论"——本文提供的是逼近证据与定义，严格判据由评注交付，且 2008 年曾遭托马塞洛阵营否定；2016 年后方获部分兑现（第 7.5 节）。
-- 判据要求极高，本文主实验尚不能构置（第 4.2 节）。
-- 归因的有无与好坏被分开判，越过此界即误读原意（p.515 范围限定句）。
+- 误读一："1978年主实验已证明黑猩猩能表征假信念"——主实验主要测试目的／意图及对问题情境的理解；严格的错误信念检验是同期评注提出的后续判据。
+- 原论文的“embedded videotape”方案仍是拟议中的高阶推断测试，不等于已经完成并通过的假信念任务（pp.521–522）。
+- 原作者明确暂不判断黑猩猩心理归因的准确性与完整性，只先讨论是否存在归因（p.515）。
 
 ### 作者的盲点 / 时代局限
 
@@ -138,6 +138,6 @@ related_skills: [cangjie-m239-beyond-reality-match, cangjie-m239-mind-reading-de
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（丹内特评注 p.557 逐字经 Flavell 2000 核验；第 2.2 节第 7 条；第 3.1 节判据模型与边界；第 7.3 节贝内特与哈曼独立提出；第 7.1 节 2016 兑现；第 7.5 节误读一）／V2 ✓（可外推至发展评估、培训检验、AI 测试、协作排查）／V3 ✓（「跟着错走才算」，与"答对即懂"的检验直觉相反）
+- **三重验证**：V1 ✓（Harman 1978 pp.576–577假信念罐子范式；Dennett 1978 p.569 Punch and Judy误信例；P&W 1978 pp.515、521–523的定义、范围限定与embedded videotape方案）／V2 ✓（可外推至发展评估、培训检验、AI测试、协作排查）／V3 ✓（「跟着错走才算」，与"答对即懂"的检验直觉相反）
 - **来源文件**：普雷马克&伍德拉夫《黑猩猩有心理理论吗？》Y.md（解析稿）
 - **蒸馏时间**：2026-12-23
