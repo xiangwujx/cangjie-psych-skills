@@ -103,7 +103,7 @@ related_skills: [cangjie-m199-metapathology-value-naming, cangjie-m199-synergy-i
 
 ## 相关 skills
 - audited-by: `cangjie-m199-metapathology-value-naming`（审清单）
-- part-of: `cangjie-m199-synergy-incentive-audit`（「理论外推」一环）
+- composes-with: `cangjie-m199-synergy-incentive-audit`（评估社会设计主张的样本与外推资格）
 - contrasts-with: `cangjie-m199-plateau-experience-anchor`（审计自陈 vs 使用底色）
 - composes-with: `cangjie-m199-safety-precondition-check`（一般审计法 → 命题修正）
 
