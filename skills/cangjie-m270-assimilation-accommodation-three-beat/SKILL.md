@@ -1,7 +1,7 @@
 ---
 name: cangjie-m270-assimilation-accommodation-three-beat
 description: |
-  学习者沿用旧办法却遇到障碍时使用：同化—顺应—平衡化机制。观察旧图式如何处理新情境、何处出现不协调、图式是否因对象要求而调整，以及调整后是否形成较稳定的新组织。四步：描述旧策略；确认具体失效条件；设计低风险的对照或提示；观察策略是否调整并能否迁移。失衡可能促发顺应，但不是所有学习变化的唯一条件，教学也不应人为制造挫败。适用于学习分析、教学设计和自我反思；不适用于危机止损或把所有学习都套入单一机制。
+  当学习者沿用旧策略遇到障碍，需要判断新经验是否引发图式调整时使用。语言信号：「这是同化还是顺应」「旧办法失效后怎样判断真正学会」。适用于学习分析、教学设计和自我反思；不把所有学习变化都归结为单一阶段机制，也不人为制造挫败。英文触发：assimilation and accommodation; equilibration; Piagetian learning.
 source_book: 《儿童智力的起源》 让·皮亚杰
 source_chapter: 前言与导论；结论（“三拍”为本卡的操作化概括）
 tags: [cognition, learning, teaching, change, management]
