@@ -2,17 +2,19 @@
 name: cangjie-m238-integration-over-attainment
 description: |
   当你或团队在用"到了第几级／达成几项／排名第几"评价状态，而真实体验是"指标都过了却仍不对劲"时使用：把达标问句换成整合问句——不问"到没到顶层"，问"这几个部分是否在我内部和谐协作：有没有一块在硬撑、有没有两块在互相拆台、有没有一块被长期弃置"；产出是一张协作图（各需要／各职能当前状态与相互牵制关系），而不是一张打分表。语言信号：「今年必须升级」「段位还不够」「六项指标都达标了怎么还是不顺」「先把这块做到满分再说」。适用于个人状态复盘、组织能力评估、团队诊断、教育评价；不适用于有硬性合规或安全底线的场景（那里必须"必须达标"，整合问句不能替代底线），也不能因为"整合"就放弃任何量化。英文触发：integration over attainment。
-source_book: 《自我超越》 斯科特·巴里·考夫曼
-source_chapter: 第五章（"关键不是到达哪一层，而是内部和谐整合"）；第十章 10.1 模型四
+source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
+source_chapter: "Introduction; Chapters 1–6 (security and growth needs); Chapter 8 “Theory Z”; author’s official excerpt “The Sailboat Metaphor”."
 tags: [evaluation, system, diagnosis, management, review]
 related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-hull-leak-inspection, cangjie-m238-regression-normalization]
 ---
+
+> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
 
 # 不问到第几层，问是否互相拆台
 
 ## R — 原文 (Reading)
 
-> "the key is not which level you reach, but the harmonious ***integration*** that you have within yourself."（第五章；作者官网，A 级）
+> "the key is not which level you reach, but the harmonious ***integration*** that you have within yourself."（作者官网“帆船隐喻”节选，注明摘自 *Transcend*；不强行标注未核实的原著页码）
 >
 > 马斯洛强调需要是**整合式层级**，可共存、可回退（BPS 书评与《经理人》引文，B 级；第五章 E2）。
 >
@@ -46,13 +48,13 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-hull-leak-inspect
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：金字塔 vs 帆船（第五章 E3）
+### 案例 1：金字塔 vs 帆船（作者官网“帆船隐喻”节选）
 - **问题**：换图的实质是什么。
 - **方法论的使用**：把"顺序"重心换成"整合"。
 - **结论**：新图强调和谐协作而非逐级解锁。
 - **结果**：评价方式随之改变。
 
-### 案例 2：成功者的空洞（第二章 2.1）
+### 案例 2：成功者的空洞（本书安全需要与成长需要的整合视角；具体案例页码待核）
 - **问题**：为何指标达成仍空。
 - **方法论的使用**：查互拆与弃置。
 - **结论**：问题在关系而非高度。
@@ -86,7 +88,7 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-hull-leak-inspect
 
 ## E — 可执行步骤 (Execution)
 
-1. **列块**：要评估的对象有哪些块（6±2 个）。
+1. **列块**：列出要评估的组成部分（可从 6 个需要起步，也可按对象调整；数量不是认知容量阈值）。
    - 完成标准：一份清单。
 2. **只描述不打分**：每块一句现状。
    - 完成标准：每块一句，无数字。
