@@ -4078,3 +4078,33 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - Gruel (2015), *The Plateau Experience*: https://www.atpweb.org/jtparchive/trps-47-15-01-000.pdf
 - Cleary & Shapiro (1995), *The Plateau Experience and the Post-Mortem Life*: https://www.atpweb.org/jtparchive/trps-27-95-01-001.pdf
 - Yu (2022), *Sailing Away From the Pyramid*: https://journals.sagepub.com/doi/full/10.1177/00221678221074755
+
+
+## M238后续证据更新：敬畏实验效应的2026年复现结果（2026-12-29）
+
+### 一、研究发现
+
+- Graziosi, M., Chirico, A., Clifton, J. D., Rohde, J. S., Chhabra, R., & Yaden, D. B. (2026). “A series of replication attempts of experimental awe-induction effects.” *PLOS ONE*, 21(9), e0356728. DOI: 10.1371/journal.pone.0356728。该文于2026年9月2日发表，作者团队包含自我超越体验研究者David B. Yaden。
+- 研究包含六项研究：前三项为概念复现，后三项为对Valdesolo & Graham (2014)、Piff et al. (2015)、Rudd et al. (2012)关键实验的直接复现。研究使用视频、回忆写作、虚拟现实和故事任务等方式诱发敬畏。
+- 前五项研究的操纵检查显示敬畏可以被诱发，但多数目标结果未能复现；第六项故事任务未能有效诱发敬畏。作者报告六项研究、33个结果中只有少数显著。直接复现中，关于能动性检测／超自然信念、亲社会行为、时间可用感和生活满意度的早期效应总体未能稳定复现；一项研究中的小自我感差异仍得到复现。
+- 该研究不能证明敬畏没有价值，也不能否定自然情境、宗教仪式或长期实践中的强烈体验；它限制的是把早期实验效应推广为普遍、稳定、可由短时实验诱发的因果规律。
+- 作者提出诱发体验强度与持续性可能影响结果，但这属于后续研究假设，尚非确立的调节机制。论文也承认在线样本、诱发方式、测量顺序和实验情境存在限制。
+
+### 二、对M238的影响
+
+- 《Transcend》出版于2020年，这项2026年研究是出版后的外部证据更新，不倒归为原著内容，也不据此断言Kaufman当时引用的研究有误。
+- 原著中有关敬畏与生活满意度、慷慨、亲社会行为、时间感等研究结论，在后续研究中应标注为“早期实验报告过的效应，后续复现结果不一致”，不能直接写成稳固普遍规律。
+- 已在 `cangjie-m238-healthy-vs-unhealthy-transcendence` 新增“敬畏（awe）实验效应的可重复性：2026年复现研究更新”，明确体验真实性与特定因果效应可重复性是两回事。
+- 本轮未取得Kaufman原著参考文献页，故仍不能逐项证明书中引用了上述三篇早期论文；只将它们作为2026年复现论文明确点名的被复现研究进行比较。
+
+### 三、结论
+
+- 对敬畏实验效应的证据等级作重要更新：早期研究报告的若干结果未在2026年六项复现研究中稳定再现。
+- 不据此撤销敬畏、高峰体验或高原体验的现象描述；撤销的是未经限定地把早期实验效应说成普遍稳定因果规律的做法。
+- M238继续保持未完成；英文原著全文与参考文献页逐页核验仍未完成，不进入M239。
+
+来源：
+- Graziosi et al. (2026), PLOS ONE: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0356728
+- Rudd et al. (2012), PubMed: https://pubmed.ncbi.nlm.nih.gov/22886132/
+- Piff et al. (2015), PubMed: https://pubmed.ncbi.nlm.nih.gov/25984788/
+- Valdesolo & Graham (2014), PubMed: https://pubmed.ncbi.nlm.nih.gov/24247728/
