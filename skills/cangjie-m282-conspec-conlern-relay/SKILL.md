@@ -122,7 +122,7 @@ Morton与Johnson（1991）提出双过程理论，区分：
 ## 相关 skills
 
 - contrasts-with: `cangjie-m282-top-heavy-debate`
-- uses-neural-evidence: `cangjie-m282-erp-component-caution`
+- audited-by: `cangjie-m282-erp-component-caution`
 - related-to: `cangjie-m282-three-views-triage`
 - audited-by: `cangjie-m282-evidence-level-discipline`
 
