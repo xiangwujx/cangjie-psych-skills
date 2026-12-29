@@ -875,3 +875,9 @@ M280旧审计日志中的1097张为历史临时统计；当前README、catalog�
 - CI #1385错误清单指出M233的social-field-reading与central-trait-recheck两张卡在frontmatter related_skills中引用跨书M232目标，违反related_skills仅允许本书内目标的仓库规范。
 - 已移除两条跨书字段引用，保留书内目标；两张卡frontmatter与正文关系目标集合回读均一致（各3/3）。跨书方法互补关系继续写入审计日志，不写入本书内关系字段。
 - 修复提交后触发GitHub Actions run #1393（run id `52530104419`），提交时queued，待结果回读。具体修复记录见PSYCHOLOGY-LIBRARY-AUDIT-LOG.md第192节。
+
+## 三十九、M233关系字段与标准章节标题回归修复（2026-12-29）
+
+- run #1393显示，移除M233两张卡中的跨书related_skills目标后，全库错误数由208降至204，相关关系目标错误已消失。
+- 同次运行发现两张M233卡的A1、B标题不符合标准命名。已保留原有理论来源／证据定位内容，将其作为标准A1标题下级标题；B标题也已恢复标准形式。
+- 修订后触发GitHub Actions run #1400（run id `52530407496`），待验证。详细修复记录见PSYCHOLOGY-LIBRARY-AUDIT-LOG.md第193节。
