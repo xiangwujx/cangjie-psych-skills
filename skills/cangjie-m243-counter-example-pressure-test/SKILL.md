@@ -3,7 +3,7 @@ name: cangjie-m243-counter-example-pressure-test
 description: |
   当你或别人提出一条"普遍成立"的判断——"人都怕失去""家长都愿意为教育花钱""这类项目在县里都能过"——并准备据此行动时使用：为它造三个反例并逐个试压，①边界个案（条件极端但仍属同类）②文化他者（另一群体、另一地区）③时间异代（十年前成立，今天还成立吗）；三例中只要一例站得住，命题就必须加限定，并在行动方案里写出该限定对应的例外处理。语言信号：「大家都这样」「一直都是这样」「肯定人人都……」「这么明显不用验证」。适用于规则与方案制定、市场与人群判断、经验推广、常识校验、方案风险预演；不适用于已有充分实证与明确边界的技术规范（那按标准执行），也不能把"能找到反例"当作否定一切的通词——反例的作用是收紧命题，不是取消命题。英文触发：pressure-test with counter-examples。
 source_book: 《津巴多普通心理学》 菲利普·津巴多 & 罗伯特·约翰逊 & 薇薇安·麦卡恩
-source_chapter: 第 4 节（反例试压法）
+source_chapter: 第 1 章 1.1 节“Thinking Critically about Psychology and Pseudo-Psychology”为主题背景；三类反例流程为蒸馏者方法
 tags: [falsification, reasoning, testing, policy, critique]
 related_skills: [cangjie-m243-six-perspective-toolbox, cangjie-m243-design-then-claim-strength, cangjie-m243-textbook-version-continuation]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-m243-six-perspective-toolbox, cangjie-m243-design-then-
 >
 > 任取一命题，自造三个反例……此法与"反例试压"同属"给结论装刹车"的一类做法。（第 4 节 方法五 说明）
 
-— 第 4 节
+— 教材主题背景：第 1 章 1.1 节；具体三类反例方法不属于教材原著。
 
 ---
 
