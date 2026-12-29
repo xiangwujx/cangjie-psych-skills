@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-descriptive-normative-ethics-boundary]
 
 【转述·推断】第一章讨论即时体验与回顾性评价的差异，并引用Kahneman、Redelmeier及Schkade等研究，指出人们的总体判断可能受显著线索和记忆偏差影响。
 
-— 原著锚点：Chapter 1 对positive emotion、memory与focusing illusion的讨论；Schkade & Kahneman 1998；Redelmeier & Kahneman 1996。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：Chapter 1 对positive emotion、memory与focusing illusion的讨论；Schkade & Kahneman 1998；Redelmeier & Kahneman 1996。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
