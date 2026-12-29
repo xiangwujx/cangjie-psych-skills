@@ -115,6 +115,7 @@ related_skills: [cangjie-m200-need-hierarchy-audit, cangjie-m200-peak-experience
 - composes-with: `cangjie-m200-need-hierarchy-audit`（位置＋能量的连用流程）
 - contrasts-with: `cangjie-m200-peak-experience-conditions`（判据 vs 条件设计）
 - part-of: `cangjie-m200-healthy-specimen-lens`（F4 成长人心理运作的一面）
+- related-to: `cangjie-m200-pyramid-four-critiques`（区分匮乏与成长动机，有助于避免把需要层级误读成固定金字塔）
 
 ## 审计信息
 
