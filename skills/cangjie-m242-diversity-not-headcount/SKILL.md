@@ -63,7 +63,7 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-extreme-o
 
 - 「多问几个人总没错」「大家意见一致，可以放心了」「一致通过」「再凑几个专家」
 - 「这么明显，谁都会这么看」
-- 英文：diversity theorem
+- 英文：predictive diversity / wisdom of crowds
 
 ### 与相邻 skill 的区分
 
