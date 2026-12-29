@@ -111,6 +111,7 @@ related_skills: [cangjie-m198-judgment-fact-layering, cangjie-m198-collaborative
 
 - composes-with: `cangjie-m198-judgment-fact-layering`（前五步之后接第六步）
 - part-of: `cangjie-m198-collaborative-empiricism`（家课须共同商定）
+- composes-with: `cangjie-m198-fact-interpretation-split`（家庭作业实验前先把观察事实与解释性判断分开）
 
 ## 审计信息
 
