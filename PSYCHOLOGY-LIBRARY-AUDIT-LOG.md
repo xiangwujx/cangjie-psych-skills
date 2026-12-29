@@ -2943,3 +2943,9 @@ M203其余关系分别表达三层框架的组成部分、体验三分与心流�
 - verifiability-consistency-ally：阿希原始研究与蒸馏者三维诊断模型分开。
 
 九张文件已逐一写回并回读；此项纠正的是案例来源标签与证据归属，不代表每一条原著论断都已完成逐页核验。
+
+
+### M233概念边界补充（2026-12-29）
+
+- **central-trait-recheck**：纠正英文触发将Asch中心特质效应与halo effect并列近似同义的风险。两者相关但不等同；当前卡片改以central trait / impression formation为主触发，只有用户明确讨论halo effect时才提示相关概念，不作术语互换。
+- **social-field-reading**：source_book改为跨理论应用模型，明确社会场概念主要关联Lewin场论传统，避免将其未经核验地归入阿希1952年著作。
