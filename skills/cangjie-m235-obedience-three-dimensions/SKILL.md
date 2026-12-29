@@ -10,7 +10,9 @@ related_skills: [cangjie-m235-distance-restore, cangjie-m235-peer-dissent-lever,
 
 # 三维结构：距离、权威、同伴
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Milgram没有提出一个名为“服从三维模型”的统一量表；本卡从其不同实验变式中归纳三个观察领域：受害者距离、权威关系、同伴行为。
 >
@@ -41,7 +43,9 @@ related_skills: [cangjie-m235-distance-restore, cangjie-m235-peer-dissent-lever,
 
 ---
 
-## A1 — 原著实验与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著实验与应用定位 (Source & Application)
 
 ### 原著实验一：受害者距离
 - **文本位置**：第4章，pp.32–35。
@@ -104,7 +108,7 @@ related_skills: [cangjie-m235-distance-restore, cangjie-m235-peer-dissent-lever,
 
 形成一份三领域定性矩阵：后果距离、权威关系、同伴行为及各自证据；不计算综合风险分数。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 把三个观察领域当成穷尽所有服从因素的理论模型。
@@ -122,6 +126,15 @@ related_skills: [cangjie-m235-distance-restore, cangjie-m235-peer-dissent-lever,
 - peer-dissent-lever聚焦同伴反抗的具体实验；本卡只作同伴条件的总览。
 
 ---
+
+
+## 相关 skills
+
+- composes-with: `cangjie-m235-distance-restore`（距离／可见性是三领域之一的细化分析。）
+- composes-with: `cangjie-m235-peer-dissent-lever`（同伴行为维度可由异议支持机制进一步落实。）
+- composes-with: `cangjie-m235-agentic-state-audit`（三领域框架可与权威状态模型组合解释服从条件。）
+- composes-with: `cangjie-m235-one-factor-variant-design`（比较不同实验条件时，可用三领域框架整理变体。）
+- composes-with: `cangjie-m235-behavior-not-belief-guard`（三领域行为条件不能直接替代对被试信念的独立测量。）
 
 ## 审计信息
 
