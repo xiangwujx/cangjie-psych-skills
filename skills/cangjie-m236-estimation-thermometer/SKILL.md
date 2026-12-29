@@ -2,7 +2,6 @@
 name: cangjie-m236-estimation-thermometer
 description: |
   当你需要快速了解一个人是否保留数量级判断，却不能只看精确计算结果时使用：结合近似比较、数量估计和数轴定位，观察其对数量大小与距离的把握。Dehaene书中确实用标有1至100的垂直“温度计”数轴测试Mr. N，但这是病例中的实验任务，不是经过验证的临床量表。适用于教学观察和认知任务设计；不用于单独诊断计算障碍。英文触发：approximate number / mental number line / number estimation.
-source_book:
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
 source_chapter: Chapter 3 “The Adult Number Line,” pp.53–78; Chapter 7, pp.164–166 (Mr. N’s approximate number line presented as a thermometer)
 tags: [math, assessment, estimation, practice, everyday]
