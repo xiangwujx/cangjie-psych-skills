@@ -89,6 +89,6 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-goal-directed
 - contrasts-with: cangjie-m274-character-as-adaptation
 
 ## 审计信息
-- **三重验证**：V1 ✓（；德文第三版1929，初版1927）／V2 ✓（团队合作、教育、关系和自我检视）／V3 ✓（社交频率与共同体取向必须分开，行动证据优先于姿态）
+- **三重验证**：V1 ✓（II. Kapitel. Soziale Beschaffenheit des Seelenlebens — 4. Gemeinschaftsgefühl；Die Lehre vom Charakter — I. Kapitel. Allgemeines — 2. Die Bedeutung des Gemeinschaftsgefühls für die Charakterentwicklung；德文第三版1929，初版1927）／V2 ✓（团队合作、教育、关系和自我检视）／V3 ✓（社交频率与共同体取向必须分开，行动证据优先于姿态）
 - **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
