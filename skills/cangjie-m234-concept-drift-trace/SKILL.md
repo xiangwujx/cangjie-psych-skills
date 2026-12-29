@@ -131,4 +131,4 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 - **原蒸馏来源记录**：此前记录为《心理学史》SY.md；本轮未独立回读该源文件，故不以其内部章节编号作为原著定位。
 - **本轮更新**：2026-12-29；章节锚点、方法归属与应用边界已按第7版重核。
 
-- **本卡定位**：本卡主要依据第1章pp.24–26关于心智被发现、发明或建构的讨论；Leahey借助Bruno Snell展开该问题，三种区分不归为Leahey独创。
+- **本卡定位**：本卡主要依据第1章p.27 ff.关于心智被发现、发明或建构的讨论；Leahey借助Bruno Snell展开该问题，三种区分不归为Leahey独创。
