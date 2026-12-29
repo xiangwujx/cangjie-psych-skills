@@ -77,6 +77,9 @@ related_skills: [cangjie-m257-satisfaction-stability-two-scales, cangjie-m257-st
 
 ---
 
+### 跨书方法分工
+- 与跨书M208 `safety-before-challenge` 的区别：本卡是亲密关系风险筛查与安全计划闸门；M208是学习／组织场景中的心理安全设计，目的是让人敢于犯错、提问并接受挑战。出现恐惧、胁迫或暴力时只走本卡安全路径，不得把人身安全问题降格为心理安全或沟通氛围问题。
+
 ## E — 可执行步骤 (Execution)
 
 1. **单独问一句**："有没有让你怕的时刻"，不在他人面前问。
