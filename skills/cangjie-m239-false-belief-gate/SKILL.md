@@ -124,6 +124,8 @@ related_skills: [cangjie-m239-beyond-reality-match, cangjie-m239-mind-reading-de
 - 2016年Krupenye等人的预期性注视结果支持“至少隐性层面”的错误信念理解；不能直接等同于显性、可灵活迁移的信念概念理解。
 - 该范式的解释效力仍有争议：Horschler, MacLean & Santos（2020）指出相关人类预期性注视研究存在复制问题；Kampis et al.（2021）的双实验室预注册研究未能复现Southgate et al.（2007）的人类婴儿预期性注视结果。该研究并非对Krupenye等（2016）猿类实验的直接复现，只能作为测量范式可靠性的警示。
 - Taylor et al.（2023）提出script theory，认为部分隐性任务表现可由事件脚本和行为规则解释；Antilici & Mei（2025）则从理论上反驳“非人灵长类缺乏信念归因”的论证。两者代表相反的理论解释，不是新的决定性实验。当前应将猿类错误信念能力标为持续争论中的问题。
+- 关键文献：Horschler, MacLean & Santos（2020）, “Do Non-Human Primates Really Represent Others’ Beliefs?”, *Trends in Cognitive Sciences*, 24(8), 594–605, DOI: 10.1016/j.tics.2020.05.009；Kampis et al.（2021）, “A two-lab direct replication attempt of Southgate, Senju and Csibra (2007)”, *Royal Society Open Science*, 8, 210190, DOI: 10.1098/rsos.210190；Taylor et al.（2023）, *Biological Reviews*, 98(6), 2028–2048, DOI: 10.1111/brv.12994；Antilici & Mei（2025）, “Knowledge before belief in non-human primates: A rebuttal”, *Mind & Language*, 41(2), 202–222, DOI: 10.1111/mila.70002。
+- 解释边界：Kampis等（2021）复现的是Southgate等（2007）的人类婴儿预期性注视范式，不是对Krupenye等（2016）类人猿实验的直接复现；不能把它写成“2016年猿类研究已被直接复现失败”。
 
 ### 容易混淆的邻近方法论
 
