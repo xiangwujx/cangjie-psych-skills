@@ -61,6 +61,7 @@ related_skills: [cangjie-m275-whole-style-case-formulation, cangjie-m275-dream-g
 - 与 `cangjie-m275-whole-style-case-formulation` 的区别：整体生活风格个案建构综合跨时间、多来源资料；本卡只处理早期记忆的自愿叙述、主观意义和史实边界。
 - 与 `cangjie-m275-dream-goal-analysis` 的区别：梦境目标分析处理梦的内容与生活方向；本卡处理早期记忆叙述，不将两类材料混为一谈。
 - 与 `cangjie-m275-family-cooperation-ecology` 的区别：家庭合作生态调查家庭互动和资源分配；本卡探索当事人如何理解记忆，不替代家庭事实调查。
+- 与跨书M274 `early-memory-context` 的区别：本卡探索当事人赋予早期记忆的主观意义及其与当前生活的联系；若重点是记忆是否准确、哪些部分可由独立材料核实，先用M274。心理意义不能证明历史事件真实发生。
 
 ## E — 可执行步骤 (Execution)
 
