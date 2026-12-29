@@ -5038,3 +5038,7 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - 已收窄M262入口：专用于从专家、顾问、公开评论者的文本／访谈中提取并编码原始断言；个人或团队从零建立预测命题，优先使用M242通用命题卡。
 - 两卡保留互补：M242负责预测对象的事前规范化；M262负责专家言论样本的抽取、编码与可评分化。M262正文中的“二十年访谈编码”与5.3表3支持该专用范围。
 - 此项是跨书触发路由纠偏，不改变两卡各自的核心方法内容。
+
+
+- **追加回归CI #1185**：Unit tests通过；Strict whole-library validation失败项仍为M241的两处索引slug mismatch（missing: denotative-connotative-split、neutral-factor-labeling-guard；extra: extensional-intensional-split、factor-label-circularity-guard）。完整错误筛查无M242卡片级ERROR。
+- **追加反向触发审查**：M242命题卡与M262专家断言编码卡已明确入口边界，避免一般预测创建场景重复触发两张卡。
