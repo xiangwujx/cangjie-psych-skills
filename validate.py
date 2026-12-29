@@ -137,12 +137,15 @@ def main():
 
     expected = {}
     duplicate_ids = []
+    slug_owners = collections.defaultdict(list)
     for book, entry in catalog.items():
         for raw in entry.get("skills", []):
             full = raw if raw.startswith("cangjie-") else f"cangjie-{book}-{raw}"
             if full in expected:
                 duplicate_ids.append(full)
             expected[full] = book
+            slug = full.split(f"cangjie-{book}-", 1)[-1]
+            slug_owners[slug].append(book)
     actual = {}
     sizes = {}
     for name in os.listdir(skills_root):
@@ -155,6 +158,9 @@ def main():
     extra_files = sorted(set(actual) - set(expected))
     if duplicate_ids:
         problems.append(("catalog duplicate IDs", sorted(set(duplicate_ids))))
+    slug_collisions = {slug: books for slug, books in slug_owners.items() if len(books) > 1}
+    if slug_collisions:
+        problems.append(("cross-book slug collisions", slug_collisions))
     if missing_files:
         problems.append(("catalog IDs missing files", missing_files))
     if extra_files:
