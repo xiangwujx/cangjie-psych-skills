@@ -3,7 +3,7 @@ name: cangjie-m233-meeting-dissent-design
 description: |
   当会议「一言堂」「全票通过却执行不动」「少数意见从不上会」时使用：用结构设计替代口头鼓励——会前匿名书面提交判断并汇总成分歧分布、会中先公布分布再讨论、指定结构性反方并给其发言权与记录权、领导最后表态、把少数意见写进结论附件。语言信号：「大家畅所欲言」（实际没人说）「都同意吧」「有意见会后私下提」「上次提了也没用」。适用于评审会、班子会、项目决策会、合规与安全评审、家庭重大决定；不适用于纯执行传达类会议（没有可争议的判断），也不能只做匿名投票却不公布分歧分布（那只是把沉默制度化）。英文触发：dissent by design / meeting redesign。
 source_book: 《社会心理学》 所罗门·E.阿希（1952）
-source_chapter: 阿希从众研究为机制依据；匿名提交、领导最后表态、少数意见附件等为组织治理迁移方案
+source_chapter: 阿希《社会心理学》第16章（1952版，pp.450–501）及Asch (1955, 1956)从众研究为机制依据；匿名／保密提交、领导最后表态、少数意见留档等为组织治理迁移方案
 tags: [meeting, dissent, process, decision, governance]
 related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-minority-influence-route, cangjie-m233-group-not-sum]
 ---
