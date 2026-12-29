@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-interactive-specialization, cangjie-m282-atypical-
 
 # 神经建构主义：多层约束如何塑造发展轨迹
 
-## R — 外部理论依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 外部理论依据 (Reading)
 
 神经建构主义是发展理论中的外部框架，不能未经核对就归入Johnson 2005年第2版的作者模型。
 
@@ -48,7 +50,9 @@ Karmiloff-Smith（1998）强调，理解发展障碍需要研究发展过程，�
 - 相似的最终行为表现可能由不同发展路径形成。
 - 多层理论提出的是机制假设，仍需纵向、行为和神经证据分别检验。
 
-## A1 — 外部理论案例 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 外部理论案例 (Past Application)
 
 ### 案例：从成人模块定位转向发展轨迹分析
 
