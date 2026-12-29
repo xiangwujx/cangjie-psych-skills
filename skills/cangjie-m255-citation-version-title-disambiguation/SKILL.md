@@ -74,6 +74,7 @@ related_skills: [cangjie-m255-testimony-not-data, cangjie-m255-is-ought-from-mea
 - 与 `cangjie-m255-testimony-not-data` 的区别：那张查证据类型，本 skill 查版本对应。
 - 与 `cangjie-m255-is-ought-from-meaning` 的区别：那张审语句性质。
 - 与 `cangjie-m255-three-sources-of-meaning-locate` 的区别：那张是内容工具。
+- 与跨书M253 `citation-version-and-ethics` 的区别：本卡解决“引用的是哪一本书、哪个译名和哪个版本”；M253解决“这句具体引文是否逐字准确、经过几层转引、所依实验是否存在伦理问题”。书目身份未确定时先用本卡。
 
 ---
 
