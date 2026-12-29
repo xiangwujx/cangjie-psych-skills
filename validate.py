@@ -85,6 +85,12 @@ def has_distillation_date(text):
     ))
 
 
+def has_revision_date(text):
+    return bool(re.search(
+        r"(?:修订时间|更新时间|更新日期|审计时间)\**：\s*20\d{2}-\d{2}-\d{2}", text
+    ))
+
+
 def relation_section(text):
     m = re.search(r"(?ms)^## 相关 skills\s*\n(.*?)(?=^## 审计信息\s*$)", text)
     return m.group(1) if m else ""
@@ -298,7 +304,10 @@ def main():
         if not a2:
             problems.append((name, "empty A2 trigger section"))
         if not has_distillation_date(text):
-            warnings.append((name, "missing distillation date marker"))
+            if has_revision_date(text):
+                warnings.append((name, "distillation date absent; revision/audit date exists"))
+            else:
+                warnings.append((name, "no distillation or revision date marker"))
 
         refs = list_field(fm, "related_skills")
         if len(refs) != len(set(refs)):
