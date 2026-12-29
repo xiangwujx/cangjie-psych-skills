@@ -5,7 +5,7 @@ description: |
 source_book: 《个人构念心理学》 乔治·凯利
 source_chapter: 第 3 节 全书框架与论证结构审计·3.2 底层框架二：情绪的功能化框架（仪表盘理论）；第 5 节 核心观点与金句·5.3 原文金句；第 7 节 认知迁移建构·7.4 实操方法论
 tags: [emotion-regulation, anxiety, hostility, guilt, functional-analysis]
-related_skills: [cangjie-m195-bipolar-construct-audit, cangjie-m195-cpc-decision-audit, cangjie-m195-fixed-role-experiment, cangjie-m195-research-assistant-stance]
+related_skills: [cangjie-m195-bipolar-construct-audit, cangjie-m195-cpc-decision-audit, cangjie-m195-fixed-role-experiment, cangjie-m195-research-assistant-stance, cangjie-m195-elaborative-choice-fork, cangjie-m195-repertory-grid-interview]
 ---
 
 # 情绪仪表盘读数：焦虑是范围报警、敌意是验证勒索、内疚是核心位移
