@@ -76,6 +76,9 @@ related_skills: [cangjie-m262-calibration-vs-resolution-two-axes, cangjie-m262-e
 
 ---
 
+### 跨书方法分工
+- 与跨书M242 `hedgehog-fox-style-check` 的区别：本卡用于基于多份跨时间判断材料评估预测者或顾问的风格；M242用于个人预测复盘和自我校准。评估他人时至少取多份判断记录并看其如何处理反例；个人复盘可直接从当前预测开始。两者共享泰特洛克的刺猬／狐狸理想型，不得将风格标签当人格诊断或能力结论。
+
 ## E — 可执行步骤 (Execution)
 
 1. **取三份文本**：不同时间的判断。
