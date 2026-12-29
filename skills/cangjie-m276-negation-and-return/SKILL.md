@@ -1,7 +1,7 @@
 ---
 name: cangjie-m276-negation-and-return
 description: |
-  解释者从否定句直接推断被否定内容就是事实或隐藏记忆。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
+  当你解读否定句、否认或精神分析文本，发现解释者从否定形式直接推断被否定内容就是真实事实或隐藏记忆时使用。语言信号：「他说没有发生，是否说明发生过」「否认能否证明潜在记忆」。适用于拉康与弗洛伊德文本辨析；不把否认当作事实证据或诊断依据。英文触发：negation in psychoanalysis; Verneinung; denial and unconscious.
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: Introduction au commentaire de Jean Hyppolite sur la «Verneinung» de Freud (1954)；Réponse au commentaire de Jean Hyppolite sur la «Verneinung» de Freud (1954)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
