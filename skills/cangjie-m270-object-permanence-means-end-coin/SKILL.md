@@ -10,7 +10,9 @@ related_skills: [cangjie-m270-violation-of-expectation-check, cangjie-m270-capab
 
 # "东西还在"与"绕一步拿"，需要分开判断
 
-## R — 原著依据与解释边界
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据与解释边界
 
 本卡只提炼《儿童智力的起源》第四阶段关于**已知图式的协调及手段—目的分化**的内容。皮亚杰基金会对第四章的法文介绍明确指出：婴儿面对不能直接达到的目标，会重新调动先前获得的图式，把某一动作转化为达到目标的手段，例如移开遮盖物或拉动承载目标的支持物。[皮亚杰基金会第四章介绍](https://www.fondationjeanpiaget.ch/fjp/site/textes/index_extraits_chrono2.php) 
 
@@ -36,7 +38,9 @@ related_skills: [cangjie-m270-violation-of-expectation-check, cangjie-m270-capab
 
 ---
 
-## A1 — 原著案例（第四阶段的手段—目的协调）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著案例（第四阶段的手段—目的协调）
 
 ### 案例：移开障碍拿玩具（第 4 阶段）
 - **问题**：智力行为何时首现。
