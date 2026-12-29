@@ -1,7 +1,7 @@
 ---
 name: cangjie-m276-criminology-social-structure
 description: |
-  解释犯罪时，只用个体病理、动机或社会环境中的单一因素作结论。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
+  当你分析犯罪成因，发现解释只落在个体病理、个人动机或单一社会环境因素上时使用。语言信号：「犯罪究竟是个人问题还是社会结构问题」「怎样避免用一种原因解释所有犯罪」。适用于犯罪学文本阅读与多层因果分析；不用于个案风险诊断或司法鉴定。英文触发：criminology; social structure of crime; multi-level causal explanation.
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: Introduction théorique aux fonctions de la psychanalyse en criminologie (1950)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
