@@ -18,7 +18,7 @@ related_skills: [cangjie-m272-find-the-must-sentence, cangjie-m272-four-pairs-em
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**指向谁，就配哪种情绪。**
+一句口诀：**先确认要求指向，再看情绪线索；不凭情绪定类。**
 
 | 指向 | 常伴情绪 | 替代 |
 |---|---|---|
