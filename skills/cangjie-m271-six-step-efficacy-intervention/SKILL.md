@@ -27,6 +27,7 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-three-dimensi
 | 3 查四源 | 事例清单 |
 | 4 判通道 | 断点 |
 | 5 设干预 | 方案＋退出条件 |
+| 6 复核 | 行为、信念与条件变化 |
 
 两条纪律：
 - **不许跳过测量**。
