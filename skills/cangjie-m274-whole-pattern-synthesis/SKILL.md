@@ -2,7 +2,7 @@
 name: cangjie-m274-whole-pattern-synthesis
 description: |
   当某个行为、情绪或症状被孤立解释，或需要把童年经验与成年表现放在同一条时间线上时使用。语言信号：「不能只看这一件事」「他一直有同一种模式」「童年和现在有什么联系」。适用于长期行为理解、个案概念化和自我反思；不适用于凭回忆重建完整人格或作确定性诊断。英文触发：whole-pattern synthesis.
-source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_book: "Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage (Leipzig: S. Hirzel, 1929; Erstauflage 1927); 中文书名：《理解人性》"
 source_chapter: Einleitung; I. Kapitel. Die Seele des Menschen
 tags: [adlerian, lifestyle, longitudinal, formulation, context]
 related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-observation-to-hypothesis, cangjie-m274-early-memory-context]
