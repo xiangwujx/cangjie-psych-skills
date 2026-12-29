@@ -2,8 +2,8 @@
 name: cangjie-m235-obedience-three-dimensions
 description: |
   当你要预判「这个流程／这个岗位／这套指挥链，出事的概率有多大」，或想知道从哪下手最有效时使用：用三维结构模型打分——①距离（后果承受者是否可见、可闻、可触）②权威（是否在场、机构是否有声望、指令是否一致）③同伴（是否有同类公开反抗的先例）；三维都指向"远、强、无人反对"时风险最高，而**最有效的一招不是加强监督，是让一个同类公开说不**。语言信号：「这流程看起来很规范」「大家一直都这么干」「出了事谁负责」「要不要加强监管」。适用于风险排查与制度设计、远程与外包业务的伦理审查、指挥链设计、事故复盘、平台治理；不适用于需要专业临床或法律判断的情形，也不能以为"加强监督"能降低风险——加强权威常常提高服从而非提高审慎。英文触发：distance authority peer / three dimensions of obedience。
-source_book: 《服从权威》 斯坦利·米尔格拉姆
-source_chapter: 变体表各章；第 3 节模型 2
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_chapter: Chapters 4, 7, 8 and 9, pp.32–122; dimensions are a distiller synthesis of separate experimental variations
 tags: [risk, organization, structure, prediction, design]
 related_skills: [cangjie-m235-distance-restore, cangjie-m235-peer-dissent-lever, cangjie-m235-agentic-state-audit]
 ---
