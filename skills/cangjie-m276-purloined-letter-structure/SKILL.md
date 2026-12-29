@@ -1,7 +1,7 @@
 ---
 name: cangjie-m276-purloined-letter-structure
 description: |
-  分析叙事或组织事件时，所有人都盯着物件内容，却忽视它在关系网络中的位置与流转。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
+  当你分析叙事、组织事件或关系网络，参与者只关注某个对象的内容，却忽略它的位置、流转和结构作用时使用。语言信号：「为什么同一封信改变了人物关系」「对象的位置如何改变整个局势」。适用于拉康《失窃的信》阅读及结构分析；不把文学结构类比直接当作现实因果证据。英文触发：Seminar on The Purloined Letter; structural position; symbolic circulation.
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: Le séminaire sur «La lettre volée» (séminaire 1955 ; publication 1956)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
