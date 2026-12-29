@@ -5,7 +5,7 @@ description: |
 source_book: 《进化心理学》 勒达·科斯米德斯（科斯米德斯—托比纲领，非巴斯教材）
 source_chapter: 3. 认知迁移建构·模型 4：社会交换审计模型；3. 认知迁移建构·二、两个迁移演示（含失效条件）·迁移场景 2
 tags: [social-exchange, cheater-detection, rule-audit, cooperation, incentive-design]
-related_skills: [cangjie-m206-task-analysis-five-steps, cangjie-m206-mismatch-reformat, cangjie-m206-falsifiability-guard, cangjie-m206-content-swap-test]
+related_skills: [cangjie-m206-task-analysis-five-steps, cangjie-m206-mismatch-reformat, cangjie-m206-evolutionary-just-so-story-guard, cangjie-m206-content-swap-test]
 ---
 
 # 社会契约四要素审计：把「被占便宜」拆成谁、条件、代价、收益
@@ -105,7 +105,7 @@ related_skills: [cangjie-m206-task-analysis-five-steps, cangjie-m206-mismatch-re
 
 - part-of: `cangjie-m206-task-analysis-five-steps`（合作问题上的专用四要素版本）
 - contrasts-with: `cangjie-m206-mismatch-reformat`（改规则流程 vs 改呈现格式）
-- audited-by: `cangjie-m206-falsifiability-guard`（以实验证本体、单层归因）
+- audited-by: `cangjie-m206-evolutionary-just-so-story-guard`（以实验证本体、单层归因）
 
 ## 审计信息
 
