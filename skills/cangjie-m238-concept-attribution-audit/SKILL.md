@@ -3,7 +3,7 @@ name: cangjie-m238-concept-attribution-audit
 description: |
   当一份笔记、课程、演讲稿或二手解析把某个概念写成"某人原创／首次提出／由他引入"，而你要据此引用、或要判断这套说法是否可信时使用：三步核查——①查原始提出者（谁最早命名、谁给出操作性定义）②查本书作者的实际关系（原创／重排／转介／只是提及）③查是否有相反或更早的材料（生前已发表？他人早已提出？）；把每个概念标上四档归属：原创、重构、转介、未核到，未核到的一律写"待核"而不是照抄。语言信号：「这是某某提出的」「他首次系统整理了」「这是这本书的核心概念」「某大师独创」。适用于读二手解析与课程材料、写文献综述与讲义、给概念建知识库、核查"首次""独创"类断言；不适用于需要完整文献学考证的正式学术写作（那时须回原始文献与数据库），也不能因为查不到出处就断言他人造假——只能标"未核到"。英文触发：concept attribution audit。
 source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
-source_chapter: "Psychological entropy: discussed in the official author interview about *Transcend*; exact chapter/page anchor pending direct full-text verification. Quiet ego: existing parsed source anchor points to Chapter 5 “Love”, pending direct page verification. Introduction and Chapter 8 “Theory Z” for Maslow/pyramid and transcendence claims; Appendix I–II where relevant."
+source_chapter: "Psychological entropy: discussed in the official author interview about *Transcend*; exact chapter/page anchor pending direct full-text verification. Quiet ego: existing parsed source anchor points to Chapter 5 “Love”, pending direct page verification. External concept sources: Bauer & Wayment (2008), Chapter 1, pp. 7–19; Wayment, Bauer & Sylaska (2015); Hirsh, Mar & Peterson (2012). Introduction and Chapter 8 “Theory Z” for Maslow/pyramid and transcendence claims; Appendix I–II where relevant."
 tags: [attribution, sources, method, critique, knowledge]
 related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenance-check, cangjie-m238-emergence-discipline]
 ---
