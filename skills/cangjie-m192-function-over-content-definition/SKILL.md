@@ -5,7 +5,7 @@ description: |
 source_book: 《道德的起源：一种进化论解释》 丹尼斯·L·克雷布斯
 source_chapter: 第4节「认知迁移建构」·模型二「道德的功能定义法（问「为了什么」）」；第3节 3.3 核心概念表「道德」（p.27 定义）；第4节 4.3 场景一
 tags: [functional-definition, morality, social-order, norms, conceptual-analysis]
-related_skills: [cangjie-m192-selfish-gene-splitter, cangjie-m192-five-step-evolution-audit, cangjie-m192-function-to-duty-boundary-audit, cangjie-m192-motive-audit-of-moral-talk]
+related_skills: [cangjie-m192-selfish-gene-splitter, cangjie-m192-five-step-evolution-audit, cangjie-m192-function-to-duty-boundary-audit, cangjie-m192-motive-audit-of-moral-talk, cangjie-m192-situation-function-stage-reframe]
 ---
 
 # 功能定义法：不问「它是什么」，问「它为了什么、维持了谁的秩序」
