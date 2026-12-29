@@ -118,6 +118,7 @@ related_skills: [cangjie-m187-middle-zone-liveness-check, cangjie-m187-paradox-h
 - part-of: `cangjie-m187-middle-zone-liveness-check`（体检第 2 格「找桥」的展开）
 - contrasts-with: `cangjie-m187-good-enough-failure-calibration`（护物 vs 调照护刻度）
 - audited-by: `cangjie-m187-compliance-cost-screen`（同样警惕把「依恋」当问题）
+- composes-with: `cangjie-m187-object-survival-trust-test`（确认物品在攻击或分离中仍可被体验为稳定对象）
 
 ## 审计信息
 
