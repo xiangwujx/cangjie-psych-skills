@@ -54,7 +54,7 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-intuition-be
 
 ### 用户会在什么情境下需要这个 skill？
 
-1. 想快速看孩子或应聘者的数学底子。
+1. 观察学习者对数量级的判断；不用于招聘筛选或临床诊断。
 2. 孩子算得快但答案总是离谱。
 3. 培养自己"先估再算"的习惯。
 4. 成人做预算、看报表、判断数据可信度。
