@@ -38,7 +38,7 @@ related_skills: [同书其他skill的完整name，按实际相关性填写]
 - `description` 必须写清 trigger 条件（语言信号 + 中英文触发词），这是 skill 被发现的关键。
 - `source_book` 用书名号+作者，作者从原文导语提取。
 - `source_chapter` 用解析稿中真实存在的章节标题，不可编造。
-- `related_skills` 只引用本书 7 个 skill 内的其他 name（互链网络），不要引用其他编号段的 skill。
+- `related_skills` 只引用本书当前目录登记的其他 Skill name（互链网络），不要引用其他编号段的 Skill；每本书的 Skill 数量按原著中可独立迁移的方法确定，不固定为7个。
 
 ### 2. 正文六段（标题文字严格一致）
 ```
