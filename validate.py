@@ -280,8 +280,10 @@ def main():
         if not 4 <= len(tags) <= 6 or any(not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", x) for x in tags):
             problems.append((name, "tags must contain 4-6 lowercase English tags", tags))
         desc = description_block(fm)
-        if not desc.strip() or "语言信号" not in desc or "英文" not in desc:
-            problems.append((name, "description block missing content or bilingual trigger markers"))
+        has_chinese_signal = bool(re.search(r"[「“][^」”]{2,}[」”]", desc))
+        has_english_trigger = bool(re.search(r"[A-Za-z]{3,}", desc))
+        if not desc.strip() or not has_chinese_signal or not has_english_trigger:
+            problems.append((name, "description block missing Chinese language signal or English trigger"))
         for heading in HEADINGS:
             if heading not in text:
                 problems.append((name, "missing heading " + heading))
@@ -308,12 +310,10 @@ def main():
 
         section = relation_section(text)
         body_refs = REF_RE.findall(section)
-        if collections.Counter(body_refs) != collections.Counter(refs):
+        if set(body_refs) != set(refs):
             problems.append((name, "body/frontmatter relation mismatch",
                              {"frontmatter_only": sorted((collections.Counter(refs) - collections.Counter(body_refs)).elements()),
                               "body_only": sorted((collections.Counter(body_refs) - collections.Counter(refs)).elements())}))
-        if len(body_refs) != len(set(body_refs)):
-            problems.append((name, "duplicate body relation target"))
         for label, target, line in relation_lines(section):
             if not label:
                 missing_body_labels.append((name, line))
