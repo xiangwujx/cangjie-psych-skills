@@ -3,7 +3,7 @@ name: cangjie-m236-two-component-split
 description: |
   当你需要解释为什么一个人能大致判断数量，却无法完成精确算术时使用：区分跨物种共享的近似数量能力与依赖符号、数词和学习算法的精确算术能力。Dehaene在第7章用Mr. N展示两者可出现单一分离，并指出它们依赖部分不同的脑系统；不能把这个病例误称为双重分离，也不能将精确数学完全等同于语言。适用于数学认知、学习困难和课程设计；不适用于把两类能力视为完全独立。英文触发：approximate versus exact number / symbolic arithmetic / Mr. N.
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
-source_chapter: Introduction, pp.xvii–xxi; Chapter 4, pp.79–103; Chapter 5, pp.104–128; Chapter 7, pp.164–166; Chapter 9 “What Is a Number?”, pp.214–236
+source_chapter: Introduction, pp.xvii–xxii; Chapter 4, pp.79–103; Chapter 5, pp.104–128; Chapter 7, pp.164–166; Chapter 9 “What Is a Number?”, pp.214–236
 tags: [analysis, ability, nature-nurture, decomposition, method]
 related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-double-dissociation-evidence, cangjie-m236-passion-to-talent-pathway]
 ---
