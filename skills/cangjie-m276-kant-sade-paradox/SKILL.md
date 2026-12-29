@@ -3,7 +3,7 @@ name: cangjie-m276-kant-sade-paradox
 description: |
   道德原则被表述为纯形式规则时，现实行动中的欲望、他者和权力关系被遮蔽。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
-source_chapter: Kant avec Sade (1963)
+source_chapter: Kant avec Sade (septembre 1962)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
 related_skills: [cangjie-m276-criminology-social-structure, cangjie-m276-science-truth-subject]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m276-criminology-social-structure, cangjie-m276-science
 
 ## R — 原文 (Reading)
 
-原著锚点：《康德与萨德》（1963）。
+原著锚点：《康德与萨德》（1962年9月）。
 
 拉康将康德道德哲学与萨德文本并置，揭示法则、享乐与主体位置之间的悖论。这是哲学论证，不是对暴力行为的辩护。
 
