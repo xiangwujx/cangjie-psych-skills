@@ -107,6 +107,8 @@ related_skills: [cangjie-m194-position-switch-check, cangjie-m194-slow-down-four
 - composes-with: `cangjie-m194-slow-down-four-beats`（四拍是填回应格的动作）
 - composes-with: `cangjie-m194-uniqueness-framing`（填理解格的方法）
 - audited-by: `cangjie-m194-empathy-stop-and-switch`（两半俱在但不该给时叫停）
+- composes-with: `cangjie-m194-dark-side-three-questions`（理解对方时也检查自身阴影与防御，避免只做善意投射）
+- related-to: `cangjie-m194-virtue-micro-action-rotation`（共情形成的理解可转成具体、可观察的德性行动）
 
 ## 审计信息
 
