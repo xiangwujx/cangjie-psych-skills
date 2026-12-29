@@ -63,6 +63,7 @@ related_skills: [cangjie-m203-three-layer-placement, cangjie-m203-effect-size-di
 
 - 与 `cangjie-m203-three-layer-placement` 的区别：后者先归层；本 skill 是认知层内的工具，归层为制度层时改写只会个体化问题。
 - 与 `cangjie-m203-signature-strengths-use` 的区别：本 skill 止损，后者增量（好事怎么放大）。
+- 与跨书M279 `optimistic-explanatory-style-two-dimensions` 的区别：本卡按三维解释风格（永久性、普遍性、个人化）重写失败解释；若按《真实的幸福》2002年原著的二维乐观解释框架工作，不要把“个人化”自动加为第三个原著维度，改用M279。
 
 ---
 
