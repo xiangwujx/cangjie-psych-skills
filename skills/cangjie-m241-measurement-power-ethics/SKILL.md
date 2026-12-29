@@ -5,7 +5,7 @@ description: |
 source_book: 《人格的维度》 汉斯·艾森克
 source_chapter: Chapter I, §4, pp.17–18 (factor concepts); Chapter I, §6, pp.22–27 (operational definitions); Chapter II, §3, pp.45–50 (terminology and factor-label limits); Chapter VII, pp.244–246 (operational meanings, sample limits and cautious interpretation). Modern assessment ethics and later research controversies are distiller-added context, not claims made in the 1947 book.
 tags: [ethics, assessment, power, privacy, governance]
-related_skills: [cangjie-m241-score-is-not-diagnosis, cangjie-m241-patient-to-population-guard, cangjie-m241-factor-label-circularity-guard]
+related_skills: [cangjie-m241-score-is-not-diagnosis, cangjie-m241-patient-to-population-guard, cangjie-m241-neutral-factor-labeling-guard]
 ---
 
 # 量表一旦决定别人的机会，它就是权力
@@ -87,7 +87,7 @@ related_skills: [cangjie-m241-score-is-not-diagnosis, cangjie-m241-patient-to-po
 
 - 与 `cangjie-m241-score-is-not-diagnosis` 的区别：那张管一份报告怎么读，本 skill 管一套制度能不能上。
 - 与 `cangjie-m241-patient-to-population-guard` 的区别：那张管统计外推，本 skill 管社会后果。
-- 与 `cangjie-m241-factor-label-circularity-guard` 的区别：那张管命名偏差，本 skill 管权力配置。
+- 与 `cangjie-m241-neutral-factor-labeling-guard` 的区别：那张管命名偏差，本 skill 管权力配置。
 
 ---
 
@@ -141,7 +141,7 @@ related_skills: [cangjie-m241-score-is-not-diagnosis, cangjie-m241-patient-to-po
 
 - composes-with: `cangjie-m241-score-is-not-diagnosis`（单份解读）
 - composes-with: `cangjie-m241-patient-to-population-guard`（人群外推）
-- composes-with: `cangjie-m241-factor-label-circularity-guard`（命名偏差）
+- composes-with: `cangjie-m241-neutral-factor-labeling-guard`（命名偏差）
 
 ## 审计信息
 
