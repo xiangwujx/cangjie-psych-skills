@@ -10,7 +10,9 @@ related_skills: [cangjie-m270-assimilation-accommodation-three-beat, cangjie-m27
 
 # 把"学不会"拆成七步，就知道卡在哪
 
-## R — 蒸馏者自建框架与来源边界
+## R — 原文 (Reading)
+
+**本节来源说明：** 蒸馏者自建框架与来源边界
 
 本卡的“七要素落差模型”是蒸馏者把皮亚杰的图式、同化、顺应、失衡与平衡化等概念，结合教学设计问题重新组织而成的后设操作框架。它不是皮亚杰原著提出的七要素模型，也不应以原著章节或作者原话为其背书。
 
@@ -36,7 +38,9 @@ related_skills: [cangjie-m270-assimilation-accommodation-three-beat, cangjie-m27
 
 ---
 
-## A1 — 自建模型的使用示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 自建模型的使用示例（非原著案例）
 
 ### 示例：分析一项学习任务
 - **输入**：学习目标、学习者已有图式、任务条件。
