@@ -69,6 +69,9 @@ related_skills: [cangjie-m279-pleasure-gratification-flow, cangjie-m279-via-six-
 - 与 `cangjie-m279-via-six-virtues-24-strengths` 的区别：VIA卡负责分类和识别优势；本卡负责检查失败解释是否过度扩大，并将可改变因素转成行动。
 - 与跨书M203 `peterson-explanatory-style-three-dimensions` 的区别：本卡按《真实的幸福》原著采用永久性与普遍性两维；M203另纳入个人化作为第三维。不得把M203的三维结构倒写成M279原著的二维框架。
 
+### 跨书方法分工
+- 与跨书M203 `peterson-explanatory-style-three-dimensions` 的区别：本卡依据《真实的幸福》相关章节，明确以永久性和普遍性两维为重点；M203使用永久性、普遍性、人格化三维度，并强调对可控部分保留责任。引用本书时按两维框架执行；需要三维度完整拆解时转用M203，不能把后来的3P表述倒写为本书原著标准。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写出事件和原始解释。**
