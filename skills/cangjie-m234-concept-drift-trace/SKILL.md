@@ -95,6 +95,10 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 
 ---
 
+### 最终交付
+
+形成一份概念演变表：术语、作者、年代、原文用法、所指对象、研究问题、漂移证据，以及“同名同实／同名不同实／旧瓶新酒”的判断。
+
 ## B — 边界与失效风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
