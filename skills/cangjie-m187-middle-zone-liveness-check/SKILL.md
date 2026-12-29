@@ -118,6 +118,7 @@ related_skills: [cangjie-m187-transitional-bridge-guard, cangjie-m187-compliance
 - composes-with: `cangjie-m187-play-criterion-check`（第 5 格细查）
 - composes-with: `cangjie-m187-transitional-bridge-guard`（第 2 格细查）
 - audited-by: `cangjie-m187-good-enough-failure-calibration`（把「环境调什么」落到刻度）
+- composes-with: `cangjie-m187-paradox-holding-check`（保留不急于定性的空间，避免中间地带过早塌缩）
 
 ## 审计信息
 
