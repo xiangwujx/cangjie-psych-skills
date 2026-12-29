@@ -104,7 +104,7 @@ related_skills: [cangjie-m196-six-receptor-tuning-map, cangjie-m196-moral-blinds
 ## 相关 skills
 
 - composes-with: `cangjie-m196-six-receptor-tuning-map`（把笼统情绪定位为具体旋钮）
-- audited-by: `cangjie-m196-moral-blindspot-four-questions`（四问第 1、2 问以 M1 拆自己的判断链）
+- part-of: `cangjie-m196-moral-blindspot-four-questions`（M1判断链拆解构成四问中的第1、2问工具）
 - part-of: `cangjie-m196-five-step-divide-dialogue`（五步第 3 步是「拆推理链」）
 - contrasts-with: `cangjie-m196-description-defense-separation`（经验诊断 vs 规范边界审计）
 
