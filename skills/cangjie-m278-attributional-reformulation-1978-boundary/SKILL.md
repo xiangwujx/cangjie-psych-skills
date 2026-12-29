@@ -64,6 +64,9 @@ related_skills: [cangjie-m278-edition-and-theory-boundary, cangjie-m278-controll
 - 与 `cangjie-m278-controllability-operationalization` 的区别：本卡不替代相邻卡的测量或实验设计；需要时两卡串联调用。
 - 与 `cangjie-m278-contingency-expectation-mediator` 的区别：本卡输出的是本主题的判断；相邻卡用于检查相邻条件或外推风险。
 
+### 跨书方法分工
+- 与跨书M271 `attribution-to-strategy` 的区别：本卡审查归因三维度的理论来源、年代和解释范围；M271关注失败解释如何影响任务效能判断及下一次策略调整。可先用本卡防止理论年代错置，再用M271设计有证据支持的下一次尝试；三维度不能机械推出“外部、不稳定、特定”总是正确答案。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写出对失败原因的原始解释。**
