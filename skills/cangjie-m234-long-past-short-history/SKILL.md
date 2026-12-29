@@ -3,7 +3,7 @@ name: cangjie-m234-long-past-short-history
 description: |
   当有人问某学科何时真正成立，或你要判断一个领域的历史深度时使用：区分问题与思想的长期积累、可重复方法与专业建制的形成，以及两者如何接合。该双时间尺度模型是本Skill对Leahey第7版全书结构的综合，不是作者明列的普遍发展定律。适用于学科史、行业成熟度判断和综述开篇；不适用于把相似词语直接当作同一研究对象。英文触发：long past / short history / professionalization.
 source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
-source_chapter: Preface to 7th edition, p.XIV; Introductory Essay, pp.1–6; Chapter 1, pp.20–27; Chapters 2–8, pp.31–234
+source_chapter: Preface to 7th edition, p.XIV; Introductory Essay, pp.1–6; Chapter 1, pp.8–31; Chapters 2–8, pp.35–234
 tags: [discipline, history, maturity, model, judgment]
 related_skills: [cangjie-m234-concept-drift-trace, cangjie-m234-teleology-backdraft-guard, cangjie-m234-historiography-four-questions, cangjie-m234-civilization-frame-outline]
 ---
@@ -12,9 +12,9 @@ related_skills: [cangjie-m234-concept-drift-trace, cangjie-m234-teleology-backdr
 
 ## R — 原文依据 (Reading)
 
-> Leahey在第7版序言中指出，心理学史不应只从专业化时期写起，还应纳入人类进化形成的心理适应背景；他将心理学专业化置于约1900年前后的历史脉络中（序言，p.XIV）。
+> Leahey在第7版序言中指出，心理学史不应只从专业化时期写起，还应纳入人类进化形成的心理适应背景；他将心理学专业化置于约1900年前后的历史脉络中（第7版序言，p.XIV）。
 >
-> 全书结构把史前适应、古代思想、前现代世界和近代科学革命放在专业心理学成立之前，随后在第8章展开意识心理学及Wundt等人的实验心理学（第2—8章，pp.31–234）。
+> 全书结构把史前适应、古代思想、前现代世界和近代科学革命放在专业心理学成立之前，随后在第8章展开意识心理学及Wundt等人的实验心理学（第2—8章，pp.35–234）。
 >
 > “长过去、短历史”是常见的心理学史格言，常被归于Ebbinghaus，但本轮未在Leahey第7版中找到该引语。因此本卡不再称Leahey引用了Ebbinghaus，也不把“双时间尺度＋接合点”说成作者明列的模型；它是对本书结构的蒸馏。
 
@@ -45,11 +45,11 @@ related_skills: [cangjie-m234-concept-drift-trace, cangjie-m234-teleology-backdr
 ## A1 — 原著结构与应用定位 (Source & Application)
 
 ### 原著结构：专业化之前的深历史
-- **文本位置**：第7版序言，p.XIV；第2章，pp.31–33。
+- **文本位置**：第7版序言，p.XIV；第2章，pp.35–36。
 - **核心内容**：作者将心理学史向前延伸至进化适应背景和古代思想，而非从实验室或专业组织成立时才开始。
 
 ### 原著结构：从历史背景到实验心理学
-- **文本位置**：第2—7章，pp.31–197；第8章，pp.203–234。
+- **文本位置**：第2—7章，pp.35–197；第8章，pp.203–234。
 - **核心内容**：前七章铺陈思想、社会与科学条件，第8章转入心理学意识研究和Wundt等人的实验心理学。
 
 ### 应用迁移
