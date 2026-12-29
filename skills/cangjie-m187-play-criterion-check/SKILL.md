@@ -5,7 +5,7 @@ description: |
 source_book: 《游戏与现实》 D.W.温尼科特
 source_chapter: 第三、四章「游戏：理论陈述」「游戏：创造性活动与自我寻求」；第3节 认知迁移建构·模型5「游戏判据模型」；第4节 七法「以『能否玩』为判据」
 tags: [play, therapeutic-criterion, spontaneity, engagement, relationship-quality]
-related_skills: [cangjie-m187-middle-zone-liveness-check, cangjie-m187-compliance-cost-screen, cangjie-m187-good-enough-failure-calibration, cangjie-m187-paradox-holding-check]
+related_skills: [cangjie-m187-middle-zone-liveness-check, cangjie-m187-compliance-cost-screen, cangjie-m187-good-enough-failure-calibration, cangjie-m187-paradox-holding-check, cangjie-m187-object-survival-trust-test]
 ---
 
 # 游戏判据：一段关系还有没有弹性，看你们还能不能不设防地跑题
