@@ -5,7 +5,7 @@ description: |
 source_book: 跨理论应用模型；社会场概念主要关联Kurt Lewin的场论传统，未确认为阿希1952年著作中的专属方法
 source_chapter: 社会场／行为功能框架需与Kurt Lewin场论区分；本卡为跨理论应用模型，阿希文本页码待核
 tags: [situation, interpretation, group, organization, culture]
-related_skills: [cangjie-m233-group-not-sum, cangjie-m233-verifiability-consistency-ally, cangjie-m233-naming-is-not-explaining]
+related_skills: [cangjie-m233-group-not-sum, cangjie-m233-verifiability-consistency-ally, cangjie-m233-naming-is-not-explaining, cangjie-m232-situation-first-attribution]
 ---
 
 # 社会场：意义在结构里，不在动作里
