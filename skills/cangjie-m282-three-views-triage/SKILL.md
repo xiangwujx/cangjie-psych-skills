@@ -138,8 +138,8 @@ Johnson第2版第1章介绍人类功能性脑发展的三种观点：成熟取�
 ## 相关 skills
 
 - composes-with: cangjie-m282-five-step-johnson-loop
-- elaborated-by: cangjie-m282-interactive-specialization
-- uses-methods: cangjie-m282-method-question-pairing
+- elaborated-by: cangjie-m282-interactive-specialization（交互式特异化为三种发展观点中的一种提供更细机制说明）
+- uses-methods: cangjie-m282-method-question-pairing（按不同理论的可区分预测选择研究方法）
 - audited-by: cangjie-m282-evidence-level-discipline
 
 ## 审计信息
