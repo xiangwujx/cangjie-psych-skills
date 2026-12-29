@@ -106,6 +106,7 @@ related_skills: [cangjie-m206-task-analysis-five-steps, cangjie-m206-mismatch-re
 - audited-by: `cangjie-m206-task-analysis-five-steps`（五步程序是它的正面产物，二者互相审计）
 - composes-with: `cangjie-m206-mismatch-reformat`（判定错配是否只是修辞后才交棒重排）
 - contrasts-with: `cangjie-m206-culture-generation-lens`（一般可证伪性 vs 普遍／应当之别）
+- composes-with: `cangjie-m206-content-swap-test`（内容替换检验可帮助识别事后编造的适应性解释）
 
 ## 审计信息
 
