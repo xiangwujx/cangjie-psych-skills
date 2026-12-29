@@ -71,6 +71,7 @@ related_skills: [cangjie-m268-internalized-authority-over-strict, cangjie-m268-c
 - 与 `cangjie-m268-internalized-authority-over-strict` 的区别：那张讲加码机制，本 skill 辨两种联系。
 - 与 `cangjie-m268-character-as-sediment` 的区别：那张讲沉淀。
 - 与 `cangjie-m268-ideal-superego-conscience-diff` 的区别：那张辨理想与审判。
+- 与跨书M265 `action-object-choice-reading` 的区别：本卡的对象选择是精神分析的关系投注概念；M265的对象是失误动作涉及的具体物品或对象。不能把动作宾语分析当成对象投注理论。
 
 ---
 
