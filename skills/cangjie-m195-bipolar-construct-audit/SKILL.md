@@ -5,7 +5,7 @@ description: |
 source_book: 《个人构念心理学》 乔治·凯利
 source_chapter: 第 2 节 总纲与学术坐标·2.2 核心立论的完整表述；第 5 节 核心观点与金句·5.2 核心概念表；第 7 节 认知迁移建构·7.2 跨场景思维模型②
 tags: [personal-constructs, bipolarity, self-awareness, values, range-of-convenience]
-related_skills: [cangjie-m195-dashboard-emotion-readout, cangjie-m195-repertory-grid-interview, cangjie-m195-elaborative-choice-fork, cangjie-m195-research-assistant-stance]
+related_skills: [cangjie-m195-dashboard-emotion-readout, cangjie-m195-repertory-grid-interview, cangjie-m195-elaborative-choice-fork, cangjie-m195-research-assistant-stance, cangjie-m195-cpc-decision-audit]
 ---
 
 # 双极构念审计：把你最硬的价值观翻出暗极，看它管到哪、管不到哪
