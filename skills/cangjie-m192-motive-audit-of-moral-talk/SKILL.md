@@ -116,6 +116,7 @@ R 段那句金句给了审计的**基线**：人为了推进利益会表现得�
 - contrasts-with: `cangjie-m192-provisional-reason-dominance`（目标审计 vs 过程主导判断）
 - audited-by: `cangjie-m192-function-to-duty-boundary-audit`（防止把审计结论升级为规范判决）
 - part-of: `cangjie-m192-five-step-evolution-audit`（五步流程中的现场互动工具）
+- composes-with: `cangjie-m192-situation-function-stage-reframe`（动机解释需放回具体情境与演化阶段，避免把当下理由当作演化功能）
 
 ## 审计信息
 
