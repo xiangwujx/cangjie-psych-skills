@@ -76,6 +76,9 @@ related_skills: [cangjie-m254-function-vs-intent-guard, cangjie-m254-description
 
 ---
 
+### 跨书方法分工
+- 与跨书M278 `cross-species-translation-audit` 的区别：本卡提供通用外推审计，分别检查物种、样本和研究方法差异；M278聚焦习得性无助研究，从动物实验操作与结果出发，要求提出人类机制假设并寻找独立的人类研究证据。审查一般跨物种论证用本卡；迁移习得性无助模型或相关临床主张时再用M278。通用外推清单不能替代模型特定的机制桥接。
+
 ## E — 可执行步骤 (Execution)
 
 1. **抄结论**：一句。
