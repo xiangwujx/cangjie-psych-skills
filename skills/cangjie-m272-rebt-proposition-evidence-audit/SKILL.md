@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-efficacy-evidence-reading, cangjie-m272-rational-w
 
 # 七类主张，先分性质再审证据
 
-## R — 蒸馏者自建的主张与证据审计
+## R — 原文 (Reading)
+
+**本节来源说明：** 蒸馏者自建的主张与证据审计
 
 本卡不是REBT原著提出的七命题或五环论证模型。它把原著的理论、技术、目标和经验评价拆成若干不同性质的主张，避免把哲学立场、临床观察、技术假设和经验研究当作同一类证据。
 
@@ -35,7 +37,9 @@ related_skills: [cangjie-m272-efficacy-evidence-reading, cangjie-m272-rational-w
 
 ---
 
-## A1 — 自建审计示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 自建审计示例（非原著案例）
 
 ### 示例：审查“改变非理性信念能够改善情绪”这一主张
 - **定义**：说明“非理性信念”和“情绪改善”如何界定。
