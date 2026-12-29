@@ -4011,3 +4011,37 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - Mathes (1982): https://journals.sagepub.com/doi/10.1177/0022167882223011
 - Wilson & Spencer (1990): https://pubmed.ncbi.nlm.nih.gov/2246361/
 - Hoffman, Kaneshiro & Compton (2012): https://journals.sagepub.com/doi/10.1177/0022167811433851
+
+
+## M238原始研究补核：自我实现、统一感与自我消融（2026-12-29）
+
+### 一、找到作者本人2018年先行实证研究
+
+- Scott Barry Kaufman (2018), “Self-Actualizing People in the 21st Century: Integration With Contemporary Theory and Research on Personality and Well-Being,” *Journal of Humanistic Psychology*, DOI: 10.1177/0022167818809187。作者官网公开论文全文可读。
+- 主要样本为522名Amazon Mechanical Turk参与者，年龄18—74岁，平均36.6岁；研究为25—30分钟在线自陈问卷。研究开发30题Characteristics of Self-Actualization Scale（CSAS），覆盖10项相互关联的自我实现特征。
+- 研究使用Yaden当时正在开发的Self-Transcendent Experience Scale（特质版），区分self-loss与unity两个维度。自我实现特征与unity相关显著（r=.62, p<.001），与self-loss几乎无相关（r=.001, p=.98）；剔除CSAS中三个概念重叠的高峰体验题项后，unity相关仍为r=.56（p<.001）。
+- 这为“与人类整体／共同体的联结”与“自我感消失”需要区分提供了作者本人研究的直接经验依据；与Maslow关于强健身份和超越自我可以并存的论述相呼应。但研究没有直接测量Kaufman后来书中所称的健康／不健康超越，也不能验证本库四分水岭。
+- 研究限制由作者本人在Future Directions明确指出：需更大样本、纵向研究和更多元文化样本，重复检验因素结构、分量表信度与普遍性；在更广泛应用前还需更具生态效度的场景测试。因此不得把横断面相关写成因果或临床判据。
+- 该论文发表于2018年，是作者本人先行研究；目前没有合法原著正文／参考文献页证明《Transcend》Chapter 7直接引用了这篇论文，故只登记为外部作者研究，不标为已核实书内案例。
+
+### 二、卡片修订
+
+- 已在 `cangjie-m238-healthy-vs-unhealthy-transcendence` 增补“外部研究旁证：统一感与自我消融需要区分”，写明样本、工具、主要相关结果、研究限制和证据归属。
+- 明确该研究只支持“unity与self-loss需区分”，不支持将四分水岭称为作者的诊断工具，也不直接验证健康／不健康超越分类。
+- 已写回并回读验证，见本次提交。
+
+### 三、配套课程材料再次确认
+
+- 作者官网公开的《Transcend! Course Growth Challenges》目录确列Part 1共13项、Part 2共15项，合计28项；其中第13项为“Create a Peak Experience & Live in the B-Realm”。
+- 第13项练习以flow与awe作为促进高峰体验的相关概念，并说明敬畏研究中“感知广阔性”与“认知调适”两个核心评价；该课程PDF是作者与Jordyn Feingold编写的配套课程材料，不等于原书Appendix II，不能用其替代原书附录或证明练习疗效。
+
+### 四、本轮结论
+
+- 增加一项作者本人可公开核验的先行实证研究，补强“unity而非self-loss”这一关键区分；同时将样本、设计与外推限制写清。
+- 本轮未证明该研究为《Transcend》原著中直接引用的研究，也未取得原著参考文献页；不能据此关闭M238。
+- M238仍保持未完成，不进入M239。
+
+来源：
+- Kaufman (2018), official author-hosted paper: https://library.scottbarrykaufman.com/uploads/2018/11/Kaufman-self-actualization-2018.pdf
+- Yaden et al. (2017), “The Varieties of Self-Transcendent Experience”: https://ppc.sas.upenn.edu/sites/default/files/transcendentexper.pdf
+- Kaufman & Feingold, official course Growth Challenges: https://library.scottbarrykaufman.com/uploads/2020/12/Transcend-Course-Growth-Challenges.pdf
