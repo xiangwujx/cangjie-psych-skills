@@ -8,7 +8,7 @@ tags: [psychology, adlerian, conflict, pattern, method]
 related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-emotion-tool-but-real, cangjie-m273-cooperation-three-conditions]
 ---
 
-# 每次都在同一处炸，那不是巧合
+# 重复冲突值得记录恒定项
 
 ## R — 原著理论与目的解释边界
 
@@ -29,7 +29,7 @@ related_skills: [cangjie-m273-emotion-as-purpose-probe, cangjie-m273-emotion-too
 | 议题 | 每次都是钱或尊重 |
 
 两条纪律：
-- **至少三次样本**。
+- **优先比较三次；样本不足时只作初步假设**。
 - **先排外部侵害**。
 
 ---
