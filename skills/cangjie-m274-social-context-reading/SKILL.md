@@ -2,7 +2,7 @@
 name: cangjie-m274-social-context-reading
 description: |
   当试图理解一个人的想法、选择或冲突，却只分析其个人性格而忽略关系与社会条件时使用。语言信号：「换个环境他就不一样」「家庭和制度对他有什么影响」「人与人的关系改变了行为」。适用于关系分析、团队协作、家庭教育与社会心理观察；不适用于把情境解释当作免除个人责任的理由。英文触发：social context reading.
-source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_book: "Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage (Leipzig: S. Hirzel, 1929; Erstauflage 1927); 中文书名：《理解人性》"
 source_chapter: II. Kapitel. Soziale Beschaffenheit des Seelenlebens
 tags: [adlerian, social-context, relationships, community, systems]
 related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-social-interest-practice, cangjie-m274-observation-to-hypothesis]
