@@ -5,7 +5,7 @@ description: |
 source_book: 《共情的力量》 亚瑟·乔拉米卡利、凯瑟琳·柯茜
 source_chapter: 第二部分 第八至十五章（诚实、谦逊、接纳、宽容、感恩、信念、希望、宽恕）各章「践行」节；第十五章「宽恕的五个阶段」节；第三节·模型 M6「德目微行动」
 tags: [virtues, micro-action, self-cultivation, forgiveness, habit]
-related_skills: [cangjie-m194-dark-side-three-questions, cangjie-m194-empathy-stop-and-switch, cangjie-m194-uniqueness-framing, cangjie-m194-two-half-empathy-check]
+related_skills: [cangjie-m194-dark-side-three-questions, cangjie-m194-empathy-stop-and-switch, cangjie-m194-uniqueness-framing, cangjie-m194-two-half-empathy-check, cangjie-m194-position-switch-check]
 ---
 
 # 八目轮值：德目不是门票，是每周一行可做的微行动
