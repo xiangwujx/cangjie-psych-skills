@@ -3,7 +3,7 @@ name: cangjie-m241-measurement-power-ethics
 description: |
   当一项测量（性格测评、能力测试、信用评分、行为监控、风险模型）将要影响他人的机会、待遇或自由时使用：在部署前把四个伦理闸门过一遍——①误判风险（假阳假阴各会造成什么后果，谁承担）②标签效应（被贴上后会不会自我实现或被他人差别对待）③隐私与知情同意（测什么、怎么用、存多久、谁能看，是否明示）④申诉与退出通道（当事人能否复核、更正、拒绝）。语言信号：「先测一轮再决定要不要他」「系统算出来的，我们也没办法」「这个数据我们内部用，不用告诉他」。适用于招聘筛选、校园评估、风控与授信、员工监控、算法决策、科研伦理审查；不适用于纯内部、不影响他人权益的探索性统计，也不能因为风险存在就放弃测量——关键是让权力可见、可申诉、可限用。此外须诚实记录工具与作者的争议史，不因争议扩大化而否定早期贡献。英文触发：ethics of assessment power。
 source_book: 《人格的维度》 汉斯·艾森克
-source_chapter: Chapter I, §6, pp.17–18 (operational definitions); Chapter II, §3, pp.45–50 (terminology and factor-label limits); Chapter VII, pp.244–246 (operational meanings, sample limits and cautious interpretation). Modern assessment ethics and later research controversies are distiller-added context, not claims made in the 1947 book.
+source_chapter: Chapter I, §4, pp.17–18 (factor concepts); Chapter I, §6, pp.22–27 (operational definitions); Chapter II, §3, pp.45–50 (terminology and factor-label limits); Chapter VII, pp.244–246 (operational meanings, sample limits and cautious interpretation). Modern assessment ethics and later research controversies are distiller-added context, not claims made in the 1947 book.
 tags: [ethics, assessment, power, privacy, governance]
 related_skills: [cangjie-m241-score-is-not-diagnosis, cangjie-m241-patient-to-population-guard, cangjie-m241-factor-label-circularity-guard]
 ---
