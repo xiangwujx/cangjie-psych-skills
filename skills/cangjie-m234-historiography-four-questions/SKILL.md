@@ -10,7 +10,9 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-attribution-
 
 # 四轴审史：它按什么规则写
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Leahey在第1章分散讨论了几组史学取舍：科学变化及其连续性／断裂问题（“The Nature of Scientific Change”，p.16 ff.）；历史解释、史学取向、内史／外史与大人物／时代条件（“Understanding History”及“Historiography of Psychology”，pp.23–30）。
 >
@@ -39,7 +41,9 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-attribution-
 
 ---
 
-## A1 — 原著依据与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著依据与应用定位 (Source & Application)
 
 ### 原著例子：Boring与自由主义／内史叙事
 - **文本位置**：第1章，“Historiography of Psychology”，pp.26–30。
@@ -96,7 +100,9 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-attribution-
 
 形成一份四轴史学审查表：每轴的位置、原文证据、作者是否明示取舍、正文是否一致，以及该书适合承担的引用用途。
 
-## B — 边界与失效风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与失效风险
 
 ### 不要在以下情况使用此 skill
 - 对短评、新闻或科普短文套用完整四轴。
