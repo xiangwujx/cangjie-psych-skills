@@ -106,6 +106,7 @@ related_skills: [cangjie-m206-content-swap-test, cangjie-m206-evolutionary-just-
 - composes-with: `cangjie-m206-content-swap-test`（先诊断同结构内容落差，再重排）
 - audited-by: `cangjie-m206-evolutionary-just-so-story-guard`（判定错配是否只是修辞、是否单层归因）
 - contrasts-with: `cangjie-m206-social-contract-audit`（改呈现格式 vs 改规则与流程）
+- composes-with: `cangjie-m206-task-analysis-five-steps`（将人—环境错配转成具体任务分析与重新设计）
 
 ## 审计信息
 
