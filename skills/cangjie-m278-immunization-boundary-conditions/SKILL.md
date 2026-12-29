@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-restore-response-efficacy, cangjie-m278-depression
 
 【转述·推断】作者提出，既往可控经验、对情境差异的辨别，以及结果的重要程度等因素，会限制不可控经验形成普遍无助预期的可能。
 
-— 原著锚点：Chapter 4: CURE AND PREVENTION；immunization by contrary expectancy；discriminative control；relative strength of outcomes。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：Chapter 4: CURE AND PREVENTION；immunization by contrary expectancy；discriminative control；relative strength of outcomes；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m278-restore-response-efficacy, cangjie-m278-depression
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 4: CURE AND PREVENTION；immunization by contrary expectancy；discriminative control；relative strength of outcomes。；正文转述已对照1975年英文全文转录）／V2 ✓（用于教育和团队设计时，提供真实、适度、可验证的掌握经验；不要用虚假的成功感或空泛鼓励代替能力和资源。）／V3 ✓（反直觉判据：“免疫”是实验模型中的概念，不等于永久抗压或心理韧性。作者明确提出参数研究不足；人类发展和社会情境远比动物实验复杂。）。
+- **三重验证**：V1 ✓（Chapter 4: CURE AND PREVENTION；immunization by contrary expectancy；discriminative control；relative strength of outcomes；正文转述已对照1975年英文全文转录）／V2 ✓（用于教育和团队设计时，提供真实、适度、可验证的掌握经验；不要用虚假的成功感或空泛鼓励代替能力和资源。）／V3 ✓（反直觉判据：“免疫”是实验模型中的概念，不等于永久抗压或心理韧性。作者明确提出参数研究不足；人类发展和社会情境远比动物实验复杂。）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
