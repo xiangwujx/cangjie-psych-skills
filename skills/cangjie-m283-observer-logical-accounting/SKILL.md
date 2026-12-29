@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-generative-explanation, cangjie-m283-certainty-sus
 
 # 观察者与逻辑记账：区分系统内部运作和外部描述
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据 (Reading)
 
 Maturana与Varela在西班牙语第I章提出“所说的一切都是某人所说”（todo lo dicho es dicho por alguien），要求把观察者纳入认识活动的描述。第VI章“行为域”专门讨论“逻辑记账”（contabilidad lógica），并以认识论中的两个极端——表象主义与唯我论——说明为什么观察者必须明确区分描述域。
 
@@ -43,7 +45,9 @@ Maturana与Varela在西班牙语第I章提出“所说的一切都是某人所�
 - 观察者参与不等于事实任意。
 - 跨领域论证必须说明从一个描述域转到另一个描述域的理由和证据。
 
-## A1 — 原著中的理论线索 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著中的理论线索 (Past Application)
 
 ### 案例：表象主义与唯我论之间的“逻辑记账”（Chapter VI）
 
