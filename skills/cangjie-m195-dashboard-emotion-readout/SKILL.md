@@ -117,6 +117,8 @@ related_skills: [cangjie-m195-bipolar-construct-audit, cangjie-m195-cpc-decision
 - contrasts-with: `cangjie-m195-cpc-decision-audit`（读情绪状态 vs 查决策程序）
 - composes-with: `cangjie-m195-fixed-role-experiment`（威胁/恐惧读数 → 渐进实验）
 - audited-by: `cangjie-m195-research-assistant-stance`（读别人的仪表盘时克制专家冲动）
+- composes-with: `cangjie-m195-elaborative-choice-fork`（情绪读数后用选择分叉澄清冲突构念）
+- composes-with: `cangjie-m195-repertory-grid-interview`（将情绪读数转为可比较的个人构念访谈材料）
 
 ## 审计信息
 
