@@ -10,7 +10,9 @@ related_skills: [cangjie-m270-seven-element-gap-model, cangjie-m270-repeat-then-
 
 # 太难放弃，太易无聊：中间那一档
 
-## R — 来源与归属
+## R — 原文 (Reading)
+
+**本节来源说明：** 来源与归属
 
 **本卡属于蒸馏者自建的任务难度校准工具，不是皮亚杰1936年原著中的“倒U形最优落差”理论。**目前没有足够原著证据把“落差—动机倒U关系”归给皮亚杰，因此删除原先伪装成原著摘录的引文和章节锚点。
 
@@ -34,7 +36,9 @@ related_skills: [cangjie-m270-seven-element-gap-model, cangjie-m270-repeat-then-
 
 ---
 
-## A1 — 自建工具示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 自建工具示例（非原著案例）
 
 ### 示例：把任务拆成三档
 - **问题**：新人改不动沟通方式。
