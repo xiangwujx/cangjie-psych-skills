@@ -18,7 +18,7 @@ related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-sta
 >
 > "healthy transcendence cannot be directly sought after; it is an emergent phenomenon"——这是全书最关键的安全阀。（作者官网“帆船隐喻”节选）
 >
-> 全书最需要读者自己判断的张力：官网明说不可直求，书末另有练习材料、七项原则与成长挑战；成长挑战的具体数量仍待英文原著全文核对。"**练习到底是在制造超越，还是在移除障碍、等待涌现？**"（Chapter 8 “Theory Z”；Appendix I “Seven Principles”与Appendix II “Growth Challenges”；两者张力为蒸馏者分析）
+> 作者另在Mindscape访谈中说明，书中和网站有具体行动项目，部分练习改编自其课程学生所做的growth challenges；他认为这些练习帮助读者成长与超越（2020-04-06，约1:14:23–1:15:14）。作者与Jordyn Feingold编写的官方课程PDF列出28项Growth Challenges（Part 1为13项、Part 2为15项）；该PDF是配套课程材料，不能直接等同于书中Appendix II的目录或数量。由此，练习与超越涌现不构成简单矛盾：练习可以训练能力、改善条件，但不保证超越结果。后一解释是本Skill的综合判断。
 
 — Chapter 8 “Theory Z”; Appendices I–II; author’s official “The Sailboat Metaphor” excerpt
 
@@ -48,17 +48,17 @@ related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-sta
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：幸福的副产品（Chapter 6 “Purpose”）
-- **问题**：幸福能否作为目标。
-- **方法论的使用**：把幸福移到结果栏。
-- **结论**："Happiness is an epiphenomenon. A by-product… an indirect reward for virtue."（B 级）
-- **结果**：目标栏只留可做的条件。
+### 案例 1：幸福的副产品（Chapter 6 “Purpose”；原始引文待核）
+- **问题**：幸福能否作为直接控制目标。
+- **方法论的使用**：将幸福放在目的追求与实践的结果位置。
+- **结论**：Kaufman在本章讨论幸福作为副产品的观点；流传的“happiness is an epiphenomenon...”句子被二手资料追溯至Maslow的1962年夏季日记，但目前未取得录音／逐字稿，也未核实Kaufman原书中的完整引文与页码，因此本卡不将该句作为已核原文。
+- **结果**：本Skill保留“目标与结果分置”的应用提炼，不以未核引文作为证据。
 
-### 案例 2：练习篇的张力（Chapter 8 “Theory Z”；Appendices I–II）
-- **问题**：既然不可直求，为何仍附有练习材料与成长挑战。
-- **方法论的使用**：区分"制造"与"移除障碍"。
-- **结论**：练习的正当用法是后者。
-- **结果**：作者留下张力，由读者判断——本 skill 取"移除障碍"一侧。
+### 案例 2：成长练习与涌现结果（作者访谈；官方配套课程PDF）
+- **问题**：既然健康超越是涌现现象，为什么仍提供具体练习。
+- **方法论的使用**：区分可练习的过程能力与不可保证的最终状态。
+- **结论**：Kaufman在访谈中明确说，部分练习改编自其课程中的growth challenges，旨在帮助学生成长与超越；官方课程材料也把练习定位为长期自我发展和互动机会。因此，不能说作者把练习与涌现的关系留给读者、也不能把全部练习简化成“只移除障碍”。本Skill将其归纳为：练习可培养能力、改善条件，但不能保证健康超越必然发生。
+- **结果**：保留可执行练习，同时不把超越设为KPI或结果承诺。
 
 ---
 
@@ -119,7 +119,7 @@ related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-sta
 以下内容分别标明作者原文、作者观点的内在张力、外部研究结论或分析者提出的审查问题；分析者问题不归为作者警告。
 
 - "超越不可直求"与"练习／挑战／仪表盘"的张力：知识库把它做成"第六步·借风"的主动操作，即把涌现现象工具化（Chapter 8 “Theory Z” 张力一）。
-- 若超越是涌现的，为什么还附有成长挑战？这些挑战是可证伪的干预，还是自我观察的提示？（Appendix II “Growth Challenges”；具体问题由蒸馏者提出，挑战数量待英文原著全文核对）
+- 作者在访谈中已说明，书中及网站的具体行动项目有一部分改编自其课程growth challenges，目的是帮助读者成长与超越（Mindscape访谈，2020-04-06，约1:14:23–1:15:14）。因此，不应把“练习与涌现”表述成作者未解决的逻辑矛盾。分析者仍可追问练习的效果证据、适用条件和边界，但须与作者已说明的实践意图分开。
 - 从自我超越到“共同人性／良善社会”包含规范性主张，不能仅凭经验数据推出；这是对Chapter 8 “Theory Z”价值论述的分析者审查，不是原著的子节编号。
 
 ### 作者的盲点 / 时代局限
@@ -146,7 +146,7 @@ related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-sta
 ## 审计信息
 
 - **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020。
-- **原著依据**：作者官网“ The Sailboat Metaphor”节选明确说明健康超越不能被直接追求，而是整合后的涌现现象；原著 Chapter 8 “Theory Z”讨论超越；Chapter 6 “Purpose”讨论目的与幸福副产品；Appendices I–II提供原则与成长挑战。
+- **原著依据**：作者官网“The Sailboat Metaphor”节选明确说明健康超越不能被直接追求，而是整合后的涌现现象；Chapter 8 “Theory Z”讨论超越；Chapter 6 “Purpose”讨论目的与幸福副产品。作者在Mindscape访谈（2020-04-06，约1:14:23–1:15:14）说明书中及网站的具体行动项目有一部分改编自课程growth challenges。作者与Jordyn Feingold编写的官方课程PDF目录列出28项挑战（Part 1 13项、Part 2 15项），但这是配套课程材料，不等于书中Appendix II的目录／数量。
 - **方法归属**：“移除阻碍、只对条件负责”的三步法是本 Skill 的应用性蒸馏，不是作者在原著中明示的固定程序。练习与“不可直求”之间的张力也属于分析者提出的问题。
 - **证据限制**：未取得英文原著完整文本逐页核验；章节名依据作者／出版社目录，精确页码待核。
 - **版本说明**：原著正式结构为 Introduction、Chapters 1–8、Appendices I–II；旧稿10.x模型编号为内部标签，不是作者正式模型。
