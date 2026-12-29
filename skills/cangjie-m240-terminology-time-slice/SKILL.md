@@ -57,9 +57,9 @@ related_skills: [cangjie-m240-backward-inference-guard, cangjie-m240-split-all-g
 
 ### 案例 2：延伸文献的年代分层（Klein后续论文）
 - **问题**："分裂"如何从描述升级为发展序列。
-- **方法论的使用**：以 1946 年论文为界。
-- **结论**：序列化属后期工作。
-- **结果**：读者知道该读哪篇补课。
+- **方法论的使用**：核对1935年《A Contribution to the Psychogenesis of Manic-Depressive States》与1946年《Notes on Some Schizoid Mechanisms》：1935年已使用“position”框架并讨论depressive position；1946年进一步系统阐述并采用“paranoid-schizoid position”名称。
+- **结论**：位态框架的形成是分阶段发展的，不能把1946年成熟的paranoid-schizoid position术语整体回溯到1932年正文。
+- **结果**：引用时分别标注1935年框架形成与1946年术语及理论深化。
 
 ---
 
