@@ -44,9 +44,9 @@ related_skills: [cangjie-m242-selection-effect-audit, cangjie-m242-brier-two-sid
 
 ### 案例2：训练指南的随机对照证据（Chapter 4、Chapter 8）
 - **问题**：概率训练指南是否能提高预测准确性？
-- **方法论的使用**：Chapter 4说明将训练指南随机分配给预测者并与对照组比较的研究逻辑；Chapter 8回顾训练、练习和反馈的关系，并报告训练指南带来的准确性改善。
+- **方法论的使用**：Chapter 4说明将训练指南随机分配给预测者并与对照组比较的研究逻辑；Chapter 8报告训练指南带来的准确性改善，并明确写到训练知识与实践的效果相互促进；随后另行强调有效实践还需要清晰、及时的反馈。不要把“训练×实践”的交互表述扩大为“训练×反馈”的统计交互。
 - **外部原始研究核对**：Mellers et al. (2014), “Psychological Strategies for Winning a Geopolitical Forecasting Tournament,” *Psychological Science*, 25(5), 报告training、teaming、tracking对校准与分辨力的改善；Chang et al. (2016), “Developing Expert Political Judgment,” *Judgment and Decision Making*, 11(5), 对四年赛事中的训练效应作进一步分析，报告训练组Brier表现持续优于对照组。2016年研究晚于本书出版，只作为后续验证，不能倒写成2015年原著内容。
-- **结论**：训练效果应通过比较研究检验；原著叙述、其引用的研究与出版后续研究要分层报告，不能仅凭参与者主观感受或前后变化下结论。
+- **结论**：训练效果应通过比较研究检验；原著叙述、其引用的研究与出版后续研究要分层报告。另需保留后续研究的细化：Chang et al. (2016)发现训练与目标练习分别贡献预测准确性，未发现跨年度稳定的交互效应；因此本书Chapter 8的训练—实践交互描述不能被概括成所有后续样本均复现的普遍规律。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
