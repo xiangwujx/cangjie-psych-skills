@@ -3,7 +3,7 @@ name: cangjie-m234-concept-drift-trace
 description: |
   当你和对方使用同一个词却在谈不同对象，或怀疑一个概念在不同时期发生变化时使用：追踪术语在具体作者、年代和问题中的实际用法，判断同名同实、同名不同实或旧瓶新酒；先固定当下所指，再回到原文。语言信号：「我们说的不是一回事」「这个概念很模糊」「心理学／教育／管理里都讲这个」「古人也讲过这个」。适用于跨学科对话、读经典、术语混用和概念界定；不适用于无需考据的日常口语。英文触发：concept drift / same word different referent.
 source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
-source_chapter: Chapter 1, “Science, History, and Psychology,” pp.24–26; Leahey's discussion draws on Bruno Snell, *The Discovery of the Mind*; tracing steps are this Skill's application method
+source_chapter: Chapter 1, “Psychology in History” / “Was Mind Discovered, Invented, or Constructed?”, p.27 ff.; Leahey's discussion draws on Bruno Snell, *The Discovery of the Mind*; tracing steps are this Skill's application method
 tags: [concept, semantics, history, clarification, method]
 related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-history, cangjie-m234-anachronism-check]
 ---
@@ -12,7 +12,7 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 
 ## R — 原文依据 (Reading)
 
-> Leahey在第1章借助Bruno Snell的《心智的发现》讨论一个概念性问题：心智究竟是被发现的自然对象、被发明的人工对象，还是由社会历史过程建构的对象？作者说明这三种理解会导向不同的心理学定义及其历史叙述（第1章，pp.24–26）。三种区分的思想来源须归于Snell及其后续讨论，不应写成Leahey独创的三分法。
+> Leahey在第1章借助Bruno Snell的《心智的发现》讨论一个概念性问题：心智究竟是被发现的自然对象、被发明的人工对象，还是由社会历史过程建构的对象？作者说明这三种理解会导向不同的心理学定义及其历史叙述（第1章，“Psychology in History”中关于心智被发现、发明或建构的讨论，p.27 ff.）。三种区分的思想来源须归于Snell及其后续讨论，不应写成Leahey独创的三分法。
 >
 > 这段讨论表明，同一个词（如“心智”）在不同理论框架中可能指向不同对象。本卡据此发展概念史追踪法，要求核对词语在具体作者、时期和问题中的实际用法。
 >
@@ -45,7 +45,7 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 ## A1 — 原著依据与应用定位 (Source & Application)
 
 ### 原著例子：心智被发现、发明还是建构
-- **文本位置**：第1章，pp.24–26。
+- **文本位置**：第1章，“Psychology in History”中关于心智被发现、发明或建构的讨论，p.27 ff.。
 - **理论来源**：Leahey讨论Bruno Snell关于心智“被发现”的论述，并比较人工制品观与社会建构观。
 - **方法论意义**：相同词语“mind”在不同本体论预设下可能指向不同对象；不能仅凭词形相同就认定概念相同。
 
