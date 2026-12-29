@@ -102,6 +102,7 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-score-t
 - composes-with: `cangjie-m242-score-treadmill-guard`（制度通道）
 
 ## 审计信息
+- **蒸馏/审计时间**：2026-12-29
 - **原著核验**：Chapter 12提出对重大总体问题进行问题聚类，拆成相关、可结算的小问题；同时讨论超出预测视野的长期规划与适应性。
 - **实质纠偏**：旧版把“多假设＋触发条件”直接归为作者替代方案；现区分原著的问题聚类与蒸馏者的情景规划扩展。
 - **证据边界**：作者将问题聚类列为探索方向，不宣称已有完整通用算法。
