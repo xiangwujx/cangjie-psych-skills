@@ -108,7 +108,7 @@ related_skills: [cangjie-m207-reflection-calibration, cangjie-m207-incongruence-
 
 ## 相关 skills
 
-- audited-by: `cangjie-m207-relationship-sufficiency-boundary`（证据工具用于审计充分论）
+- audits: `cangjie-m207-relationship-sufficiency-boundary`（以原话编码和基准率审查关系充分性主张）
 - composes-with: `cangjie-m207-reflection-calibration`（编码对象即回应类型）
 - composes-with: `cangjie-m207-incongruence-crack-map`（原话编码为识别经验与自我概念差异提供材料）
 - composes-with: `cangjie-m207-internal-reference-check`（编码时保留当事人的评价语言，避免替其下结论）
