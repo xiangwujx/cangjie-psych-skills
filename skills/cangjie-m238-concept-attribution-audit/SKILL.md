@@ -3,7 +3,7 @@ name: cangjie-m238-concept-attribution-audit
 description: |
   当一份笔记、课程、演讲稿或二手解析把某个概念写成"某人原创／首次提出／由他引入"，而你要据此引用、或要判断这套说法是否可信时使用：三步核查——①查原始提出者（谁最早命名、谁给出操作性定义）②查本书作者的实际关系（原创／重排／转介／只是提及）③查是否有相反或更早的材料（生前已发表？他人早已提出？）；把每个概念标上四档归属：原创、重构、转介、未核到，未核到的一律写"待核"而不是照抄。语言信号：「这是某某提出的」「他首次系统整理了」「这是这本书的核心概念」「某大师独创」。适用于读二手解析与课程材料、写文献综述与讲义、给概念建知识库、核查"首次""独创"类断言；不适用于需要完整文献学考证的正式学术写作（那时须回原始文献与数据库），也不能因为查不到出处就断言他人造假——只能标"未核到"。英文触发：concept attribution audit。
 source_book: 《自我超越》 斯科特·巴里·考夫曼
-source_chapter: 第三章 3.2（三处归属纠偏）；第二章 2.2；第八章 8.3
+source_chapter: Kaufman (2020)第2章2.2、第3章3.2、第8章8.3；外部概念来源：Bauer & Wayment (2008), “The Psychology of Quieting the Ego,” in *Transcending Self-Interest*, pp.7–19, DOI 10.1037/11771-001；量表操作化：Wayment, Bauer & Sylaska (2015), “The Quiet Ego Scale: Measuring the Compassionate Self-Identity,” *Journal of Happiness Studies*, 16, 999–1033；Maslow (1969), “Various Meanings of Transcendence,” *Journal of Transpersonal Psychology*, 1(1), 56–66, and “Theory Z,” 1(2), 31–47; Maslow (1971), *The Farther Reaches of Human Nature*
 tags: [attribution, sources, method, critique, knowledge]
 related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenance-check, cangjie-m238-emergence-discipline]
 ---
@@ -12,11 +12,11 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 ## R — 原文 (Reading)
 
-> **安静自我（quiet ego）**：知识库列为核心概念并写"爱是最小剂量的自我消融练习"，未标来源。核查结果：该概念由 **Heidi A. Wayment 与 Jack J. Bauer 于 2008 年提出**，四特征为超脱意识、互依/包容性认同、同情心/换位思考、成长。考夫曼若在书中引用，属**转介**而非原创。（第三章 3.2 第 1 条）
+> **安静自我（quiet ego）**：知识库列为核心概念并写"爱是最小剂量的自我消融练习"，未标来源。核查结果：该概念由 **Jack J. Bauer 与 Heidi A. Wayment 于2008年作为概念线索提出**，用于连接超越自我利益的相关人格特征；四特征及Quiet Ego Scale的操作化来自 **Wayment、Bauer与Sylaska（2015）**，包括超脱觉察、包容性认同、观点采择与成长心态。考夫曼若在书中引用，属**转介**而非原创。（第三章 3.2 第 1 条）
 >
-> **心理熵（psychological entropy）**：知识库称"考夫曼引入的认知科学概念"。作者官网、BPS 书评、两份学术书评与三个 OPAC 目录摘要中**均未核到该术语**；"C 级：知识库分章表"式归属不成立，降为【转述·推断·待核】，不列入本书核心概念。（第三章 3.2 第 2 条）
+> **心理熵（psychological entropy）**：知识库称"考夫曼引入的认知科学概念"。作者官网、BPS书评、两份学术书评与三个OPAC目录摘要中**均未核到该术语**；这不足以证明全书绝无该词，但当前没有证据支持将其归为考夫曼原创或本书核心概念。若要保留，须补出原书页码和术语来源，暂标【待核】。（第三章 3.2 第 2 条）
 >
-> 知识库写"首次系统整理并公开发表马斯洛晚年未竟的超越理论……文献学奠基性"——**这个定位过强**；可核的说法是本书**普及并重构**了该命题，材料归马斯洛，重构归考夫曼。（第二章 2.2；第八章 8.3）
+> 知识库写"首次系统整理并公开发表马斯洛晚年未竟的超越理论……文献学奠基性"——**这个定位过强**。马斯洛的超越思想已于1969年在《Journal of Transpersonal Psychology》公开发表（“Various Meanings of Transcendence”及“Theory Z”），并收入1971年 *The Farther Reaches of Human Nature*；考夫曼的贡献应写为**普及、重构与整合**，材料归马斯洛，重构归考夫曼。（第二章 2.2；第八章 8.3）
 
 — 第三章 3.2；第二章 2.2；第八章 8.3
 
@@ -48,13 +48,13 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-pyramid-provenanc
 
 ### 案例 1：安静自我的归属（第三章 3.2 第 1 条）
 - **问题**：它是否本书原创。
-- **方法论的使用**：查到 2008 年原提出者与四特征。
+- **方法论的使用**：查到2008年概念提出者，并将四特征的2015年量表操作化分开归属。
 - **结论**：属转介。
 - **结果**：不列入本书原创贡献。
 
 ### 案例 2："文献学奠基性"的降级（第二章 2.2）
 - **问题**：本书是否首次公开马斯洛未刊理论。
-- **方法论的使用**：查生前出版物（《人性能达的境界》已在其中）。
+- **方法论的使用**：查生前出版物（1969年期刊论文及1971年《The Farther Reaches of Human Nature》）。
 - **结论**："湮没理论首次公开"无依据。
 - **结果**：改写为"普及并重构"。
 
