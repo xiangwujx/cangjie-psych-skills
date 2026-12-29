@@ -158,3 +158,9 @@ catalog.json登记26张Skill：
 
 - 本次完成：17/26张。
 - 文件已写回GitHub；commit：be7cf0969fd1c1dad3f8ce8794a4753ffdf8cf88。
+
+
+18. neural-closure-no-encoding：重写神经系统操作闭合与“无编码”方法卡。纠正“脑状态只由脑内状态触发、与外部无关”的过度简化，补回环境扰动、感受器／效应器、结构耦合和内部神经状态转移的关系。将“无编码”限定为对外部对象被动复制／输入指令模型的批判，不否认神经编码模型和工程信息论的经验用途。纠正记忆等同能力、表征等同镜像复制的过度概括，并明确“Biology of Cognition”是Maturana 1970年单著，卷末“The Nervous System”附录另行标注。
+
+- 本次完成：18/26张。
+- 文件已写回GitHub；commit：0e1ecee75f2e55822408ec48c953bcc2c7d57b3d。
