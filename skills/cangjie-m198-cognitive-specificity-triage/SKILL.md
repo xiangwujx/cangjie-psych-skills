@@ -5,7 +5,7 @@ description: |
 source_book: 《认知疗法与情绪障碍》 亚伦·贝克
 source_chapter: 二、总纲与学术坐标·（四）四个方面第2项「三层结构与『特异性』」；三、总论与核心观点·表3 九个核心概念及其功能边界；六、全书框架与论证结构审计·（二）章组论证表（表6）、（三）思想弧线
 tags: [specificity, cognitive-triad, three-level, schema, formulation]
-related_skills: [cangjie-m198-mediation-lens, cangjie-m198-distortion-reference-audit, cangjie-m198-behavioral-experiment-design, cangjie-m198-injustice-vs-distortion-redline]
+related_skills: [cangjie-m198-mediation-lens, cangjie-m198-distortion-reference-audit, cangjie-m198-behavioral-experiment-falsifiable-homework, cangjie-m198-injustice-vs-distortion-redline]
 ---
 
 # 认知特异性与三层选靶：先问「这是哪类内容」，再问「改到哪一层」
