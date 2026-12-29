@@ -5,7 +5,7 @@ description: |
 
 
 source_book: 《超预测》 菲利普·泰特洛克 & 丹·加德纳
-source_chapter: Chapter 4 "Superforecasters"；Chapter 9 "Superteams"；Notes, note 19
+source_chapter: Chapter 4 "Superforecasters"；Chapter 6 "Superquants?" (notes 6, 19)；Chapter 9 "Superteams" (team context)
 tags: [aggregation, calibration, adjustment, forecasting, caution]
 related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-diversity-not-headcount, cangjie-m242-brier-two-sided-score]
 ---
@@ -16,11 +16,11 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-diversity
 
 > 作者描述IARPA竞赛的预测算法：先汇总群体判断，并对表现较好的预测者赋予更高权重，再将群体预测向0或100%方向推移；例如把70%推到85%，把30%推到15%。作者解释，这一操作试图模拟所有成员都获得彼此掌握的分散信息后，个人信心会更强的情形。（Chapter 4, "Superforecasters"）
 >
-> 作者随后明确指出，极端化的有效性取决于团队多样性：若成员几乎是彼此克隆、共享全部信息，就不应极端化；超预测者团队因信息分享较充分，极端化收益较小；普通团队的收益则更大。（Chapter 9, "Superteams"）
+> Chapter 6在讨论奥巴马顾问对本·拉登藏身地的概率判断时指出，若顾问之间的视角具有差异，极端化可能把中位数判断从75%推至90%，从而越过行动阈值；注释6明确把效果与顾问视角多样性联系起来。（Chapter 6, "Superquants?", note 6）
 >
-> 注释进一步警告，若算法不能识别何时应降低推移幅度，盲目把每个75%都改成90%，可能遭受严重Brier惩罚；在历史波动期，超预测者优势也会缩小。（Notes, note 19）
+> Chapter 6注释19进一步警告，若算法不能识别波动性、适时降低推移幅度，盲目把每个75%都改成90%，可能遭受严重Brier惩罚；在历史波动期，超预测者相对优势也会缩小。（Chapter 6, note 19）
 
-— 原著章节：Chapter 4、Chapter 9及注释19。
+— 原著章节：Chapter 4、Chapter 6（注释6、19）；Chapter 9提供团队互动背景。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -37,10 +37,10 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-diversity
 - **方法论的使用**：作者描述按既往表现加权群体判断，再进行极端化的竞赛算法。
 - **结论**：算法曾在竞赛中取得优势，但不能脱离训练样本与具体竞赛环境推广。
 
-### 案例2：奥巴马顾问团队与超团队（Chapter 9, "Superteams"）
+### 案例2：奥巴马顾问的概率分歧与行动阈值（Chapter 6, "Superquants?"）
 - **问题**：为什么同样的极端化在不同团队中收益不同？
-- **方法论的使用**：作者把收益差异与团队视角多样性、信息分享程度联系起来。
-- **结论**：极端化收益取决于聚合前尚未共享的信息，不是普遍的“加大信心”技巧。
+- **方法论的使用**：作者讨论顾问意见的中位数及其视角多样性，并指出极端化可能使群体判断越过决策阈值；这一例子是机制说明，不是对某个固定系数的实证验证。
+- **结论**：极端化可能改变行动判断，但是否适用仍取决于信息差异、环境波动与历史验证，不是普遍的“加大信心”技巧。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
