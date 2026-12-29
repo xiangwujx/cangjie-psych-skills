@@ -2,7 +2,7 @@
 name: cangjie-m240-symbol-channel-check
 description: |
   当一个人在表达或学习任务中遇到困难时，用于检查是否提供了足够、合适的表达方式和学习支持。可尝试口头、书面、图像、动作或辅助沟通等通道，并记录表现差异；不得推断其“象征能力受阻”，也不得据此判断智力、创伤或学习困难病因。持续影响功能时应及时寻求学校、语言、感官、医疗或发展评估。英文触发：expression channel access check.
-source_chapter: Chapter I, pp.29–31（游戏、象征表达及整体情境）；Chapter VIII, pp.208–209（象征化与外部世界关系）；Dick个案不在1932年本书，见Klein, “The Importance of Symbol-Formation in the Development of the Ego” (1930), IJP 11:24–39, esp. pp.24–39
+source_chapter: Chapter I, pp.29–31（游戏、象征表达及整体情境）；Chapter VIII, pp.208–209（母亲身体意象与外部世界、现实及象征化的精神分析理论联系）；Dick个案不在1932年本书，见Klein, “The Importance of Symbol-Formation in the Development of the Ego” (1930), IJP 11:24–39, esp. pp.24–39
 tags: [symbol, learning, expression, children, trauma]
 related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-repeat-pattern-three-times, cangjie-m240-split-all-good-all-bad]
 ---
