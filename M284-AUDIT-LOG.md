@@ -257,3 +257,9 @@ catalog.json登记26张Skill：
 - 全量扫描Skill正文引用时发现第12张history-cannot-explain仍引用不存在的cangjie-m284-structural-coupling；已修正为实际存在的cangjie-m284-coupling-higher-order，commit：36ab98e2f9f6f01e8e12717ba2510c0b7765d31e。
 - 其余已扫描卡片中的M284内部关联均指向现存Skill；本轮未发现新的悬空引用。
 - 当前26张均已完成重蒸馏；本次验收重点为目录—文件—索引对应和关联闭合。跨学科索引、外部引用目标及运行时触发效果不由本次M284内部验收代替。
+
+
+- 元数据抽查：26/26张均具备name、source_book、source_chapter、tags、related_skills及R/I/A1/A2/E/B六段主体结构；文件夹slug与frontmatter name一致。
+- 关联闭合复查：26/26张Skill正文中的M284内部引用均能在实际文件树中解析；修正第12张后未再发现悬空引用。
+- 索引检查：SKILL-INDEX.md中M284条目为26张；catalog.json中M284登记数为26；与实际26个SKILL.md文件一致。
+- 验收结论：M284本书的重蒸馏、书内关联闭合和索引一致性检查完成。此结论不代表外部学科库关联、跨库引用或每一种潜在触发情境均已完成运行测试。
