@@ -112,6 +112,8 @@ related_skills: [cangjie-m200-need-hierarchy-audit, cangjie-m200-peak-experience
 
 - contrasts-with: `cangjie-m200-need-hierarchy-audit`（制度设计 vs 个体诊断）
 - composes-with: `cangjie-m200-peak-experience-conditions`（地板之上的余裕配置）
+- composes-with: `cangjie-m200-pyramid-four-critiques`（评估良好环境时，先排除对需要层级金字塔的过度简化）
+- composes-with: `cangjie-m200-healthy-specimen-lens`（环境底线需结合健康发展样本的实际表现校准）
 
 ## 审计信息
 
