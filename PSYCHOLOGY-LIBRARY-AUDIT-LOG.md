@@ -3535,3 +3535,51 @@ M236十一个Skill现统一标注原著英文版：Stanislas Dehaene, *The Numbe
 
 下一本按catalog顺序进入M237。
 
+## M238《自我超越》原著版本、概念归属与方法边界首轮校正（2026-12-29；继续中）
+
+### 一、原著版本与正式结构
+
+- 英文原版确认为 Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020；电子版 ISBN 978-1-5247-0498-8，出版日期 2020-04-07。以英文版为主证据，简体中文版仅辅助对照。
+- 出版社官方书目与作者官网确认本书正式架构为四个部分：Security、Growth、The Whole Person、Transcendence；英文版目录为 Introduction、Chapter 1–8、Appendices I–II及相关练习材料。原著不存在第九至第十二章。
+- 旧Skill中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”属于旧蒸馏稿内部索引，不能作为原著章节、作者正式模型或页码锚点。11张卡的source_book统一为英文原版书目信息，source_chapter改按真实章节名称映射；旧内部编号的原著归属已撤销或降级。
+- 主要版本来源：
+  - Penguin Random House官方书目：https://www.penguinrandomhouse.com/books/552566/transcend-by-scott-barry-kaufman-phd/9781524704988/
+  - 作者官方书页：https://scottbarrykaufman.com/transcend/
+  - University of North Texas图书馆英文版目录：https://discover.library.unt.edu/catalog/b7367040
+
+### 二、原著证据与概念归属纠错
+
+1. **心理熵（psychological entropy）**：旧审计“本书未出现该术语”错误。英文原著Chapter 1 “Safety”明确有“Psychological Entropy”小节。其理论来源应追溯到Hirsh、Mar与Peterson（2012）的Entropy Model of Uncertainty（EMU），Kaufman在书中转介、概述和应用，不应归为概念原创者。
+   - 原始论文：https://doi.org/10.1037/a0026767
+2. **Quiet ego（安静自我）**：原著Chapter 5 “Love”有专节讨论。概念源头为Bauer与Wayment（2008）；四个特征的量表操作化见Wayment、Bauer与Sylaska（2015）：detached awareness、inclusive identity、perspective-taking、growth。Kaufman属于转介与整合应用。
+   - APA 2008年原始编著书目：https://www.apa.org/pubs/books/4317153.html
+   - 量表研究：https://doi.org/10.1007/s10902-014-9546-z
+3. **Maslow的超越思想**：不能概括成“本书首次公开全部未竟理论”。Maslow关于超越的相关论文已于1969年发表于 *Journal of Transpersonal Psychology*，包括“Various Meanings of Transcendence”和“Theory Z”；1971年收入 *The Farther Reaches of Human Nature*。Kaufman的贡献应表述为普及、重构与整合。
+   - “Various Meanings of Transcendence”原文：https://www.atpweb.org/jtparchive/trps-01-69-01-056.pdf
+   - 期刊目录与“Theory Z”书目信息：https://atpweb.org/journal-content.aspx
+   - 1971年图书书目：https://www.ncbi.nlm.nih.gov/nlmcatalog/330174
+4. **帆船隐喻**：作者官网标明“The Sailboat Metaphor”摘自 *Transcend*，可直接核验安全需要（safety、connection、self-esteem）与成长需要（exploration、love、purpose）的区分，以及成长不是一次性跃迁、健康超越不能直接追求等关键论述。
+   - 作者官方节选：https://scottbarrykaufman.com/sailboat-metaphor/
+5. **马斯洛金字塔图像史**：Bridgman、Cummings与Ballard（2019）追溯到Keith Davis 1957年的阶梯式图示，以及Charles D. McDermid 1960年的金字塔图示。相关历史结论归于外部学术考据，不冒充Kaufman原著自行完成的档案研究。
+   - DOI：https://doi.org/10.5465/amle.2017.0351
+
+### 三、本轮已写回的11张卡与方法边界
+
+- 11张Skill均已补齐英文原版书目信息和真实章节映射；每张卡增加原著结构校正说明，精确页码未核处不再伪标。
+- concept-attribution-audit：纠正心理熵“未出现”这一重大错误；重写Quiet Ego与心理熵的原始归属；把Maslow 1969/1971年已发表材料纳入归属校验。
+- byproduct-relocation：幸福副产品引语归于Maslow；撤销把幸福直接设为任务KPI的做法，但允许将幸福作为结果性观察信号；观察期明确为执行者自定，不冒充原著剂量。
+- emergence-discipline：区分作者原著观点与本Skill“移除障碍、只对条件负责”的应用性蒸馏；练习与涌现之间的张力标为分析者提出的问题。
+- healthy-vs-unhealthy-transcendence：四分水岭明确为分析者启发式，不是作者提供的临床工具；跨文化“无我／空性”比较明确标为外部延伸。
+- hull-leak-inspection：三块船体对应Chapter 1–3；0–3刻度明确为自拟观察标记，不是标准化量表；删除固定分数诊断阈值。
+- integration-over-attainment：整合命题对应作者官方节选；分块数量不再写成6±2认知限制。
+- love-vs-belonging-cut：按Chapter 2 “Connection”与Chapter 5 “Love”映射；量表区分仍标为待研究问题。
+- metaphor-as-stance与pyramid-provenance-check：区分作者隐喻、外部图像史考据与Skill自身分析；不再将书名“New Science”直接当作预测效度证据。
+- regression-normalization：以作者官方节选和Maslow原始论述为依据；删除固定“两周”诊断阈值，强调不可用正常回退掩盖持续功能损害。
+- sail-three-check：三帆对应Chapter 4–6，船体对应Chapter 1–3；0–3为自拟观察刻度，不是标准化心理量表。
+
+### 四、关系网络与当前状态
+
+- 当前M238目录登记11张Skill，11个文件均可读取。
+- related_skills共33条有向关联声明；目标全部存在，无自引用；按无向连通性检查为单一连通分量（11/11）。
+- 触发边界按“概念归属／金字塔图像考据／幸福目标重定位／涌现纪律／船体安全／三帆成长／整合评价／健康超越辨别”等责任划分，未发现需立即删除的重复触发。
+- 本轮只完成版本结构与若干关键概念归属、方法边界的首轮纠错，不代表11张卡的全部原著论断、案例和页码已经逐项核验。英文原著完整文本尚未取得逐页核验条件，M238继续保持进行中，不关闭、不进入M239。
