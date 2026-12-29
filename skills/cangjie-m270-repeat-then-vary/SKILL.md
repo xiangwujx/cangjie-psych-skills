@@ -10,7 +10,9 @@ related_skills: [cangjie-m270-optimal-gap-inverted-u, cangjie-m270-seven-element
 
 # 先重复到会，再变着花样才会
 
-## R — 原著依据与阶段定位
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据与阶段定位
 
 本书第五章以三级循环反应及通过主动实验发现新手段为特征。基金会提供的法文原章标题即为“第五阶段：三级循环反应与通过主动实验发现新手段”。[皮亚杰基金会第五章法文PDF](https://www.fondationjeanpiaget.ch/fjp/site/textes/VE/JP36_NdI_chap5.pdf)
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m270-optimal-gap-inverted-u, cangjie-m270-seven-element
 
 ---
 
-## A1 — 原著观察类型（第五阶段主动实验）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著观察类型（第五阶段主动实验）
 
 ### 示例：改变动作条件以发现新结果
 - **原著依据**：第五阶段儿童通过改变动作方式或条件，探索对象与动作之间的新关系。
