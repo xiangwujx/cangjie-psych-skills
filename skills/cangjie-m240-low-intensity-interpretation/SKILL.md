@@ -7,7 +7,7 @@ tags: [interpretation, communication, children, feedback, timing]
 related_skills: [cangjie-m240-repeat-pattern-three-times, cangjie-m240-interpretation-validity-guard, cangjie-m240-harsh-inner-judge-trace]
 ---
 
-# 一句话，轻着说，留退路
+# 非引导式倾听：低强度沟通与解释边界
 
 ## R — 原文 (Reading)
 
