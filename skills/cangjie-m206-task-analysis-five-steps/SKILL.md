@@ -108,7 +108,7 @@ related_skills: [cangjie-m206-content-swap-test, cangjie-m206-mismatch-reformat,
 
 ## 相关 skills
 
-- part-of: `cangjie-m206-content-swap-test`（第 4 步设对照）
+- composes-with: `cangjie-m206-content-swap-test`（五步流程第 4 步调用内容替换检验）
 - composes-with: `cangjie-m206-mismatch-reformat`（第 5 步定应用常落到呈现重排）
 - audited-by: `cangjie-m206-evolutionary-just-so-story-guard`（查故事会与单层归因）
 
