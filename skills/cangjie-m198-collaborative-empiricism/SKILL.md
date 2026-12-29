@@ -108,6 +108,8 @@ related_skills: [cangjie-m198-behavioral-experiment-falsifiable-homework, cangji
 
 ## 相关 skills
 
+- composes-with: `cangjie-m198-distortion-reference-audit`（共同求证姿态用于检查解释是否脱离参照系）
+
 - composes-with: `cangjie-m198-behavioral-experiment-falsifiable-homework`（家课是协作与实验的交接处）
 - part-of: `cangjie-m198-judgment-fact-layering`（分栏表在协作姿态下才成立）
 
