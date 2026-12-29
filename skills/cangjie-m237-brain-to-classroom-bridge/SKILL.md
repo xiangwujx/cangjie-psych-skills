@@ -11,7 +11,9 @@ related_skills: [cangjie-m237-intervention-three-layer-test, cangjie-m237-eviden
 
 # 从脑到课堂的五段桥
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene在第5章“Learning to Read”讨论阅读学习、教学与神经科学的关系；结论部分进一步讨论阅读研究的未来方向（第5章，pp.195–234；Conclusion，p.323 onward）。
 >
@@ -47,7 +49,9 @@ related_skills: [cangjie-m237-intervention-three-layer-test, cangjie-m237-eviden
 
 ---
 
-## A1 — 原著讨论与应用迁移 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著讨论与应用迁移 (Source & Application)
 
 ### 原著讨论：阅读学习与教育
 - **文本位置**：第5章，pp.195–234；结论，p.323 onward。
