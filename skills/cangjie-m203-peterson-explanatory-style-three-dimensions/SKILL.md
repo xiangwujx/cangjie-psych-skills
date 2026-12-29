@@ -67,6 +67,9 @@ related_skills: [cangjie-m203-three-layer-placement, cangjie-m203-effect-size-di
 
 ---
 
+### 跨书方法分工
+- 与跨书M279 `optimistic-explanatory-style-two-dimensions` 的区别：本卡按永久性、普遍性、人格化三维度拆解失败解释，并要求对可控部分保留责任；M279依据《真实的幸福》相关章节，重点处理永久性与普遍性两维，并结合ABCDE检验悲观信念。需要三维度完整归因改写时用本卡；按M279原著两维模型分析时不得擅自补入第三维。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写原句**：逐字记下解释，标出「永远／所有／都怪我」这类词。
