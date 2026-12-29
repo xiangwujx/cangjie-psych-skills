@@ -74,6 +74,7 @@ related_skills: [cangjie-m267-two-column-manifest-latent-note, cangjie-m267-conf
 - 与 `cangjie-m267-two-column-manifest-latent-note` 的区别：那张管记录，本 skill 管工序拆。
 - 与 `cangjie-m267-confidence-grade-before-interpretation` 的区别：那张给分档。
 - 与 `cangjie-m267-word-one-sense-declaration` 的区别：那张管用词释义。
+- 与跨书M266 `four-mechanisms-of-dream-work` 的区别：本卡依据《精神分析引论》把象征作为需标注不确定性的解释环节；M266依据《梦的解析》将具象化（Darstellbarkeit）作为独立梦工作机制。象征与具象化并非同义项，不得互换或合并归因。
 
 ---
 
