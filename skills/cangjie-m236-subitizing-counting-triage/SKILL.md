@@ -1,7 +1,7 @@
 ---
 name: cangjie-m236-subitizing-counting-triage
 description: |
-  当儿童或成人在快速识别小数量与逐个点数之间表现不一致时使用：分别观察1—3个物体的快速识别、4个及以上的逐项计数、注意转移和漏数／重复计数。Dehaene指出，subitizing通常适用于1—3个对象，4个是错误率明显上升的边界；同时失认症患者可保留小数量识别却难以连续计数。适用于教学观察和认知任务分析；不用于单独诊断注意或神经障碍。英文触发：subitizing / counting / simultanagnosia.
+  当儿童或成人在快速识别小数量与逐个点数之间表现不一致时使用：分别观察1—3个物体的快速识别、4个及以上的逐项计数、注意转移和漏数／重复计数。Dehaene指出，subitizing通常适用于1—3个对象，4个是错误率明显上升的边界；同时失认症患者可保留小数量识别却难以连续计数。适用于教学观察和认知任务分析；不用于单独诊断注意或神经障碍。语言信号：「快速识别几个物体」「为什么四个就开始数错」「逐个点数会漏掉吗」；英文触发：subitizing / counting / simultanagnosia.
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
 source_chapter: Chapter 3 “The Adult Number Line,” pp.53–78, especially pp.56–59
 tags: [math, assessment, development, diagnosis, education]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-dyscalculia-
 
 # 感数与计数：两条通路分诊
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene指出，成人对1、2、3个对象的枚举速度较快，超过3个后反应时间明显增加，错误开始累积；这种不逐个计数而快速识别小集合的能力称为subitizing（第3章，pp.56–58）。
 >
@@ -33,7 +35,9 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-dyscalculia-
 
 ---
 
-## A1 — 原著实验与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著实验与应用定位 (Source & Application)
 
 ### 原著实验：subitizing的数量边界
 - **文本位置**：第3章，pp.56–58。
@@ -92,7 +96,7 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-dyscalculia-
 
 形成一份小数量识别与计数观察表：1—3个对象、4个边界、4个以上计数、呈现条件、错误类型和复测结果。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 把4个设为所有人的绝对阈值。
