@@ -10,7 +10,9 @@ related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-living-is-
 
 # 自创生理论争论地图：区分定义、认知、适应性与社会外推
 
-## R — 外部文献依据 (Reading)
+## R — 原文 (Reading)
+
+### 外部文献依据
 
 本卡是蒸馏者建立的外部争论地图，不是1980年《Autopoiesis and Cognition》的某个章节。旧卡中“第VII章7.2具名反方”“6.4”“7.3”“6.5”等编号不属于1980年汇编正式目录，不能继续当作原著章节引用。
 
@@ -44,7 +46,9 @@ related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-living-is-
 - 摘要支持的论点范围有限；没有全文证据时，不写成对原文的逐段裁决。
 - 一项争论可能限制某种应用，却不必然摧毁理论的其他用途。
 
-## A1 — 外部文献比较 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 外部文献比较
 
 ### 案例 1：Boden对“生命即认知”的批评（2000）
 
@@ -179,4 +183,4 @@ related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-living-is-
 - **方法归属**：五类争论地图和五步评估流程为蒸馏者整理。
 - **纠错说明**：删除虚构的“第VII章7.2／6.4／7.3／6.5”；删除Fleischaker“实验上难以判定”的无依据归属；修正Maturana 2002为个人后期立场；删除Mingers“只能作隐喻”的过度概括。
 - **证据边界**：已核对1980年英文全文、Fleischaker与Luisi书目／摘要、Boden公开摘要、Maturana 2002可检索文本及Di Paolo原始论文信息；未将摘要内容写成逐页全文审读。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
