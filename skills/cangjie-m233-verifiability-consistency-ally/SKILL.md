@@ -100,6 +100,10 @@ related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-group-not-sum
 
 ---
 
+### 最终交付
+
+形成一份从众风险诊断：任务清晰度、多数规模与一致性、支持者条件、公开表达风险、屈从类型及证据、干预措施和复查指标；不能确认的心理类型标记为未知。
+
 ## B — 边界与应用风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
