@@ -2,7 +2,7 @@
 name: cangjie-m274-play-attention-development
 description: |
   当孩子的游戏、注意力或学习投入被简单评价为“贪玩、走神、不专心”时使用。语言信号：「他只对自己喜欢的事专注」「游戏能看出什么」「怎么把兴趣带入学习」。适用于儿童观察、学习支持和教育设计；不适用于用游戏行为诊断人格或以兴趣为由取消必要学习要求。英文触发：play and attention as development.
-source_book: 《理解人性》（Menschenkenntnis） 阿尔弗雷德·阿德勒
+source_book: "Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage (Leipzig: S. Hirzel, 1929; Erstauflage 1927); 中文书名：《理解人性》"
 source_chapter: VI. Kapitel. Die Vorbereitung auf das Leben — 1. Spiel; 2. Aufmerksamkeit und Zerstreutheit
 tags: [adlerian, play, attention, learning, development]
 related_skills: [cangjie-m274-social-interest-practice, cangjie-m274-character-as-adaptation, cangjie-m274-observation-to-hypothesis]
@@ -90,6 +90,6 @@ related_skills: [cangjie-m274-social-interest-practice, cangjie-m274-character-a
 - audited-by: cangjie-m274-observation-to-hypothesis
 
 ## 审计信息
-- **三重验证**：V1 ✓（第一编第六章页68–71）／V2 ✓（儿童观察、学习支持和教育设计）／V3 ✓（注意力表现须与兴趣、任务和健康条件分开解释）
+- **三重验证**：V1 ✓（VI. Kapitel. Die Vorbereitung auf das Leben — 1. Spiel; 2. Aufmerksamkeit und Zerstreutheit；德文第三版1929，初版1927）／V2 ✓（儿童观察、学习支持和教育设计）／V3 ✓（注意力表现须与兴趣、任务和健康条件分开解释）
 - **来源文件**：Alfred Adler, Menschenkenntnis, 3., verbesserte Auflage, S. Hirzel, Leipzig, 1929 (Erstauflage 1927); deutscher Volltext zugänglich; einschlägige Kapitel und Passagen geprüft.
 - **蒸馏时间**：2026-12-28
