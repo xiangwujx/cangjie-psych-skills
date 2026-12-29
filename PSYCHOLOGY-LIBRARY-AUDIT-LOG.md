@@ -5042,3 +5042,6 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 
 - **追加回归CI #1185**：Unit tests通过；Strict whole-library validation失败项仍为M241的两处索引slug mismatch（missing: denotative-connotative-split、neutral-factor-labeling-guard；extra: extensional-intensional-split、factor-label-circularity-guard）。完整错误筛查无M242卡片级ERROR。
 - **追加反向触发审查**：M242命题卡与M262专家断言编码卡已明确入口边界，避免一般预测创建场景重复触发两张卡。
+
+
+- **CI #1187／#1188复核**：两次运行Unit tests均通过，Strict whole-library validation均失败；日志筛查均只显示M241的SKILL-INDEX旧slug mismatch，无M242或本轮M262触发边界修改的卡片级ERROR。M242的13个slug在catalog.json与SKILL-INDEX.md均存在；M262 description已回读确认收窄至专家／顾问／公开评论者断言编码。
