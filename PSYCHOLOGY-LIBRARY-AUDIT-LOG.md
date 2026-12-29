@@ -3549,9 +3549,10 @@ M236十一个Skill现统一标注原著英文版：Stanislas Dehaene, *The Numbe
 
 ### 二、原著证据与概念归属纠错
 
-1. **心理熵（psychological entropy）**：旧审计“本书未出现该术语”错误。英文原著Chapter 1 “Safety”明确有“Psychological Entropy”小节。其理论来源应追溯到Hirsh、Mar与Peterson（2012）的Entropy Model of Uncertainty（EMU），Kaufman在书中转介、概述和应用，不应归为概念原创者。
-   - 原始论文：https://doi.org/10.1037/a0026767
-2. **Quiet ego（安静自我）**：原著Chapter 5 “Love”有专节讨论。概念源头为Bauer与Wayment（2008）；四个特征的量表操作化见Wayment、Bauer与Sylaska（2015）：detached awareness、inclusive identity、perspective-taking、growth。Kaufman属于转介与整合应用。
+1. **心理熵（psychological entropy）**：旧审计“本书未出现该术语”错误。Kaufman关于 *Transcend* 的官方访谈页面将“Psychological entropy”列为本书讨论主题；旧解析稿将其定位于Chapter 1 “Safety”，但本轮尚未取得可逐页核对的英文原著全文，因此精确章节、小节标题与页码仍待核。其理论来源应追溯到Hirsh、Mar与Peterson（2012）的Entropy Model of Uncertainty（EMU），Kaufman在书中转介、概述和应用，不应归为概念原创者。
+   - Kaufman官方访谈（2020-04-09）：https://scottbarrykaufman.com/podcast/transcend-with-scott-barry-kaufman/（访谈主题列表含Psychological entropy）
+  - 原始论文：https://doi.org/10.1037/a0026767
+2. **Quiet ego（安静自我）**：现有解析稿将Kaufman书中的讨论定位于Chapter 5 “Love”，但英文原著具体页码与小节标题待直接核验。概念源头为Bauer与Wayment（2008）；四个特征的量表操作化见Wayment、Bauer与Sylaska（2015）：detached awareness、inclusive identity、perspective-taking、growth。Kaufman属于转介与整合应用。
    - APA 2008年原始编著书目：https://www.apa.org/pubs/books/4317153.html
    - 量表研究：https://doi.org/10.1007/s10902-014-9546-z
 3. **Maslow的超越思想**：不能概括成“本书首次公开全部未竟理论”。Maslow关于超越的相关论文已于1969年发表于 *Journal of Transpersonal Psychology*，包括“Various Meanings of Transcendence”和“Theory Z”；1971年收入 *The Farther Reaches of Human Nature*。Kaufman的贡献应表述为普及、重构与整合。
