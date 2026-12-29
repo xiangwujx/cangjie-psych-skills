@@ -1279,3 +1279,20 @@ M203、M204、M206、M207 共修正 5 组有向环，4 个 Skill 文件均已写
 - M197：7/7张关系段已读，未修复。
 - M198：7/7张关系段已读，修复1处关系类型／方向错误。
 - 本节只覆盖M197—M198书内协作关系，不代表全库1096张卡完成协作关系语义审计。
+
+
+## 七十七、协作型关系语义审计：M199《人性能达的境界》（2026-12-29）
+
+已逐张读取M199全部7张卡的typed关系段，检查`audited-by`方向与实际审查职责。发现并修复3处方向错误：
+
+1. `safety-precondition-check`原将`deficiency-growth-aftertaste`列为审查方，但安全预备条件卡实际是余味五步法的适用前提。改为`composes-with`，明确“先核验基本安全与选择余地，再运行余味五步法”。
+2. `safety-precondition-check`原将`jonah-complex-scan`列为审查方，但安全预备条件卡实际先核验资源与处境，约拿情结扫描随后判断是否存在临门退避。改为`composes-with`。
+3. `healthy-sample-inference-audit`原将`metapathology-value-naming`列为审查方，实际方向相反：健康样本审计核验价值清单及命名方法的样本来源与证据资格。改为自定义动词`audits`并写明理由；价值命名卡保留`audited-by: healthy-sample-inference-audit`。
+
+修复文件及提交：
+- `skills/cangjie-m199-safety-precondition-check/SKILL.md`：`355232a2b6f2b9510036487a7288f18878c1ef58`。
+- `skills/cangjie-m199-healthy-sample-inference-audit/SKILL.md`：`cbb1144b1f7dcc97ee2abc2cc390964fdec5a9c3`。
+
+两份文件均已回读验证。M199其他关系分别处理动机结果信号、约拿回避信号、价值命名、健康样本证据资格、社会设计外推与高原体验节奏；未发现需要合并的实质重复。
+
+**结论：M199 7/7张关系段完成语义审查，修复3处审查方向错误；其余关系保留。**
