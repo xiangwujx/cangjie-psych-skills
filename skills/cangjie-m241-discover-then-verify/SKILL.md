@@ -10,7 +10,9 @@ related_skills: [cangjie-m241-shallow-and-wide-coverage, cangjie-m241-correlatio
 
 # 发现用一批，验证换一批
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据
 
 > **研究安排**：艾森克先在第二章报告对700名患者39项人格特质评定的因素分析，得到神经质与内倾—外倾两个主要因素；随后第三至第六章分别报告体格、生理、能力效率、暗示与催眠、审美与表达等领域的测量研究，为这些因素寻找操作定义与经验支持。（Chapter I, §5, pp.19–21）
 >
@@ -46,7 +48,9 @@ related_skills: [cangjie-m241-shallow-and-wide-coverage, cangjie-m241-correlatio
 
 ---
 
-## A1 — 原著中的应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的应用
 
 ### 案例 1：先做因素分析，再组织后续测量（Chapter II, §1, pp.33–37）
 - **问题**：如何从大量人格评定中提出待研究的维度。
