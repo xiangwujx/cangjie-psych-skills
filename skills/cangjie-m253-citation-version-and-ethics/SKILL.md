@@ -75,6 +75,9 @@ related_skills: [cangjie-m253-universal-claim-bet-vs-evidence, cangjie-m253-decl
 
 ---
 
+### 跨书方法分工
+- 与跨书M265 `version-anchor-before-citation` 的区别：M265先确认具体书目身份、版本和页码体系；本卡在引文对象已定位后，进一步检查直引／转引链、核验等级及经典实验伦理。引用一本书时先用M265锁定版章页，再用本卡审查引文链和实验伦理；纯思想转述无需强行套用完整三查。
+
 ## E — 可执行步骤 (Execution)
 
 1. **定引文**：抄下要用的那句。
