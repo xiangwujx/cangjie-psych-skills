@@ -20,7 +20,7 @@ related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-persona
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**做成、压人、退场——三选一。**
+一句口诀：**观察能力建设、支配竞争与回避保护；三种方向可并存。**
 
 | 向 | 一句话 | 处方 |
 |---|---|---|
@@ -29,7 +29,7 @@ related_skills: [cangjie-m273-organ-compensation-direction, cangjie-m273-persona
 | 退缩 | 我不做就没错 | 降风险、小步 |
 
 两条纪律：
-- **判据是合作，不是强度**。
+- **方向是分析假设，不是互斥类型**。
 - **自卑不必消灭**。
 
 ---
