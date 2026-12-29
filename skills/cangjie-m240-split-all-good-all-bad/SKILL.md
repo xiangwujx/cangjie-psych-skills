@@ -59,23 +59,25 @@ related_skills: [cangjie-m240-symbol-channel-check, cangjie-m240-harsh-inner-jud
 
 ### 用户会在什么情境下需要此 skill？
 
-1. 伴侣／朋友关系突然整体翻转。
-2. 团队对某位领导的评价两极分化。
-3. 舆论对同一人物造神后毁神。
-4. 用户对产品从"真香"到"垃圾"。
-5. 自己判断某人时反复改口。
+1. 自己对某个人的评价从高度肯定转为全面否定。
+2. 团队评价因新事件发生明显变化，需要检查事实依据。
+3. 阅读人物评论或舆论材料，区分事实批评与整体标签。
+4. 自己在关系中难以同时承认积极经验与真实伤害。
+5. 需要保持判断复杂性，同时明确安全和信任边界。
 
 ### 语言信号（出现这些就应激活）
 
-- 「他简直完美」「这种人渣」「之前多好，现在彻底完了」「要么全信要么全断」
-- 「你怎么老是翻脸」
-- 英文：splitting
+- “他以前完美，现在一无是处”
+- “这个团队全是好人／全是坏人”
+- “一次失误就说明他整个人不行”
+- “承认他有优点，是不是等于原谅他”
+- 英文：all-or-nothing evaluation / balanced judgment
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m240-harsh-inner-judge-trace` 的区别：那张看内部审判者，本 skill 看外部对象的两极摆动。
-- 与 `cangjie-m240-symbol-channel-check` 的区别：那张查表达通道，本 skill 查判断整合度。
-- 与 `cangjie-m240-terminology-time-slice` 的区别：那张管术语时序，本 skill 是那张的具体应用场景之一。
+- 与 `cangjie-m240-harsh-inner-judge-trace` 的区别：那张检查自我贬损，本卡检查对对象的整体评价。
+- 与 `cangjie-m240-interpretation-validity-guard` 的区别：那张审查解释证据，本卡整理评价中的事实与遗漏。
+- 与 `cangjie-m240-terminology-time-slice` 的区别：那张审查概念归属，本卡是日常评价的事实核对。
 
 ---
 
