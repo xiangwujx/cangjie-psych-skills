@@ -95,6 +95,7 @@ related_skills: [cangjie-m277-dynamic-motivation-measurement, cangjie-m277-clini
 ## 相关 skills
 
 - composes-with: `cangjie-m277-dynamic-motivation-measurement`
+- composes-with: `cangjie-m277-personality-integration-context`（客观测验分数需放回整体人格结构和具体情境中解释）
 - composes-with: `cangjie-m277-clinical-assessment-boundary`
 
 ## 审计信息
