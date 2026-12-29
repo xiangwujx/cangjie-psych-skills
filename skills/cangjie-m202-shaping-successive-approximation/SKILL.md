@@ -110,7 +110,7 @@ related_skills: [cangjie-m202-abc-consequence-audit, cangjie-m202-reinforcer-aud
 
 ## 相关 skills
 
-- part-of: `cangjie-m202-abc-consequence-audit`（五步流程第②步基线是第④步输入）
+- requires: `cangjie-m202-abc-consequence-audit`（塑造方案须以 ABC 行为及后果基线为输入）
 - follows: `cangjie-m202-reinforcer-audit`（第③步识别强化物后才排时程）
 - contrasts-with: `cangjie-m202-extinction-discipline`（建立行为 vs 衰减行为）
 ---
