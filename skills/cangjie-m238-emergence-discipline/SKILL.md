@@ -14,13 +14,13 @@ related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-sta
 
 ## R — 原文 (Reading)
 
-> 超越个体成长，达致自身与世界内部的更高统一与和谐；**健康超越不能被直接追求，而是涌现现象（emergent phenomenon）**，是"整个自我和谐整合、服务于培育良善社会"的结果。（第三章 3.1，作者官网逐字，A 级）
+> 超越个体成长，达致自身与世界内部的更高统一与和谐；**健康超越不能被直接追求，而是涌现现象（emergent phenomenon）**，是"整个自我和谐整合、服务于培育良善社会"的结果。（作者官网“帆船隐喻”节选，逐字摘自 *Transcend*；A 级网页来源）
 >
-> "healthy transcendence cannot be directly sought after; it is an emergent phenomenon"——这是全书最关键的安全阀。（第三章）
+> "healthy transcendence cannot be directly sought after; it is an emergent phenomenon"——这是全书最关键的安全阀。（作者官网“帆船隐喻”节选）
 >
-> 全书最需要读者自己判断的张力：官网明说不可直求，书末却给出练习篇、七原则、19 项成长挑战。"**练习到底是在制造超越，还是在移除障碍、等待涌现？**"（第八章 8.1 张力一）
+> 全书最需要读者自己判断的张力：官网明说不可直求，书末却给出练习篇、七原则、19 项成长挑战。"**练习到底是在制造超越，还是在移除障碍、等待涌现？**"（Chapter 8 “Theory Z”；Appendix I “Seven Principles”与Appendix II “Growth Challenges”；两者张力为蒸馏者分析）
 
-— 第三章；第八章 8.1
+— Chapter 8 “Theory Z”; Appendices I–II; author’s official “The Sailboat Metaphor” excerpt
 
 ---
 
@@ -48,13 +48,13 @@ related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-sta
 
 ## A1 — 书中的应用 (Past Application)
 
-### 案例 1：幸福的副产品（第四章 4.1）
+### 案例 1：幸福的副产品（Chapter 6 “Purpose”）
 - **问题**：幸福能否作为目标。
 - **方法论的使用**：把幸福移到结果栏。
 - **结论**："Happiness is an epiphenomenon. A by-product… an indirect reward for virtue."（B 级）
 - **结果**：目标栏只留可做的条件。
 
-### 案例 2：练习篇的张力（第八章 8.1）
+### 案例 2：练习篇的张力（Chapter 8 “Theory Z”；Appendices I–II）
 - **问题**：既然不可直求，为何还有练习与 19 项挑战。
 - **方法论的使用**：区分"制造"与"移除障碍"。
 - **结论**：练习的正当用法是后者。
@@ -115,14 +115,14 @@ related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-sta
 ### 作者在书中警告的失败模式
 
 - "超越不可直求"与"练习／挑战／仪表盘"的张力：知识库把它做成"第六步·借风"的主动操作，即把涌现现象工具化（第八章 8.1 张力一）。
-- 若超越是涌现的，为什么还要设 19 项挑战？这些挑战是可证伪的干预，还是自我观察的提示？（第八章 8.2 第 5 问）
+- 若超越是涌现的，为什么还要设 19 项挑战？这些挑战是可证伪的干预，还是自我观察的提示？（Appendix II “Growth Challenges”；具体问题由蒸馏者提出）
 - E6：从自我超越到"共同人性／良善社会"是规范性信念，不是从数据推出的结论，当科学结论会犯自然主义跃迁（第五章 E6）。
 
 ### 作者的盲点 / 时代局限
 
 - 作者未明确给"移除障碍"的操作化程序，本 skill 的六条条件清单属分析者延伸。
 - 对组织场景（团队、公司）几乎没有讨论。
-- 不健康超越的鉴别程序缺失（第八章 8.2 第 3 问）。
+- 不健康超越的鉴别程序缺失（Chapter 8 “Theory Z”；“不健康超越”判别问题由蒸馏者提出）。
 
 ### 容易混淆的邻近方法论
 
