@@ -63,6 +63,7 @@ related_skills: [cangjie-m196-six-receptor-tuning-map, cangjie-m196-description-
 - 与 `cangjie-m196-six-receptor-tuning-map` 的区别：本 skill **审计其可用条件与证据**，不做调音描述；是准入检查。
 - 与 `cangjie-m196-description-defense-separation` 的区别：后者查**描述→评价越界**；本 skill 查**测量与结构稳定性**。
 - 与 `cangjie-m196-hive-switch-double-edge` 的区别：后者是解释透镜；本 skill 审计群体选择说的争议状态。
+- 与跨书的 M188 `framework-evidence-audit` 的区别：M188审整部理论的框架和论证结构；本 skill 专审道德基础理论的样本、测量、效应量与跨文化外推。需要时先用M188定位宏观框架，再用本skill核查该理论的具体证据条件。
 
 ---
 
