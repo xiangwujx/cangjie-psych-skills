@@ -2,7 +2,6 @@
 name: cangjie-m236-subitizing-counting-triage
 description: |
   当儿童或成人在快速识别小数量与逐个点数之间表现不一致时使用：分别观察1—3个物体的快速识别、4个及以上的逐项计数、注意转移和漏数／重复计数。Dehaene指出，subitizing通常适用于1—3个对象，4个是错误率明显上升的边界；同时失认症患者可保留小数量识别却难以连续计数。适用于教学观察和认知任务分析；不用于单独诊断注意或神经障碍。英文触发：subitizing / counting / simultanagnosia.
-source_book:
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
 source_chapter: Chapter 3 “The Adult Number Line,” pp.53–78, especially pp.74–75; Chapter 7, pp.161–163 (dissociation evidence)
 tags: [math, assessment, development, diagnosis, education]
