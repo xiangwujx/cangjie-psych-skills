@@ -134,6 +134,7 @@ related_skills: [cangjie-m218-freedom-ledger, cangjie-m218-solitude-capacity, ca
 - composes-with: `cangjie-m218-solitude-capacity`（不回头时要有的承受力）
 - composes-with: `cangjie-m218-freedom-ledger`（回归决策的账目）
 - contrasts-with: `cangjie-m218-rational-authority-check`（找靠山的冲动 vs 已有权威的性质）
+- related-to: `cangjie-m218-escape-mechanism-triage`（两卡均处理不确定压力下的退避与依附倾向，但分别判断回归／成长方向与逃避机制类型）
 
 ## 审计信息
 
