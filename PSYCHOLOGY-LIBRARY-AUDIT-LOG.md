@@ -5375,3 +5375,12 @@ M243的12张Skill已完成当前可取得公开资料范围内的版本、目录
 - GitHub Actions run #1400（run id `52530407496`，head commit `94aeb9a3c8bd1808b82eaf37ec164f29a6df5c27`）失败；全库ERROR由run #1393的204条降至200条，涉及Skill数由66张降至64张。
 - M233 `social-field-reading` 与 `central-trait-recheck` 已不再出现在错误清单；其跨书related_skills违规、正文／frontmatter不一致及A1／B标准标题错误均已清除。
 - 剩余200条ERROR集中在M232—M241其他卡片及M241索引；当前strict仍未通过。此项记录只说明本轮两张M233卡的定向修复效果，不宣称全库验收通过。
+
+## 一百九十五、M233—M235书内关系字段越界引用清理（2026-12-29）
+
+- 在最新strict错误清单中继续发现6条跨书related_skills声明，涉及5张卡：M235 `exit-channel-design` 1条、`peer-dissent-lever` 2条、`behavior-not-belief-guard` 1条；M233 `meeting-dissent-design` 1条、`verifiability-consistency-ally` 1条。目标均指向M232或M233其他书目编号段。
+- 按GEN_SPEC，related_skills只保留本书内部目标。已从上述5张卡frontmatter移除6条跨书目标，保留全部本书内目标；跨书方法互补继续留在审计日志中，不丢弃其语义关系。
+- 修订后5张卡保留的书内目标数分别为3、3、3、3、3；原frontmatter中跨书目标已清理。后续CI用于确认正文／frontmatter集合和全库strict错误是否同步减少。
+- GitHub Actions run #1413（run id `52530866809`，head commit `5ff8795e6b5ece01b0d4343bb4093d542e5724db`）当前in_progress，待完成后复核。
+
+**本轮结论：** 新发现的6条跨书字段越界声明已清理；不以删除跨书方法关系为代价，只将其移回审计日志表达。
