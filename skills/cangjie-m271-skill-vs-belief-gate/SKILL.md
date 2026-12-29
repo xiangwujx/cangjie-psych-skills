@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-five-channel-
 
 # 先分清：是不会，还是不敢
 
-## R — 原著理论依据与后设判断门
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据与后设判断门
 
 原著 **Chapter 2: The Nature and Structure of Self-Efficacy** 讨论效能判断与行动之间可能出现的不一致；**Chapter 3: Sources of Self-Efficacy** 讨论亲身掌握经验；**Chapter 4: Mediating Processes** 讨论效能信念影响行动的过程。
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-five-channel-
 
 ---
 
-## A1 — 诊断示例（非原著案例，正文待核）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 诊断示例（非原著案例，正文待核）
 
 ### 示例：教师不敢组织全班讨论
 - **问题**：不执行某项教学行为，原因尚不明确。
