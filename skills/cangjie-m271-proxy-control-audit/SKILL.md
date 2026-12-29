@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-s
 
 # 代理能动性：借助他人，同时保留必要参与
 
-## R — 原著概念与术语校正（转述；正文页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著概念与术语校正（转述；正文页码待核）
 
 本卡所指的核心概念应优先使用Bandura社会认知理论中的**代理能动性（proxy agency）**，而不是笼统称为“代理控制”。代理能动性指个体通过有能力、有资源或有权力的他人来影响所需结果；它与个人直接行动和集体能动性共同构成能动性的不同形式。相关理论背景位于原著 **Chapter 1: Theoretical Perspectives**，并与Chapter 2关于自我效能结构的讨论相连。
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-s
 
 ---
 
-## A1 — 代理能动性应用示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 代理能动性应用示例（非原著案例）
 
 ### 示例：慢病患者与医疗团队共同管理治疗
 - **问题**：部分治疗决策需要专业人员的知识与权限。
