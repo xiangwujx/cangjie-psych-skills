@@ -8,7 +8,7 @@ tags: [cognition, development, design, assessment, method]
 related_skills: [cangjie-m270-violation-of-expectation-check, cangjie-m270-capability-vs-performance, cangjie-m270-stage-is-structure-not-calendar]
 ---
 
-# "东西还在"和"绕一步拿"，是同一件事
+# "东西还在"与"绕一步拿"，需要分开判断
 
 ## R — 原著依据与解释边界
 
