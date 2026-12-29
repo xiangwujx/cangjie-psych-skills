@@ -111,6 +111,8 @@ F1 转向框架只有两句：研究健康而非病态；规范生物学——�
 
 - composes-with: `cangjie-m200-jonah-complex-selfcheck`（F3 两半）
 - contrasts-with: `cangjie-m200-peak-experience-conditions`（对照镜 vs 条件设计）
+- composes-with: `cangjie-m200-d-b-motivation-split`（健康样本分析需区分匮乏动机与成长动机）
+- composes-with: `cangjie-m200-pyramid-four-critiques`（以健康样本检验需要层级模型的边界）
 
 ## 审计信息
 
