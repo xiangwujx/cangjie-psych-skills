@@ -74,6 +74,7 @@ related_skills: [cangjie-m283-razor-edge, cangjie-m283-communication-no-transmis
 - cangjie-m283-communication-no-transmission：沟通卡细化沟通机制；本卡只纠正“语言无用”的误读。
 - cangjie-m283-natural-drift：自然漂变卡细化演化论证；本卡只恢复其基本限定。
 - cangjie-m283-love-normative-gap：规范缺口卡保留对原著伦理论证的真实批评。
+- 与跨书M284 `three-misreadings-1980` 的区别：本卡只纠正《知识之树》1984年合著文本中的相对主义、沟通与自然漂变误读；若批评对象是1980年《自创生与认知》汇编中的不同文本单元和作者归属，使用M284卡并逐篇区分来源。
 
 ## E — 可执行步骤 (Execution)
 
