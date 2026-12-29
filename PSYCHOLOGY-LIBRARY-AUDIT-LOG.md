@@ -4252,3 +4252,14 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - 官方课程PDF：https://library.scottbarrykaufman.com/uploads/2020/12/Transcend-Course-Growth-Challenges.pdf
 - 出版社书目页：https://www.sheldonpress.co.uk/titles/scott-barry-kaufman/transcend/9781399805582/
 - Google Books书目页：https://books.google.com/books?id=JimrDwAAQBAJ
+
+## M238作者官方课程大纲补充核对（2026-12-29）
+
+- 作者官网公开的《Work, Well-being, and Self-Actualization》课程大纲，在Week 11“Cultivating Peak Experiences at Work”列出Kaufman《Transcend》Chapters 7 & 8，并同时列出Kaufman（2011）“Who Enters Flow?”、Yaden et al.（2017）“The Varieties of Self-Transcendent Experience”等阅读材料。
+- 这份课程大纲可证明作者在教学设计中把高峰体验、心流和自我超越体验研究并置讨论；但它是课程阅读清单，不是《Transcend》的参考文献页，不能据此声称Yaden et al.（2017）或其他材料已被逐项核实为第七章书内引文。
+- 该资料为作者官网托管的公开课程大纲，属于作者本人课程材料；仅作章节主题和教学脉络的旁证。
+- Penguin Random House原版书目页确认2020-04-07出版、432页，并显示“Look Inside”入口；本轮点击该入口未能取得可读取的正文预览。因此不改变“未取得合法公开逐页核验文本”的结论。
+
+来源：
+- Kaufman, S. B. (2019), Work, Well-being, and Self-Actualization course syllabus: https://scottbarrykaufman.com/wp-content/uploads/2019/09/Work-Well-being-and-Self-Actualization.8.1.19.pdf
+- Penguin Random House official book page: https://www.penguinrandomhouse.com/books/552566/transcend-by-scott-barry-kaufman-phd/9781524704988/
