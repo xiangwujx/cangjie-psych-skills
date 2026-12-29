@@ -10,7 +10,7 @@ tags: [updating, bayes, tracking, bias, judgment]
 related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-decomposition, cangjie-m242-score-treadmill-guard]
 ---
 
-# 一点一点挪，别一脚踩空
+# 渐进更新：按证据强度修正信念
 
 ## R — 原文 (Reading)
 
@@ -55,7 +55,7 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 
 - 「这下彻底变了」「看到新闻就改」「一天三变」「等大消息再说」
 - 「听说……所以肯定……」
-- 英文：dragonfly updating
+- 英文：incremental belief updating / thoughtful updater
 
 ### 与相邻 skill 的区分
 
@@ -103,6 +103,6 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 - composes-with: `cangjie-m242-score-treadmill-guard`（评分副作用）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 3.2 节论点四原文与限制；第 4.1 节模型三"以似然比定方向与幅度""保留可回退空间""证据来自噪声源"；第 3.3 节表 2 蜻蜓式更新与摇摆之别；第 7.2 节信息环境变化）／V2 ✓（可外推至议题跟踪、舆情、经营预期、团队判断一致性）／V3 ✓（「有基准能退回才叫更新」，与"见风就转"的信息反应相反）
-- **来源文件**：泰特洛克、加德纳《超预测》.md（解析稿；步长为按解析稿机制给出的经验区间，非原书数值，标【待核实】）
-- **蒸馏时间**：2026-12-23
+- **原著核验**：Chapter 7讨论持续跟踪与更新；Chapter 8讨论“thoughtful updaters”、贝叶斯更新和Perpetual Beta；Appendix Commandment 4强调更新幅度需有判断。
+- **实质纠偏**：旧版把“dragonfly-eyed”（多视角综合）误写为“蜻蜓式微调更新”，并添加原著没有的固定步长区间；现已拆分概念，删除固定步长。
+- **证据边界**：微调不是绝对规则；关键假设被推翻时可以大幅重估。
