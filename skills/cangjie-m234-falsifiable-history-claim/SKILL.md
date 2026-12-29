@@ -10,7 +10,9 @@ related_skills: [cangjie-m234-mythical-revolution-test, cangjie-m234-attribution
 
 # 把结论写成能被推翻的样子
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Leahey在第1章介绍Popper的可证伪性标准，讨论它如何区分科学理论与无法接受经验检验的理论主张（第1章，“The Nature of Scientific Change”，p.16 ff.）。
 >
@@ -43,7 +45,9 @@ related_skills: [cangjie-m234-mythical-revolution-test, cangjie-m234-attribution
 
 ---
 
-## A1 — 原著依据与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著依据与应用定位 (Source & Application)
 
 ### 原著论述：Popper与可证伪性
 - **文本位置**：第1章，“The Nature of Scientific Change”，p.16 ff.。
@@ -100,7 +104,9 @@ related_skills: [cangjie-m234-mythical-revolution-test, cangjie-m234-attribution
 
 形成一份历史主张审查单：限定后的主张、对象与时段、支持证据、可能反证、检索位置、改判条件及尚未解决的不确定性。
 
-## B — 边界与失效风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与失效风险
 
 ### 不要在以下情况使用此 skill
 - 对纯描述性记录强加因果解释。
