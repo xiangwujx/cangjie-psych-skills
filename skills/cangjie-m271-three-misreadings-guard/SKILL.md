@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-efficacy-not-confidence, cangjie-m271-term-clarity
 
 # 三种最常见的误读，先拆掉再说
 
-## R — 蒸馏者整理的常见误读检查
+## R — 原文 (Reading)
+
+**本节来源说明：** 蒸馏者整理的常见误读检查
 
 本卡把三种常见误读归纳为检查项：把自我效能等同于自尊或泛化自信；把提高效能简化为口头表扬；把“相信自己能做”误解为无需技能、资源和机会也能做到。这三项是蒸馏者对相关理论与应用误区的归纳，不应当作Bandura原著正式命名的“三种误读分类”。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m271-efficacy-not-confidence, cangjie-m271-term-clarity
 
 ---
 
-## A1 — 误读检查示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 误读检查示例（非原著案例）
 
 ### 示例：培训项目把鼓励当作全部干预
 - **误读一**：把任务级效能判断说成一般自信。
