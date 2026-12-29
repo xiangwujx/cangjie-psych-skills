@@ -1,7 +1,7 @@
 ---
 name: cangjie-m283-three-misreadings
 description: |
-  当有人把Maturana与Varela的生成性认识论简化为相对主义、语言无用或否认自然选择时，使用本卡检查是否遗漏了关键限定。语言信号：「这不就是相对主义」「按你说法语言没用」「自然漂变就是否认选择吗」。适用于读书会、学术辩论、论文写作和二手转述审查；不把合理批评一概归为误读。英文触发：common misreadings; enactivism; autopoiesis.
+  阅读《知识之树》时，若有人把“带来世界”推成相对主义、把沟通协调推成语言无用，或把自然漂变推成否认演化，使用本卡恢复该书论证中的关键限定。语言信号：「这不就是相对主义」「按你说法语言没用」「自然漂变就是否认选择吗」。适用于读书会、学术辩论、论文写作和二手转述审查；不把合理批评一概归为误读。英文触发：common misreadings; enactivism; autopoiesis.
 source_book: Distiller's cross-chapter synthesis based on Maturana & Varela, *El árbol del conocimiento* (1984); Spanish text checked against Lumen / Editorial Universitaria 2003 edition, ©1984.
 source_chapter: Cross-chapter synthesis: Spanish Chapters I, V, VI, VIII, IX and X; the three-misreading list is not an author-authored list.
 tags: [maturana, critical-reading, common-misreadings, epistemology, debate]
@@ -53,11 +53,10 @@ related_skills: [cangjie-m283-razor-edge, cangjie-m283-communication-no-transmis
 
 ## A2 — 触发场景 (Future Trigger) ★
 
-1. 读书会或辩论中出现“相对主义”“唯心论”等标签。
-2. 二手文章把“沟通非传递”简化为语言无效。
-3. 将自然漂变误解为否认演化或所有选择机制。
-4. 写作时需要区分原著主张与批评者的弱化版本。
-5. 审查“爱／接纳”是否被误解为浪漫情绪或无条件顺从。
+1. 正在讨论《知识之树》中“带来世界”的命题，遭到相对主义或唯心论批评。
+2. 二手文章把该书的沟通协调观点简化为语言无效。
+3. 将该书的自然漂变误解为否认演化或所有选择机制。
+4. 写作时需要核对对《知识之树》论证的转述是否遗漏关键限定。
 
 语言信号：
 - 「这不就是相对主义」
