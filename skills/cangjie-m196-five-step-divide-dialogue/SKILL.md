@@ -111,7 +111,7 @@ related_skills: [cangjie-m196-moral-blindspot-four-questions, cangjie-m196-intui
 ## 相关 skills
 
 - composes-with: `cangjie-m196-moral-blindspot-four-questions`（第 4 步所用工具）
-- part-of: `cangjie-m196-intuition-first-reasoning-audit`（第 3 步「拆推理链」）
+- composes-with: `cangjie-m196-intuition-first-reasoning-audit`（第 3 步调用其「拆推理链」判断器；该判断器是独立子工具，不构成五步流程的上位依赖）
 - composes-with: `cangjie-m196-six-receptor-tuning-map`（第 2 步「定位直觉」清单）
 - audited-by: `cangjie-m196-description-defense-separation`（审计结论越界）
 
