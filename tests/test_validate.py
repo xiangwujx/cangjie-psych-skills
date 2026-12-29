@@ -50,6 +50,7 @@ source_chapter: Chapter One
 
     def test_revision_date_is_not_misreported_as_distillation_date(self):
         self.assertFalse(validate.has_distillation_date("- **修订时间**：2026-12-29"))
+        self.assertTrue(validate.has_revision_date("- **修订时间**：2026-12-29"))
 
     def test_dependency_cycles_are_detected(self):
         nodes = {"a", "b", "c"}
