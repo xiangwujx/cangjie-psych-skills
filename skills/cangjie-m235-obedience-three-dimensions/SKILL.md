@@ -77,8 +77,8 @@ related_skills: [cangjie-m235-distance-restore, cangjie-m235-peer-dissent-lever,
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m235-distance-restore` 的区别：那张专攻第一维，本 skill 给全景打分。
-- 与 `cangjie-m235-peer-dissent-lever` 的区别：那张专攻第三维。
+- 与 `cangjie-m235-distance-restore` 的区别：那张专攻受害者距离，本 skill 整合距离、权威与同伴三个观察领域。
+- 与 `cangjie-m235-peer-dissent-lever` 的区别：那张专攻同伴反抗的具体实验与应用。
 - 与 `cangjie-m235-agentic-state-audit` 的区别：那张查责任转移，本 skill 查结构风险。
 
 ---
