@@ -5463,3 +5463,14 @@ M243的12张Skill已完成当前可取得公开资料范围内的版本、目录
 另：第二册《遊戲與閱讀》官方书目页的作者序明确说明游戏是学习伙伴，并列举感官、身体控制、想象创造、问题解决、分享合作等发展机会；未在该公开序言或目录中找到“六颗报废电池”故事。该未核实故事已从卡片应用案例中移除，改用可回读的作者序内容。
 
 **审计更正原则：**作者公开文章可以准确证明“作者说过什么”，不能自动证明作者引用的研究本身真实、设计可靠或结论可推广；两层证据必须分开。
+
+## 一百九十七、M234十张卡标准标题与description触发信号修复（2026-12-29）
+
+- run #1435错误清单中，M234十张卡存在R、A1、B标题变体；其中historiography-four-questions与long-past-short-history另缺明确的中文语言信号字段。
+- 已对M234十张卡统一标题：R恢复“## R — 原文 (Reading)”并保留“原文依据”作为下级标题；A1恢复“## A1 — 书中的应用 (Past Application)”并保留各卡原有来源／应用细分标题；B恢复“## B — 边界 (Boundary) ★”并保留“边界与失效风险”作为下级标题。正文与证据内容未删改。
+- 两张description补入具体中文触发信号：historiography-four-questions、long-past-short-history；英文触发词和既有适用边界保留。
+- 涉及十张卡：context-dossier、civilization-frame-outline、attribution-matrix、historiography-four-questions、anachronism-check、long-past-short-history、mythical-revolution-test、falsifiable-history-claim、concept-drift-trace、teleology-backdraft-guard。均已写回GitHub。
+- 最新run #1453（run id `52532022694`，head `e6fc0d30f952f88360a059b1213c92e49e7cef6a`）ERROR由179降至147，涉及Skill由56张降至46张；M234错误清单清零。
+- 剩余147条ERROR集中于M235、M236、M237、M240、M241、M244及M241索引；全库strict仍未通过。
+
+**本轮结论：** M234书目段十张卡的标题结构与两张description触发信号问题已清除；CI错误数下降32条。
