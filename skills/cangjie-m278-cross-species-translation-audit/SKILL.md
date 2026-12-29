@@ -70,6 +70,9 @@ related_skills: [cangjie-m278-death-helplessness-speculation-boundary, cangjie-m
 
 ---
 
+### 跨书方法分工
+- 与跨书M254 `cross-species-extrapolation-check` 的区别：本卡针对习得性无助模型，要求从动物实验操作、可检验的人类机制假设到人类研究证据逐层桥接；M254是通用审查工具，检查物种、样本与方法差异。涉及本书动物模型向人类心理或临床结论迁移时用本卡；一般跨物种类比或研究外推时用M254。不能用通用清单代替对具体实验操作和人类证据的核验。
+
 ## E — 可执行步骤 (Execution)
 
 1. **准确描述动物实验的操作与结果。**
