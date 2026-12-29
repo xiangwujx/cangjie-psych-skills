@@ -5,7 +5,7 @@ description: |
 source_book: 《思考，快与慢》 丹尼尔·卡尼曼
 source_chapter: 第四节·表4-1 读一章（或验一条偏差）的五步流程；第五节·表5-1 章与论点对勘表；第六节·六、定理（五界）
 tags: [replication-crisis, evidence-appraisal, debiasing, critical-thinking, methodology]
-related_skills: [cangjie-m190-intuition-credibility-test, cangjie-m190-outside-view-preflight, cangjie-m190-substitution-question-card, cangjie-m190-two-selves-ledger]
+related_skills: [cangjie-m190-intuition-credibility-test, cangjie-m190-outside-view-preflight, cangjie-m190-substitution-question-card, cangjie-m190-two-selves-ledger, cangjie-m190-heuristic-bias-scan]
 ---
 
 # 证据审计五步：把「研究表明」拆回题面、样本、外推与置信
