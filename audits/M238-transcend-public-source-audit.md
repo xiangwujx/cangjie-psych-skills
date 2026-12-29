@@ -1,0 +1,41 @@
+# M238《Transcend》公开网络原著证据阶段审计
+
+日期：2026-12-29  
+对象：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization* (TarcherPerigee, 2020; ISBN 978-1-5247-0498-8)  
+范围：仅使用公开网络可读取资料；未取得完整、可逐页核验的英文原版。本文是阶段性证据审计，不构成M238关闭结论。M239继续冻结。
+
+## 一、书目与目录基准
+
+作者官网确认本书为2020年TarcherPerigee出版，并公开“The Sailboat Metaphor”原文节选。Everand公开页面可读取目录片段，列出Introduction、Chapters 1–8、Appendices I–II；章节为Safety、Connection、Self-Esteem、Exploration、Love、Purpose、Peak Experiences、Theory Z。正式结构不得使用旧稿内部10.x/11.x/12.x编号冒充原著章节。
+
+## 二、本轮新增的公开证据
+
+1. Kaufman作者官网，“The Sailboat Metaphor”：https://scottbarrykaufman.com/sailboat-metaphor/ 。作者明确区分船体安全需要（safety、connection、self-esteem）与帆的成长需要（exploration、love、purpose）；指出love与connection不同；成长是方向而非终点；健康超越不能直接追求，而是整体整合并服务于良善社会的涌现现象；并引述Maslow关于成长并非突然跃迁、常呈“两步前进、一步后退”的表述。
+2. Kaufman作者官网配套PDF，“Transcend! Course Growth Challenges”：https://library.scottbarrykaufman.com/uploads/2020/12/Transcend-Course-Growth-Challenges.pdf 。封面署名Scott Barry Kaufman与Jordyn Feingold；说明练习用于配合课程、提供实践与社群参与机会，并明确成长与整合是终身过程。目录列出Positive Introductions、Spot Your Lopsided Development、Face Your Fears、Foster a High-Quality Connection、Practice Healthy Assertiveness、Challenge Cognitive Distortions、Ditch Perfect、Post-Traumatic Growth、Social Curiosity、Being Love、VIA Strengths、Ikigai、Peak Experience等练习。该材料是配套课程资料，不等于书籍正文。
+3. Everand公开书籍页面：https://www.everand.com/book/767484605/Transcend-The-New-Science-of-Self-Actualization 。可读取部分目录与正文段落。Introduction部分明确反对把需要理解为逐级完成、完成后永不回退的锁步结构；指出基本需要通常部分满足、部分未满足，行为可由多种需要同时决定；回退到较低需要并非必然病理，也可能对整体机能必要。公开可见部分不是完整全文。
+4. Bridgman, Cummings & Ballard (2019), “Who Built Maslow’s Pyramid?”, *Academy of Management Learning & Education*, 18(1), 81–98, DOI:10.5465/amle.2017.0351：https://journals.aom.org/doi/full/10.5465/amle.2017.0351 。研究者检索Maslow档案与著作，指出Maslow本人未制作需要层次金字塔；图像史应与Maslow原始理论区分。
+5. Wayment, Bauer & Sylaska (2015), “The Quiet Ego Scale: Measuring the Compassionate Self-Identity”：https://link.springer.com/article/10.1007/s10902-014-9546-z 。公开摘要说明Quiet Ego Scale包含detached awareness、inclusive identity、perspective taking、growth四个一阶维度。APA 2008年文集页面列出Bauer与Wayment合著“The Psychology of the Quiet Ego”：https://www.apa.org/pubs/books/4317153.html 。因此Kaufman对quiet ego应归为转介／整合应用，不可写作概念原创。
+
+## 三、11张卡逐项证据状态
+
+| Skill | 本轮公开证据与核查判断 | 状态 |
+|---|---|---|
+| cangjie-m238-byproduct-relocation | 对应Chapter 6 Purpose。幸福作为副产品的引语归于Maslow，由Kaufman转述；当前可公开读取的作者官网帆船节选不包含该引语，公开书摘/二手资料只能辅助。把幸福从目标栏移至结果栏、行为替代与观察期属于蒸馏者应用设计，不是原著步骤。 | 部分核验；不得声称该句已由完整原著逐页核对 |
+| cangjie-m238-concept-attribution-audit | Quiet ego的早期概念来源及量表维度可由APA 2008与Wayment et al. 2015支持；Maslow的超越理论有早于Kaufman的发表史；psychological entropy需以Hirsh, Mar & Peterson (2012)为理论来源。书中精确章节/页码仍待原版可见页确认。 | 外部归属证据已核；书内精确锚点部分待核 |
+| cangjie-m238-emergence-discipline | 作者官网直接支持healthy transcendence不能直接追求、而是整体整合与服务良善社会所涌现；作者配套Growth Challenges PDF证明有实践练习，但不能把练习说成制造超越。 | 核心命题已由作者公开原文支持；练习—涌现张力属分析者问题 |
+| cangjie-m238-healthy-vs-unhealthy-transcendence | 健康超越的正面定义有作者官网直接支持；不健康／伪超越的具体分类和临床鉴别程序，公开作者节选未提供完整诊断标准。应保留“非临床判据”边界，不将示例升级为作者正式量表。 | 正面定义已核；负面分类仅部分核验 |
+| cangjie-m238-hull-leak-inspection | 作者官网明确列出安全、联结、自尊为船体三项，并解释严重安全/生理受挫会使能量转向恢复稳态。不得将其扩张为“所有船体板必须完全修好才能成长”的硬阈值。 | 核心框架已核；阈值规则须保留为非原著应用 |
+| cangjie-m238-integration-over-attainment | 作者官网直接支持评价重点是整体和谐整合，而非到达哪一层；Everand Introduction片段支持需要部分满足、同时起作用、整合层级和可回退。 | 核心论点已核 |
+| cangjie-m238-love-vs-belonging-cut | 作者官网明确指出成长需要中的love不同于安全需要中的connection；人可以爱缺乏强联结的人，甚至未曾谋面者。量表层面的区分效度仍未由本轮材料证明。 | 概念区分已核；测量效度未核 |
+| cangjie-m238-metaphor-as-stance | 作者官网明确以海洋/帆船替代闯关式金字塔图像，强调方向、开放、整合与不确定性。将“理论图像是教学装置”作为方法论结论属于Skill分析者提炼。 | 原著隐喻已核；元方法论解释属分析者 |
+| cangjie-m238-pyramid-provenance-check | Bridgman et al. 2019学术论文支持Maslow本人没有制作金字塔图示，并追溯图像形成史。应使用“研究者追溯到的早期出版版本”等审慎措辞，不宣称无争议的全球首创者。 | 外部学术证据已核 |
+| cangjie-m238-regression-normalization | 作者官网直接引述成长常呈两步前进、一步后退；Everand可读片段进一步说明需要相互依存、回退不必然病理且可能为整体机能所需。Skill中的“必要回退/危险回退”分类、时间线工具和求助阈值属于分析者的安全化应用，不是Kaufman临床分类。 | 理论依据已核；操作分类为Skill自建 |
+| cangjie-m238-sail-three-check | 作者官网直接列出探索、爱、目标三种成长需要，并给出探索与爱的解释；“三面分别记录、选优先项、每周一个动作”是Skill操作化，不是原著标准量表或规定程序。 | 核心框架已核；操作流程为Skill自建 |
+
+## 四、当前质量判断与下一步
+
+- M238当前11/11张文件、33条关系声明已由库内结构审计记录确认；结构/关系通过不等于原著证据通过。
+- 本轮公开资料足以支持帆船模型的核心架构、爱与联结的区分、整合优先于层级达标、健康超越的涌现定义、成长中的回退，以及金字塔图像的来源纠偏。
+- 尚不足以完成所有卡片的逐项原著案例、具体论断、章节页码与引文核验。尤其是幸福副产品引语、伪超越分类、quiet ego与psychological entropy在本书中的精确位置，仍须保持“部分核验/待核”。
+- 不得将非官方扫描站、二手书评、摘要、配套课程PDF当作完整英文原著。
+- 下一轮继续寻找作者本人公开访谈、出版商试读、图书馆公开片段和原始论文；按卡片补齐可核证据。M238保持进行中，M239不得启动。
