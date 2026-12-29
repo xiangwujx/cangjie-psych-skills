@@ -75,6 +75,7 @@ related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-minor
 - 与 `cangjie-m233-verifiability-consistency-ally` 的区别：那张给判据与预测，本 skill 给流程模板。
 - 与 `cangjie-m233-minority-influence-route` 的区别：那张讲少数如何改变多数，本 skill 讲如何让少数活下来。
 - 与 `cangjie-m233-group-not-sum` 的区别：那张讲结构度量，本 skill 讲结构设计。
+- 与M232「群体放大」的区别：M232诊断群体极化与群体思维风险；本 skill 聚焦会议中如何安全收集、呈现和记录异议。若核心问题是讨论后立场极化，应先调用M232，不要把所有集体失误都处理成匿名投票问题。
 
 ---
 
