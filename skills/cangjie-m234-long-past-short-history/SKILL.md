@@ -5,7 +5,7 @@ description: |
 source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
 source_chapter: Preface to 7th edition, p.XIV; Introductory Essay, pp.1–6; Chapter 1, pp.20–27; Chapters 2–8, pp.31–234
 tags: [discipline, history, maturity, model, judgment]
-related_skills: [cangjie-m234-concept-drift-trace, cangjie-m234-teleology-backdraft-guard, cangjie-m234-historiography-four-questions]
+related_skills: [cangjie-m234-concept-drift-trace, cangjie-m234-teleology-backdraft-guard, cangjie-m234-historiography-four-questions, cangjie-m234-civilization-frame-outline]
 ---
 
 # 漫长的过去，短暂的历史
@@ -124,6 +124,7 @@ related_skills: [cangjie-m234-concept-drift-trace, cangjie-m234-teleology-backdr
 - composes-with: `cangjie-m234-concept-drift-trace`（防同名不同实）
 - composes-with: `cangjie-m234-teleology-backdraft-guard`（防目的论）
 - composes-with: `cangjie-m234-historiography-four-questions`（审史书四轴）
+- composes-with: `cangjie-m234-civilization-frame-outline`（组织长时段背景）
 
 ## 审计信息
 
