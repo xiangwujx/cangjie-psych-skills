@@ -3261,3 +3261,29 @@ M234《心理学史》10张Skill完成当前范围内的版本、来源归属、
 证据限制：Perry等（2019 online／2020 issue）对Murata未发表数据的再分析已逐项核对；问卷仍是事后测量，存在回忆、回应偏差与信念构念测量限制。三领域观察框架、个人自查流程、退出通道设计、单因素应用流程均为蒸馏者方法化加工，不能归为Milgram原著提出的正式量表或流程。
 
 主要原著：Milgram, S. (1974). *Obedience to Authority: An Experimental View*. Harper & Row (U.S. first edition)；Tavistock Publications (U.K. first edition)。主要核验章节：第1、2、4、9、11、12、14章。外部再分析：Perry, Brannigan, Wanner & Stam（2019 online／2020 issue）, “Credibility and Incredulity in Milgram’s Obedience Experiments: A Reanalysis of an Unpublished Test”, *Social Psychology Quarterly*, 83(1), 88–106, DOI 10.1177/0190272519861952。
+
+
+### M235《服从权威》原著证据与方法纠偏第一轮（2026-12-29）
+
+#### 版本与原文范围
+- **原著**：Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974（英国初版，ISBN 0-422-74580-4）；Harper & Row美国版同年出版。
+- **原文范围**：本轮已读取1974年英文Tavistock版全文；章节页码按该版原书定位。
+- catalog已将M235书目版本标注为1974年英文原著。
+
+#### 本轮实质修订
+1. **agentic-state-audit**：纠正“三根支柱”过度简化，区分背景先行条件、四项即时先行条件、代理状态和binding factors；删除“任一条件缺失即责任自动回归”的二元判定。
+2. **behavior-not-belief-guard**：按第14章Table 7核对信念数据，区分全体比例与服从／违抗分组比例；补入Orne & Holland（1968）、Perry（2013）、Perry et al.（2020）及Doris, Niemi & Machery（2024）的不同分析，避免“所有人相信”或“多数人识破”的单一叙事。
+3. **distance-restore**：恢复四个原始实验条件及65%、62.5%、40%、30%的完全服从率；特别指出远程与声音反馈差异很小，不能把“听到声音”说成决定性变量。
+4. **exit-channel-design**：改为Milgram第12章五阶段不服从过程：内在怀疑、怀疑外显、异议、威胁拒绝、不服从；退出通道四项为应用设计，不是原著实验条件。
+5. **just-following-orders-check**：删除未经验证的五问评分法，改为权威条件、责任体验、binding factors和不服从路径的证据化自查。
+6. **obedience-three-dimensions**：将距离、权威、同伴改为蒸馏者的三个观察领域，不再作为Milgram正式量表或可加总风险分数。
+7. **one-factor-variant-design**：说明Milgram实验系列有系统变式，但并非每个条件都严格只改变一个变量；单因素比较属于应用方法。
+8. **peer-dissent-lever**：纠正为Experiment 17“两名同伴反抗”；36/40被试违抗，完全服从率10%，基线完全服从率65%；补入Milgram对同伴反抗机制的七项解释。
+9. **slippery-slope-breakpoint**：以第11章“行动的连续性”和binding factors为核心；30级、每级15伏是实验装置程序，不是现实滑坡的通用步骤数。
+10. **structure-explain-not-excuse**：明确主观责任转移不等于客观免责；解释机制与法律／伦理归责分开。
+
+#### 关系与当前状态
+- M235共10张Skill，内部关系31条；从agentic-state节点沿有向关系可到达全部10个节点；关联目标均存在于catalog。
+- 十张卡均已补充可复核的最终交付要求。
+- 本轮完成原著来源和核心方法的第一轮修订；仍需进行十张卡完整回读、执行步骤一致性、触发重叠和跨书边界检查，尚不能宣布M235验收通过。
+
