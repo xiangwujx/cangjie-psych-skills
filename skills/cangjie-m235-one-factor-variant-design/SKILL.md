@@ -2,8 +2,8 @@
 name: cangjie-m235-one-factor-variant-design
 description: |
   当你想弄清一个问题"到底哪个因素在起作用"，但手上只有一堆说法和直觉时使用：做单因素变体设计——先固定一套基线流程，其余条件严格保持一致，每次只改**一个**变量，跑出可比较的结果表；配三个方法要件：脚本化（指令措辞统一，避免执行者个人风格干扰）、行为指标（判"做了什么"，不判"怎么想"）、事后访谈（行为之后追问，不诱导）。语言信号：「到底是不是这个原因」「感觉是流程的问题」「说不清哪个环节出了问题」。适用于小范围试点与对照测试、流程改造验证、A/B 比较、培训与话术评估、把模糊判断变成可比较的证据；不适用于无法隔离变量的复杂系统、伦理上不可操纵的变量（须改用观察或准实验）、样本过小的探索阶段。英文触发：one-factor-at-a-time / variant design。
-source_book: 《服从权威》 斯坦利·米尔格拉姆
-source_chapter: 第 2 节方法革新；第 4 节六种方法
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_chapter: Chapter 2 “Method of Inquiry,” pp.13–26; experimental variations in Chapters 4–9, pp.32–122
 tags: [method, experiment, comparison, design, evidence]
 related_skills: [cangjie-m235-behavior-not-belief-guard, cangjie-m235-obedience-three-dimensions, cangjie-m235-distance-restore]
 ---
