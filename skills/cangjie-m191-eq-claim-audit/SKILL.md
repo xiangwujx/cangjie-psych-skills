@@ -113,7 +113,7 @@ related_skills: [cangjie-m191-emotion-naming-checkin, cangjie-m191-dual-channel-
 
 ## 相关 skills
 
-- audited-by: `cangjie-m191-explanatory-style-rewrite`（改写法在个人层面的对应）
+- contrasts-with: `cangjie-m191-explanatory-style-rewrite`（宣称证据审计 vs 个人解释风格训练；两者对象与交付物不同）
 - contrasts-with: `cangjie-m191-emotion-naming-checkin`（修炼 vs 审计）
 - composes-with: `cangjie-m191-dual-channel-empathy`（说法与做法的对照）
 - composes-with: `cangjie-m191-relearning-rehearsal-loop`（概念可塑性的证据边界）
