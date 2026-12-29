@@ -132,7 +132,7 @@ related_skills: [cangjie-m282-evidence-level-discipline, cangjie-m282-cross-leve
 
 - composes-with: cangjie-m282-evidence-level-discipline
 - composes-with: cangjie-m282-cross-level-transfer
-- uses-methods: cangjie-m282-method-question-pairing
+- uses-methods: cangjie-m282-method-question-pairing（将隐含前提改写为可检验问题并匹配研究设计）
 - related-to: cangjie-m282-three-views-triage
 
 ## 审计信息
