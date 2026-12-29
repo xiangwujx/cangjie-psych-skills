@@ -110,6 +110,7 @@ related_skills: [cangjie-m207-internal-reference-check, cangjie-m207-incongruenc
 
 - composes-with: `cangjie-m207-internal-reference-check`（步骤 2 调用参照系核对）、`cangjie-m207-incongruence-crack-map`（步骤 3 调用不一致裂缝定位）
 - composes-with: `cangjie-m207-locus-of-evaluation-return`（步骤 5 还评价权）
+- composes-with: `cangjie-m207-reflection-calibration`（降低威胁后，用准确反映维持安全与理解）
 
 ## 审计信息
 
