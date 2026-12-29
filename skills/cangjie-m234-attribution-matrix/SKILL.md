@@ -2,7 +2,7 @@
 name: cangjie-m234-attribution-matrix
 description: |
   当你要解释“为什么这件事发生／为什么是他做成／为什么这个方案被接受”时使用：同时考察行动者的理由、个人因素与社会条件，再用两个反事实测试辅助定权重——换成能力相近的行动者，事情还会发生吗？换到不同制度与知识条件下，这个想法还会被接受吗？反事实只用于明确权重假设，不能代替史料。适用于人事与业绩复盘、创新与失败归因、历史事件与行业变迁分析；不适用于纯自然事件与个体心理诊断。英文触发：reasons and causes / individual action and social conditions / attribution matrix.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
 source_chapter: Chapter 1, “Science, History, and Psychology,” pp.20–22 (reasons/causes; liberal/presentist history; internalism/externalism; Great Man/zeitgeist)
 tags: [attribution, causation, history, analysis, counterfactual]
 related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-history, cangjie-m234-historiography-four-questions]
@@ -126,7 +126,7 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 
 ## 审计信息
 
-- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2013（英文原版）。
+- **版本基准**：Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed., Pearson, 2012, ISBN 9780132438490（英文原版）；2013年西班牙语版为授权译本。
 - **本轮正文核验范围**：章节标题与页码以英文第7版为基准；具体段落定位使用同版授权西班牙语译本辅助核对。当前未取得英文原版全书正文，因此不宣称完成英文原文逐页核验。
 - **来源归属规则**：原著明确论述与本Skill的蒸馏者操作化已分开标注；本卡步骤和应用案例不得反向归为Leahey原文流程。
 - **原蒸馏来源记录**：此前记录为《心理学史》SY.md；本轮未独立回读该源文件，故不以其内部章节编号作为原著定位。
