@@ -86,7 +86,7 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-who
 - 侦查式画像：追求身份或行为预测；本技能不支持凭印象识别人或预测其危险性。
 
 ## 相关 skills
-- audited-by: cangjie-m274-goal-directed-behavior-inference
+- composes-with: cangjie-m274-goal-directed-behavior-inference
 - composes-with: cangjie-m274-whole-pattern-synthesis
 - composes-with: cangjie-m274-social-context-reading
 
