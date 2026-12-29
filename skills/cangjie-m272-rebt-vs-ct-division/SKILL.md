@@ -5,7 +5,7 @@ description: |
 source_book: "Rational Emotive Behavior Therapy (2011, first edition, APA); 《理性情绪行为疗法》, Albert Ellis & Debbie Joffe Ellis; Chinese edition: Chongqing University Press, 2015 (later impression 2023)"
 source_chapter: Chapter 3: Theory; Chapter 5: Evaluation; Beck’s theoretical comparisons/criticisms are external sources and the division is not exclusive
 tags: [psychology, cbt, theory, comparison, method]
-related_skills: [cangjie-m272-three-disputations, cangjie-m272-find-the-must-sentence, cangjie-m272-claim-strength-audit]
+related_skills: [cangjie-m272-three-disputations, cangjie-m272-find-the-must-sentence, cangjie-m272-rebt-proposition-evidence-audit]
 ---
 
 # 一个改"要求"，一个改"推断"
@@ -59,7 +59,7 @@ related_skills: [cangjie-m272-three-disputations, cangjie-m272-find-the-must-sen
 
 - 与 `cangjie-m272-three-disputations` 的区别：那张是评价层的工具。
 - 与 `cangjie-m272-find-the-must-sentence` 的区别：那张抓评价层。
-- 与 `cangjie-m272-claim-strength-audit` 的区别：那张给全书主张分级。
+- 与 `cangjie-m272-rebt-proposition-evidence-audit` 的区别：那张给全书主张分级。
 
 ---
 
@@ -113,7 +113,7 @@ related_skills: [cangjie-m272-three-disputations, cangjie-m272-find-the-must-sen
 
 - composes-with: `cangjie-m272-three-disputations`（评价层工具）
 - composes-with: `cangjie-m272-find-the-must-sentence`（抓要求）
-- composes-with: `cangjie-m272-claim-strength-audit`（主张分级）
+- composes-with: `cangjie-m272-rebt-proposition-evidence-audit`（主张分级）
 
 ## 审计信息
 - **原著版本**：APA 2011第一版；中文版为重庆大学出版社2015年版（后续印次2023）。
