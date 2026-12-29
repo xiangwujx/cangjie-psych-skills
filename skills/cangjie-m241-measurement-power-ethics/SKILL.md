@@ -10,7 +10,9 @@ related_skills: [cangjie-m241-score-is-not-diagnosis, cangjie-m241-patient-to-po
 
 # 量表一旦决定别人的机会，它就是权力
 
-## R — 原著依据与现代补充 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据与现代补充
 
 > **操作定义与术语限制**：艾森克主张尽可能采用操作性定义，并提醒读者因素术语是理论概念，不等于日常语言中的同名词。（Chapter I, §4, pp.17–18）
 >
@@ -51,7 +53,9 @@ related_skills: [cangjie-m241-score-is-not-diagnosis, cangjie-m241-patient-to-po
 
 ---
 
-## A1 — 原著中的测量实践与蒸馏者的现代迁移 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的测量实践与蒸馏者的现代迁移
 
 ### 案例 1：因素名称与操作定义（Chapter I, §4, pp.17–18；Chapter II, §3, pp.45–50）
 - **问题**：测量术语容易被当作日常判断或临床标签。
