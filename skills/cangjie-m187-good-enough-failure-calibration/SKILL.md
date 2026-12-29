@@ -118,6 +118,8 @@ related_skills: [cangjie-m187-middle-zone-liveness-check, cangjie-m187-complianc
 - contrasts-with: `cangjie-m187-compliance-cost-screen`（照护方刻度 vs 当事人代价）
 - composes-with: `cangjie-m187-object-survival-trust-test`（不报复，但保留边界）
 - contrasts-with: `cangjie-m187-transitional-bridge-guard`（调环境 vs 不动他的桥）
+- composes-with: `cangjie-m187-paradox-holding-check`（环境调整不能靠过早消除关系与体验中的悖论）
+- composes-with: `cangjie-m187-play-criterion-check`（以自发游戏和活感变化观察环境调整效果）
 
 ## 审计信息
 
