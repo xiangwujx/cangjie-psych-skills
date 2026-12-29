@@ -4122,3 +4122,41 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - Yaden et al. (2019), author-hosted full text: https://library.scottbarrykaufman.com/uploads/2019/05/The-development-of-the-Awe-Experience-Scale-AWE-S-A-multifactorial-measure-for-a-complex-emotion.pdf
 - Journal record: https://www.tandfonline.com/doi/abs/10.1080/17439760.2018.1484940
 - Graziosi et al. (2026): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0356728
+
+
+## M238第七章原始研究核对：MacLean、Griffiths与Newberg（2026-12-29）
+
+### 一、MacLean et al. (2011)：开放性人格变化
+
+- Katherine A. MacLean, Matthew W. Johnson, & Roland R. Griffiths (2011), “Mystical Experiences Occasioned by the Hallucinogen Psilocybin Lead to Increases in the Personality Domain of Openness,” *Journal of Psychopharmacology*, 25(11), 1453–1461. DOI: 10.1177/0269881111420188。
+- 全文可读版本显示分析样本为52名无迷幻剂使用史参与者，数据来自Griffiths团队2006与2011两项既有实验。52人中30人达到研究定义的“完整神秘体验”标准；该组开放性人格分数在一年以上随访仍高于基线。其他四个大人格维度未呈现相同显著变化。
+- NEO-PI在基线、实验后1—2个月及最后一次实验约14个月后测量。研究并非对“是否发生神秘体验”进行随机分组；因此神秘体验与开放性变化之间的关系不能直接解释为体验单独造成了人格改变。样本小、受试者经过医学和心理筛查、实验环境高度支持，外推范围有限。
+- 重要区分：研究的实验药物条件有双盲对照设计，但体验类别是按参与者实际报告的体验结果分组，不应把后者说成随机化因果操纵。
+
+### 二、Griffiths et al. (2008)：14个月后个人意义与灵性意义
+
+- Roland R. Griffiths et al. (2008), “Mystical-Type Experiences Occasioned by Psilocybin Mediate the Attribution of Personal Meaning and Spiritual Significance 14 Months Later,” *Journal of Psychopharmacology*, 22(6), 621–632。
+- 14个月随访样本36名；参与者均无迷幻剂使用史，且平时参加宗教／灵性活动。97%大学毕业，56%有研究生学历。
+- 随访时58%将体验列入一生中最有个人意义的五次经历，67%列入最有灵性意义的五次经历，64%表示体验增加了幸福感或生活满意度。
+- 但在该研究测量的人格、情感、生活质量和灵性指标中，只有神秘体验量表出现相对基线的差异。故结果支持“长期主观意义归因”，不等同于客观幸福感或人格改善持续14个月。
+
+### 三、Newberg et al. (2001)：冥想SPECT研究
+
+- Andrew Newberg et al. (2001), “The Measurement of Regional Cerebral Blood Flow During the Complex Cognitive Task of Meditation: A Preliminary SPECT Study,” *Psychiatry Research: Neuroimaging*, 106(2), 113–122. DOI: 10.1016/S0925-4927(01)00074-9。
+- 样本仅8名有15年以上经验的藏传佛教冥想者；研究比较基线和冥想中的区域脑血流变化。作者报告扣带回、额叶部分区域、背外侧前额叶和丘脑等区域的血流变化。
+- 研究本身明确称为初步SPECT研究；仅扫描冥想过程的一个时点，作者承认难以确认该时点是否对应体验的“高峰”。样本量、实践者选择和技术方法均限制外推。
+- 这些神经影像数据不能证明神秘体验的本体论解释、健康价值或长期人格改变。
+
+### 四、对M238方法卡的影响
+
+- 已在 `cangjie-m238-healthy-vs-unhealthy-transcendence` 增补三项原始研究的样本、设计、主要发现和推论边界。
+- 本轮最重要的校正是：将“长期主观意义归因”“人格开放性变化”“冥想时脑血流变化”区分为不同证据层级；不得相互替代。
+- 不将实验结果转化为任何迷幻物质使用建议；医学筛查、准备、现场支持及随访均属于研究条件，不能省略。
+- 本轮核对的是三项外部原始研究，并未取得《Transcend》英文原著参考文献页，不能声称已逐项确认Kaufman在第七章引用的具体文献版本、页码或措辞。
+
+### 五、来源
+
+- MacLean et al. (2011), PubMed: https://pubmed.ncbi.nlm.nih.gov/21956378/ ; full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC3537171/
+- Griffiths et al. (2008), full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC3050654/
+- Griffiths et al. (2011), PubMed: https://pubmed.ncbi.nlm.nih.gov/21285581/ (18-person dose-effect study; distinct from the 52-person MacLean personality analysis)
+- Newberg et al. (2001), PubMed: https://pubmed.ncbi.nlm.nih.gov/11306250/ ; author-hosted PDF: https://www.andrewnewberg.com/pdfs/2001/SPECTMedit9.pdf
