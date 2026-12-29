@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-kinds-of
 
 # 找到绝对化要求，不必执着于那个词
 
-## R — 原著理论依据与识别方法边界（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据与识别方法边界（章节级转述；页码待核）
 
 原著 **Chapter 3: Theory** 讨论绝对化要求（musts）及其与灾难化、低挫折耐受和整体贬低等信念模式的关系；**Chapter 4: The Therapy Process** 讨论如何识别并质疑这些信念。
 
@@ -34,7 +36,9 @@ related_skills: [cangjie-m272-abcde-write-correctly, cangjie-m272-three-kinds-of
 
 ---
 
-## A1 — 识别示例（构造练习，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 识别示例（构造练习，非原著案例）
 
 ### 示例：提案被否决后反复自责
 - **表层表达**：“我很难受，我不适合这份工作。”
