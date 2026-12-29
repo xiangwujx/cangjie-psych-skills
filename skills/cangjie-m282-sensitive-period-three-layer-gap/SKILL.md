@@ -130,6 +130,8 @@ related_skills: [cangjie-m282-cross-level-transfer, cangjie-m282-pruning-window,
 - uses-neural-context: cangjie-m282-pruning-window（以突触形成、修剪和髓鞘化提供神经发育时间背景）
 - compares-age-effects: cangjie-m282-adult-vs-infant-plasticity（对照成人与婴儿在可塑性形式、速度和条件上的差异）
 - applied-in: cangjie-m282-education-neuroscience-translation-boundary（把敏感期三层差异用于检验教学时机推论）
+- audits: cangjie-m282-adult-vs-infant-plasticity
+- audits: cangjie-m282-pruning-window
 
 ## 审计信息
 
