@@ -14,7 +14,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 
 ## R — 原文 (Reading)
 
-> 这段完整表述包含两个证据层次：其一，“Happiness is an epiphenomenon…a by-product…”被Kaufman归于Maslow 1962年夏季日记／口述记录，目前公开可见的转录线索仍非Maslow原始手稿，故标为**二手转录待核**；其二，“The only happy people I know…”这一相近但不同的句子，可追溯到Maslow的 *Eupsychian Management*（1965，二手引文定位至p.6；后来的 *The Maslow Business Reader* 又收录相关句子）。两者不能合并成同一条已核实的原始引文。Kaufman在Chapter 6 “Purpose”中的转述位置及p.193仍待合法原著逐页核验。
+> 这段引文在Kaufman书中作为一个连续论证出现：他说明Maslow曾于1962年夏季将相关话语录入录音机，继而引用“幸福是副产品”及“我所知道的幸福者……”两部分。公开教学资料将后半句单独追溯到Maslow 1965年 *Eupsychian Management* 第6页；这只能证明后半句有较早的已发表出处，不能证明前半句也出自该书。当前没有取得1962年录音／逐字稿，也没有合法公开的Kaufman原书页可逐字核验，故整段仍标为**原始载体待核**。
 >
 > "Growth is a direction, not a destination." 关键在于"not which level you reach, but the harmonious *integration* that you have within yourself"。（作者官网，A 级）
 >
@@ -122,7 +122,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 
 - 书中未给"哪些行为产生幸福"的实证清单，本 skill 的三行为需使用者自填。
 - 对组织层面的幸福管理几乎无讨论。
-- 文化条件：美国个人主义语境，"幸福"内涵在其它文化中不同（第七章）。
+- 文化条件：幸福观及目标导向可能受文化影响；这是本Skill的跨文化适用性审查，不指向某个已核实的“第七章”。
 
 ### 容易混淆的邻近方法论
 
@@ -141,7 +141,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 ## 审计信息
 
 - **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020；简体中文版仅作辅助对照。
-- **本轮可核证据**：作者官网“The Sailboat Metaphor”节选支持成长方向与整合论述。Maslow关于“唯一幸福的人是正在做好重要之事的人”的相近表述可追到1965年 *Eupsychian Management*（现有二手来源定位p.6），但这不能证明“happiness is an epiphenomenon”完整句在同一原始文本中；后者仍需查Maslow 1962年日记原件。
+- **本轮可核证据**：作者官网“The Sailboat Metaphor”节选支持成长方向与整合论述。Maslow关于“唯一幸福的人是正在做好重要之事的人”的后半句可由公开教学资料追溯至1965年 *Eupsychian Management* p.6；Kaufman在《Transcend》第6章“Purpose”将幸福副产品引语置于一段连续论证中，二手书摘将其定位在p.193。两者是交叉定位线索，不是对Kaufman书页或1962录音的直接核验。
 - **归属边界**：幸福副产品是 Maslow 的引语，Kaufman 在本书中转述；“把幸福移到结果栏”及行为清单、观察期属于本 Skill 的应用设计。
-- **证据限制**：目前未取得英文原著完整可逐页核对文本；Chapter 6与p.193仅作为待核定位线索，不作为已核页码。1962年日记句与1965年已发表的相近句必须分开记录；二手来源仅用于追踪来源链。
+- **证据限制**：目前未取得可合法公开逐页核对的Kaufman原著文本或Maslow 1962年录音／逐字稿；第6章与p.193由二手书评／书摘交叉定位，仍非本轮直接核验。1965年p.6仅支持后半句的独立发表线索。
 - **版本说明**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；旧稿中的10.x模型号均为蒸馏稿内部标签，不是作者正式模型。
