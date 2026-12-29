@@ -8,7 +8,7 @@ tags: [psychology, adlerian, emotion, communication, method]
 related_skills: [cangjie-m273-emotion-tool-but-real, cangjie-m273-same-spot-explosion-pattern, cangjie-m273-mind-body-one-process]
 ---
 
-# 别问"我怎么又这样"，问"它在替我做什么"
+# 别急着给情绪定性，先探索它可能起什么作用
 
 ## R — 原著理论与自建提问工具
 
@@ -20,7 +20,7 @@ related_skills: [cangjie-m273-emotion-tool-but-real, cangjie-m273-same-spot-expl
 
 ## I — 方法论骨架 (Interpretation)
 
-一句口诀：**场合、达成、代价，再接一条非工具化解释。**
+一句口诀：**看场合、可能作用与代价，同时保留非工具化解释。**
 
 | 问 | 要落到 |
 |---|---|
