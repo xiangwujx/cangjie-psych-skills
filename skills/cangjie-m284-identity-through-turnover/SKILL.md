@@ -148,7 +148,7 @@ related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-what-dies-
 
 - composes-with: cangjie-m284-autopoiesis-three-clauses（自创生判定）
 - composes-with: cangjie-m284-what-dies-is-the-network（组织中止）
-- contrasts-with: cangjie-m284-four-consequences（理论后果）
+- composes-with: cangjie-m284-four-consequences（理论后果）
 
 ## 审计信息
 
