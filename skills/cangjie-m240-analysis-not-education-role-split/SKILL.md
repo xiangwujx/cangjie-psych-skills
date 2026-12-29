@@ -122,7 +122,7 @@ related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-interpretati
 
 - Klein主张分析过程中避免教育性措施（Introduction, pp.18–19）；这是其精神分析技术立场，不应外推为所有亲子互动都禁止指导。
 - 对家长的要求是尽量不干预分析过程，同时在儿童急性焦虑或强烈抵抗时提供必要合作（Chapter IV, pp.117–119）。
-- 部分儿童确实需要环境调整（表 6-1 反例风险行）。
+- 一般教育场景中的环境调整属于蒸馏者的应用边界，不是此处Klein原著提出的普遍规则。
 
 ### 蒸馏者对原著的局限审查
 
