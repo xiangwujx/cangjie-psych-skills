@@ -119,6 +119,7 @@ related_skills: [cangjie-m187-middle-zone-liveness-check, cangjie-m187-good-enou
 - composes-with: `cangjie-m187-good-enough-failure-calibration`（环境读数 → 该调什么）
 - contrasts-with: `cangjie-m187-object-survival-trust-test`（让步 vs 承受攻击）
 - composes-with: `cangjie-m187-play-criterion-check`（「还能不能玩」是活感旁证）
+- related-to: `cangjie-m187-transitional-bridge-guard`（配合与依恋都需区分真实需要、关系安全和被迫顺从）
 
 ## 审计信息
 
