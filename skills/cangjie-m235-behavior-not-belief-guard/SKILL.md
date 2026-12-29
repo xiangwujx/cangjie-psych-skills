@@ -2,8 +2,8 @@
 name: cangjie-m235-behavior-not-belief-guard
 description: |
   当你读到一项研究、一份数据或一场演示，准备把它推广成"人就是这样"的结论时使用：三道防线——①行为指标是否等于内在状态（紧张≠相信，照做≠认同）②场景外推跨度是否过大（实验室／单一机构 → 全国性暴行，中间的每一步有没有证据）③解释是否为事后归纳（理论是在数据之后提出的吗，有没有事前预言）；过不了这三关，只能说"在这个条件下出现了这个比例"，不能说"人性如此"。语言信号：「研究证明了人性」「数据说明一切」「人性本恶」「这是科学结论」。适用于引用研究与社会实验、评估调查报告、给结论定边界、防止把百分比读成常数、写论文的讨论部分；不适用于纯描述性报告（不需要外推），也不能反向使用——不能因为"不能外推"就否认实验已证明的局部因果。英文触发：behavior vs belief / ecological validity / demand characteristics。
-source_book: 《服从权威》 斯坦利·米尔格拉姆
-source_chapter: 第 5 节最脆弱一环与谬误清单；第 7 节批评 2、3、5
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_chapter: Chapter 14 “Problems of Method,” pp.169–178; external critiques: Orne & Holland (1968), Perry (2013)
 tags: [method, inference, validity, evidence, critique]
 related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-explain-not-excuse, cangjie-m235-obedience-three-dimensions]
 ---
