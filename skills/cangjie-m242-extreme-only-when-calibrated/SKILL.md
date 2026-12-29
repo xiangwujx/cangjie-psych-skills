@@ -10,7 +10,7 @@ tags: [aggregation, calibration, adjustment, forecasting, caution]
 related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-diversity-not-headcount, cangjie-m242-brier-two-sided-score]
 ---
 
-# 敢推，得先证明自己没推过头
+# 群体极端化：先查信息多样性，再验证推移幅度
 
 ## R — 原文 (Reading)
 
