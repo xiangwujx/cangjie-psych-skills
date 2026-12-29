@@ -3,7 +3,7 @@ name: cangjie-m236-number-sense-foundation
 description: |
   当你要判断数学能力的基础来自哪里，或把数学学习困难简单归结为“天赋／训练”时使用：区分跨物种与婴儿共有的近似数量感、成人的心理数轴，以及通过语言和文化符号习得的精确数概念与算法。Dehaene讨论这些能力的部分独立与相互连接；不能把数感等同于完整数学能力。适用于数学认知、课程设计和学习困难分析；不适用于用单一脑区解释所有数学能力。英文触发：number sense / mental number line / approximate numerosity.
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
-source_chapter: Introduction, pp.xvii–xxi; Chapter 1 “Talented and Gifted Animals,” pp.3–29; Chapter 2 “Babies Who Count,” pp.30–52; Chapter 3 “The Adult Number Line,” pp.53–78
+source_chapter: Introduction, pp.xvii–xxi; Chapter 1 “Talented and Gifted Animals,” pp.3–29; Chapter 2 “Babies Who Count,” pp.30–52; Chapter 3 “The Adult Number Line,” pp.53–78; Chapters 7–8, pp.161–213 (neuropsychology and brain mechanisms)
 tags: [math, learning, foundation, assessment, education]
 related_skills: [cangjie-m236-estimation-thermometer, cangjie-m236-dyscalculia-triage, cangjie-m236-intuition-before-symbol-order]
 ---
