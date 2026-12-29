@@ -146,8 +146,8 @@ Lieberman在书中综合社会心理学和社会神经科学研究，研究样�
 - composes-with: cangjie-m281-social-three-adaptations
 - composes-with: cangjie-m281-neuroscience-policy-translation-gap
 - composes-with: cangjie-m281-five-step-social-brain-application
-- audits: cangjie-m281-local-context-social-brain-application
-- audits: cangjie-m281-five-step-social-brain-application
+- audits: cangjie-m281-local-context-social-brain-application（检查本地社会脑应用中的任务与文化构念等价性）
+- audits: cangjie-m281-five-step-social-brain-application（复核五步迁移流程是否先验证任务文化效度）
 
 ## 审计信息
 
