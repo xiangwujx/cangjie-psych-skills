@@ -29,7 +29,9 @@ related_skills: [cangjie-m276-kant-sade-paradox, cangjie-m276-negation-and-retur
 
 拉康讨论现代科学主体、知识与真理的关系，并将精神分析置于特定认识论问题中。应区分哲学论证与经验科学标准。
 
-## A1 — 概念应用示例（蒸馏者操作化，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+### 概念应用示例（蒸馏者操作化，非原著案例）
 
 > 来源边界：本段是对原著概念的现代应用示例或阅读练习，不是拉康原著中的真实案例或标准临床流程。
 
@@ -63,6 +65,12 @@ related_skills: [cangjie-m276-kant-sade-paradox, cangjie-m276-negation-and-retur
 - 不进行非专业诊断，不替代医学、法律或危机干预。
 - 不将后期研讨班术语无标记地回投到早期文本。
 - 不把解释权集中到分析者/研究者一方，保留当事人回应和材料反证的可能。
+
+
+## 相关 skills
+
+- related-to: `cangjie-m276-kant-sade-paradox`（同属拉康理论与文本概念网络；仅表示概念邻接，不代表临床方法可互换。）
+- related-to: `cangjie-m276-negation-and-return`（同属拉康理论与文本概念网络；仅表示概念邻接，不代表临床方法可互换。）
 
 ## 审计信息
 
