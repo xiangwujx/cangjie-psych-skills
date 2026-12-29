@@ -10,7 +10,9 @@ related_skills: [cangjie-m270-capability-vs-performance, cangjie-m270-object-per
 
 # 他不做，就看他多看哪一眼
 
-## R — 外部研究依据与归属
+## R — 原文 (Reading)
+
+**本节来源说明：** 外部研究依据与归属
 
 **违背预期／注视时长范式不属于皮亚杰1936年原著。**本卡的实证来源应单独追溯到后续婴儿认知研究，例如Renée Baillargeon 1987年关于物体持续存在的研究；不能将其写成皮亚杰第四章的方法，也不能称为皮亚杰本人使用的“看范式”。
 
@@ -35,7 +37,9 @@ related_skills: [cangjie-m270-capability-vs-performance, cangjie-m270-object-per
 
 ---
 
-## A1 — 后续研究案例（非皮亚杰原著）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 后续研究案例（非皮亚杰原著）
 
 ### 案例：Baillargeon 1987年婴儿注视研究
 - **问题**：婴儿何时有客体概念。
