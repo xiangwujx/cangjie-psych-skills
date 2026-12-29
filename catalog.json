@@ -146,7 +146,7 @@
   "m198": {
     "book": "《认知疗法与情绪障碍》 亚伦·贝克",
     "skills": [
-      "cangjie-m198-behavioral-experiment-design",
+      "cangjie-m198-behavioral-experiment-falsifiable-homework",
       "cangjie-m198-cognitive-specificity-triage",
       "cangjie-m198-collaborative-empiricism",
       "cangjie-m198-distortion-reference-audit",
@@ -208,7 +208,7 @@
     "skills": [
       "cangjie-m203-effect-size-discount",
       "cangjie-m203-enabling-institution-check",
-      "cangjie-m203-explanatory-style-rewrite",
+      "cangjie-m203-peterson-explanatory-style-three-dimensions",
       "cangjie-m203-flow-band-design",
       "cangjie-m203-pleasure-engagement-meaning",
       "cangjie-m203-signature-strengths-use",
@@ -244,7 +244,7 @@
     "skills": [
       "cangjie-m206-content-swap-test",
       "cangjie-m206-culture-generation-lens",
-      "cangjie-m206-falsifiability-guard",
+      "cangjie-m206-evolutionary-just-so-story-guard",
       "cangjie-m206-mismatch-reformat",
       "cangjie-m206-social-contract-audit",
       "cangjie-m206-task-analysis-five-steps",
@@ -1293,7 +1293,7 @@
       "cangjie-m272-abcde-write-correctly",
       "cangjie-m272-anger-suppression-or-action",
       "cangjie-m272-awfulizing-three-questions",
-      "cangjie-m272-claim-strength-audit",
+      "cangjie-m272-rebt-proposition-evidence-audit",
       "cangjie-m272-collective-b-dispute",
       "cangjie-m272-e-must-be-weaker",
       "cangjie-m272-efficacy-evidence-reading",
