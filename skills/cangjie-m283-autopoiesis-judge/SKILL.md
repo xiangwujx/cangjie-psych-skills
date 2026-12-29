@@ -149,11 +149,11 @@ Maturana与Varela在西班牙语第II章“生命的组织”中，从细胞代�
 
 ## 相关 skills
 
-- uses-concepts: cangjie-m283-organization-vs-structure
+- uses-concepts: `cangjie-m283-organization-vs-structure` （本卡以目标卡界定的概念为前提）
 - contrasts-with: cangjie-m283-operational-closure
 - related-to: cangjie-m283-structural-coupling
 - audited-by: cangjie-m283-autopoiesis-overreach
-- applied-in: cangjie-m283-ai-autonomy-ruler
+- applied-in: `cangjie-m283-ai-autonomy-ruler` （目标卡提供本卡概念的应用场景）
 
 ## 审计信息
 
