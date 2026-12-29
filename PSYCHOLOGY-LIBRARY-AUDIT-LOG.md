@@ -1178,3 +1178,18 @@ M203、M204、M206、M207 共修正 5 组有向环，4 个 Skill 文件均已写
 - 本批没有严格依赖边，无新增循环，无需修改 Skill 文件。
 
 范围说明：本批仅确认 M268—M272 的 98 张卡。心理学库阶段性累计已扫描 M186—M272 共 878 张卡；全库 1096 张卡的统一严格依赖边表及最终强连通分量检测仍未完成。
+
+
+## 七十二、严格依赖型关系有向环审计（第十九批，M273—M277，2026-12-29）
+
+本批依据仓库递归文件树逐张读取 M273—M277 的全部 Skill.md，共 80 张（按实际文件树计数）。
+
+- 检出 3 条严格依赖边：
+  - `cangjie-m274-character-as-adaptation → cangjie-m274-whole-pattern-synthesis`（part-of）
+  - `cangjie-m274-family-constellation-context → cangjie-m274-whole-pattern-synthesis`（part-of）
+  - `cangjie-m274-goal-directed-behavior-inference → cangjie-m274-whole-pattern-synthesis`（part-of）
+- 另检出 `cangjie-m274-social-context-reading → cangjie-m274-social-interest-practice`（part-of）。
+- 上述 4 条边均为子方法归属总框架或专门方法的单向边；目标节点没有反向严格依赖声明，未形成有向环。
+- M273、M275—M277 未检出严格依赖型声明。
+
+范围说明：本批仅确认 M273—M277 的 80 张卡。心理学库阶段性累计已扫描 M186—M277 共 958 张卡；全库 1096 张卡的统一严格依赖边表及最终强连通分量检测仍未完成。
