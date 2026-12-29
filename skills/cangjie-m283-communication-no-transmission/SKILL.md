@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-structural-coupling, cangjie-m283-languaging-recur
 
 # 沟通不是信息搬运：沟通如何形成行为协调
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+> 本节定位：原著依据
 
 Maturana与Varela在西班牙语第VIII章“社会现象”中将沟通界定为社会单位成员之间相互触发协调行为的过程。沟通行为可以是先天的，也可以是后天习得的；它们在反复互动中参与形成社会耦合。
 
@@ -37,7 +39,9 @@ Maturana与Varela在西班牙语第VIII章“社会现象”中将沟通界定�
 - 一般沟通行为不等于人类语言；语言域具有发展史和社会互动条件。
 - 行为协调不等于共识、同意或道德正当性。
 
-## A1 — 原著中的理论场景 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+> 本节定位：原著中的理论场景
 
 ### 案例：社会现象与沟通行为（Chapter VIII）
 
