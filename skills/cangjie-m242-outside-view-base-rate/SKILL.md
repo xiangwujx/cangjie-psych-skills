@@ -66,6 +66,9 @@ related_skills: [cangjie-m242-settle-able-proposition-card, cangjie-m242-fermi-d
 
 ---
 
+### 跨书方法分工
+- 与跨书M262 `skill-score-against-base-rate` 的区别：本卡用参照类和历史基准率估计一个具体事件的先验可能性，再根据本案信息调整；M262用基准率预测作为对照，评估预测者或模型在一组可比事件上的相对增益。预测单个事件先用本卡建立外部基线；评估长期预测能力再用M262比较评分。基准率估计不等于预测技能评估。
+
 ## E — 可执行步骤 (Execution)
 
 1. **明确目标事件**：对象、时间窗、结果标准。
