@@ -270,17 +270,31 @@ def main():
         declared_name = field_value(fm, "name")
         if declared_name != name:
             problems.append((name, "name mismatch", declared_name))
+        for field in ("source_book", "source_chapter"):
+            if not field_value(fm, field):
+                problems.append((name, "empty field " + field))
+        tags_match = re.search(r"(?m)^tags:\s*\[([^\]]*)\]", fm)
+        tags = ([x.strip().strip("\"'") for x in tags_match.group(1).split(",") if x.strip()]
+                if tags_match else [])
+        if not 4 <= len(tags) <= 6 or any(not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", x) for x in tags):
+            problems.append((name, "tags must contain 4-6 lowercase English tags", tags))
+        desc = description_block(fm)
+        if not desc.strip() or "语言信号" not in desc or "英文" not in desc:
+            problems.append((name, "description block missing content or bilingual trigger markers"))
         for heading in HEADINGS:
             if heading not in text:
                 problems.append((name, "missing heading " + heading))
+        a2 = section_body(text, "## A2 — 触发场景 (Future Trigger) ★",
+                          "## E — 可执行步骤 (Execution)")
+        if not a2:
+            problems.append((name, "empty A2 trigger section"))
         if not re.search(r"蒸馏时间\**：\s*20\d{2}-\d{2}-\d{2}", text):
             warnings.append((name, "missing distillation date marker"))
-        if "语言信号" not in text or not re.search(r"英文", text):
-            warnings.append((name, "description/trigger language markers need review"))
 
         refs = list_field(fm, "related_skills")
         if len(refs) != len(set(refs)):
             duplicate_targets.append(name)
+            problems.append((name, "duplicate frontmatter relation target"))
         for target in refs:
             if target == name:
                 problems.append((name, "self reference"))
@@ -293,17 +307,20 @@ def main():
 
         section = relation_section(text)
         body_refs = REF_RE.findall(section)
-        if set(body_refs) != set(refs):
+        if collections.Counter(body_refs) != collections.Counter(refs):
             problems.append((name, "body/frontmatter relation mismatch",
-                             {"frontmatter_only": sorted(set(refs) - set(body_refs)),
-                              "body_only": sorted(set(body_refs) - set(refs))}))
-        for line in section.splitlines():
-            if REF_RE.search(line):
-                label = REL_LABEL_RE.match(line)
-                if label:
-                    label_counts[label.group(1)] += 1
-                else:
-                    missing_body_labels.append((name, line.strip()))
+                             {"frontmatter_only": sorted((collections.Counter(refs) - collections.Counter(body_refs)).elements()),
+                              "body_only": sorted((collections.Counter(body_refs) - collections.Counter(refs)).elements())}))
+        if len(body_refs) != len(set(body_refs)):
+            problems.append((name, "duplicate body relation target"))
+        for label, target, line in relation_lines(section):
+            if not label:
+                missing_body_labels.append((name, line))
+                problems.append((name, "missing typed relation label", line))
+            else:
+                label_counts[label] += 1
+                if label not in STANDARD_RELATIONS and not relation_has_reason(line):
+                    problems.append((name, "custom relation label missing parenthetical rationale", line))
 
     for book in sorted(catalog):
         nodes = [n for n in actual if expected.get(n) == book]
