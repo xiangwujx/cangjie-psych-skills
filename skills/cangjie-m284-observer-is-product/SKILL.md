@@ -12,6 +12,8 @@ related_skills: [cangjie-m284-recursive-description-self, cangjie-m284-explanati
 
 ## R — 原文 (Reading)
 
+### 原文
+
 > “Anything said is said by an observer.”（Maturana, “Biology of Cognition”, 1980年D. Reidel版重印，p. 8）
 
 该句位于Section III “Cognitive Function in General”之下的“The Observer”小节。原文讨论观察者如何在话语中向另一个观察者作出描述，并指出观察者本身是人类、是活系统；关于活系统的论述也因此必须允许观察者将自身纳入分析。该命题不能脱离上下文，改写成“对象完全由语言创造”。
@@ -40,6 +42,8 @@ Section VI “Conclusions”（pp. 48–53）进一步讨论认知域、描述�
 3. **不同描述不自动等价**：应比较证据、区分规则、内部一致性和操作后果。
 
 ## A1 — 书中的应用 (Past Application)
+
+### 书中的应用
 
 ### 案例一：观察者如何描述对象（Section III, p. 8及上下文）
 
@@ -144,7 +148,7 @@ Section VI “Conclusions”（pp. 48–53）进一步讨论认知域、描述�
 - **可复现与真理**：可复现是重要检验条件，不自动保证理论解释为真。
 - **观察者与AI输出**：AI输出有数据、模型和部署条件；观察者角色需按系统与人类使用者的具体关系分析。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m284-recursive-description-self（递归描述）
 - composes-with: cangjie-m284-explanation-as-reconstruction（解释）
@@ -156,4 +160,4 @@ Section VI “Conclusions”（pp. 48–53）进一步讨论认知域、描述�
 - **来源归属**：“Anything said is said by an observer”出自Maturana 1970年单著，1980年版p. 8重印；Section III不是Section I，原著无Section VIII。
 - **方法归属**：观察者与区分动作的分析来自原著；六步审查表及合作检验流程为蒸馏者操作化。
 - **来源文件**：Maturana, “Biology of Cognition” (1970), reprinted in Maturana & Varela, 1980, pp. 5–58.
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
