@@ -5,7 +5,7 @@ description: |
 source_book: 《进化心理学》 勒达·科斯米德斯（科斯米德斯—托比纲领，非巴斯教材）
 source_chapter: 3. 认知迁移建构·模型 5：三层分析模型；2. 总纲与学术坐标·三、六条原则：Primer 的骨架·表 2-2 第 3 条原则
 tags: [marr-levels, computational-level, dispute-mapping, modularity, cognitive-modeling]
-related_skills: [cangjie-m206-task-analysis-five-steps, cangjie-m206-falsifiability-guard, cangjie-m206-content-swap-test]
+related_skills: [cangjie-m206-task-analysis-five-steps, cangjie-m206-evolutionary-just-so-story-guard, cangjie-m206-content-swap-test]
 ---
 
 # 三层归层：先问「算什么」，再问「怎么算」，最后问「在哪跑」
@@ -77,7 +77,7 @@ related_skills: [cangjie-m206-task-analysis-five-steps, cangjie-m206-falsifiabil
 4. **检查证据错配**：查有无用脑区活动／实现细节直接证明计算层理论（模型 5 常见误用；5. 四 以实验证本体）。
    - 完成标准：错配处写明「这只能支持哪一层」；否则退回第 2 步。
 5. **补计算层预测**：要求计算层主张配套「模型须能生成具体预测」（4. 一 计算建模）。
-   - 完成标准：一条具体预测；写不出则标记为待检，交由 `cangjie-m206-falsifiability-guard`。
+   - 完成标准：一条具体预测；写不出则标记为待检，交由 `cangjie-m206-evolutionary-just-so-story-guard`。
 
 ---
 
@@ -107,7 +107,7 @@ related_skills: [cangjie-m206-task-analysis-five-steps, cangjie-m206-falsifiabil
 ## 相关 skills
 
 - composes-with: `cangjie-m206-task-analysis-five-steps`（计算层主张交给五步程序生成预测）
-- audited-by: `cangjie-m206-falsifiability-guard`（以实验证本体、概念滑动）
+- audited-by: `cangjie-m206-evolutionary-just-so-story-guard`（以实验证本体、概念滑动）
 - contrasts-with: `cangjie-m206-content-swap-test`（分离层次 vs 分离内容）
 
 ## 审计信息
