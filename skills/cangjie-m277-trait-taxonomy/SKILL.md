@@ -104,6 +104,7 @@ related_skills: [cangjie-m277-heritability-environment-boundary, cangjie-m277-pe
 
 - composes-with: `cangjie-m277-heritability-environment-boundary`
 - composes-with: `cangjie-m277-personality-learning-mechanisms`
+- composes-with: `cangjie-m277-factor-analysis-inference`（来源特质分类需要因子结构证据支持，不能只凭行为标签分类）
 
 ## 审计信息
 - **版本校正**：本卡对应 *The Scientific Analysis of Personality*（1965），不是1957年 *Personality and Motivation: Structure and Measurement*。
