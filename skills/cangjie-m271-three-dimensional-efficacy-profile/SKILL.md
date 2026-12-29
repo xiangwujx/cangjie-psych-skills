@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-efficacy-not-confidence, cangjie-m271-skill-vs-bel
 
 # 一个总分，测不出他能不能扛
 
-## R — 原著理论依据（转述；正文页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（转述；正文页码待核）
 
 原著 **Chapter 2: The Nature and Structure of Self-Efficacy** 讨论效能信念的多维结构。Bandura区分三个维度：任务难度层级（level）、信念强度（strength）和普遍性/广泛性（generality）。其中generality指效能判断跨任务或情境的推广范围，不等于对所有领域都具有普遍信心。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m271-efficacy-not-confidence, cangjie-m271-skill-vs-bel
 
 ---
 
-## A1 — 三维测量示例（操作化转译，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 三维测量示例（操作化转译，非原著案例）
 
 ### 示例：教师课堂管理效能画像
 - **层级（level）**：从常规开场到复杂冲突处理，标出可完成的任务难度。
