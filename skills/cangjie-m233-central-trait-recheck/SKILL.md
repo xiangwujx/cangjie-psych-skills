@@ -5,7 +5,7 @@ description: |
 source_book: 外部原始论文：Solomon E. Asch (1946), “Forming Impressions of Personality”
 source_chapter: 非《社会心理学》（1952）书内章节定位；原始研究为Asch, “Forming Impressions of Personality”（1946），Journal of Abnormal and Social Psychology, 41(3), 258–290
 tags: [impression, evaluation, interview, judgment]
-related_skills: [cangjie-m233-social-field-reading, cangjie-m233-prestige-effect-check, cangjie-m233-lab-to-life-guard, cangjie-m232-situation-first-attribution]
+related_skills: [cangjie-m233-social-field-reading, cangjie-m233-prestige-effect-check, cangjie-m233-lab-to-life-guard]
 ---
 
 # 拆掉那个中心标签
