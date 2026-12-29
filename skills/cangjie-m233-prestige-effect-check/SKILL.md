@@ -3,7 +3,7 @@ name: cangjie-m233-prestige-effect-check
 description: |
   当同一条内容因为署名不同而被差别对待——名人说的话被赞深刻、同事说同样的话被忽略；「专家说」「哈佛研究」一出来就没人追问——时使用：做来源剥离检验——把内容与署名分开，先只评估内容本身（依据、逻辑、可核验性），再单独评估来源可信度，最后看两者的评价差有多大。阿希（1948）讨论并重新解释了Lorge与Curtiss（1936）的来源归属研究；他反对把来源影响简单理解为盲目服从，指出来源信息可能改变受众理解到的命题含义。语言信号：「专家都这么说了」「人家是内行」「你算什么」「换成他说就不一样」。适用于核查「权威背书」类主张、评估汇报与提案、识别品牌与头衔光环、审稿与评审、自我判断的来源依赖；不适用于来源本身携带真实信息的情形（如资质决定专业性，那是合理依据），也不能走到反面——完全无视专业分工与信誉积累。英文触发：prestige suggestion / source stripping。
 source_book: 外部原始论文：Solomon E. Asch (1948), “The Doctrine of Suggestion, Prestige and Imitation in Social Psychology”
-source_chapter: Asch (1948), Psychological Review, 55(5), 250–276, DOI: 10.1037/h0057270
+source_chapter: Asch (1948), Psychological Review, 55(5), 250–276, DOI: 10.1037/h0057270；其讨论的前序研究：Lorge & Curtiss (1936), “Prestige, Suggestion, and Attitudes”, The Journal of Social Psychology, 7(4), 386–402, DOI: 10.1080/00224545.1936.9919891
 tags: [authority, prestige, credibility, evaluation, bias]
 related_skills: [cangjie-m233-central-trait-recheck, cangjie-m233-naming-is-not-explaining, cangjie-m233-lab-to-life-guard]
 ---
@@ -44,7 +44,8 @@ related_skills: [cangjie-m233-central-trait-recheck, cangjie-m233-naming-is-not-
 ## A1 — 原始理论与应用定位 (Source & Application)
 
 ### 原始理论：Asch（1948）对声望与判断的再解释
-- **文本**：Asch, “The Doctrine of Suggestion, Prestige and Imitation in Social Psychology”, *Psychological Review*, 55(5), 250–276。
+- **文本**：Asch, “The Doctrine of Suggestion, Prestige and Imitation in Social Psychology”, *Psychological Review*, 55(5), 250–276, DOI: 10.1037/h0057270。
+- **前序研究**：Lorge与Curtiss（1936）“Prestige, Suggestion, and Attitudes”, *The Journal of Social Psychology*, 7(4), 386–402, DOI: 10.1080/00224545.1936.9919891。
 - **研究脉络**：论文讨论Lorge与Curtiss（1936）的来源归属研究。原研究比较同一引文被归于Jefferson或Lenin时的评价差异。
 - **Asch的解释**：来源信息可能改变受众对陈述具体含义的理解；因此变化的可能是被评价的对象本身，而不只是对同一对象的评价强度。
 - **证据边界**：署名来源效应的原始实验属于Lorge与Curtiss（1936），阿希（1948）提供的是理论批评与再解释，不能写成阿希本人实施的署名替换实验。
