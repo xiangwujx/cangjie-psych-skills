@@ -3,7 +3,7 @@ name: cangjie-m244-specific-affirmation-not-empty-praise
 description: |
   当你准备"夸一下"以提升对方自信——"你真棒""你最聪明""我相信你没问题"——或准备用羞辱来"激励"——"就你这样还行？"——时使用：把夸奖换成三要素的定投式肯定，①具体（做了什么、怎么做的）②真实（不是每次都夸，只夸确实发生的）③长期（长期累积而非一次性高帽）；句式是"你自己试了三种方法"而不是"你最聪明"；羞辱式激励一律停用，它换来的是短期服从与长期回避。语言信号：「你太聪明了」「你真厉害」「考这么差还有什么脸」「激将一下才有动力」。适用于家庭教育、绩效反馈、教练与带教、自我对话；不适用于需要严格质量标准的技术评审（那时该指出具体缺陷，只是要就事论事而非贬低人），也不能把"多夸"当方法——空洞夸奖会降低可信度并使孩子回避挑战。英文触发：specific, real, cumulative affirmation。
 source_book: "《啟動孩子的大腦》（2016，ISBN 9789861615394）"
-source_chapter: "《啟動孩子的大腦》第二部“用對方法，大腦更活化”中的“關心與鼓勵是最佳的腦力開發器”；洪兰作者文章“走出腦力開發的迷思”谈及自信与长期肯定。具体、真实、长期的肯定清单为蒸馏者操作化。"
+source_chapter: "《啟動孩子的大腦》第二部“用對方法，大腦更活化”中的“關心與鼓勵是最佳的腦力開發器”；信谊基金会官方文章《你忙著開發孩子的大腦嗎？》谈及自信与旁人长期肯定。具体、真实、持续的反馈清单为蒸馏者操作化。"
 tags: [praise, motivation, feedback, parenting, confidence]
 related_skills: [cangjie-m244-emotion-first-then-reason, cangjie-m244-sibling-love-allocation, cangjie-m244-connection-compounding]
 ---
