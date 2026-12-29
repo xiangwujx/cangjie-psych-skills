@@ -71,6 +71,7 @@ related_skills: [cangjie-m273-edition-provenance-audit, cangjie-m273-structure-v
 - 与 `cangjie-m273-edition-provenance-audit` 的区别：那张查文本来源。
 - 与 `cangjie-m273-structure-vs-cultivation-blindspot` 的区别：那张查结构 vs 修养。
 - 与 `cangjie-m273-cooperation-not-unilateral-yielding` 的区别：那张查关系权力。
+- 与跨书M274 `gender-role-historical-audit` 的区别：本卡用于阿德勒中文选编本中的性别论述，须先核查编译选文与原作出处，并结合女性主义批评；M274依据可定位的德文原著章节作历史语境审读。涉及本选编本先用本卡，能定位原作段落时再用M274核查，不能把选编文本直接等同于原著。
 
 ---
 
