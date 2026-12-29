@@ -2,7 +2,7 @@
 name: cangjie-m233-social-field-reading
 description: |
   当你需要解释某个具体互动场景中的单次行为或局部事件时使用：先界定当时的社会场（social field），再问行为者处于什么位置、谁拥有评价权、该动作在此结构中发挥什么功能，并用“换一个结构会怎样”检验解释。语言信号：「他为什么偏偏在这次会议沉默」「谁在场时他才不说」「同一句话换个场合是什么意思」。适用于会议沉默、群体互动、单次沟通误读和明确场景中的行为功能分析；不用于跨时间的关系模式、家庭／组织制度的整体归因或个案干预方案设计。情境结构模糊或剧烈变动时，只记录行为，不强行推断功能。英文触发：social field / field position / evaluative power / action function。
-source_book: 《社会心理学》 所罗门·E.阿希（1952）
+source_book: 跨理论应用模型；社会场概念主要关联Kurt Lewin的场论传统，未确认为阿希1952年著作中的专属方法
 source_chapter: 社会场／行为功能框架需与Kurt Lewin场论区分；本卡为跨理论应用模型，阿希文本页码待核
 tags: [situation, interpretation, group, organization, culture]
 related_skills: [cangjie-m233-group-not-sum, cangjie-m233-verifiability-consistency-ally, cangjie-m233-naming-is-not-explaining]
