@@ -62,6 +62,7 @@ related_skills: [cangjie-m197-fact-interpretation-split, cangjie-m197-adversity-
 
 - 与 `cangjie-m197-fact-interpretation-split` 的区别：五栏核查已有证据，本 skill 制造新证据；演示一「下一步」是接口。
 - 与 `cangjie-m197-collaborative-session-six-steps` 的区别：六步规定作业与反馈的流程位置，本 skill 规定五要素。
+- 与跨书M198 `behavioral-experiment-falsifiable-homework` 的区别：本卡从零设计并测量一次行为实验，明确预测、判据、行动与命中率；M198把会谈中的替代解释转成双方约定的家课，并安排复发预防。需要时先用本卡设计可证伪实验，再用M198安排练习与复查。
 
 ---
 
