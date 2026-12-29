@@ -10,7 +10,9 @@ related_skills: [cangjie-m270-repeat-then-vary, cangjie-m270-seven-element-gap-m
 
 # 那半秒的停顿，就是思维诞生处
 
-## R — 原著依据与操作化边界
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著依据与操作化边界
 
 本书第六阶段讨论通过心理组合发明新手段，重点在于：动作图式能够在实际执行前以心理组合的方式发生协调。皮亚杰基金会对第六章的介绍也强调，图式在外部动作之前先行组合，是该阶段的重要特征。[皮亚杰基金会第六章介绍](https://www.fondationjeanpiaget.ch/fjp/site/textes/index_extraits_alpha4.php?LANG=FR&MENU=3-3&NIV=3)
 
@@ -31,7 +33,9 @@ related_skills: [cangjie-m270-repeat-then-vary, cangjie-m270-seven-element-gap-m
 - **停顿不是内化的充分或必要条件**。
 - **自动化表现与心理预演应分别判断**。
 
-## A1 — 原著理论示例（第六阶段心理组合）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著理论示例（第六阶段心理组合）
 
 ### 示例：在动作前组合解决问题的手段
 - **原著问题**：儿童如何解决此前未通过反复试探学会的新问题。
