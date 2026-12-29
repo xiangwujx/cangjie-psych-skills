@@ -1,7 +1,8 @@
 ---
 name: cangjie-m237-evidence-layer-tagging
 description: |
-  当你读一篇科普、一份研究综述或一个"科学共识"说法，想分清哪些能直接引用、哪些只是假设、哪些是外推时使用：给每条主张贴三色标签——M（多方法收敛，可当工作知识）／H（竞争中的假设，可用于设计比较）／E（教育、政策或文化外推，须另找行为与实施证据）；重读时专门检查 H 与 E 有没有被传播成 M。语言信号：「研究证明」「科学共识是」「这是学界公认」「书上就这么说的」。适用于读神经科学与教育学文献、评审引用科学的方案、写综述与汇报、识别"科学感"话术；不适用于无需引用的日常讨论，也不能因为标了 H 就否定该假设的价值——标注是为了分层使用，不是为了全盘否定。英文触发：M/H/E tagging / evidence layering。
+  当阅读研究中的脑机制、理论模型、跨文化结论和教育建议被混在一起传播时使用：逐条标注证据类型、研究设计、样本独立性、重复情况和外推跨度。M/H/E/P是本Skill自建的标记系统：机制证据、竞争假设、外推结论、实践提案；不是Dehaene原著中的证据等级。适用于研究综述、科普审稿和课程论证；不适用于用标签代替质量评估。英文触发：evidence grading / mechanism versus hypothesis / neuroscience extrapolation.
+source_book:
 source_book: Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 978-0-670-02110-9
 source_chapter: Chapters 2–3, pp.53–170; Chapter 5, pp.195–234; Chapter 8, pp.301–322; Conclusion, p.323 onward; M/H/E/P labels are the distiller’s framework, not an original section
 tags: [evidence, reading, critique, method, research]
@@ -10,13 +11,15 @@ related_skills: [cangjie-m237-brain-to-classroom-bridge, cangjie-m237-necessary-
 
 # 三色标签：M、H、E
 
-## R — 原文 (Reading)
+## R — 原文依据 (Reading)
 
-> Dehaene在第5.2节区分相对扎实的机制解释、仍有竞争的实现模型，以及从机制走向文化与教育的外推。基于这一结构，本Skill进一步设计M／H／E标注；P（提案）是蒸馏者新增标签，不归于作者原文。（第5.2、5.3节）
+> Dehaene全书从视觉词识别、脑损伤、脑成像、阅读学习和文化演化等角度讨论阅读机制；不同章节的证据类型和推论范围并不相同（Chapters 2–8, pp.53–322）。
 >
-> 论证强弱分层：第一层相对扎实的机制共识；第二层仍开放竞争的实现模型；第三层更宏观的文化普遍主义；第四层教育迁移。（第 5.2 节）
+> 本书并未提出M/H/E/P四类证据标签，也没有把“机制共识—竞争假设—外推—提案”列为固定层级。该标签体系是本Skill为防止研究结论在传播中被扩大而建立的蒸馏者工具。
+>
+> Price与Devlin（2011）对腹侧枕颞皮层提出交互账户，展示同一脑区功能解释仍可能存在竞争模型；这类争论说明应把可重复的观察结果与理论解释分开标注。
 
-— 第 5.2、5.3 节
+— Dehaene (2009), Chapters 2–8; Price & Devlin (2011)
 
 ---
 
@@ -42,20 +45,21 @@ related_skills: [cangjie-m237-brain-to-classroom-bridge, cangjie-m237-necessary-
 
 ---
 
-## A1 — 书中的应用 (Past Application)
+## A1 — 原著材料与标注示例 (Source & Application)
 
-### 应用迁移：VWFA 主张的M／H／E分层（蒸馏者示例）
-- **M**：在特定视觉阅读任务中，左腹侧枕颞区域对文字刺激呈现可重复的选择性反应。
-- **H**：该反应主要是纯视觉前馈，还是预测与多模态交互枢纽（Price 与 Devlin）。
-- **结论**：任务限定下的选择性反应证据较稳；其功能解释与跨任务外推仍需区分。
+### 原著材料：VWFA及阅读网络
+- **文本位置**：第2章，pp.53–118；第8章，pp.301–322。
+- **观察层**：在特定视觉阅读任务中，左腹侧枕颞区域对文字刺激呈现稳定的选择性反应。
+- **解释层**：该区域是专门化的视觉词形模块，还是整合自下而上视觉输入与自上而下语音、语义预测的交互节点？
+- **外推层**：该机制能否直接决定教学课程或政策？
 
-### 案例 2：教育建议的分层（第 5.2、7.6 节）
-- **M**：形音连接与音素觉知对初学重要。
-- **E**：具体课时、教材、政策。
-- **结论**：脑科学排除错误心智模型，不独自决定课程。
+### 外部理论：Price与Devlin（2011）
+- **内容**：提出vOT交互账户，强调视觉输入与语音、语义预测的动态整合。
+
+### 应用迁移
+- M/H/E/P标签是本Skill的标注工具；上述例子只示范如何把观察、解释和教育外推分开。
 
 ---
-
 ## A2 — 触发场景 (Future Trigger) ★
 
 ### 用户会在什么情境下需要这个 skill？
