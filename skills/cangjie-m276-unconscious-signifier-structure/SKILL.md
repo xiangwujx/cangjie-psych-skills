@@ -1,7 +1,7 @@
 ---
 name: cangjie-m276-unconscious-signifier-structure
 description: |
-  解释心理经验时，把无意识当作藏在意识背后的第二个实体或固定内容。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
+  当你解释无意识时，需要判断它是否被误当作藏在意识背后的固定内容或第二个实体时使用。语言信号：「无意识是不是隐藏的想法」「语言结构如何参与无意识」。适用于拉康语言理论与文本分析；不用于临床诊断或对他人作无意识内容断言。英文触发：unconscious structured like a language; signifier; Lacanian unconscious.
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: L'instance de la lettre dans l'inconscient ou la raison depuis Freud (1957)；Position de l'inconscient (1964)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
