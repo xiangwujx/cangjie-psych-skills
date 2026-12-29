@@ -113,7 +113,7 @@ related_skills: [cangjie-m203-peterson-explanatory-style-three-dimensions, cangj
 
 - audited-by: `cangjie-m203-effect-size-discount`（选动作 vs 证据）
 - composes-with: `cangjie-m203-enabling-institution-check`（制度层细化判据）
-- part-of: `cangjie-m203-pleasure-engagement-meaning`（体验层内部再分辨）
+- composes-with: `cangjie-m203-pleasure-engagement-meaning`（三层定位后，体验层再区分快乐、投入与意义）
 - contrasts-with: `cangjie-m203-peterson-explanatory-style-three-dimensions`（检验是否错判为解释问题）
 
 ## 审计信息
