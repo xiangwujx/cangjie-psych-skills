@@ -5,7 +5,7 @@ description: |
 source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 14 “Problems of Method,” pp.169–178; external discussion: Orne & Holland (1968); Perry (2013); Perry, Brannigan, Wanner & Stam (2020), *Social Psychology Quarterly*, 83(1), 88–106, DOI: 10.1177/0190272519861952; Doris, Niemi & Machery (2024), *Philosophia Scientiae*, 28(2), 53–89, DOI: 10.4000/11pu1
 tags: [method, inference, validity, evidence, critique]
-related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-explain-not-excuse, cangjie-m235-obedience-three-dimensions]
+related_skills: [cangjie-m235-one-factor-variant-design, cangjie-m235-structure-explain-not-excuse, cangjie-m235-obedience-three-dimensions, cangjie-m233-lab-to-life-guard]
 ---
 
 # 行为不等于信念，场景不等于人性
