@@ -2,7 +2,6 @@
 name: cangjie-m236-fact-to-prescription-guard
 description: |
   当有人从脑科学发现直接推出“课堂应该怎样教”或“某种教学法已被神经科学证明”时使用：拆开经验事实、机制解释、教育目标、桥接假设和干预证据，检查推论是否跨越了证据层级。Dehaene确实讨论脑与数学教育的联系，但本卡的事实—价值—处方审计是蒸馏者的方法，不是作者自承的理论漏洞。适用于教育政策、教学改革和神经教育学论证；不适用于否认脑科学对教育的启发价值。英文触发：neuroscience to education / is-ought gap / evidence-to-prescription.
-source_book:
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
 source_chapter: Preface to the Second Edition, pp.ix–x; Chapter 5, pp.104–128; Chapter 10, pp.237–278
 tags: [ethics, inference, evidence, policy, critique]
