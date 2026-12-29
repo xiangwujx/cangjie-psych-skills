@@ -1,7 +1,7 @@
 ---
 name: cangjie-m190-claim-repro-audit
 description: |
-  当你在书里、课上、公众号或汇报里听到「研究表明」「专家都说」「有个经典实验」，想判断它值不值得信、能否自用时使用。语言信号：「心理学研究说……」「有个实验发现」「诺贝尔奖得主都这么说」。适用于读书笔记、专业培训、临床／管理／教育方案评估；不适用于已有高质量综述与本地指南的成熟结论（直接查指南），也不用于以「复现危机」否定全书。英文触发：replication crisis / evidence appraisal / effect size / WEIRD。
+  当你在书里、课上、公众号或汇报里听到「研究表明」「专家都说」「有个经典实验」，想判断它值不值得信、能否自用时使用。情商理论、情商测评或情商培训营销中的专门宣称优先使用M191 `eq-claim-audit`；本skill处理其他心理学主张的通用证据生成条件与外推。语言信号：「心理学研究说……」「有个实验发现」「诺贝尔奖得主都这么说」。适用于读书笔记、专业培训、临床／管理／教育方案评估；不适用于已有高质量综述与本地指南的成熟结论（直接查指南），也不用于以「复现危机」否定全书。英文触发：replication crisis / evidence appraisal / effect size / WEIRD。
 source_book: 《思考，快与慢》 丹尼尔·卡尼曼
 source_chapter: 第四节·表4-1 读一章（或验一条偏差）的五步流程；第五节·表5-1 章与论点对勘表；第六节·六、定理（五界）
 tags: [replication-crisis, evidence-appraisal, debiasing, critical-thinking, methodology]
