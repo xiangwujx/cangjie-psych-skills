@@ -5,7 +5,7 @@ description: |
 source_book: 《社会心理学》 所罗门·E.阿希（1952）
 source_chapter: 第16章 “Group Forces in the Modification and Distortion of Judgments”, pp.450–501（1952版）；相关原始研究：Asch (1955) “Opinions and Social Pressure”；Asch (1956) “Studies of Independence and Conformity”；三变量框架为蒸馏者综合
 tags: [conformity, dissent, meeting, decision, structure]
-related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-group-not-sum, cangjie-m233-minority-influence-route, cangjie-m232-conformity-dual-motive]
+related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-group-not-sum, cangjie-m233-minority-influence-route]
 ---
 
 # 可核验、一致、盟友：从众的三个开关
