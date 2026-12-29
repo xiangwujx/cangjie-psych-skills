@@ -75,6 +75,9 @@ related_skills: [cangjie-m265-evidence-tier-in-book-notes, cangjie-m265-from-cas
 
 ---
 
+### 跨书方法分工
+- 与跨书M253 `citation-version-and-ethics` 的区别：本卡先解决书目身份、版本、译名和页码体系；M253进一步审查具体引文的转述链、核验等级与实验伦理。先用本卡确认引用对象和版章页，再按引文性质调用M253；版本定位不等于引文内容已核实。
+
 ## E — 可执行步骤 (Execution)
 
 1. **拍版权页**：社、年、译者、ISBN。
