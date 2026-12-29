@@ -2,7 +2,7 @@
 name: cangjie-m234-falsifiable-history-claim
 description: |
   当你写完历史解释、趋势判断或因果结论，准备提交前使用：把主张限定到对象、时段和材料范围，写出什么新史料或反例会迫使你改判。这里的“可反驳”是历史证据纪律，不等同于把Popper的科学理论标准机械套用于史学。适用于研究结论、综述、复盘和政策历史论证；不适用于纯描述记录，也不能把命题缩到毫无内容。英文触发：evidence-responsive historical claim / what would change my mind.
-source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
+source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
 source_chapter: Chapter 1, “The Nature of Scientific Change,” p.16 ff. (Popper and falsification); historical-claim procedure is an application extension
 tags: [falsifiability, argument, writing, claim, rigor]
 related_skills: [cangjie-m234-mythical-revolution-test, cangjie-m234-attribution-matrix, cangjie-m234-historiography-four-questions]
