@@ -92,6 +92,10 @@ related_skills: [cangjie-m233-verifiability-consistency-ally, cangjie-m233-minor
 
 ---
 
+### 最终交付
+
+形成一份会议异议保护方案：议题类型、提交与保密安排、分歧呈现方式、反方检验机制、领导表态顺序、异议留档权限及报复风险处置办法。
+
 ## B — 边界与应用风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
