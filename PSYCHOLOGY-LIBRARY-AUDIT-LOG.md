@@ -4965,3 +4965,12 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 
 
 - **Brier评分统计边界补充**：M242 \`brier-two-sided-score\` 新增抽样不确定性与题目相关性提醒。外部依据：Bradley, Schwartz & Hashino (2008), “Sampling Uncertainty and Confidence Intervals for the Brier Score and Brier Skill Score”；Daniel Buncic (2016), *Risks* 4(3), 24 对本书的评论指出，书中组间Brier分数主要报告点估计，且题目之间的相关性会使独立观测假设下的置信区间计算失效。卡片现要求组间比较尽可能报告不确定性，并检查预测题目是否共享事件链、时间窗或宏观冲击；该统计审查明确标为外部扩展。
+
+
+### M242本轮终审回归记录（2026-12-29）
+
+- 13/13张Skill再次回读：frontmatter name与目录slug一致；RIA++六段、相关skills、审计信息均存在；蒸馏／审计日期标记齐全；本书内部关联目标全部存在，无悬空M242引用。
+- catalog.json、SKILL-INDEX.md、README.md均含13个当前slug；旧slug extreme-only-when-calibrated 在三份索引中均无残留。
+- 本轮新增实质内容纠偏：训练×实践与及时反馈的概念区分；Renzetti基准率例题的假设性质；刺猬／狐狸隐喻的Archilochus—Isaiah Berlin来源谱系及连续谱边界；Brier组间差异的抽样不确定性与题目依赖结构。
+- GitHub Actions run #1175：Unit tests通过；Strict whole-library validation失败，错误清单仍显示M241索引slug不匹配（missing: denotative-connotative-split、neutral-factor-labeling-guard；extra: extensional-intensional-split、factor-label-circularity-guard）。本次日志中无M242卡片级ERROR。故M242本册结构与本轮定向验证通过，但全库严格校验仍未通过。
+- M242仍未结案：待完成13张卡全部原著证据逐项终审，以及更完整的跨书触发协作检查。
