@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-cross-level-transfer, cangjie-m282-pruning-window,
 
 # 敏感期证据审查：从神经时序到教学建议需要三层证据
 
-## R — 理论依据与方法归属 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 理论依据与方法归属 (Reading)
 
 发展认知神经科学可能分别观察神经结构变化、神经功能变化和行为表现。敏感期主张尤其容易发生跨层外推：组织学或神经影像中的年龄变化，被直接解释为心理能力的学习窗口，再进一步变成教育时间表。
 
@@ -40,7 +42,9 @@ related_skills: [cangjie-m282-cross-level-transfer, cangjie-m282-pruning-window,
 - 心理行为年龄差异不等于教学干预的最佳时点。
 - “错过就永远学不会”的主张需要直接且强有力的不可逆性证据。
 
-## A1 — 应用示例 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 应用示例 (Past Application)
 
 ### 案例：突触变化与早教时间表（蒸馏者构造）
 
