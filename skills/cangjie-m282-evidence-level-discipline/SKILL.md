@@ -5,7 +5,7 @@ description: |
 source_book: Distiller-developed evidence-audit method for Mark H. Johnson, Developmental Cognitive Neuroscience: An Introduction, 2nd ed. (Blackwell, 2005). Not a named method in Johnson's book.
 source_chapter: Cross-chapter audit tool; source and evidence categories are curator-developed.
 tags: [evidence-grading, source-attribution, developmental-neuroscience, research-methods, edition-control]
-related_skills: [cangjie-m282-cross-level-transfer, cangjie-m282-premise-audit-brain-development, cangjie-m282-method-question-pairing, cangjie-m282-textbook-edition-awareness]
+related_skills: [cangjie-m282-cross-level-transfer, cangjie-m282-premise-audit-brain-development, cangjie-m282-method-question-pairing, cangjie-m282-textbook-edition-awareness, cangjie-m282-adult-vs-infant-plasticity, cangjie-m282-conspec-conlern-relay, cangjie-m282-atypical-developmental-trajectory, cangjie-m282-education-neuroscience-translation-boundary, cangjie-m282-erp-component-caution, cangjie-m282-new-evidence-catchup, cangjie-m282-neuroconstructivism-multi-level, cangjie-m282-plastic-reallocation, cangjie-m282-three-views-triage, cangjie-m282-top-heavy-debate]
 ---
 
 # 证据纪律：来源身份、研究设计与结论权限
@@ -150,6 +150,16 @@ related_skills: [cangjie-m282-cross-level-transfer, cangjie-m282-premise-audit-b
 - composes-with: cangjie-m282-premise-audit-brain-development
 - uses-methods: cangjie-m282-method-question-pairing（以研究问题和结论权限匹配证据设计）
 - updates-with: cangjie-m282-textbook-edition-awareness（用版次与时间边界追踪证据是否已更新）
+- audits: cangjie-m282-adult-vs-infant-plasticity
+- audits: cangjie-m282-conspec-conlern-relay
+- audits: cangjie-m282-atypical-developmental-trajectory
+- audits: cangjie-m282-education-neuroscience-translation-boundary
+- audits: cangjie-m282-erp-component-caution
+- audits: cangjie-m282-new-evidence-catchup
+- audits: cangjie-m282-neuroconstructivism-multi-level
+- audits: cangjie-m282-plastic-reallocation
+- audits: cangjie-m282-three-views-triage
+- audits: cangjie-m282-top-heavy-debate
 
 ## 审计信息
 
