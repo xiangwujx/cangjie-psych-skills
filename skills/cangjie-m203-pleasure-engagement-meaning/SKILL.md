@@ -114,6 +114,7 @@ related_skills: [cangjie-m203-flow-band-design, cangjie-m203-three-layer-placeme
 - composes-with: `cangjie-m203-flow-band-design`（交给窄带设计）
 - part-of: `cangjie-m203-three-layer-placement`（体验层三分）
 - audited-by: `cangjie-m203-effect-size-discount`（审计效应量）
+- related-to: `cangjie-m203-peterson-explanatory-style-three-dimensions`（幸福感三维与解释风格三维是不同构念，需避免互相替代）
 
 ## 审计信息
 
