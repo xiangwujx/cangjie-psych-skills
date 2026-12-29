@@ -107,6 +107,8 @@ related_skills: [cangjie-m198-distortion-reference-audit, cangjie-m198-collabora
 
 ## 相关 skills
 
+- composes-with: `cangjie-m198-judgment-fact-layering`（先分层事实与判断，再识别外部不公）
+
 - audited-by: `cangjie-m198-distortion-reference-audit`（参照系审计的判停出口）
 - contrasts-with: `cangjie-m198-collaborative-empiricism`（外层开关 vs 关系内姿态）
 
