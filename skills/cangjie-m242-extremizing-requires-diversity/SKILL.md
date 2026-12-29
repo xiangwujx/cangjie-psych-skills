@@ -105,6 +105,7 @@ related_skills: [cangjie-m242-independent-then-aggregate, cangjie-m242-diversity
 - composes-with: `cangjie-m242-brier-two-sided-score`（校准数据）
 
 ## 审计信息
+- **蒸馏/审计时间**：2026-12-29
 - **原著核验**：Chapter 4描述IARPA算法的加权与极端化；Chapter 6注释6把极端化与顾问视角多样性联系，注释19警告盲目推移会损害Brier分数；Chapter 9提供团队独立判断与信息分享的背景。
 - **实质纠偏**：旧版把“群体校准良好”当成极端化的核心门槛；现改为检查信息多样性、共享程度和样本外历史表现，校准作为结果检验而非唯一条件。
 - **证据边界**：原著给出算法案例和机制解释，没有给适用于所有团队的固定推移系数。
