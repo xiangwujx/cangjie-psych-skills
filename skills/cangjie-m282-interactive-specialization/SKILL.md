@@ -5,7 +5,7 @@ description: |
 source_book: Mark H. Johnson, Developmental Cognitive Neuroscience: An Introduction, 2nd ed. (Blackwell, 2005, ISBN 9781405126298).
 source_chapter: Chapter 10: Interactive Specialization; related framing in Chapter 1: The Biology of Change and Chapter 11: Toward an Integrated Developmental Cognitive Neuroscience.
 tags: [interactive-specialization, developmental-neuroscience, functional-specialization, brain-development]
-related_skills: [cangjie-m282-three-views-triage, cangjie-m282-innate-constraint-not-blueprint, cangjie-m282-emergent-modularity, cangjie-m282-pruning-window, cangjie-m282-cross-level-transfer]
+related_skills: [cangjie-m282-three-views-triage, cangjie-m282-innate-constraint-not-blueprint, cangjie-m282-emergent-modularity, cangjie-m282-pruning-window, cangjie-m282-cross-level-transfer, cangjie-m282-atypical-developmental-trajectory]
 ---
 
 # 交互式特异化：功能专门化如何在发展中形成
