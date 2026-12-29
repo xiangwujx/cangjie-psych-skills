@@ -69,6 +69,9 @@ related_skills: [cangjie-m279-job-career-calling-work-recrafting, cangjie-m279-l
 - 与 `cangjie-m279-love-relationships-strengths-attachment` 的区别：亲密关系卡处理依恋、优势欣赏和伴侣互动；本卡把亲密关系放入三种生活路径的总体框架。
 - 与 `cangjie-m279-parenting-child-strengths-family-review` 的区别：养育卡处理儿童优势识别和家庭实践；本卡区分生活路径，不替代具体的亲子方法。
 
+### 跨书方法分工
+- 与跨书M203 `pleasure-engagement-meaning` 的区别：本卡按塞利格曼的“愉悦生活／良好生活／有意义生活”组织人生路径与价值澄清；M203按快感、投入和意义拆分当下幸福体验并选择干预。讨论人生路径及其组合时用本卡；诊断当下缺快感、投入还是意义时用M203。两套三分框架相近但对象层级不同，不应逐项机械等同。
+
 ## E — 可执行步骤 (Execution)
 
 1. **分别写出目前的愉悦来源、优势活动和意义目标。**
