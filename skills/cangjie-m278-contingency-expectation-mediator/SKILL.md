@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-triadic-yoked-control-design, cangjie-m278-three-d
 
 【转述·推断】理论核心包含三个环节：环境中反应与结果的客观关系、个体对这种关系形成的认知表征／预期，以及随后出现的行为变化。单有客观暴露不保证形成相同预期。
 
-— 原著锚点：Chapter 4: THE STATEMENT OF THE THEORY；信息—认知表征—行为的三段模型；Chapter 2 对 response contingency space 的讨论。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：Chapter 4: THE STATEMENT OF THE THEORY；信息—认知表征—行为的三段模型；Chapter 2 对 response contingency space 的讨论；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m278-triadic-yoked-control-design, cangjie-m278-three-d
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 4: THE STATEMENT OF THE THEORY；信息—认知表征—行为的三段模型；Chapter 2 对 response contingency space 的讨论。；正文转述已对照1975年英文全文转录）／V2 ✓（适用于辅导、团队管理和政策沟通。客观上增加资源后，不要假定人会立即使用；还要检查是否理解新规则、是否相信行动有效、是否有低风险试错机会。）／V3 ✓（反直觉判据：主观预期不是随意想象，必须与客观环境证据相互校验。若行动确实无法改变结果，不能只通过认知重构要求个体“相信自己能行”。）。
+- **三重验证**：V1 ✓（Chapter 4: THE STATEMENT OF THE THEORY；信息—认知表征—行为的三段模型；Chapter 2 对 response contingency space 的讨论；正文转述已对照1975年英文全文转录）／V2 ✓（适用于辅导、团队管理和政策沟通。客观上增加资源后，不要假定人会立即使用；还要检查是否理解新规则、是否相信行动有效、是否有低风险试错机会。）／V3 ✓（反直觉判据：主观预期不是随意想象，必须与客观环境证据相互校验。若行动确实无法改变结果，不能只通过认知重构要求个体“相信自己能行”。）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
