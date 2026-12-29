@@ -143,6 +143,8 @@ related_skills: [cangjie-m241-measurement-power-ethics, cangjie-m241-extensional
 - composes-with: `cangjie-m241-patient-to-population-guard`（常模外推）
 
 ## 审计信息
-- **三重验证**：V1 ✓（第 3.3 节"只表示易感倾向，不等于已患神经症"原文与"临床与伦理上都极重要"；第 5.3 节纠偏表两行；第 7.2 节测量权力三条；第 7.1 节问卷版本；质控说明中译本）／V2 ✓（可外推至招聘、校园筛查、体检、绩效）／V3 ✓（「高分是倾向不是诊断」，与"测评即结论"的使用习惯相反）
-- **来源文件**：汉斯·艾森克《人格的维度》LY.md（解析稿）
-- **蒸馏时间**：2026-12-23
+
+- **三重验证**：V1 ✓（Chapter II §§2–3 pp.37–50：神经质因素、临床术语风险与暂定解释；Chapter VII pp.244–246：操作定义及样本边界）／V2 ✓（将原著方法迁移到数据审查、测量设计、指标治理或人群推广等明确场景，并标明迁移边界）／V3 ✓（保留原著中反直觉的限制：因素不是因果实体、样本外推有限、命名不能替代定义、概括层级越高具体预测越弱等；各卡按自身主题选取）
+- **来源文件**：H. J. Eysenck, *Dimensions of Personality* (London: Kegan Paul, Trench, Trübner, 1947). 核验文本：1998 Transaction Publishers再版全文PDF（含作者新增的Transaction Edition Introduction）；正文页码按原书印刷页码，1998年新增序言单独标识。<https://hanseysenck.com/wp-content/uploads/2019/12/1947_eysenck_-_dimensions_of_personality_transaction_pub.pdf>
+- **来源边界**：LY.md解析稿仅作旧版导航，不作为原著证据；1932/1947等原著主张与1998作者回顾、后期研究史及蒸馏者方法分别标注。
+- **蒸馏时间**：2026-12-29
