@@ -81,6 +81,7 @@ related_skills: [cangjie-m233-social-field-reading, cangjie-m233-prestige-effect
 - 与 `cangjie-m233-social-field-reading` 的区别：那张看行为在结构中的功能，本 skill 看印象如何被一个词重组。
 - 与 `cangjie-m233-prestige-effect-check` 的区别：那张看来源如何改变评价，本 skill 看特质如何重组评价。
 - 与 `cangjie-m233-lab-to-life-guard` 的区别：那张管实验外推，本 skill 管印象形成。
+- 与M232「先铺处境，再谈人品」的区别：M232分析行为由哪些处境因素造成，避免人格归因偏差；本 skill 检查一个中心特质标签如何重组其他特质的印象。前者是行为原因归属，后者是印象组织结构，不能互相替代。
 
 ---
 
