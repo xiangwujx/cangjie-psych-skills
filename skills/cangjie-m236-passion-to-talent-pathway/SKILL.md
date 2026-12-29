@@ -2,7 +2,6 @@
 name: cangjie-m236-passion-to-talent-pathway
 description: |
   当你把数学才能归因于天赋，或把高成就简化为训练时使用：同时检查生物条件、持续兴趣、投入时间、策略学习、反馈和数学焦虑。Dehaene在第6章强调，对数字的热情会推动长期学习和策略积累，也指出焦虑可能阻碍概念形成；这不是“热情必然产生天才”的因果定律。适用于数学教育、人才培养和学习动力分析；不适用于把激情当作充分条件。英文触发：passion for mathematics / talent / mathematical anxiety.
-source_book:
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
 source_chapter: Chapter 6 “Geniuses and Prodigies,” pp.129–160, especially pp.155–157
 tags: [talent, practice, expertise, motivation, education]
