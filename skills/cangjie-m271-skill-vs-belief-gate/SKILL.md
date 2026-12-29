@@ -67,6 +67,7 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-five-channel-
 - 与 `cangjie-m271-four-sources-diagnosis` 的区别：那张查信念来源，本 skill 先分岔。
 - 与 `cangjie-m271-five-channel-performance-diagnosis` 的区别：那张定位通道，本 skill 定性质。
 - 与 `cangjie-m271-mastery-first-intervention` 的区别：那张是分岔后的动作。
+- 与跨书M239 `false-belief-gate` 的区别：本卡区分任务技能与本人对自己能力的效能判断；若问题是儿童、成人或AI能否根据他人的错误信念预测其行为，使用M239的假信念任务，不调用本卡。
 
 ---
 
