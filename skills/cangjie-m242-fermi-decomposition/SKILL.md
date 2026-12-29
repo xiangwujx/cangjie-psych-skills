@@ -60,7 +60,7 @@ related_skills: [cangjie-m242-outside-view-base-rate, cangjie-m242-dragonfly-mic
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m242-outside-view-base-rate` 的区别：那张先找同类频率，本 skill 处理确无同类可参照的量级问题。
+- 与 `cangjie-m242-outside-view-base-rate` 的区别：那张先找同类频率作为基准，本 skill 把目标量拆成可估子量；两者可以连续使用，不以“完全没有参照类”为前提。
 - 与 `cangjie-m242-dragonfly-micro-update` 的区别：那张管新信息来时的调整。
 - 与 `cangjie-m242-settle-able-proposition-card` 的区别：那张管终点判定。
 
