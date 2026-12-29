@@ -83,6 +83,9 @@ related_skills: [cangjie-m232-bias-checklist-selfcheck, cangjie-m232-bystander-f
 
 ---
 
+### 跨书方法分工
+- 与跨书M263 `three-layer-attribution-disposition-situation-system` 的区别：本卡用于一般失误、绩效与冲突归因，先检查时间、信息、角色、规则等直接处境，纠正基本归因错误；M263用于严重事件或组织性伤害，进一步检查制度如何设计情境、授权行为和撤走监督。常规行为复盘先用本卡；若证据显示重复性、组织性或制度责任，再升级到M263。情境解释不能自动推出系统责任，系统解释也不能免除个人责任。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写行为事实**：只写发生了什么，去掉评价词。
