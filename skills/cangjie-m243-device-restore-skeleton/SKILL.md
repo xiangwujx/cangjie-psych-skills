@@ -3,7 +3,7 @@ name: cangjie-m243-device-restore-skeleton
 description: |
   当你拿到一本教材、一份行业报告、一套规范或一份工作方案，准备"从头读到尾"却总是读完就忘时使用：先读骨架再读血肉——抽出它的固定装置（核心命题／关键问题／章节小结／自测或附录／编者说明），把这些装置排成一张表，看它们如何互相对应，再回正文看"肉"是怎么填进去的；骨架一变，意义即变，所以读任何成体系材料，装置优先于内容。语言信号：「我得从头看到尾」「看了好多但记不住」「这本书重点在哪」「直接抄结论就行」。适用于教材与规范研读、报告速读、政策文件解读、竞品文档拆解、培训材料编写；不适用于单篇文章或短讯（无固定装置可还原），也不能只抄小结而不回看关键问题——那等于只取了考纲。英文触发：restore the apparatus first。
 source_book: 《津巴多普通心理学》 菲利普·津巴多 & 罗伯特·约翰逊 & 薇薇安·麦卡恩
-source_chapter: 第 4 节（装置还原法）；第 1 节（章内五件套）
+source_chapter: 第 1 章教学装置与目录结构；装置还原法和章骨架表为蒸馏者操作化
 tags: [reading, structure, textbook, method, learning]
 related_skills: [cangjie-m243-tone-down-textbook-claim, cangjie-m243-design-then-claim-strength, cangjie-m243-textbook-version-continuation]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-m243-tone-down-textbook-claim, cangjie-m243-design-then
 >
 > 五步流程之第一步“拆装置”：取一章，列出实际存在的教学装置并产出“章骨架”表；判定标准是关键问题、正文论述与章末总结之间能够对应。该表格与五步流程属于蒸馏者操作化。
 
-— 第 1、4 节
+— 第1章教学装置；装置还原流程为蒸馏者操作化。
 
 ---
 
