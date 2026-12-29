@@ -10,7 +10,9 @@ related_skills: [cangjie-m270-capability-vs-performance, cangjie-m270-three-leve
 
 # 阶段是顺序，不是日历
 
-## R — 原著阶段理论与年龄解释边界
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著阶段理论与年龄解释边界
 
 本书以六个连续阶段描述感觉运动智能的组织变化。阶段区分依据主要是行动图式的组织方式及其协调形式，而非单纯的行为数量增加。皮亚杰基金会对第五、六阶段的原章介绍分别强调主动实验发现新手段与心理组合发明新手段。[皮亚杰基金会第五章法文PDF](https://www.fondationjeanpiaget.ch/fjp/site/textes/VE/JP36_NdI_chap5.pdf)；[皮亚杰基金会第六章介绍](https://www.fondationjeanpiaget.ch/fjp/site/textes/index_extraits_alpha4.php?LANG=FR&MENU=3-3&NIV=3)
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m270-capability-vs-performance, cangjie-m270-three-leve
 
 ---
 
-## A1 — 原著阶段结构的示例
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 原著阶段结构的示例
 
 ### 示例：第四阶段与第五阶段的差别
 - **第四阶段**：协调已有图式，把已知手段用于新情境。
