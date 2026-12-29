@@ -107,6 +107,8 @@ related_skills: [cangjie-m198-mediation-lens, cangjie-m198-distortion-reference-
 
 ## 相关 skills
 
+- audited-by: `cangjie-m198-injustice-vs-distortion-redline`（先排除现实不公，再决定是否处理认知解释）
+
 - composes-with: `cangjie-m198-mediation-lens`（通用图式之后进入解释层内部选靶）
 - audited-by: `cangjie-m198-distortion-reference-audit`（特异性重叠与参照系须一并审计）
 
