@@ -2,8 +2,8 @@
 name: cangjie-m237-brain-to-classroom-bridge
 description: |
   当有人用"脑科学证明应该这样教"来推一套课程、教具或政策，而你要判断这套论证有没有跳过环节时使用：检查五段桥是否齐全——①神经机制提出约束②行为模型给出可操作表征③教学干预比较方案④课堂实施检验可行性⑤学习与保持结果决定价值；任何跳过中间环节的"因为某脑区，所以某课程"，都算未完成论证。语言信号：「基于脑科学的学习法」「激活某个脑区所以要用这种方法」「脑科学研究表明孩子应该……」「有科学依据的课程」。适用于选购课程与教具、评审教育方案、回应家长与领导、写教育产品说明；不适用于纯机制研究（不需要教学结论），也不能反过来用"不能直接推"否定脑科学对教育的纠错价值——它能排除错误心智模型，只是不能独自决定课时与教材。英文触发：from brain to classroom。
-source_book: 《脑与阅读》（中文译本）；原著：Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 9780670021109
-source_chapter: Dehaene (2009) Chapter 5 “Learning to Read”中“From Neuroscience to Education”及Conclusion “The Future of Reading”；外部批评：Bowers (2016), “The Practical and Principled Problems with Educational Neuroscience,” Psychological Review, 123(5), 600–612, DOI 10.1037/rev0000025
+source_book: Stanislas Dehaene, *Reading in the Brain: The Science and Evolution of a Human Invention*, Viking, 2009, ISBN 978-0-670-02110-9
+source_chapter: Chapter 5 “Learning to Read,” pp.195–234; Conclusion, p.323 onward; external critique: Bowers (2016)
 tags: [education, inference, policy, critique, evidence]
 related_skills: [cangjie-m237-intervention-three-layer-test, cangjie-m237-evidence-layer-tagging, cangjie-m237-necessary-not-sufficient-node]
 ---
