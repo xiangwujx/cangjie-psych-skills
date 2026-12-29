@@ -123,7 +123,7 @@ related_skills: [cangjie-m210-attitude-function-split, cangjie-m210-conscious-on
 - composes-with: `cangjie-m210-attitude-function-split`（正确用法是审计的前提）
 - composes-with: `cangjie-m210-conscious-one-sidedness`（承认局限 vs 接受限制的分界）
 - contrasts-with: `cangjie-m210-fact-or-type-dispute`（对外克制 vs 对内大胆）
-- audited-by: `cangjie-m210-dominant-function-diagnose`（自我判断也要经得起同一套审计）
+- audits: `cangjie-m210-dominant-function-diagnose`（本卡用效度、情境与决策伦理标准审查主导功能诊断，防止类型结论越界使用）
 
 ## 审计信息
 
