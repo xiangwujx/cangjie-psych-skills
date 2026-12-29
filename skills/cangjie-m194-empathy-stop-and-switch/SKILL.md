@@ -61,6 +61,9 @@ related_skills: [cangjie-m194-dark-side-three-questions, cangjie-m194-slow-down-
 - 与 `cangjie-m194-slow-down-four-beats` 的区别：四拍是「该听时怎么听」；本 skill 是「不该再听时怎么停、怎么改道」。
 - 与 `cangjie-m194-virtue-micro-action-rotation` 的区别：八目轮值是长期的「养土」（感恩、希望、宽恕防耗竭）；本 skill 是当下的止损与转介。
 
+### 跨书方法分工
+- 与跨书M281 `empathy-bias-and-altruism` 的区别：本卡处理具体助人关系中的共情边界、助人者耗竭、角色权力和资源转介；M281分析共情如何影响注意、情绪反应及群体资源分配，并审查对熟人、相似者和鲜明个案的偏向。判断助人者此刻应继续倾听、转向办事还是设界时用本卡；设计公平救助和资源分配机制时用M281。个体关系中的共情边界不能替代群体分配公平审查。
+
 ## E — 可执行步骤 (Execution)
 
 1. **先问界限（由下往上第一栏）**：我此刻能给的是时间、能力、角色中的哪一样？给多久？
