@@ -3,7 +3,7 @@ name: cangjie-m243-institution-not-character-bias
 description: |
   当研究结果、数据或评审结论出现系统性偏差，团队只归因为"某人不够小心"时使用：同时检查个体操作与知识生产制度两层——先识别采样、确认、发表和报告偏差，再按研究风险检查预注册、数据材料开放、独立重复、伦理与利益审查等保障是否适用。不能预设所有偏差都是制度问题，也不能把制度审查当作结论正确的保证。语言信号：「下次注意点」「这只是个别情况」「我们也审过了」「谁也没想到」「这数据是我们自己报的」。适用于研究评审与立项、内部数据治理、评估与考核体系设计、质量复盘、伦理审查；不适用于确实属个别疏忽的操作性错误（那按流程纠），也不能用"制度问题"免除个人责任——制度管系统偏差，个人管具体行为。英文触发：bias is structural, not personal。
 source_book: 《津巴多普通心理学》 菲利普·津巴多 & 罗伯特·约翰逊 & 薇薇安·麦卡恩
-source_chapter: 第 1 章“Mind, Behavior, and Psychological Science”中研究偏差与伦理相关内容；制度化分析为蒸馏者扩展，具体小节号待第8版正文核验
+source_chapter: 第 1 章“Mind, Behavior, and Psychological Science”中研究偏差与伦理相关内容；第8版具体小节号待正文核验；制度化分析为蒸馏者扩展
 tags: [bias, governance, research, ethics, quality]
 related_skills: [cangjie-m243-design-then-claim-strength, cangjie-m243-textbook-version-continuation, cangjie-m243-six-perspective-toolbox]
 ---
@@ -20,7 +20,7 @@ related_skills: [cangjie-m243-design-then-claim-strength, cangjie-m243-textbook-
 >
 > 关于第8版是否充分讨论重复性危机、预注册和开放科学，须对照第8版正文与参考文献逐章核验；当前未取得完整第8版正文，不能断言教材未涉及这些议题。
 
-— 第1章1.3节“ How Do Psychologists Develop New Knowledge?”中的研究偏差与伦理主题；制度化分析为蒸馏者扩展。
+— 第1章研究偏差与伦理主题；公开第7版文本将其列于研究方法部分，第8版具体小节号待核；制度化分析为蒸馏者扩展。
 
 ---
 
