@@ -142,6 +142,6 @@ related_skills: [cangjie-m238-hull-leak-inspection, cangjie-m238-love-vs-belongi
 
 - **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020。
 - **原著依据**：作者官网“The Sailboat Metaphor”节选明确列出安全域三项（安全、联结、自尊）与成长域三项（探索、爱、目标）；原著对应章节为Chapters 1–6。
-- **方法归属**：三帆自评、最低项选择、每周行动与四周复盘均为本Skill的应用流程；0–3只是自拟观察刻度，不是标准化心理量表。
+- **方法归属**：三帆自评、优先项选择、每周行动与复盘均为本Skill的应用流程，不是标准化心理量表。
 - **外部比较**：与自我决定论的自主／胜任／联结结构比较仅为理论邻接，不构成影响关系或原著结论。
 - **证据限制**：英文原著全文尚未取得逐页核验；本轮以作者官方书摘和正式目录校正章节映射，精确页码待核。
