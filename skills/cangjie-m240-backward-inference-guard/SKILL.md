@@ -2,6 +2,7 @@
 name: cangjie-m240-backward-inference-guard
 description: |
   当你听到或准备提出“童年经历导致当前问题”之类的因果判断，而依据涉及成人回忆、临床解释或发展理论时使用。区分同期记录、回溯自述、临床解释与理论推演；检查当下环境、记忆偏差、替代原因和可推翻条件。同期记录只能增强时间顺序证据，不能单独证明因果。适用于发展心理学文献阅读、报告审查和自我归因；不用于否认早期经验，也不允许据此诊断他人。英文触发：retrospective inference caution.
+source_book: 《儿童精神分析》 梅兰妮·克莱因
 source_chapter: Chapter I, pp.27–28（早期超我与俄狄浦斯冲突的时间判断）；Chapter VIII, pp.179–209；Chapter IX, pp.210–244。关于现代发展心理学证据的质疑属于外部研究与蒸馏者审查，不是Klein原著内容。
 tags: [inference, development, evidence, critique, method]
 related_skills: [cangjie-m240-harsh-inner-judge-trace, cangjie-m240-interpretation-validity-guard, cangjie-m240-terminology-time-slice]
