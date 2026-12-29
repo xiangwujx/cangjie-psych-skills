@@ -58,23 +58,25 @@ related_skills: [cangjie-m240-low-intensity-interpretation, cangjie-m240-split-a
 
 ### 用户会在什么情境下需要此 skill？
 
-1. 自己因小错崩溃、长时间自责。
-2. 员工被批评一句就整晚失眠。
-3. 孩子对"被送走"极度恐惧。
-4. 组织里人人怕犯错、互相甩锅。
-5. 家长发现自己说话像自己的父母。
+1. 自己因一次失误出现强烈自我贬低。
+2. 复盘批评语言是否符合事实与实际后果。
+3. 区分现实中的高压环境与内在自我评价。
+4. 团队中出现持续羞辱、威胁或不合理惩罚。
+5. 想记录某种熟悉的批评语气，但不确定其来源。
 
 ### 语言信号（出现这些就应激活）
 
-- 「这点事都做不好」「我怎么这么没用」「他犯点小错就崩了」「总问我是不是不要他了」
-- 「我是不是特别玻璃心」
-- 英文：harsh inner judge
+- “这点事都做不好”
+- “我怎么这么没用”
+- “我犯了错，就不配休息”
+- “我是不是把别人的批评变成了自己的声音”
+- 英文：harsh self-criticism / inner judge
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m240-low-intensity-interpretation` 的区别：那张给通用说话法，本 skill 处理"自责远超过错"这一特定结构。
-- 与 `cangjie-m240-split-all-good-all-bad` 的区别：那张看好坏两极跳转，本 skill 看内部审判者。
-- 与 `cangjie-m240-backward-inference-guard` 的区别：那张防时序倒推，本 skill 用回溯但标明假设。
+- 与 `cangjie-m240-low-intensity-interpretation` 的区别：那张用于一般倾听，本卡检查自我评价与事实是否匹配。
+- 与 `cangjie-m240-split-all-good-all-bad` 的区别：那张检查对对象的极端评价，本卡检查对自己的贬损。
+- 与 `cangjie-m240-backward-inference-guard` 的区别：那张审查童年成因，本卡不推断成因，只记录当下自我评价。
 
 ---
 
