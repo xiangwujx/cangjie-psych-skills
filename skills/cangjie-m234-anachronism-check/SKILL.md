@@ -1,7 +1,7 @@
 ---
 name: cangjie-m234-anachronism-check
 description: |
-  当你要评价一个过去的理论、做法或人物，第一反应是「这明显是错的」「这么落后」时使用：先做现时主义自查——把今天的标准收起，重建他当时面对的问题、对手与可用工具，再问「在他的条件下，这个选择合理吗」；被淘汰不等于当时无理由，写史与复盘最常犯的错就是用结果倒推过程的愚蠢。语言信号：「这不是常识吗」「当时怎么这么蠢」「早该知道」「这理论现在看就是错的」。适用于读经典与旧文献、评价前任的决策、复盘历史事件、理解长辈与异文化做法、写文献综述；不适用于涉及明确伤害与伦理底线的情形（那时可以也必须用今天的标准评判），也不能滑向相对主义——历史主义要求语境还原，不要求放弃评价。英文触发：presentism check / anachronism。
+  当你评价旧作者、旧理论或历史行动时，觉得“当时怎么这么蠢”或“现在看当然错”时使用：先重建当时可得信息、问题处境和可用工具，再分开评价语境内的合理性与跨时代的正确性。理解不等于免责，尤其不能用语境豁免伤害与伦理底线。适用于经典阅读、历史事件评价、旧方案复盘和跨文化理解；不适用于用历史语境替代事实与责任判断。英文触发：presentism / anachronism / historical context.
 source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2013), ISBN 9780132438490
 source_chapter: Chapter 1, “Science, History, and Psychology,” pp.20–23; Chapter 2, “The Legacy of Ancient Greece,” pp.31–33
 tags: [presentism, historicism, history, evaluation, empathy]
