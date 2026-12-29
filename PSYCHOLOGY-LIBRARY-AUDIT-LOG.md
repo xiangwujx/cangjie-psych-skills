@@ -4651,3 +4651,45 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - 全卡最终回归：10/10段落结构完整；10/10来源字段齐全且未引用旧解析稿；10/10关系字段与正文typed relations一致；10/10触发场景、执行步骤与安全边界通过高风险旧规则扫描。
 - 复核后未发现仍把三次阈值、固定四周、儿童沉默／顺从或行为变化作为心理解释真值判据的旧执行规则。
 - **M240尚未结案。** 剩余工作集中在：对少数外部批评与历史局限进行必要的来源核验，并对整本书的理论性命题作最后一次“原著主张≠现代科学共识”检查。M241不启动。
+
+
+## M240第九轮：外部证据边界与最终结案（2026-12-29）
+
+### 一、外部学术依据补强
+
+1. **儿童分析的证据观争议**：Felix E. Rietmann, “Mother-blaming revisited: Gender, cinematography, and infant research in the heyday of psychoanalysis,” *History of the Human Sciences*, 37(2), 87–116 (2024), DOI: 10.1177/09526951231187556。该历史研究指出，1930—1940年代围绕儿童游戏、言语与绘画能否支持对生命早期无意识冲突的推断，存在Kleinian与Anna Freud学派之间的证据观争论。该文用于标明历史争论，不作为Klein理论真伪的实验裁决。
+2. **临床材料与理论框架的循环风险**：Nicholas Midgley, “Re-Reading ‘Little Hans’: Freud’s Case Study and the Question of Competing Paradigms in Psychoanalysis,” *Journal of the American Psychoanalytic Association*, 54(2), 537–559 (2006), DOI: 10.1177/00030651060540021601。该文说明不同理论框架会影响分析者从同一案例材料中识别何种证据；本书的解释有效性卡据此保留替代解释、反例和独立材料要求。该文分析的是Little Hans案例，不是对Klein某一命题的直接实验检验。
+3. **当代儿童心理动力治疗的证据状态**：Sammer-Schreckenthaler, S., Lagetto, G., Unterrainer, H.-F., & Gelo, O. C. G. (2025), “Specific and common therapeutic factors in psychodynamic psychotherapy for children and adolescents: an overview,” *Frontiers in Psychology*, 16, 1525849, DOI: 10.3389/fpsyg.2025.1525849。该综述指出儿童青少年心理动力治疗的有效性研究有所积累，但具体治疗因素及其相互作用的经验支持仍较稀疏。此结论针对当代心理动力治疗因素研究，不能直接证明或否定Klein 1932年的具体临床技术。
+4. **Klein婴儿观察资料的当代讨论**：2017年发表于*The Psychoanalytic Quarterly* 86(2), 383–408的研究（DOI: 10.1002/psaq.12144）讨论Klein对婴儿的观察笔记、后续治疗资料及不同研究方式之间的关系，并提出观察效度问题。该文用于说明直接观察、临床治疗与回溯重构的资料性质需要区分。
+
+### 二、最后修订
+
+- `backward-inference-guard`：补入历史证据观争论及婴儿观察方法的来源；明确历史争论不等于实验裁决；把“记忆污染”改为中性的“回忆影响因素”；E段明确本卡用于论证审查，不用于临床诊断。
+- `interpretation-validity-guard`：补入Midgley关于理论框架塑造案例证据读取的文献，以及2025年儿童心理动力治疗因素研究综述；清理重复的历史方法学限制表述。
+- `play-setting-discipline`：补入当代儿童心理动力治疗综述，并明确该综述不能视为Klein 1932年游戏分析技术的独立验证。
+- `analysis-not-education-role-split`：删除缺少具体依据的“高频长程治疗条件”概括；将角色分时明确为蒸馏者提供的可选沟通工具，取消固定两周复盘要求。
+- `repeat-pattern-three-times`：彻底删除“三次记录是本卡既有最低习惯”的残留表述；当前卡片不设置固定次数阈值。
+- `symbol-channel-check`：补明Chapter VIII p.208关于母亲身体意象、外部世界、现实与象征化关系的理论语境；删除“trauma”触发标签，避免不必要的临床联想。
+- `harsh-inner-judge-trace`、`split-all-good-all-bad`、`low-intensity-interpretation`与`terminology-time-slice`：保留已完成的原著／蒸馏者／后期理论分层，不把Klein的历史理论写成现代心理学共识。
+
+### 三、最终回归
+
+- 10/10张Skill逐一回读。
+- 10/10固定RIA++章节完整。
+- 10/10来源字段完整，未发现将旧解析稿作为原著证据的残留。
+- 10/10 frontmatter关系字段与正文typed relations一致，关系目标有效。
+- 10/10 A1案例的原著案例、外部论文案例与蒸馏者迁移示例均已标明来源性质。
+- 10/10 E步骤均有用途边界；非临床沟通工具不冒充Klein临床技术。
+- 10/10 B段区分原著材料、蒸馏者风险与外部研究限制。
+- 未发现“三次即模式”、固定四周等待转介、固定两周复盘、行为反应即解释正确等旧规则残留。
+- 本轮没有重复结构字段与关联网络的全量审计；沿用此前已通过的检查结果。
+
+### 四、结案结论与证据限制
+
+**M240《儿童精神分析》十张Skill完成本轮重蒸馏与整体验收，结案。**
+
+结案范围：原著章节与来源归属、临床案例归属、方法主张层级、迁移规则、非临床使用边界、外部证据限制及全卡回归。
+
+未完成且不作虚假声明的事项：本轮没有取得1932年德文初版全文进行逐页逐字校勘；正文页码锚点以可读取的1960年授权英译版为准，并明确区分其1948年第三版序言。外部研究也不构成对Klein理论整体的最终裁决。
+
+**M240结案；按书目顺序进入下一本M241。**
