@@ -73,7 +73,7 @@ related_skills: [cangjie-m235-distance-restore, cangjie-m235-peer-dissent-lever,
 
 - 「这流程看起来很规范」「大家一直都这么干」「出了事谁负责」
 - 「要不要加强监管」
-- 英文：three dimensions of obedience
+- 英文：three-domain obedience audit / victim proximity / authority conditions / peer influence
 
 ### 与相邻 skill 的区分
 
