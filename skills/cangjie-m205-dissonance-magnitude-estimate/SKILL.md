@@ -112,6 +112,7 @@ related_skills: [cangjie-m205-five-step-dissonance-workup, cangjie-m205-reductio
 - part-of: `cangjie-m205-five-step-dissonance-workup`（步骤 2 的展开）
 - composes-with: `cangjie-m205-reduction-path-triage`（强度评估接路径判定）
 - audited-by: `cangjie-m205-consequence-inference-audit`（审计构念可测性）
+- composes-with: `cangjie-m205-triple-lock-unlock`（三重锁定结构是估算认知失调强度的重要线索）
 
 ## 审计信息
 
