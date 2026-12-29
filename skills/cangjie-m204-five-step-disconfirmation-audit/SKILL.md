@@ -110,7 +110,7 @@ related_skills: [cangjie-m204-five-condition-disconfirmation-check, cangjie-m204
 ## 相关 skills
 
 - composes-with: `cangjie-m204-five-condition-disconfirmation-check`（五条件是本流程的骨架）
-- part-of: `cangjie-m204-reinterpretation-proselytizing-loop`（步骤 3、4 即其取证动作）
+- composes-with: `cangjie-m204-reinterpretation-proselytizing-loop`（流程第 3、4 步调用该信号识别工具）
 - contrasts-with: `cangjie-m204-social-support-switch`（步骤 5 判定 vs 走向预测）
 - audited-by: `cangjie-m204-observation-explanation-layering`（审计取证与解释的分层）
 
