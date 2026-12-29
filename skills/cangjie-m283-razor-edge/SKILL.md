@@ -132,7 +132,7 @@ Maturana与Varela在西班牙语第VI章“行为域”的“逻辑记账”（c
 - composes-with: cangjie-m283-observer-logical-accounting
 - composes-with: cangjie-m283-operational-closure
 - audited-by: cangjie-m283-three-misreadings
-- contrasts-with: cangjie-m283-representation-pressure-test
+- composes-with: cangjie-m283-representation-pressure-test
 
 ## 审计信息
 
