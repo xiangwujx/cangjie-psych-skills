@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-believable-su
 
 # 别鼓励，让他做成一次
 
-## R — 原著理论依据（转述；正文页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（转述；正文页码待核）
 
 原著 **Chapter 3: Sources of Self-Efficacy** 将亲身掌握经验视为效能信息的重要来源；**Chapter 8: Clinical Functioning** 讨论效能理论在临床问题中的应用。训练设计应让个体在真实任务中获得可归因、可复现的成功经验，并逐步应对更高难度。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m271-four-sources-diagnosis, cangjie-m271-believable-su
 
 ---
 
-## A1 — 理论应用示例（原著章节方向，具体案例待核）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 理论应用示例（原著章节方向，具体案例待核）
 
 ### 示例：逐步减少恐惧性回避
 - **目标**：让个体逐步恢复对相关情境的有效行动。
