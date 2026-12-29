@@ -12,6 +12,8 @@ related_skills: [cangjie-m284-four-consequences, cangjie-m284-history-cannot-exp
 
 ## R — 原文 (Reading)
 
+### 原文
+
 1980年合著论文“Autopoiesis: The Organization of the Living”Chapter II题为“Dispensability of Teleonomy”。该章讨论自创生系统的组织说明是否需要诉诸预设目的或目标。作者将活系统作为物理自创生机器来讨论，强调其组织由构成关系及持续实现来界定，而不需要假定系统内部预先表征一个未来终点（pp. 85–86）。
 
 引用本章时应谨慎区分：
@@ -40,6 +42,8 @@ related_skills: [cangjie-m284-four-consequences, cangjie-m284-history-cannot-exp
 3. **观察者的功能语言不等于系统的目标表征**：使用“为了”“功能是”等词时，先确认说话者是在作机制说明、功能分析，还是在暗示系统自身拥有目的。
 
 ## A1 — 书中的应用 (Past Application)
+
+### 书中的应用
 
 ### 案例：自创生组织是否需要目的论解释（Chapter II, pp. 85–86）
 
@@ -138,7 +142,7 @@ related_skills: [cangjie-m284-four-consequences, cangjie-m284-history-cannot-exp
 - **组织维持与自我意图**：组织持续实现不等于系统像人一样形成意图。
 - **生物组织与工程目标**：生物自创生组织与设计者赋予的工程目标，不能未经论证视为同一性质。
 
-## 相关 Skills
+## 相关 skills
 
 - composes-with: cangjie-m284-four-consequences（组织后果）
 - composes-with: cangjie-m284-history-cannot-explain（历史解释）
@@ -151,4 +155,4 @@ related_skills: [cangjie-m284-four-consequences, cangjie-m284-history-cannot-exp
 - **来源归属**：Chapter II为Maturana与Varela合著论文；自然漂变的后期系统表述须另引《知识之树》。
 - **方法归属**：目的归属表及六步审查流程为蒸馏者操作化，不是原著明列方法。
 - **证据边界**：旧卡引句为解析稿自译，正式引用须核对1980年Reidel版英文原文；不把p.102作为本章无目的性命题的直接证据。
-- **修订时间**：2026-12-29
+- **蒸馏时间**：2026-12-29
