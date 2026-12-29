@@ -4337,3 +4337,11 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - Harman, G. (1978). “Studying the chimpanzee's theory of mind.” *Behavioral and Brain Sciences*, 1(4), 576–577.
 - Dennett, D. C. (1978). “Beliefs about beliefs.” *Behavioral and Brain Sciences*, 1(4), 568–570. Tufts Digital Library final draft: https://dl.tufts.edu/concern/pdfs/r207v163n
 - Krupenye, C., Kano, F., Hirata, S., Call, J., & Tomasello, M. (2016). “Great apes anticipate that other individuals will act according to false beliefs.” *Science*, 354(6308), 110–114. DOI: 10.1126/science.aaf8110. https://pubmed.ncbi.nlm.nih.gov/27846501/
+
+### M239后续研究补充核对：Krupenye et al.（2016）
+
+- 已回读Krupenye, Kano, Hirata, Call & Tomasello (2016), “Great apes anticipate that other individuals will act according to false beliefs,” *Science*, 354(6308), 110–114, DOI 10.1126/science.aaf8110。
+- 两个预期性注视实验分别测试40只与30只类人猿；29只参与两项实验。研究对象包括黑猩猩、倭黑猩猩与红毛猩猩。合并分析中，参与者整体上更常先看向代理人错误相信物体所在的位置。
+- 研究作者把结果限定为至少隐性层面的错误信念理解；论文也承认抽象的“主体总预测他人会去最后见过物体的位置”行为规则仍是原则上可能的替代解释。此研究不能写成对所有错误信念能力的终局证明。
+- 已将样本、预期性注视范式和行为规则解释边界补入`false-belief-gate`，写回并回读验证。
+- 来源：作者公开论文PDF：https://sites.duke.edu/tomasellolabduke/files/2016/09/KrupenyeKanoHirataCallTomasello_2016_Science.pdf；PubMed：https://pubmed.ncbi.nlm.nih.gov/27846501/
