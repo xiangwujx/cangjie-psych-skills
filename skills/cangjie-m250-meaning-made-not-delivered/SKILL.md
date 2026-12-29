@@ -77,6 +77,9 @@ related_skills: [cangjie-m250-coupling-diagnosis-sensitive-zones, cangjie-m250-d
 
 ---
 
+### 跨书方法分工
+- 与跨书M273 `meaning-is-assigned-not-found` 的区别：本卡讨论沟通中的意义生成，关注双方结构能否形成可耦合的共同指认；M273讨论人生意义与目标如何在现实任务、关系和价值选择中形成。前者解决“对方为何没接住信息”，后者解决“行动对我意味着什么”；不能把沟通不畅直接解释为人生意义缺失。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写下你想让对方知道的那句话**。
