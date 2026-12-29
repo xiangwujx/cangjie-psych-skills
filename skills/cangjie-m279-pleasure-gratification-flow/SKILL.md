@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-via-six-virtues-24-strengths, cangjie-m279-pleasan
 
 【转述·推断】第七章区分pleasures与gratifications：愉悦偏向感官和情绪体验；满足来自投入、运用优势、专注和心流，未必伴随明显的即时正面情绪。
 
-— 原著锚点：Chapter 7: Happiness in the Present；Pleasures and Gratifications；flow。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：Chapter 7: Happiness in the Present；Pleasures and Gratifications；flow。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
