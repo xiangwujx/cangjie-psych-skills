@@ -97,6 +97,10 @@ related_skills: [cangjie-m234-concept-drift-trace, cangjie-m234-teleology-backdr
 
 ---
 
+### 最终交付
+
+形成一份学科时间结构图：长期问题积累、方法与专业建制形成、两者接合条件、关键史料，以及模型不适用的边界。
+
 ## B — 边界与失效风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
