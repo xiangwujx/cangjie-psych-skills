@@ -2893,3 +2893,36 @@ M203其余关系分别表达三层框架的组成部分、体验三分与心流�
 本轮为来源归属与方法边界的第一轮修订，不等于M233全部方法内容及跨书语义验收结束。仍需检查各卡执行步骤的有效性、外推边界、M233内部重复触发，以及与M234—M237的跨书分工。
 
 主要原始研究依据：Asch (1946), DOI 10.1037/h0055756；Asch (1948), DOI 10.1037/h0057270；Asch (1955) “Opinions and Social Pressure”；Moscovici, Lage & Naffrechoux (1969), DOI 10.2307/2786541；Perrin & Spencer (1980)；Bond & Smith (1996), DOI 10.1037/0033-2909.119.1.111。
+
+
+### M233《社会心理学》执行有效性与跨书语义第二轮复核（2026-12-29）
+
+#### 实质修订
+
+1. **central-trait-recheck**：将「替换反义词」改为遮蔽标签后的反事实自我校准，并明确该操作不能复现实验因果；修正「长期共事会削弱中心特质效应」这一未经充分支持的判停条件。
+2. **group-not-sum**：补入阿希1952年版第16章 “Group Forces in the Modification and Distortion of Judgments”, pp.450–501；四项0—3评分补充统一锚点、证据要求和NA规则；最低分不再自动等同因果优先项。
+3. **lab-to-life-guard**：将「无重复＝仅作故事」修正为「低置信度待检验假设」，避免把证据不足误判为毫无研究价值；外推仍不得直接进入决策。
+4. **meeting-dissent-design**：增加匿名／保密边界、访问权限、保存期限、反报复机制；少数意见不默认公开原话，反方角色改为轮换／志愿／独立审查，避免暴露异议者身份。
+5. **minority-influence-route**：将1969年研究的一致性证据与Moscovici（1980）转化行为理论分层；补入Gardikiotis（2011）综述；明确自主、灵活不是1969年实验直接检验的三项条件。现实步骤改为证据一致性与独立复核，不再机械要求「重复三次」。
+6. **verifiability-consistency-ally**：区分任务性质、规范性压力与信息性依赖；删除「三变量可直接给出假共识概率」的暗示，改为有依据的定性风险等级。
+7. **meeting-dissent-design、verifiability-consistency-ally**：补入阿希1952年版第16章pp.450–501作为本书章节定位。
+
+#### 跨书语义边界
+
+- M232《社会心理学》（迈尔斯）「从众的两条来源」处理信息性与规范性动机；M233阿希「可核验、一致、盟友」处理实验条件与公开表达风险。两者互补，不应合并为同一方法。
+- M232「群体放大」处理群体极化与群体思维；M233「会议异议设计」处理异议的安全收集、呈现和留痕。讨论后立场极化不能只靠匿名投票处理。
+- M232「先铺处境，再谈人品」处理行为原因的情境归属；M233「中心特质」处理人格印象中标签如何重组其他特质；M233「社会场阅读」则处理具体互动中的位置、权力关系及行为功能假设。
+
+#### 当前验收判断
+
+- M233目录仍为9张Skill，未改变书目编号和技能数量。
+- 本轮完成执行步骤、判停条件和跨书边界的实质修订；已涉及的文件均已写回GitHub。
+- 本书仍未完成最终验收：尚需对九张卡逐项进行完整回读，检查替换是否完整、A1案例是否与原著证据相符、输出物是否可复核，以及未修订卡片的边界表述。跨书语义复核目前覆盖M232中4张最相关Skill，不代表整个M232/M233所有卡片均已全量对照。
+
+#### 本轮主要依据
+
+- Asch, S. E. (1952). *Social Psychology*, 16章 “Group Forces in the Modification and Distortion of Judgments”, pp.450–501（书目与章节信息由公开馆藏及章节资料交叉核对）。
+- Moscovici, S. (1980). “Toward a Theory of Conversion Behavior”, *Advances in Experimental Social Psychology*, 13, 209–239, DOI: 10.1016/S0065-2601(08)60133-1。
+- Gardikiotis, A. (2011). “Minority Influence”, *Social and Personality Psychology Compass*, 5(9), 679–693, DOI: 10.1111/j.1751-9004.2011.00377.x。
+- Doms & Van Avermaet (1980) replication provides a caution that minority/majority conversion effects do not replicate uniformly.
+
