@@ -10,7 +10,9 @@ related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-s
 
 # "没自信"这句话，信息量为零
 
-## R — 原著理论依据（转述；术语边界待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著理论依据（转述；术语边界待核）
 
 原著 **Chapter 2: The Nature and Structure of Self-Efficacy** 界定自我效能信念，并将其与实际能力、结果预期及其他个人评价概念区分。自我效能针对个体能否组织并执行特定任务所需行动；“自信”在日常语言中含义宽泛，可能指任务信念，也可能指一般情绪感受；自尊则涉及对自我价值的评价。
 
@@ -32,7 +34,9 @@ related_skills: [cangjie-m271-three-dimensional-efficacy-profile, cangjie-m271-s
 
 ---
 
-## A1 — 区分概念的迁移示例（非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 区分概念的迁移示例（非原著案例）
 
 ### 示例：同一人在演讲与专业操作中的不同表现
 - **问题**：一个人说“我没自信”，但没有说明具体任务。
