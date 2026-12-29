@@ -95,6 +95,7 @@ related_skills: [cangjie-m277-clinical-assessment-boundary, cangjie-m277-persona
 ## 相关 skills
 
 - composes-with: `cangjie-m277-clinical-assessment-boundary`
+- related-to: `cangjie-m277-school-social-assessment-ethics`（动机测量用于学校筛查或分流时，需额外审查标签化与资源分配风险）
 - composes-with: `cangjie-m277-personality-integration-context`
 
 ## 审计信息
