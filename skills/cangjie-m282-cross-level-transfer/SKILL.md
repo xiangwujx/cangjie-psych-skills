@@ -154,10 +154,10 @@ Westermann等人（2007）将神经建构主义描述为不同层级约束共同
 
 ## 相关 skills
 
-- specialized-by: cangjie-m282-sensitive-period-three-layer-gap
+- specialized-by: cangjie-m282-sensitive-period-three-layer-gap（本卡为通用跨层推断框架，敏感期三层差异是其具体应用场景）
 - composes-with: cangjie-m282-evidence-level-discipline
-- uses-methods: cangjie-m282-method-question-pairing
-- applied-in: cangjie-m282-education-neuroscience-translation-boundary
+- uses-methods: cangjie-m282-method-question-pairing（先按研究问题选择与之匹配的方法，避免由设备倒推问题）
+- applied-in: cangjie-m282-education-neuroscience-translation-boundary（将跨层证据桥梁用于教育神经科学转译审查）
 - composes-with: cangjie-m282-neuroconstructivism-multi-level
 
 ## 审计信息
