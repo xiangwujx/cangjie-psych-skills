@@ -5,7 +5,7 @@ description: |
 source_book: 《积极心理学入门》（中译本《打开积极心理学之门》） 克里斯托弗·彼得森
 source_chapter: 第3节「认知迁移建构」·模型 6 三元幸福分辨模型；第4章「幸福」与第3章「愉快与积极体验」（表 5-1）；第2节·命题 P4 与表 2-1 三层框架
 tags: [happiness, pleasure, engagement, meaning, measurement]
-related_skills: [cangjie-m203-flow-band-design, cangjie-m203-three-layer-placement, cangjie-m203-effect-size-discount, cangjie-m203-explanatory-style-rewrite]
+related_skills: [cangjie-m203-flow-band-design, cangjie-m203-three-layer-placement, cangjie-m203-effect-size-discount, cangjie-m203-peterson-explanatory-style-three-dimensions]
 ---
 
 # 三元幸福分辨：先问缺哪一种好，再谈怎么补
