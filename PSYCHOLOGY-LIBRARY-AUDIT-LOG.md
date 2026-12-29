@@ -1401,3 +1401,29 @@ M203其余关系分别表达三层框架的组成部分、体验三分与心流�
 - M207：7/7张关系段已读，无需修改。
 - M208：7/7张关系段已读，无需修改。
 - 本节仅覆盖M206—M208书内协作关系。
+
+
+## 八十二、协作型关系语义审计：M209—M210（2026-12-29）
+
+### M209《原型与集体无意识》
+
+- 已读取7/7张卡的typed关系段。
+- 发现`archetype-claim-audit`原将`five-step-archetype-analysis`列为审查方，但五步分析流程是结论的生成方，主张审计卡负责检查其推理类型、竞争解释与证伪边界。现将该关系改为`audits`，明确审查方向。
+- 修复文件：`skills/cangjie-m209-archetype-claim-audit/SKILL.md`；提交`6fe6b47e45db3ba1e83ceaf4f45f212269d9017a`；已回读验证。
+- 其余概念分栏、来源分流、投射撤回、象征承载和个体化长程校验之间的组合关系，分别对应流程步骤与独立产出；未发现需合并的实质重复。
+
+### M210《心理类型》
+
+- 已读取7/7张卡的typed关系段。
+- 发现`type-label-audit`原将`dominant-function-diagnose`列为审查方，但类型标签审计卡实际审查主导功能诊断的效度、情境和决策伦理。现改为`audits`，与诊断卡原有的`audited-by: type-label-audit`对应。
+- `fact-or-type-dispute`原将`dominant-function-diagnose`标为审查方，但理由实际是“先确认自己的判断基准，再比较双方标准”，属于组合前置工序而非审查。现改为`composes-with`并补充理由。
+- 修复文件与提交：
+  - `skills/cangjie-m210-type-label-audit/SKILL.md`：`4005f4647219a9f60bd442bec1af4c2d3625028f`。
+  - `skills/cangjie-m210-fact-or-type-dispute/SKILL.md`：`f4f101243633e8f9195884610d7961be40bf0dbd`。
+- 两份文件均已回读验证。其余主导／劣势功能、补偿对话、自觉片面与事实—类型分歧关系的责任边界清楚。
+
+### 本批结论
+
+- M209：7/7张关系段已读，修复1处审查方向错误。
+- M210：7/7张关系段已读，修复1处审查方向错误、1处关系类型误用。
+- 本节仅覆盖M209—M210。
