@@ -100,6 +100,7 @@ related_skills: [cangjie-m277-personality-learning-mechanisms, cangjie-m277-fact
 
 - composes-with: `cangjie-m277-personality-learning-mechanisms`
 - composes-with: `cangjie-m277-factor-analysis-inference`
+- related-to: `cangjie-m277-psychometric-source-triangulation`（遗传率估计与多源人格测量属于不同证据路径，需区分后再综合）
 
 ## 审计信息
 - **版本校正**：本卡对应 *The Scientific Analysis of Personality*（1965），不是1957年 *Personality and Motivation: Structure and Measurement*。
