@@ -114,6 +114,7 @@ related_skills: [cangjie-m202-reinforcer-audit, cangjie-m202-variable-ratio-aler
 - contrasts-with: `cangjie-m202-variable-ratio-alert`（设计者预演 vs 被设计者识别）
 - audited-by: `cangjie-m202-private-event-reframing`（审计「自主人批判」的稻草人风险）
 ---
+- composes-with: `cangjie-m202-abc-consequence-audit`（退出权应纳入前因—行为—后果的完整分析）
 
 ## 审计信息
 
