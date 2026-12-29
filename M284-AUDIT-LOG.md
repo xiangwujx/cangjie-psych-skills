@@ -152,3 +152,9 @@ catalog.json登记26张Skill：
 
 - 本次完成：16/26张。
 - 文件已写回GitHub；commit：b59ebc7bb560d588db5cda17f5d898a3e5d4f897。
+
+
+17. living-is-cognition：纠正作者归属和概念外推。明确“Biology of Cognition”是Maturana 1970年单著，1980年D. Reidel版仅为重印；不得将该文直接归为Maturana与Varela共同撰写。将认知定义限定为系统在其组织界定的相互作用域中，以与自身维持相关的方式行动；区分最低限度认知、意识、智能、学习与信息处理。删除“AI按此定义必然不是认知系统”的一刀切结论，改为要求分别检验系统边界、组织、自我维持与相互作用域。神经系统扩展认知域的表述与1970年单著来源分开标注。
+
+- 本次完成：17/26张。
+- 文件已写回GitHub；commit：be7cf0969fd1c1dad3f8ce8794a4753ffdf8cf88。
