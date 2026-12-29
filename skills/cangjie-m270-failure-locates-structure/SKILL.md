@@ -1,7 +1,7 @@
 ---
 name: cangjie-m270-failure-locates-structure
 description: |
-  某类错误反复出现时使用：错误模式分析。记录具体错法，比较其是否跨时间、任务和情境重复；排除疲劳、环境、指令歧义、知识缺口等替代解释；最后提出关于策略或图式的待检验假设。重复错误提供结构线索，但不能单独证明内部结构，更不能直接推断人格。适用于学习错误分析、流程质量复盘和产品问题诊断；不适用于把偶发失误定性为稳定缺陷。
+  当同类错误在不同时间、任务或情境中反复出现，需要判断是否存在稳定策略或图式问题时使用。语言信号：「为什么总在同一类地方出错」「重复失误能否说明结构性问题」。适用于学习错误分析、流程复盘和产品问题诊断；不把偶发失误直接归因于人格或内部结构。英文触发：error pattern analysis; recurring failure; cognitive strategy diagnosis.
 source_book: 《儿童智力的起源》 让·皮亚杰
 source_chapter: 第一至第六章：感觉运动行为观察材料（“失败定位结构”为蒸馏者的方法归纳）
 tags: [method, diagnosis, learning, management, quality]
