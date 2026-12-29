@@ -131,7 +131,7 @@ Fodor与Pylyshyn（1988）的论文批判当时的连接主义模型，重点质
 ## 相关 skills
 
 - contrasts-with: cangjie-m283-operational-closure
-- compares-with: cangjie-m283-knowing-is-effective-action
+- compares-with: `cangjie-m283-knowing-is-effective-action` （两卡用于并列比较，不预设相同或相反）
 - related-to: cangjie-m283-mind-not-in-brain
 - related-to: cangjie-m283-experience-gap
 
