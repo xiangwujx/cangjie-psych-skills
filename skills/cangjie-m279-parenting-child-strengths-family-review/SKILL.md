@@ -55,9 +55,9 @@ related_skills: [cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：本卡处理“积极养育：识别儿童优势并创造可练习的机会”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-experienced-vs-remembered-happiness` 的区别：本卡不替代相邻卡的测量、干预或伦理审查。
-- 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
+- 与 `cangjie-m279-pleasant-good-meaningful-life-distinction` 的区别：三种生活路径卡提供总体幸福结构；本卡专门处理儿童优势发展、家庭支持和适龄练习机会。
+- 与 `cangjie-m279-experienced-vs-remembered-happiness` 的区别：体验与记忆卡处理即时体验和回顾评价的测量差异；本卡处理儿童行为观察与优势培养，不把家庭回顾等同幸福测量。
+- 与 `cangjie-m279-descriptive-normative-ethics-boundary` 的区别：伦理边界卡审查幸福主张能否推出行动正当性；本卡设计家庭支持时仍须独立遵守儿童权利和安全原则。
 
 ## E — 可执行步骤 (Execution)
 
