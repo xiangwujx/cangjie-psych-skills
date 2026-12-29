@@ -10,7 +10,9 @@ related_skills: [cangjie-m283-operational-closure, cangjie-m283-knowing-is-effec
 
 # 表征主义压力测试：生成性认知如何解释系统性与组合性
 
-## R — 理论依据 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 理论依据 (Reading)
 
 Maturana与Varela在《知识之树》中反对把认识简单理解为内部表征对外部预成世界的复制。第VI章区分系统内部运作与观察者对系统—环境关系的描述；第VII章讨论神经系统的操作闭合；第VIII、IX章讨论社会互动、语言域和意识。
 
@@ -37,7 +39,9 @@ Fodor与Pylyshyn（1988）的论文批判当时的连接主义模型，重点质
 - 理论比较应针对具体论点，不把不同理论阵营简化成两种口号。
 - 外部理论批评提出的是解释负担，不自动构成对原著的直接反证。
 
-## A1 — 外部理论比较 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 外部理论比较 (Past Application)
 
 ### 案例：连接主义与经典认知架构（Fodor & Pylyshyn, 1988）
 
