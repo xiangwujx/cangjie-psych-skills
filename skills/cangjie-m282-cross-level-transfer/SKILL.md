@@ -10,7 +10,9 @@ related_skills: [cangjie-m282-sensitive-period-three-layer-gap, cangjie-m282-evi
 
 # 跨层推断审查：每次跨层都要补足证据桥梁
 
-## R — 理论依据与方法归属 (Reading)
+## R — 原文 (Reading)
+
+**本节来源说明：** 理论依据与方法归属 (Reading)
 
 发展认知神经科学会同时研究基因与分子过程、细胞和突触、脑网络、认知行为以及个体所处的物理与社会环境。Johnson第2版以脑发展和认知发展之间的关系为主线，讨论生物变化、脑发育和交互式特异化。其整体框架提示不同层级需要联合解释，但不能据此把不同层级的测量结果相互替代。
 
@@ -53,7 +55,9 @@ related_skills: [cangjie-m282-sensitive-period-three-layer-gap, cangjie-m282-evi
 - **因果支持**：需有适当的时间、控制或干预设计。
 - **应用有效**：必须有目标场景中的结果数据，不能只凭基础神经研究推断。
 
-## A1 — 应用示例 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 应用示例 (Past Application)
 
 ### 案例：从突触发展曲线推到教学窗口（蒸馏者构造）
 
