@@ -77,7 +77,7 @@ related_skills: [cangjie-m235-obedience-three-dimensions, cangjie-m235-just-foll
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m235-obedience-three-dimensions` 的区别：那张给全景打分，本 skill 专攻第一维解法。
+- 与 `cangjie-m235-obedience-three-dimensions` 的区别：那张给出三领域的定性总览，本 skill 专攻受害者距离与后果可见性。
 - 与 `cangjie-m235-just-following-orders-check` 的区别：那张是自查问题，本 skill 是改造方案。
 - 与 `cangjie-m235-agentic-state-audit` 的区别：那张查责任，本 skill 查信息。
 
