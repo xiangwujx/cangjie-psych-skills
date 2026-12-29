@@ -12,7 +12,7 @@ related_skills: [cangjie-m234-long-past-short-history, cangjie-m234-attribution-
 
 ## R — 原文依据 (Reading)
 
-> Leahey在第1章分散讨论了几组史学取舍：科学变化与可证伪性（pp.16–20）、历史解释及其语境（pp.23–30）、内史与外史及大人物／时代条件（pp.26–30）、大人物史观与Zeitgeist解释（pp.21–22），以及科学变化中的连续发展与革命性断裂（pp.14–17）。
+> Leahey在第1章分散讨论了几组史学取舍：科学变化及其连续性／断裂问题（“The Nature of Scientific Change”，p.16 ff.）；历史解释、史学取向、内史／外史与大人物／时代条件（“Understanding History”及“Historiography of Psychology”，pp.23–30）。
 >
 > 这几组讨论为本卡的四轴审查提供材料，但作者没有把它们命名为一个统一的“四问模型”。四轴框架及“先标位置、再查一致性”的步骤是蒸馏者综合。
 >
