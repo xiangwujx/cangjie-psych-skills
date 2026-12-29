@@ -163,13 +163,13 @@ Westermann等人（2007）将神经建构主义描述为不同层级约束共同
 - uses-methods: cangjie-m282-method-question-pairing（先按研究问题选择与之匹配的方法，避免由设备倒推问题）
 - applied-in: cangjie-m282-education-neuroscience-translation-boundary（将跨层证据桥梁用于教育神经科学转译审查）
 - composes-with: cangjie-m282-neuroconstructivism-multi-level
-- audits: cangjie-m282-atypical-developmental-trajectory
-- audits: cangjie-m282-education-neuroscience-translation-boundary
-- audits: cangjie-m282-erp-component-caution
-- audits: cangjie-m282-neuroconstructivism-multi-level
-- audits: cangjie-m282-plastic-reallocation
-- audits: cangjie-m282-pruning-window
-- audits: cangjie-m282-interactive-specialization
+- audits: cangjie-m282-atypical-developmental-trajectory（检查非典型发展解释是否跨越神经、行为与发展层级）
+- audits: cangjie-m282-education-neuroscience-translation-boundary（检查神经证据转成教育建议时是否补足行为与干预桥梁）
+- audits: cangjie-m282-erp-component-caution（检查ERP成分是否被直接解释为高层心理机制）
+- audits: cangjie-m282-neuroconstructivism-multi-level（检查神经建构论是否保持多层互动解释）
+- audits: cangjie-m282-plastic-reallocation（检查可塑性重分配是否被误推为功能恢复或能力提升）
+- audits: cangjie-m282-pruning-window（检查神经发育时间窗是否被直接当作心理学习窗口）
+- audits: cangjie-m282-interactive-specialization（检查互动专门化理论中的神经变化与功能变化是否被跨层等同）
 
 ## 审计信息
 
