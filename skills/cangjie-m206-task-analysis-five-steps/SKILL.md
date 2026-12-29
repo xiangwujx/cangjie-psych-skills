@@ -5,7 +5,7 @@ description: |
 source_book: 《进化心理学》 勒达·科斯米德斯（科斯米德斯—托比纲领，非巴斯教材）
 source_chapter: 3. 认知迁移建构·模型 1：任务分析模型（最总纲）；4. 解析本书方法论·四、从本书提炼的五步"机制假设"流程（可用于研究、产品与制度）
 tags: [task-analysis, adaptive-problem, mechanism-hypothesis, falsifiability, research-method]
-related_skills: [cangjie-m206-content-swap-test, cangjie-m206-mismatch-reformat, cangjie-m206-falsifiability-guard, cangjie-m206-social-contract-audit]
+related_skills: [cangjie-m206-content-swap-test, cangjie-m206-mismatch-reformat, cangjie-m206-evolutionary-just-so-story-guard, cangjie-m206-social-contract-audit]
 ---
 
 # 任务分析五步：不问「人有多少能力」，问「这个装置要解决什么问题」
@@ -61,7 +61,7 @@ related_skills: [cangjie-m206-content-swap-test, cangjie-m206-mismatch-reformat,
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m206-content-swap-test`：本 skill 产出机制假设；换内容检验是第 4 步「设对照」的判决手法。
-- 与 `cangjie-m206-falsifiability-guard`：本 skill 造出可证伪假设；后者事后查错（谬误清单、竞争假说）。
+- 与 `cangjie-m206-evolutionary-just-so-story-guard`：本 skill 造出可证伪假设；后者事后查错（谬误清单、竞争假说）。
 - 与 `cangjie-m206-mismatch-reformat`：第 5 步若落到呈现方式改造，交由错配重排执行。
 
 ---
@@ -110,7 +110,7 @@ related_skills: [cangjie-m206-content-swap-test, cangjie-m206-mismatch-reformat,
 
 - part-of: `cangjie-m206-content-swap-test`（第 4 步设对照）
 - composes-with: `cangjie-m206-mismatch-reformat`（第 5 步定应用常落到呈现重排）
-- audited-by: `cangjie-m206-falsifiability-guard`（查故事会与单层归因）
+- audited-by: `cangjie-m206-evolutionary-just-so-story-guard`（查故事会与单层归因）
 
 ## 审计信息
 
