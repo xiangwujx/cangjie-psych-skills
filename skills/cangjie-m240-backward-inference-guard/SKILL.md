@@ -138,5 +138,5 @@ related_skills: [cangjie-m240-harsh-inner-judge-trace, cangjie-m240-interpretati
 
 ## 审计信息
 - **三重验证**：V1 ✓（Klein 1932, Chapter I pp.27–28；Chapter VIII pp.198–200；关于前瞻性证据的要求属于现代方法论审查）／V2 ✓（个案报告、教育引用、自我解释、归因辩论）／V3 ✓（「回溯材料只能支持有限强度的可能解释」）
-- **来源文件**：梅兰妮·克莱因《儿童精神分析》LY.md（解析稿）
+- **来源文件**：Klein, *The Psycho-Analysis of Children* (1932), authorized English translation; German first-edition text not fully accessed in this audit.
 - **蒸馏时间**：2026-12-23
