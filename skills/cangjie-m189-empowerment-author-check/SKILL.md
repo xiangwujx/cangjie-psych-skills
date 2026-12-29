@@ -5,7 +5,7 @@ description: |
 source_book: 《创伤与复原》 朱迪斯·刘易斯·赫尔曼（Judith Lewis Herman）
 source_chapter: 三、哲学总论与核心观点·（二）八条核心论点「论点七」；六、全书框架与论证结构审计·（一）框架四「赋权关系框架」；七、理性批判反思·（四）前提审计
 tags: [empowerment, autonomy, ethics, helping-relationship, decision-making]
-related_skills: [cangjie-m189-disempowerment-disconnection-map, cangjie-m189-safety-first-sequencing, cangjie-m189-vicarious-trauma-support-check, cangjie-m189-three-stage-recovery-compass]
+related_skills: [cangjie-m189-disempowerment-disconnection-map, cangjie-m189-safety-first-sequencing, cangjie-m189-vicarious-trauma-support-check, cangjie-m189-three-stage-recovery-compass, cangjie-m189-fragmented-memory-narrative, cangjie-m189-trauma-evidence-boundary-audit]
 ---
 
 # 赋权自检：让幸存者继续做「自己复原的作者与裁决者」
