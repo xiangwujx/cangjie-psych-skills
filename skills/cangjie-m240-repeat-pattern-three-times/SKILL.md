@@ -141,5 +141,5 @@ related_skills: [cangjie-m240-play-setting-discipline, cangjie-m240-low-intensit
 
 ## 审计信息
 - **三重验证**：V1 ✓（Klein 1932, Chapter II pp.45–52：Peter个案中的重复材料、变式与情绪强度；“三次阈值”为蒸馏者操作化）／V2 ✓（亲子观察、关系模式、职场流程、产品行为）／V3 ✓（「多次观察再提出假设」）
-- **来源文件**：梅兰妮·克莱因《儿童精神分析》LY.md（解析稿）
+- **来源文件**：Klein, *The Psycho-Analysis of Children* (1932), authorized English translation; German first-edition text not fully accessed in this audit.
 - **蒸馏时间**：2026-12-23
