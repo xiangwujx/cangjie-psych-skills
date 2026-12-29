@@ -8,7 +8,7 @@ tags: [psychology, intervention, teaching, assessment, method]
 related_skills: [cangjie-m271-mastery-first-intervention, cangjie-m271-guided-mastery-scaffold, cangjie-m271-attribution-to-strategy]
 ---
 
-# 太容易的成功，不算成功
+# 太容易的成功，证明范围有限
 
 ## R — 原著理论依据（转述；正文页码待核）
 
@@ -27,7 +27,7 @@ related_skills: [cangjie-m271-mastery-first-intervention, cangjie-m271-guided-ma
 | 解释 | 为什么成了 |
 
 两条纪律：
-- **过易＝无效**。
+- **过易的成功仍有价值，但对更高难度任务的能力判断证据较弱**。
 - **过难＝挫败**。
 
 ---
