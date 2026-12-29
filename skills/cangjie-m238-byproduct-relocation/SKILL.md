@@ -18,7 +18,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 >
 > "Growth is a direction, not a destination." 关键在于"not which level you reach, but the harmonious *integration* that you have within yourself"。（作者官网，A 级）
 >
-> 知识库所谓"全书对毒性积极性的系统性解毒"属分析者评价，非作者自述；但把幸福从目标栏移到结果栏，是本书可核的操作含义。（第四章 4.1；第三章 3.2 第 3 条）
+> 知识库所谓"全书对毒性积极性的系统性解毒"属分析者评价，非作者自述；但把幸福从目标栏移到结果栏，是本书可核的操作含义。（Chapter 6 “Purpose”；“毒性积极性”措辞属分析者评价）
 
 — Chapter 6 “Purpose”; author’s official “The Sailboat Metaphor” excerpt
 
@@ -112,9 +112,9 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 
 ### 作者在书中警告的失败模式
 
-- 把幸福当作可直接追求的目标，会导致"越追越远"；书中引马斯洛语说明它是副产品（第四章 4.1）。
+- 把幸福当作可直接追求的目标，会导致"越追越远"；书中引马斯洛语说明它是副产品（Chapter 6 “Purpose”）。
 - "全书对毒性积极性的系统性解毒"是分析者评价，非作者自述——不要把它写成作者主张（第三章 3.2 第 3 条）。
-- 作者把自我实现说成 "has selfish connotations"，但全书又要求先有坚固船体，态度并不完全一贯（第八章 8.1 第 3 条）。
+- 作者把自我实现说成 "has selfish connotations"，但全书又要求先有坚固船体，态度并不完全一贯（作者官网“帆船隐喻”节选；原著第8章“Theory Z”相关论述）。
 
 ### 作者的盲点 / 时代局限
 
