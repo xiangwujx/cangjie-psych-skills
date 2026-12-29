@@ -10,7 +10,9 @@ related_skills: [cangjie-m241-dimension-over-type, cangjie-m241-score-is-not-dia
 
 # 指称概念与内涵概念分开使用
 
-## R — 原著依据 (Reading)
+## R — 原文 (Reading)
+
+### 原著依据
 
 > **指称概念与内涵概念**：艾森克借用Northrop的区分。指称概念（denotative concept）通过抽象直接经验中的特征形成，其意义可以通过指向或直接感知对象来说明；内涵概念（connotative concept）则由某一科学理论的基本假设与公设规定，并须能从中作出逻辑推论，再以直接可观察事实检验。（Chapter I, §4, pp.17–18）
 >
@@ -47,7 +49,9 @@ related_skills: [cangjie-m241-dimension-over-type, cangjie-m241-score-is-not-dia
 
 ---
 
-## A1 — 原著中的应用 (Past Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著中的应用
 
 ### 案例 1：解释因素概念的性质（Chapter I, §4, pp.17–18）
 - **问题**：统计因素究竟是可直接观察的事物，还是理论构造。
