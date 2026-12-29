@@ -119,6 +119,8 @@ related_skills: [cangjie-m191-emotion-naming-checkin, cangjie-m191-hijack-pause-
 - contrasts-with: `cangjie-m191-hijack-pause-alert`（急救 vs 长程重塑）
 - composes-with: `cangjie-m191-explanatory-style-rewrite`（重评作为新反应的一种）
 - audited-by: `cangjie-m191-eq-claim-audit`（审计可塑宣称的证据强度）
+- composes-with: `cangjie-m191-delay-gratification-ladder`（将延迟反应纳入重复练习）
+- composes-with: `cangjie-m191-dual-channel-empathy`（练习同时覆盖自我情绪识别与他人情绪理解）
 
 ## 审计信息
 
