@@ -143,5 +143,5 @@ related_skills: [cangjie-m240-low-intensity-interpretation, cangjie-m240-split-a
 
 ## 审计信息
 - **三重验证**：V1 ✓（Klein 1932, Chapter I pp.27–28；Chapter VIII pp.198–200：Rita个案、内摄父母与早期超我理论；四步追踪模型为蒸馏者重构）／V2 ✓（自我观察、家庭互动、组织文化）／V3 ✓（「内在审判声可能比现实惩罚更严厉」）
-- **来源文件**：梅兰妮·克莱因《儿童精神分析》LY.md（解析稿）
+- **来源文件**：Klein, *The Psycho-Analysis of Children* (1932), authorized English translation; German first-edition text not fully accessed in this audit.
 - **蒸馏时间**：2026-12-23
