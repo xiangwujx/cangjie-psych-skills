@@ -2,7 +2,7 @@
 name: cangjie-m235-distance-restore
 description: |
   当决策者与受影响者之间存在物理或信息隔离时使用：先区分Milgram实验中的四种受害者距离条件，再把“后果是否可见、是否听见受影响者、是否直接接触”作为现实组织中的信息设计变量。原实验显示远程与声音反馈条件服从率接近，明显下降出现在同室接近与身体接触条件。适用于平台治理、审批、外包和远程决策；不适用于用增加接触替代禁止伤害或制度问责。英文触发：victim proximity / distance conditions / visibility of consequences.
-source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapter 4 “Closeness of the Victim,” pp.32–43; Experiments 1–4, pp.32–35
 tags: [design, distance, organization, empathy, feedback]
 related_skills: [cangjie-m235-obedience-three-dimensions, cangjie-m235-just-following-orders-check, cangjie-m235-agentic-state-audit]
