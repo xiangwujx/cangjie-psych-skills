@@ -104,6 +104,7 @@ M6 的要点：德目不是「状态」，是「动作」；动作小而可数�
 - composes-with: `cangjie-m194-empathy-stop-and-switch`（感恩、希望、宽恕防耗竭）
 - contrasts-with: `cangjie-m194-uniqueness-framing`（宽容微行动借用取景）
 - audited-by: `cangjie-m194-two-half-empathy-check`（德目不替代两半动作）
+- composes-with: `cangjie-m194-position-switch-check`（微行动设计前先换位检查其对他人的实际影响）
 
 ## 审计信息
 
