@@ -1027,3 +1027,20 @@ M280-AUDIT-LOG.md中曾记录全库1097张，这是当时的临时统计口径�
 上述关系调整均已写回对应 Skill 文件，并通过 GitHub 回读确认。复核 M198—M202 全部 35 张卡的严格依赖声明后，本批初检发现的 5 组环均已消除；当前本批关系图无有向环。
 
 范围说明：本批仅确认 M198—M202 的 35 张卡。心理学库阶段性累计已扫描 M186—M202 共 119 张卡；已知并修复的循环包括 M196、M197、M198、M199、M201、M202 六组。全库 1096 张卡的统一边表及最终强连通分量检测仍未完成。
+
+
+## 五十八、严格依赖型关系有向环审计（第五批，M203—M207，2026-12-29）
+
+本批逐张读取 M203—M207 全部 Skill.md，共 35 张（每本 7 张），检查关系段中的严格依赖类型。
+
+- **M203**：发现 `three-layer-placement` 与 `pleasure-engagement-meaning` 互相声明 `part-of`。三层定位是上位框架，快乐—投入—意义是体验层的细分工具；保留 `pleasure-engagement-meaning → three-layer-placement`，将反向关系改为 `composes-with`。心流窄带设计归属于体验分辨与三层框架的声明方向合理。
+- **M204**：发现 `five-step-disconfirmation-audit` 与 `reinterpretation-proselytizing-loop` 互相声明 `part-of`。五步审计是整体流程，重释—宣教循环是其中步骤 3、4 的专门识别工具；保留 `reinterpretation-proselytizing-loop → five-step-disconfirmation-audit`，将反向关系改为 `composes-with`。其他步骤工具归属方向合理。
+- **M205**：未发现严格依赖型有向环。失调强度、决策后扩散、减少路径、三重锁等专项工具均归属于五步失调分析流程。
+- **M206**：发现 `task-analysis-five-steps` 与 `content-swap-test` 互相声明 `part-of`。内容替换检验是五步任务分析第 4 步的工具；保留 `content-swap-test → task-analysis-five-steps`，将反向关系改为 `composes-with`。社会契约审计归属于任务分析流程，方向合理。
+- **M207**：发现威胁降低五步流程分别与 `internal-reference-check`、`incongruence-crack-map` 互相声明 `part-of`，形成两组二节点环。威胁降低是上位流程，参照系核对与不一致裂缝定位是步骤 2、3 的工具；保留两个工具指向五步流程的 `part-of`，将五步流程中的反向声明改为 `composes-with`。评价权回归、反思校准等其他关系方向合理。
+
+### 修复验收
+
+M203、M204、M206、M207 共修正 5 组有向环，4 个 Skill 文件均已写回并逐一回读验证；M205 无需修改。本批 35 张卡的已提取严格依赖子图在修复后无环。
+
+范围说明：本批仅确认 M203—M207 的 35 张卡。心理学库阶段性累计已扫描 M186—M207 共 154 张卡；本阶段已识别并修复 M196、M197、M198、M199、M201、M202、M203、M204、M206、M207 的循环问题。全库 1096 张卡的统一边表及最终强连通分量检测仍未完成。
