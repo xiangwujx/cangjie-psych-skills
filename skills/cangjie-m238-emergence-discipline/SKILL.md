@@ -18,7 +18,7 @@ related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-sta
 >
 > "healthy transcendence cannot be directly sought after; it is an emergent phenomenon"——这是全书最关键的安全阀。（作者官网“帆船隐喻”节选）
 >
-> 全书最需要读者自己判断的张力：官网明说不可直求，书末却给出练习篇、七原则、19 项成长挑战。"**练习到底是在制造超越，还是在移除障碍、等待涌现？**"（Chapter 8 “Theory Z”；Appendix I “Seven Principles”与Appendix II “Growth Challenges”；两者张力为蒸馏者分析）
+> 全书最需要读者自己判断的张力：官网明说不可直求，书末另有练习材料、七项原则与成长挑战；成长挑战的具体数量仍待英文原著全文核对。"**练习到底是在制造超越，还是在移除障碍、等待涌现？**"（Chapter 8 “Theory Z”；Appendix I “Seven Principles”与Appendix II “Growth Challenges”；两者张力为蒸馏者分析）
 
 — Chapter 8 “Theory Z”; Appendices I–II; author’s official “The Sailboat Metaphor” excerpt
 
