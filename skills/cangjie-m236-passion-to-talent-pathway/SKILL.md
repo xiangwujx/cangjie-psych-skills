@@ -2,8 +2,8 @@
 name: cangjie-m236-passion-to-talent-pathway
 description: |
   当有人说"这孩子有天赋""这种能力是天生的"，或你想解释某个高手为什么做得好时使用：先做替代假设检验——在迪昂讨论的心算奇才案例中，表现优势部分来自普通人也能学习的策略（分解、记忆支架、模块化）经长期训练后的精炼与自动化；这是一条可检验的解释路径，不代表所有领域的天赋都能还原为激情与练习。语言信号：「他天生就是这块料」「我们学不来」「天才和普通人不一样」「这个没法教」。适用于评价儿童与下属的"天赋"、设计高强度训练路径、拆解高手的方法、自我怀疑时校准；不适用于把"努力"当作万能解释（个体差异真实存在），也不能据此否定某些领域确有早期差异。英文触发：when passion produces talent。
-source_book: 《脑与数学》（中文译本）；原著：Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, revised and updated edition, Oxford University Press, 2011, ISBN 9780199753871
-source_chapter: 第2版序言pp.ix–xi；引言pp.xx–xxii；英文2011修订版Chapter 6, “Geniuses and Prodigies,” p.129 ff.
+source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
+source_chapter: Chapter 6 “Geniuses and Prodigies,” pp.129–160, especially pp.155–157
 tags: [talent, practice, expertise, motivation, education]
 related_skills: [cangjie-m236-two-component-split, cangjie-m236-intuition-before-symbol-order, cangjie-m236-number-sense-foundation]
 ---
