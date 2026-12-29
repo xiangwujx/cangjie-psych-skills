@@ -2,7 +2,7 @@
 name: cangjie-m238-byproduct-relocation
 description: |
   当你发现某个好东西被写进了目标栏——幸福、快乐、松弛感、被认可、团队的幸福感——而越追越得不到时使用：把它从"目标栏"移到"结果栏"，然后问三类问题——①它通常由哪些可做的行为间接产生②这些行为现在缺哪一环③不看它、只盯行为的这段时间有多长；配套动作是把"我要更幸福"改写为"我要做三件已知会产生它的事，并且不为它打分"。语言信号：「我的目标是每天开心」「公司要提升员工幸福感」「我要变得更松弛」「今年一定要快乐一点」。适用于个人状态管理、企业管理与考核设计、教育与育儿期待、内容与社群运营；不适用于把幸福当唯一价值而回避问题（"别谈痛苦"式乐观），也不能把结构性困境说成"心态问题"——副产品律只管目标的摆放位置，不管现实的修复。英文触发：happiness as epiphenomenon。
-source_book: 《自我超越》（中文译本）；原著：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 9780143131205
+source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
 source_chapter: "Chapter 6 “Purpose”; author’s official excerpt “The Sailboat Metaphor” (from *Transcend*, 2020)."
 tags: [goals, wellbeing, management, reframing, kpi]
 related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-check, cangjie-m238-healthy-vs-unhealthy-transcendence]
