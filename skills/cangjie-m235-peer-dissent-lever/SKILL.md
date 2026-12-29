@@ -10,7 +10,9 @@ related_skills: [cangjie-m235-exit-channel-design, cangjie-m235-obedience-three-
 
 # 第一个说"我不做"的人
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Milgram在第9章Experiment 17“Two Peers Rebel”中安排两名同伴公开拒绝继续执行任务。结果只有4/40名被试继续到最高电压，即完全服从率10%；基线条件中有26/40人完全服从，即65%（第9章，pp.116–121，尤其Table 5）。
 >
@@ -42,7 +44,9 @@ Milgram的Experiment 17使用**两名同伴**先后公开拒绝；不是一个�
 
 ---
 
-## A1 — 原著实验与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著实验与应用定位 (Source & Application)
 
 ### 原著实验：两名同伴反抗
 - **文本位置**：第9章，Experiment 17，pp.116–121，Table 5。
@@ -98,7 +102,7 @@ Milgram的Experiment 17使用**两名同伴**先后公开拒绝；不是一个�
 
 形成一份同伴异议支持方案：独立支持证据、表达风险、保护机制、组织回应和复查结果；不得承诺单一盟友必然奏效。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 把“一个人公开说不”说成Milgram已验证的实验条件。
@@ -117,6 +121,13 @@ Milgram的Experiment 17使用**两名同伴**先后公开拒绝；不是一个�
 - 心理安全关注表达环境；本卡还检查同伴行动、后果和制度保护。
 
 ---
+
+
+## 相关 skills
+
+- composes-with: `cangjie-m235-exit-channel-design`（集体异议需要组织提供不报复的退出与升级机制。）
+- composes-with: `cangjie-m235-obedience-three-dimensions`（同伴行为是服从情境的一个观察领域。）
+- composes-with: `cangjie-m235-just-following-orders-check`（个人识别责任转移后，可借助同伴支持降低单独拒绝的成本。）
 
 ## 审计信息
 
