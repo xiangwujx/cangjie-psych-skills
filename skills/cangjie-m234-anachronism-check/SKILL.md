@@ -97,6 +97,10 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-historiography-four-
 
 ---
 
+### 最终交付
+
+形成一份双层评价记录：当时可得信息、问题与对手、可用工具、语境内合理性判断、跨时代评价及伦理责任边界。
+
 ## B — 边界与失效风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
