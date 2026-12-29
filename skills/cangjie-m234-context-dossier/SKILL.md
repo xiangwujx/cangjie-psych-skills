@@ -10,7 +10,9 @@ related_skills: [cangjie-m234-anachronism-check, cangjie-m234-attribution-matrix
 
 # 语境档案：他当时在跟谁较劲
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Leahey介绍“新历史”取向时，强调历史叙述应超越单纯的思想史和伟人传记，进入某一时代的思维方式，理解当时的问题与观念，而不是从当下学科状态倒推过去（第1章，“Understanding History”及“Historiography of Psychology”，pp.23–27）。
 >
@@ -40,7 +42,9 @@ related_skills: [cangjie-m234-anachronism-check, cangjie-m234-attribution-matrix
 
 ---
 
-## A1 — 原著依据与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著依据与应用定位 (Source & Application)
 
 ### 原著论述：新历史的语境要求
 - **文本位置**：第1章，“Understanding History”及“Historiography of Psychology”，pp.23–27。
@@ -99,7 +103,9 @@ related_skills: [cangjie-m234-anachronism-check, cangjie-m234-attribution-matrix
 
 形成一份语境档案：作者面对的问题、回应的对手、当时可用工具、可知与不可知信息边界，以及语境内理解与论证评价的区分。
 
-## B — 边界与失效风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与失效风险
 
 ### 不要在以下情况使用此 skill
 - 把档案写成人物传记。
