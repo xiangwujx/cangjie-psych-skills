@@ -76,6 +76,9 @@ related_skills: [cangjie-m260-first-law-situation-before-person, cangjie-m260-he
 
 ---
 
+### 跨书方法分工
+- 与跨书M232 `situation-first-attribution` 的区别：本卡同时校准基本归因错误、行动者—观察者偏差和自利偏差，覆盖对他人与对自己的双向解释；M232聚焦基本归因错误，将直接处境拆成五类因素并用于具体行为复盘。只需拆解他人一次失误的处境时用M232；还需审查自己的自利归因或解释方向不对称时用本卡。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写判断句**：一句含"因为"的话。
