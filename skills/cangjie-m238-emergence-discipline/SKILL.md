@@ -88,6 +88,8 @@ related_skills: [cangjie-m238-byproduct-relocation, cangjie-m238-metaphor-as-sta
 
 ## E — 可执行步骤 (Execution)
 
+> 以下步骤是本Skill对原著思想的操作化整理，属于蒸馏者设计的执行流程；除非另有明确原著引文，不应表述为Kaufman规定的标准程序、量表或固定剂量。
+
 1. **写 X**：要追的那个不可直求之物。
    - 完成标准：一词一句。
 2. **验不可直求**：列出直接强求是否曾适得其反的经验；若没有证据，标记未知，不强行证明。
