@@ -1,7 +1,7 @@
 ---
 name: cangjie-m234-attribution-matrix
 description: |
-  当你要解释“为什么这件事发生／为什么是他做成／为什么这个方案被接受”时使用：同时考察行动者的理由、个人因素与社会条件，再用两个反事实测试辅助定权重——换成能力相近的行动者，事情还会发生吗？换到不同制度与知识条件下，这个想法还会被接受吗？反事实只用于明确权重假设，不能代替史料。适用于人事与业绩复盘、创新与失败归因、历史事件与行业变迁分析；不适用于纯自然事件与个体心理诊断。英文触发：reasons and causes / individual action and social conditions / attribution matrix.
+  当你要解释“为什么这件事发生／为什么是他做成／为什么这个方案被接受”时使用：同时考察行动者的理由、个人因素与社会条件，再用两个反事实测试暴露因果假设——替代行动者具备哪些能力、资源与位置？改变哪项制度或知识条件会改变结果？反事实只用于明确权重假设，不能代替史料。适用于人事与业绩复盘、创新与失败归因、历史事件与行业变迁分析；不适用于纯自然事件与个体心理诊断。英文触发：reasons and causes / individual action and social conditions / attribution matrix.
 source_book: Thomas H. Leahey, *A History of Psychology: From Antiquity to Modernity*, 7th ed. (Pearson, 2012), ISBN 9780132438490
 source_chapter: Chapter 1, “Explanation,” p.11 ff. (reasons and causes); “Historiography of Psychology,” pp.26–30 (Great Man/zeitgeist); counterfactual tests are application extensions
 tags: [attribution, causation, history, analysis, counterfactual]
@@ -16,7 +16,7 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 >
 > 他在“Historiography of Psychology”部分讨论内史／外史，以及“大人物”与时代精神（Zeitgeist）两种历史解释倾向；既不能把历史完全归于伟人，也不能把人写成时代力量操纵的木偶（pp.26–30）。
 >
-> 本卡的“替代行动者测试、换时代测试”和权重矩阵，是把上述区分转化为复盘工具；不是作者在书中给出的固定测试程序。
+> 本卡的“替代行动者测试、替代条件测试”和权重矩阵，是把上述区分转化为复盘工具；不是作者在书中给出的固定测试程序。
 
 — 主要依据：第1章“Understanding History / The History of Science”
 
