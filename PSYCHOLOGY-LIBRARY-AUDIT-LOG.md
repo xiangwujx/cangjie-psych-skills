@@ -4045,3 +4045,36 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
 - Kaufman (2018), official author-hosted paper: https://library.scottbarrykaufman.com/uploads/2018/11/Kaufman-self-actualization-2018.pdf
 - Yaden et al. (2017), “The Varieties of Self-Transcendent Experience”: https://ppc.sas.upenn.edu/sites/default/files/transcendentexper.pdf
 - Kaufman & Feingold, official course Growth Challenges: https://library.scottbarrykaufman.com/uploads/2020/12/Transcend-Course-Growth-Challenges.pdf
+
+
+## M238补充核验：高峰体验与高原体验的区分及研究成熟度（2026-12-29）
+
+### 一、作者公开口述与原著主题补充
+
+- Wholebeing Institute对Kaufman的访谈中，作者明确区分Maslow晚年强调的plateau experiences与宏大、戏剧性的peak experiences：高原体验可体现为日常善意、在普通生活中看见奇迹、重新欣赏熟悉事物、感到与人类整体相连。作者认为这些日常微时刻可能比单纯实现个人潜能更能持续带来意义和目的感。此为作者口述补充，不能替代《Transcend》原著逐页文本。
+- Yu (2022)对Maslow著作进行内容分析并重建Theory Z，区分两类体验：peak较强烈、短暂；plateau较平静、较频繁、持续更久，但两者仍是暂时体验，不应把高原体验理解为永久状态或固定人格阶段。
+
+### 二、高原体验理论本身的研究成熟度
+
+- Gruel, N. (2015). “The Plateau Experience: An Exploration of Its Origins, Characteristics, and Potential.” *The Journal of Transpersonal Psychology*, 47(1), 44–63。该文回顾指出Maslow未完成对高原体验的系统研究，相关学术文献稀少；其后续研究问题包括可诱发性、持续时间、持久意识变化、跨文化表现及死亡意识关系。
+- Gruel (2015)回顾Buckler (2011)开发的PLEX（Plateau Experience measure）：样本863人，报告内部一致性约.816—.873、三周重测约.773；但该文指出该量表之后未被进一步经验研究使用。不能将其写成已获广泛独立验证的标准量表，也不能以单次开发样本宣称高原体验构念已获得稳固验证。
+- Cleary & Shapiro (1995)讨论Maslow临近死亡时期的价值转变与高原体验理论，主要属于理论与心理传记材料，不是大样本效果研究。
+- 因此应把“高峰体验”“高原体验”“长期人格改变”作为三个不同层次：一次体验的强度或持续时间，不能直接证明人格改变；日常生活中的稳定变化仍需纵向证据。
+
+### 三、Skill修订
+
+- 已在 `cangjie-m238-healthy-vs-unhealthy-transcendence` 增补“高峰体验与高原体验：强度、持续性和研究成熟度须分开”。
+- 新增内容区分作者公开口述、Maslow理论的后续学术分析、PLEX量表线索与蒸馏者的操作含义；明确不把PLEX称为已充分验证量表，不把高原体验称为永久人格状态。
+- 已写回并回读验证，见本次提交。
+
+### 四、本轮结论
+
+- 补足了第七章高峰体验与后续Theory Z高原体验之间的重要概念边界：高峰体验可能强烈但不必然持久；高原体验强调日常、较平静和较长持续，但理论与测量证据仍有限。
+- 现有资料足以支持概念边界和证据限制，不足以证明Kaufman书中引用了Gruel、Buckler或Yu等所有文献，也不足以对高原体验的疗效作因果判断。
+- M238仍未取得英文原著全文及参考文献页逐页核验，保持未完成，不进入M239。
+
+来源：
+- Kaufman / Wholebeing Institute interview: https://wholebeinginstitute.com/scott-barry-kaufman/
+- Gruel (2015), *The Plateau Experience*: https://www.atpweb.org/jtparchive/trps-47-15-01-000.pdf
+- Cleary & Shapiro (1995), *The Plateau Experience and the Post-Mortem Life*: https://www.atpweb.org/jtparchive/trps-27-95-01-001.pdf
+- Yu (2022), *Sailing Away From the Pyramid*: https://journals.sagepub.com/doi/full/10.1177/00221678221074755
