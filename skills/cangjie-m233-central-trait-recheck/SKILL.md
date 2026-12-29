@@ -100,6 +100,10 @@ related_skills: [cangjie-m233-social-field-reading, cangjie-m233-prestige-effect
 
 ---
 
+### 最终交付
+
+形成一份评价校准记录：原始标签、可观察维度、每项证据及来源、反例、遮蔽标签前后差异，以及带不确定性说明的修订判断。
+
 ## B — 边界与应用风险 (Boundary)
 
 ### 不要在以下情况使用此 skill
