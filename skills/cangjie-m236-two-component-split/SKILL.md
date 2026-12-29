@@ -1,7 +1,7 @@
 ---
 name: cangjie-m236-two-component-split
 description: |
-  当你需要解释为什么一个人能大致判断数量，却无法完成精确算术时使用：区分跨物种共享的近似数量能力与依赖符号、数词和学习算法的精确算术能力。Dehaene在第7章用Mr. N展示两者可出现单一分离，并指出它们依赖部分不同的脑系统；不能把这个病例误称为双重分离，也不能将精确数学完全等同于语言。适用于数学认知、学习困难和课程设计；不适用于把两类能力视为完全独立。英文触发：approximate versus exact number / symbolic arithmetic / Mr. N.
+  当你需要解释为什么一个人能大致判断数量，却无法完成精确算术时使用：区分跨物种共享的近似数量能力与依赖符号、数词和学习算法的精确算术能力。Dehaene在第7章用Mr. N展示两者可出现单一分离，并指出它们依赖部分不同的脑系统；不能把这个病例误称为双重分离，也不能将精确数学完全等同于语言。适用于数学认知、学习困难和课程设计；不适用于把两类能力视为完全独立。语言信号：「数量大致能判断但精确计算困难」「近似数感和精确算术是否分离」；英文触发：approximate versus exact number / symbolic arithmetic / Mr. N.
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
 source_chapter: Introduction, pp.xvii–xxii; Chapter 4, pp.79–103; Chapter 5, pp.104–128; Chapter 7, pp.164–166; Chapter 9 “What Is a Number?”, pp.214–236
 tags: [analysis, ability, nature-nurture, decomposition, method]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-double-disso
 
 # 双成分拆分：古老的与新建的
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene区分两类算术能力：与动物和婴儿共享的基础数量能力，以及依赖数字符号、精确数概念和学习算法的高级算术能力（第7章，pp.165–166）。
 >
@@ -33,7 +35,9 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-double-disso
 
 ---
 
-## A1 — 原著模型与病例 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著模型与病例 (Source & Application)
 
 ### 原著区分：两类算术能力
 - **基础数量能力**：近似估计、数量比较和粗略运算，见于动物、婴儿和成人。
@@ -93,7 +97,7 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-double-disso
 
 形成一份近似—精确能力对照表：估算与数量比较、数词符号、位值、精确算法、病例证据及相互依赖。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 把近似与精确算术视为完全独立系统。
