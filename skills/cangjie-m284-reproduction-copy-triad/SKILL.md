@@ -164,6 +164,7 @@ Maturana与Varela在Chapter IV第3节“Reproduction, a Complication of the Unit
 - composes-with: cangjie-m284-individual-precedes-species（个体与谱系）
 - composes-with: cangjie-m284-identity-through-turnover（身份持续）
 - composes-with: cangjie-m284-autopoiesis-three-clauses（自创生组织）
+- related-to: `cangjie-m284-language-as-orientation`（用于联系语言行为与文化传播；不将语言传播等同于生物繁殖。）
 
 ## 审计信息
 
