@@ -1,7 +1,7 @@
 ---
 name: cangjie-m236-double-dissociation-evidence
 description: |
-  当你要根据脑损伤病例推断两种认知能力是否依赖部分不同的神经网络时使用：先确认单一分离，再寻找相反方向的双重分离，并排除任务难度、恢复和策略差异。Dehaene在本书中明确用H.Y.与J.E.的数字读写病例展示双重分离；Mr. N的近似／精确能力差异属于单一分离。适用于神经心理学证据评估；不适用于凭一个病例定位单一脑区。英文触发：double dissociation / cognitive neuropsychology / lesion evidence.
+  当你要根据脑损伤病例推断两种认知能力是否依赖部分不同的神经网络时使用：先确认单一分离，再寻找相反方向的双重分离，并排除任务难度、恢复和策略差异。Dehaene在本书中明确用H.Y.与J.E.的数字读写病例展示双重分离；Mr. N的近似／精确能力差异属于单一分离。适用于神经心理学证据评估；不适用于凭一个病例定位单一脑区。语言信号：「两个能力是否双重分离」「脑损伤病例能证明什么」「单一分离与双重分离有什么区别」；英文触发：double dissociation / cognitive neuropsychology / lesion evidence.
 source_book: Stanislas Dehaene, *The Number Sense: How the Mind Creates Mathematics*, Revised and Updated Edition, Oxford University Press, 2011, ISBN 978-0-19-975387-1
 source_chapter: Chapter 7 “Losing Number Sense,” pp.161–163 (H.Y./J.E. double dissociation); pp.164–166 (Mr. N single dissociation); Chapter 3, pp.58–59 (simultanagnosia/subitizing case)
 tags: [evidence, method, dissociation, modularity, diagnosis]
@@ -10,7 +10,9 @@ related_skills: [cangjie-m236-two-component-split, cangjie-m236-subitizing-count
 
 # 双重分离：功能可分离的强证据
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Dehaene将分离（dissociation）视为认知神经心理学的重要证据：脑损伤后，一项能力受损而另一项相对保留，提示两者可能依赖部分不同的神经网络；但必须排除任务难度、恢复和策略差异等替代解释（第7章，pp.161–162）。
 >
@@ -42,7 +44,9 @@ related_skills: [cangjie-m236-two-component-split, cangjie-m236-subitizing-count
 
 ---
 
-## A1 — 原著病例与方法边界 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著病例与方法边界 (Source & Application)
 
 ### 原著双重分离：H.Y.与J.E.
 - **文本位置**：第7章，pp.162–163。
@@ -104,7 +108,7 @@ related_skills: [cangjie-m236-two-component-split, cangjie-m236-subitizing-count
 
 形成一份分离证据矩阵：两项任务定义、第一方向、反向病例、难度与代偿控制、证据等级和结论边界。
 
-## B — 边界 (Boundary)
+## B — 边界 (Boundary) ★
 
 ### 不要在以下情况使用此 skill
 - 用双重分离直接证明两个脑区完全独立。
