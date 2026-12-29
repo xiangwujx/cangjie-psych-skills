@@ -67,6 +67,7 @@ related_skills: [cangjie-m279-pleasure-gratification-flow, cangjie-m279-via-six-
 
 - 与 `cangjie-m279-pleasure-gratification-flow` 的区别：愉悦与满足卡区分感官快乐、优势投入和心流；本卡处理挫折归因的持久性、普遍性及ABCDE辩驳。
 - 与 `cangjie-m279-via-six-virtues-24-strengths` 的区别：VIA卡负责分类和识别优势；本卡负责检查失败解释是否过度扩大，并将可改变因素转成行动。
+- 与跨书M203 `peterson-explanatory-style-three-dimensions` 的区别：本卡按《真实的幸福》原著采用永久性与普遍性两维；M203另纳入个人化作为第三维。不得把M203的三维结构倒写成M279原著的二维框架。
 
 ## E — 可执行步骤 (Execution)
 
