@@ -2,11 +2,13 @@
 name: cangjie-m238-hull-leak-inspection
 description: |
   当一个人（或一个团队）在谈成长、意义、远大目标，但基础状态明显不稳时使用：先做"船体检视"——把底层安全需要拆成三块板分别查（安全＝可预期的生存与不受威胁；联结＝归属与被看见；自尊＝自我价值与他人尊重），逐块问"这块在渗水吗、渗到什么程度、漏的是哪一类"，先修漏再谈扬帆，但只要求"有一些"而非"修到满分"。语言信号：「先别管情绪，把业绩搞上去」「我要突破自我」「等我成功了再处理这些」「他都这么成功了怎么还这么慌」。适用于个人状态评估、团队士气诊断、教练与谈话、绩效面谈前的处境判断；不适用于严重剥夺与创伤急性期（那时只做转介与稳态恢复），也不能把结构性困境（贫困、歧视）说成个人"船体漏水"就了事。英文触发：hull inspection / safety needs first。
-source_book: 《自我超越》 斯科特·巴里·考夫曼
-source_chapter: 第三章 3.1（安全需要三板）；第五章 E4；第十章 10.1 模型二
+source_book: "Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020, ISBN 978-1-5247-0498-8 (English original); Chinese translation: 班柏译，《自我超越》，中信出版社，2023，ISBN 978-7-5217-4990-8"
+source_chapter: "Chapter 1 “Safety”; Chapter 2 “Connection”; Chapter 3 “Self-Esteem”; author’s official excerpt “The Sailboat Metaphor”."
 tags: [needs, assessment, coaching, wellbeing, diagnosis]
 related_skills: [cangjie-m238-sail-three-check, cangjie-m238-regression-normalization, cangjie-m238-love-vs-belonging-cut]
 ---
+
+> **原著定位校正（2026-12-29）**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；不存在第九至第十二章。旧稿中的“第十章／第十一章／第十二章”及“10.x／11.x／12.x模型”均属蒸馏稿内部编号，不是原著章节或作者提出的正式模型编号。页码与细分节号须以英文原版核验；未核实处不作精确引证。
 
 # 三板检漏：先修补，别用成长盖住
 
