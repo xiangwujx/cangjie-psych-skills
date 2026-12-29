@@ -86,7 +86,7 @@ related_skills: [cangjie-m274-social-context-reading, cangjie-m274-goal-directed
 ## 相关 skills
 - composes-with: cangjie-m274-social-context-reading
 - composes-with: cangjie-m274-goal-directed-behavior-inference
-- contrasts-with: cangjie-m274-character-as-adaptation
+- composes-with: cangjie-m274-character-as-adaptation
 
 ## 审计信息
 - **三重验证**：V1 ✓（II. Kapitel. Soziale Beschaffenheit des Seelenlebens — 4. Gemeinschaftsgefühl；Die Lehre vom Charakter — I. Kapitel. Allgemeines — 2. Die Bedeutung des Gemeinschaftsgefühls für die Charakterentwicklung；德文第三版1929，初版1927）／V2 ✓（团队合作、教育、关系和自我检视）／V3 ✓（社交频率与共同体取向必须分开，行动证据优先于姿态）
