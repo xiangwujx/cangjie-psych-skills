@@ -5,7 +5,7 @@ description: |
 source_book: 《共情的力量》 亚瑟·乔拉米卡利、凯瑟琳·柯茜
 source_chapter: 第四章「共情不仅仅只是'我理解你的感受或想法'」节；第五章「共情和同情一字之差，感觉却天壤之别」节；第三节·模型 M2「位置检查」
 tags: [sympathy, empathy, perspective-taking, listening, positioning]
-related_skills: [cangjie-m194-two-half-empathy-check, cangjie-m194-slow-down-four-beats, cangjie-m194-uniqueness-framing, cangjie-m194-virtue-micro-action-rotation]
+related_skills: [cangjie-m194-two-half-empathy-check, cangjie-m194-slow-down-four-beats, cangjie-m194-uniqueness-framing, cangjie-m194-virtue-micro-action-rotation, cangjie-m194-dark-side-three-questions]
 ---
 
 # 位置检查：你说的是「我替你难过」，还是「我到你的位置去」
