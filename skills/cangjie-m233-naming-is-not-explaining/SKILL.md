@@ -2,8 +2,8 @@
 name: cangjie-m233-naming-is-not-explaining
 description: |
   当一个解释听上去"解释了什么"，实际上只是给现象换了个名字——「他被暗示了」「人群会模仿」「因为从众心理」「是群体无意识」——时使用：追问它有没有说明过程——输入是什么、经什么规则转换、输出为什么是这个而不是别的；只给命名的说法等于把问题重述一遍。语言信号：「这是从众」「群体心理」「大家都这样」「人性使然」「氛围影响」。适用于审查社科解释与商业归因、辨别"术语式解释"、写分析时自检、听汇报时追问机制；不适用于背后已有明确过程模型的术语（那时术语是缩写，不是遁词），也不能因为"命名不是解释"就否定一切概念化工作。英文触发：naming is not explaining / mechanism required。
-source_book: 《社会心理学》 所罗门·E.阿希（1952）
-source_chapter: 对暗示论与模仿论的批判；框架 4
+source_book: 外部原始理论论文：Solomon E. Asch (1948), “The Doctrine of Suggestion, Prestige and Imitation in Social Psychology”
+source_chapter: Asch (1948), Psychological Review, 55(5), 250–276, DOI: 10.1037/h0057270
 tags: [explanation, mechanism, reasoning, criticism, jargon]
 related_skills: [cangjie-m233-prestige-effect-check, cangjie-m233-social-field-reading, cangjie-m233-lab-to-life-guard]
 ---
@@ -139,6 +139,6 @@ related_skills: [cangjie-m233-prestige-effect-check, cangjie-m233-social-field-r
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第 2 节核心命题四与前提三；第 5 节框架 4 反命名框架与谬误清单；第 7 节批评 4、6；第 1 节对三种主流解释的批评）／V2 ✓（可外推至社科归因审查、商业复盘、报告审阅、日常追问）／V3 ✓（「要过程不要名字」，与「有个说法就算解释」的习惯相反）
+- **三重验证**：V1 △（Asch 1948直接批评将社会影响简化为suggestion、prestige与imitation的解释；本卡的输入—转换—输出检查表属于蒸馏者方法化加工）／V2 ✓（可外推至社科归因审查、商业复盘、报告审阅、日常追问）／V3 ✓（「要过程不要名字」，与「有个说法就算解释」的习惯相反）
 - **来源文件**：所罗门·阿希《社会心理学》LY.md
 - **蒸馏时间**：2026-12-23
