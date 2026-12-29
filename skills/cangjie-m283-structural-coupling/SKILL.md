@@ -138,7 +138,7 @@ Maturana与Varela在西班牙语第IV章讨论有机体与环境的结构耦合�
 - composes-with: cangjie-m283-trigger-not-instruct
 - composes-with: cangjie-m283-natural-drift
 - related-to: cangjie-m283-communication-no-transmission
-- applied-in: cangjie-m283-education-as-perturbation
+- applied-in: `cangjie-m283-education-as-perturbation` （目标卡提供本卡概念的应用场景）
 
 ## 审计信息
 
