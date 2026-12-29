@@ -74,6 +74,9 @@ related_skills: [cangjie-m273-common-vs-private-meaning, cangjie-m273-personalit
 
 ---
 
+### 跨书方法分工
+- 与跨书M250 `meaning-made-not-delivered` 的区别：本卡讨论人生目标、关系与社会参与中的意义解释；M250讨论沟通互动中意义如何通过共同活动生成。个人意义困惑用本卡；信息传递失败或双方无法形成共同指认时用M250，不能将两种“意义”混为同一构念。
+
 ## E — 可执行步骤 (Execution)
 
 1. **写当前目标**：说明目前投入时间和精力的事情。
