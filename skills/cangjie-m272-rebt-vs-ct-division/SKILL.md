@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-three-disputations, cangjie-m272-find-the-must-sen
 
 # 一个改"要求"，一个改"推断"
 
-## R — 理论比较与边界（章节级转述；页码待核）
+## R — 原文 (Reading)
+
+**本节来源说明：** 理论比较与边界（章节级转述；页码待核）
 
 原著 **Chapter 3: Theory** 介绍REBT的理论基础，**Chapter 5: Evaluation** 涉及对REBT及其他认知行为取向的评价。REBT强调绝对化要求、评价性信念、健康/不健康负性情绪以及无条件接纳；Beck认知疗法则发展出自动思维、认知偏差和图式等概念工具。
 
@@ -31,7 +33,9 @@ related_skills: [cangjie-m272-three-disputations, cangjie-m272-find-the-must-sen
 
 ---
 
-## A1 — 比较示例（分析工具，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 比较示例（分析工具，非原著案例）
 
 ### 示例：社交场景中的焦虑
 - **情境解释**：“他们会认为我很笨”——可作为对他人反应的预测来检验。
