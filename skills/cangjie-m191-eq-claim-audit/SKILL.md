@@ -66,6 +66,7 @@ related_skills: [cangjie-m191-emotion-naming-checkin, cangjie-m191-dual-channel-
 - 与 `cangjie-m191-emotion-naming-checkin` 的区别：后者是修炼动作（怎么认出情绪），本 skill 是审核动作（这句话凭什么成立）。
 - 与 `cangjie-m191-dual-channel-empathy` 的区别：后者处理一次沟通里非言语频道的事，本 skill 处理概念与证据的可信度。
 - 与 `cangjie-m191-explanatory-style-rewrite` 的区别：后者改写自己的解释风格，本 skill 改写公共宣称的表述强度。
+- 与跨书的 M190 `claim-repro-audit` 的区别：本skill专审情商概念、能力模型、测评、课程营销与常见数字宣称；M190处理其他心理学主张的通用证据生成与外推。遇到情商专门宣称优先使用本skill，若还需一般研究设计与外推检查，再补用M190。
 
 ---
 
