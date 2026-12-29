@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-depression-model-evidence-lines, cangjie-m278-stat
 
 【转述·推断】原著动物实验显示，重复经历“反应确实能改变结果”可能帮助打破无助；但作者使用的牵引动物强制反应程序不能直接移植到人类治疗。
 
-— 原著锚点：Chapter 4: CURE AND PREVENTION；Chapter 5 对 depression cure 的讨论。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：Chapter 4: CURE AND PREVENTION；Chapter 5 对 depression cure 的讨论；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -117,7 +117,7 @@ related_skills: [cangjie-m278-depression-model-evidence-lines, cangjie-m278-stat
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 4: CURE AND PREVENTION；Chapter 5 对 depression cure 的讨论。；正文转述已对照1975年英文全文转录）／V2 ✓（教育中把目标拆成可完成的小任务；工作中明确行动权限与反馈时点；自我调节中选择低门槛且可观察结果的行为。）／V3 ✓（反直觉判据：原著动物实验中的强制牵引程序存在明显伦理问题。不能把它包装为对人“强迫行动”的正当化；抑郁、创伤或严重功能损害需要专业评估和循证治疗。）。
+- **三重验证**：V1 ✓（Chapter 4: CURE AND PREVENTION；Chapter 5 对 depression cure 的讨论；正文转述已对照1975年英文全文转录）／V2 ✓（教育中把目标拆成可完成的小任务；工作中明确行动权限与反馈时点；自我调节中选择低门槛且可观察结果的行为。）／V3 ✓（反直觉判据：原著动物实验中的强制牵引程序存在明显伦理问题。不能把它包装为对人“强迫行动”的正当化；抑郁、创伤或严重功能损害需要专业评估和循证治疗。）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
