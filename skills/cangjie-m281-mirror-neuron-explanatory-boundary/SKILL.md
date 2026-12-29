@@ -139,8 +139,8 @@ Lieberman在第六章“Mirror, Mirror”讨论镜像神经元／镜像系统，
 
 ## 相关 skills
 
-- composes-with: cangjie-m281-mentalizing-recursive-inference
-- composes-with: cangjie-m281-mentalizing-empathy-distinction
+- contrasts-with: cangjie-m281-mentalizing-recursive-inference
+- contrasts-with: cangjie-m281-mentalizing-empathy-distinction
 - audited-by: cangjie-m281-reverse-inference-neuroimaging-audit
 
 ## 审计信息
