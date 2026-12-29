@@ -1,7 +1,7 @@
 ---
 name: cangjie-m276-logical-time-decision
 description: |
-  多人决策中，个体必须根据他人可能行动推断局势，过早判断与无限等待都会造成失败。 以拉康《Écrits》对应篇章为理论来源，进行文本定位、概念区分与证据边界检查。此卡提供阅读/分析启发式，不构成诊断或治疗技术。
+  当多人决策依赖对他人可能行动的推断，过早判断与无限等待都会造成失败时使用。语言信号：「什么时候应该停止等待」「如何根据他人的行动判断时机」。适用于策略互动、协作决策和拉康逻辑时间文本分析；不把三时刻模型当作所有决策的普遍定律。英文触发：logical time; moment of seeing; time for understanding; moment of concluding.
 source_book: "Jacques Lacan, Écrits, Éditions du Seuil, 1966, première édition (French; BnF: 911-[1] p.). Accessible scan pagination corresponds to a later 923-page Seuil reprint (ISBN 2-02-002752-6), not the 1966 first-edition pagination; article titles and dates are the stable anchors."
 source_chapter: Le temps logique et l'assertion de certitude anticipée : un nouveau sophisme (1945)
 tags: [psychology, lacan, psychoanalysis, text-analysis, theory]
