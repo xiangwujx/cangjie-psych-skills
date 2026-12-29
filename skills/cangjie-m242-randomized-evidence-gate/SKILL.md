@@ -43,9 +43,10 @@ related_skills: [cangjie-m242-selection-effect-audit, cangjie-m242-brier-two-sid
 - **结论**：随机分配与对照能加强因果判断，但仍需考虑样本量、测量与执行质量。
 
 ### 案例2：训练指南的随机对照证据（Chapter 4、Chapter 8）
-- **问题**：训练指南是否能提高预测准确性？
-- **方法论的使用**：Chapter 4以随机分配训练指南的设计说明如何检验训练效果；Chapter 8报告随机对照实验结果，训练指南能提高预测准确性，且训练与实践、反馈存在交互。
-- **结论**：训练效果应通过比较研究检验，不能仅凭参与者主观感受或前后变化下结论。
+- **问题**：概率训练指南是否能提高预测准确性？
+- **方法论的使用**：Chapter 4说明将训练指南随机分配给预测者并与对照组比较的研究逻辑；Chapter 8回顾训练、练习和反馈的关系，并报告训练指南带来的准确性改善。
+- **外部原始研究核对**：Mellers et al. (2014), “Psychological Strategies for Winning a Geopolitical Forecasting Tournament,” *Psychological Science*, 25(5), 报告training、teaming、tracking对校准与分辨力的改善；Chang et al. (2016), “Developing Expert Political Judgment,” *Judgment and Decision Making*, 11(5), 对四年赛事中的训练效应作进一步分析，报告训练组Brier表现持续优于对照组。2016年研究晚于本书出版，只作为后续验证，不能倒写成2015年原著内容。
+- **结论**：训练效果应通过比较研究检验；原著叙述、其引用的研究与出版后续研究要分层报告，不能仅凭参与者主观感受或前后变化下结论。
 
 ## A2 — 触发场景 (Future Trigger) ★
 
@@ -109,6 +110,6 @@ related_skills: [cangjie-m242-selection-effect-audit, cangjie-m242-brier-two-sid
 
 ## 审计信息
 - **蒸馏/审计时间**：2026-12-29
-- **原著核验**：Chapter 2以Cochrane随机试验解释对照设计；Chapter 4和Chapter 8讨论IARPA训练试验、随机分配、训练与反馈。
+- **原著核验**：Chapter 2以Cochrane随机试验解释对照设计；Chapter 4和Chapter 8讨论IARPA训练试验、随机分配、训练与反馈。外部原始研究交叉核对：Mellers et al. (2014) 为书中相关训练／团队／追踪研究的正式论文；Chang et al. (2016) 是出版后的四年训练效果分析，作为后续证据，不归入原著。
 - **实质纠偏**：旧版把随机分配与随机抽样混为一谈，并将A/B/C/D证据表写成作者标准；现拆分内部效度与外部效度，证据挂牌标为蒸馏者框架。
 - **证据边界**：随机分配可帮助识别研究样本内的处理效应；志愿者招募的选择性仍限制总体推广。
