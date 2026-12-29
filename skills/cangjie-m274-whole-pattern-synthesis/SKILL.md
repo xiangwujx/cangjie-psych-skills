@@ -86,7 +86,7 @@ related_skills: [cangjie-m274-goal-directed-behavior-inference, cangjie-m274-obs
 - 叙事治疗关注个人叙事的重构；本技能侧重整体模式的证据整合。
 
 ## 相关 skills
-- part-of: cangjie-m274-goal-directed-behavior-inference
+- composes-with: cangjie-m274-goal-directed-behavior-inference（整体模式综合调用目标导向行为分析作为组成环节；具体分析卡属于整体流程）
 - composes-with: cangjie-m274-observation-to-hypothesis
 - composes-with: cangjie-m274-early-memory-context
 
