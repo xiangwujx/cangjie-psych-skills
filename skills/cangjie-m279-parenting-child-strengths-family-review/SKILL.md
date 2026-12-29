@@ -14,7 +14,7 @@ related_skills: [cangjie-m279-pleasant-good-meaningful-life-distinction, cangjie
 
 【转述·推断】第十二章强调从修复缺点转向识别并发展儿童优势；该章由Mandy Seligman深度合作完成，作者明确说明其关于幼儿积极情绪与特质的研究基础当时较为有限。
 
-— 原著锚点：Chapter 12: Raising Children；作者关于Mandy Seligman共同撰写的说明；家庭日终回顾。。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
+— 原著锚点：Chapter 12: Raising Children；作者关于Mandy Seligman共同撰写的说明；家庭日终回顾。底本为 *Authentic Happiness: Using the New Positive Psychology to Realize Your Potential for Lasting Fulfillment*, Free Press, 2002。涉及外部研究或后设流程时已单独标记。
 
 ## I — 方法论骨架 (Interpretation)
 
