@@ -5,7 +5,7 @@ description: |
 source_book: 《心理类型》 卡尔·古斯塔夫·荣格
 source_chapter: 第5章「功能类型的组合规则」；六、Step 1「类型定位」；九、9.1 元认知觉知；五、Q1「定向问题」
 tags: [dominant-function, diagnosis, self-assessment, energy, decision-style]
-related_skills: [cangjie-m210-attitude-function-split, cangjie-m210-inferior-function-alert, cangjie-m210-conscious-one-sidedness, cangjie-m210-compensation-dialogue]
+related_skills: [cangjie-m210-attitude-function-split, cangjie-m210-inferior-function-alert, cangjie-m210-conscious-one-sidedness, cangjie-m210-compensation-dialogue, cangjie-m210-type-label-audit]
 ---
 
 # 主导功能诊断：看你无压力时怎么判断「这是真的」
@@ -124,6 +124,7 @@ related_skills: [cangjie-m210-attitude-function-split, cangjie-m210-inferior-fun
 - composes-with: `cangjie-m210-inferior-function-alert`（从另一端交叉验证）
 - composes-with: `cangjie-m210-conscious-one-sidedness`（认识之后的相处方式）
 - audited-by: `cangjie-m210-type-label-audit`（结论对外使用前过审计）
+- composes-with: `cangjie-m210-compensation-dialogue`（识别主导与劣势功能后，再处理两股力量之间的张力）
 
 ## 审计信息
 
