@@ -113,7 +113,7 @@ related_skills: [cangjie-m197-fact-interpretation-split, cangjie-m197-adversity-
 ## 相关 skills
 
 - audited-by: `cangjie-m197-distortion-checklist-audit`（防止「歪曲」裁决破坏协作平等）
-- part-of: `cangjie-m197-adversity-first-triage`（定议程前的适用预检）
+- requires: `cangjie-m197-adversity-first-triage`（定议程前先完成适用预检）
 
 ## 审计信息
 
