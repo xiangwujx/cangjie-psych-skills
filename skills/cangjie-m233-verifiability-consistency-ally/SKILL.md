@@ -79,6 +79,7 @@ related_skills: [cangjie-m233-meeting-dissent-design, cangjie-m233-group-not-sum
 - 与 `cangjie-m233-meeting-dissent-design` 的区别：本 skill 给判据与预测，那张给完整流程模板。
 - 与 `cangjie-m233-group-not-sum` 的区别：那张讲结构度量，本 skill 讲三个具体开关。
 - 与 `cangjie-m233-minority-influence-route` 的区别：那张讲少数如何改变多数，本 skill 讲多数如何压少数。
+- 与M232「从众的两条来源」的区别：M232诊断信息性／规范性动机；本 skill 检查阿希实验中的任务性质、多数一致性与公开表达条件，不替代动机诊断。
 
 ---
 
