@@ -4888,3 +4888,11 @@ M238的11张卡已进行多轮来源归属、章节定位与应用案例性质�
   2. `outside-view-base-rate`：Renzetti家庭宠物基准率案例位于Chapter 5 “Supersmart?”的“Outside First”部分；原卡R段末尾误写Chapter 6，现已改为Chapter 5。
 - 已识别需继续检查的重点：极端化算法的触发条件与卡名是否一致；多样性预测定理的外部来源归属及公式排版；Brier分数0–2尺度与校准／分辨力的区分；GJP志愿样本选择与训练试验随机分配的边界；Chapter 12问题聚类与蒸馏者情景规划扩展的区分。
 - 本轮状态：首轮来源定位纠偏已写回；尚未完成全13张方法逻辑、原著证据细节、跨书重复及关系网络复核，不得结案。
+
+
+### M242首轮方法命名与公式纠偏（2026-12-29）
+
+- 将 \`cangjie-m242-extreme-only-when-calibrated\` 更名为 \`cangjie-m242-extremizing-requires-diversity\`。原卡正文的理论条件是未共享信息与功能性视角多样性，历史校准用于权重和结果验证；“only when calibrated”会把校准误写成极端化的必要门槛，名称与正文机制不一致。
+- 已同步更新新文件路径、frontmatter name、catalog.json、SKILL-INDEX.md、README.md及两张关联卡中的引用；旧路径已删除。
+- 修复 \`diversity-not-headcount\` 中平方误差恒等式的求和符号与数学块定界。外部定理不得归为《超预测》原文；其具体数学表述与来源仍保留为外部理论。
+- 本轮写回后仍需全书引用回归和方法内容复核；当前仅记录已完成的定向纠偏，不代表M242结案。
