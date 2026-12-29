@@ -56,7 +56,7 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 - **可支持结论**：历史解释须同时考察个人行动与更广泛的社会条件。
 
 ### 应用迁移
-- “换人／换时代”反事实测试及权重分配，是本Skill对上述原著区分的操作化，不是作者的原文步骤。
+- “替代行动者／替代条件”反事实测试及权重分配，是本Skill对上述原著区分的操作化，不是作者的原文步骤。
 
 ---
 ## A2 — 触发场景 (Future Trigger) ★
