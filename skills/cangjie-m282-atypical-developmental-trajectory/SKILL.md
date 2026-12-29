@@ -5,7 +5,7 @@ description: |
 source_book: Mark H. Johnson, Developmental Cognitive Neuroscience: An Introduction, 2nd ed. (Blackwell, 2005, ISBN 9781405126298), as broad developmental-neuroscience context. The developmental-trajectory critique is additionally informed by external sources including Karmiloff-Smith (1998, 2006) and Westermann et al. (2007); these are not all claims from Johnson's textbook.
 source_chapter: Johnson 2nd ed. Chapter 1: The Biology of Change; Chapter 10: Interactive Specialization; Chapter 11: Toward an Integrated Developmental Cognitive Neuroscience. Specific disorder-related claims require primary studies and current clinical guidance.
 tags: [atypical-development, neurodevelopment, developmental-neuroscience, heterogeneity, evidence-boundary]
-related_skills: [cangjie-m282-neuroconstructivism-multi-level, cangjie-m282-interactive-specialization, cangjie-m282-evidence-level-discipline, cangjie-m282-cross-level-transfer]
+related_skills: [cangjie-m282-neuroconstructivism-multi-level, cangjie-m282-interactive-specialization, cangjie-m282-evidence-level-discipline, cangjie-m282-cross-level-transfer, cangjie-m282-emergent-modularity]
 ---
 
 # 非典型发展轨迹：从静态缺陷标签转向发展过程解释
@@ -135,6 +135,7 @@ Karmiloff-Smith（1998）提出，理解发展障碍应把发展过程本身作�
 - composes-with: cangjie-m282-interactive-specialization
 - audited-by: cangjie-m282-evidence-level-discipline
 - audited-by: cangjie-m282-cross-level-transfer
+- contrasts-with: cangjie-m282-emergent-modularity
 
 ## 审计信息
 
