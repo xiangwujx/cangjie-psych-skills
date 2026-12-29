@@ -16,11 +16,11 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-hull-leak-inspect
 
 > "the key is not which level you reach, but the harmonious ***integration*** that you have within yourself."（作者官网“帆船隐喻”节选，注明摘自 *Transcend*；不强行标注未核实的原著页码）
 >
-> 马斯洛强调需要是**整合式层级**，可共存、可回退（BPS 书评与《经理人》引文，B 级；第五章 E2）。
+> 马斯洛强调需要是**整合式层级**，可共存、可回退（BPS 书评与《经理人》引文，B 级；Chapter 5 “Love”（旧稿子节号未核））。
 >
-> 全书把自我实现说成 "has selfish connotations" 的同时又要求先有坚固船体——张力处提示："整合"不等于"逐项最优"，而是各部分的相互支撑（第八章 8.1 第 3 条）。
+> 全书把自我实现说成 "has selfish connotations" 的同时又要求先有坚固船体——张力处提示："整合"不等于"逐项最优"，而是各部分的相互支撑（Chapter 8 “Theory Z” 第 3 条）。
 
-— 第五章；第八章 8.1
+— 第五章；Chapter 8 “Theory Z”
 
 ---
 
@@ -114,9 +114,9 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-hull-leak-inspect
 
 ### 作者在书中警告的失败模式
 
-- 六需要分类边界缺乏严格判别效度，耦合机制未被形式化——"整合"在书中是隐喻，不是可测量构念（第五章 E5）。
-- 帆船"远比阶梯式金字塔复杂，大概不太可能像旧图那样'征服世界'"（第五章 E3）。
-- 从自我超越到"共同人性／良善社会"是规范性信念，不可当科学结论（第五章 E6）。
+- 六需要分类边界缺乏严格判别效度，耦合机制未被形式化——"整合"在书中是隐喻，不是可测量构念（Chapter 5 “Love”（旧稿子节号未核））。
+- 帆船"远比阶梯式金字塔复杂，大概不太可能像旧图那样'征服世界'"（Chapter 5 “Love”（旧稿子节号未核））。
+- 从自我超越到"共同人性／良善社会"是规范性信念，不可当科学结论（Chapter 5 “Love”（旧稿子节号未核））。
 
 ### 作者的盲点 / 时代局限
 
@@ -140,6 +140,8 @@ related_skills: [cangjie-m238-metaphor-as-stance, cangjie-m238-hull-leak-inspect
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（第五章 E3、E5、E6；作者官网 A 级"harmonious integration"；第八章 8.1 第 3 条；第二章 2.1；第十章 10.1 模型四）／V2 ✓（可外推至个人复盘、组织评估、团队诊断、教育评价、家庭冲突）／V3 ✓（「看关系不看排名」，与"总分评价"的管理惯性相反）
-- **来源文件**：斯科特·巴里·考夫曼《自我超越》.md（解析稿，非全文；页码待核）
-- **蒸馏时间**：2026-12-23
+- **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020。
+- **原著依据**：作者官网“The Sailboat Metaphor”节选直接表述“关键不在到达哪一层，而在内部的和谐整合”；原著结构同时包含安全需要与成长需要。
+- **方法归属**：把评估从“达标／排名”改为“内部关系与协作状态”是本Skill的应用性提炼；“协作图”不是作者给出的标准化测量工具。
+- **执行边界**：6±2数量不再作为限制；分块数量应按评估对象调整。合规、安全与硬性权利底线不能被“整合”讨论取代。
+- **证据限制**：英文原著全文尚未取得逐页核验；作者官网节选可支持核心整合命题，具体案例页码待核。
