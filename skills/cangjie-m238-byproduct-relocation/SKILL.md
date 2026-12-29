@@ -14,7 +14,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 
 ## R — 原文 (Reading)
 
-> 这段引文在Kaufman书中作为一个连续论证出现：他说明Maslow曾于1962年夏季将相关话语录入录音机，继而引用“幸福是副产品”及“我所知道的幸福者……”两部分。公开教学资料将后半句单独追溯到Maslow 1965年 *Eupsychian Management* 第6页；这只能证明后半句有较早的已发表出处，不能证明前半句也出自该书。当前没有取得1962年录音／逐字稿，也没有合法公开的Kaufman原书页可逐字核验，故整段仍标为**原始载体待核**。
+> 现有二手解析将Kaufman的Chapter 6 “Purpose”定位为讨论Maslow关于“幸福是副产品”的观点，并称书中把1962年夏季录音日记与“我所知道的幸福者……”一段联系起来。公开教学资料将后半句单独追溯到Maslow 1965年 *Eupsychian Management* 第6页；这只能证明后半句有较早的已发表出处，不能证明前半句也出自该书。当前没有取得1962年录音／逐字稿，也没有合法公开的Kaufman原书页可逐字核验，故整段仍标为**二手转述／原始载体待核**。
 >
 > "Growth is a direction, not a destination." 关键在于"not which level you reach, but the harmonious *integration* that you have within yourself"。（作者官网，A 级）
 >
@@ -49,7 +49,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 ### 案例 1：幸福是德性的间接报偿（Chapter 6 “Purpose”）
 - **问题**：把幸福当直接目标为何失效。
 - **方法论的使用**：改放在结果栏。
-- **结论**：它是"virtue 的间接报偿"。
+- **结论**：二手资料将“virtue的间接报偿”归于Maslow关于幸福的观点；由于原始录音／逐字稿与Kaufman原书该页尚未核到，本卡不将其作为已核原文。
 - **结果**：目标栏只剩可做的行为。
 
 ### 案例 2：整合优先于达标（作者官网“帆船隐喻”节选）
@@ -116,7 +116,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 
 以下内容分别标明作者原文、作者观点的内在张力、外部研究结论或分析者提出的审查问题；分析者问题不归为作者警告。
 
-- 把幸福当作可直接追求的目标，会导致"越追越远"；书中引马斯洛语说明它是副产品（Chapter 6 “Purpose”）。
+- 现有二手解析称Kaufman在Chapter 6引述Maslow关于幸福为副产品的观点；完整原句与原始录音出处仍待核，不把二手转述写成已核原文。
 - "全书对毒性积极性的系统性解毒"是分析者评价，非作者自述——不要把它写成作者主张（Chapter 6 “Purpose” 第 3 条）。
 - 作者把自我实现说成 "has selfish connotations"，但全书又要求先有坚固船体，态度并不完全一贯（作者官网“帆船隐喻”节选；原著第8章“Theory Z”相关论述）。
 
@@ -143,7 +143,7 @@ related_skills: [cangjie-m238-emergence-discipline, cangjie-m238-sail-three-chec
 ## 审计信息
 
 - **原著基准**：Scott Barry Kaufman, *Transcend: The New Science of Self-Actualization*, TarcherPerigee, 2020；简体中文版仅作辅助对照。
-- **本轮可核证据**：作者官网“The Sailboat Metaphor”节选支持成长方向与整合论述。Maslow关于“唯一幸福的人是正在做好重要之事的人”的后半句可由公开教学资料追溯至1965年 *Eupsychian Management* p.6；Kaufman在《Transcend》第6章“Purpose”将幸福副产品引语置于一段连续论证中；公开章节摘要可确认该章节主题，但未提供足以核验的原书页影像。精确页码仍待核。
+- **本轮可核证据**：作者官网“The Sailboat Metaphor”节选支持成长方向与整合论述。Maslow关于“唯一幸福的人是正在做好重要之事的人”的后半句可由公开教学资料追溯至1965年 *Eupsychian Management* p.6；现有二手解析将幸福副产品观点定位于Kaufman原著Chapter 6 “Purpose”，但原书完整引文、1962年日记原始载体与精确页码均未直接核验。
 - **归属边界**：幸福副产品是 Maslow 的引语，Kaufman 在本书中转述；“把幸福移到结果栏”及行为清单、观察期属于本 Skill 的应用设计。
 - **证据限制**：目前未取得可合法公开逐页核对的Kaufman原著文本或Maslow 1962年录音／逐字稿；Chapter 6由公开章节摘要支持，精确页码未核。1965年p.6仅支持后半句的独立发表线索。
 - **版本说明**：英文原版正式结构为 Introduction、Chapters 1–8、Appendices I–II；旧稿中的10.x模型号均为蒸馏稿内部标签，不是作者正式模型。
