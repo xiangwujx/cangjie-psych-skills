@@ -3,7 +3,7 @@ name: cangjie-m238-metaphor-as-stance
 description: |
   当你要评估或选用一个模型图（金字塔、漏斗、飞轮、阶梯、帆船、闭环），或要反驳"这个图就是事情本来的样子"时使用：先把图当**教学装置**而非事实——任何图像都在选择强调什么、隐藏什么；三步走：①问这张图让人看见什么、看不见什么②问它在替谁的利益服务（哪种行为被奖励）③按目标换图，而不是争论哪张更"真"。语言信号：「这就是底层逻辑」「按这个模型一步步来」「人家大厂都用这个框架」「不达顶层就是没成功」。适用于战略与组织模型评审、政策图解、教学模型选型、反驳"闯关式成功学"；不适用于需要可证伪数学模型做预测的场合（比喻不承担预测），也不能因为"只是比喻"就否认所有模型的价值——好的图能纠正误读。英文触发：metaphor as stance / model as teaching device。
 source_book: 《自我超越》 斯科特·巴里·考夫曼
-source_chapter: 第二章（图像的误读）；第五章 E3；第十章 10.1 模型一
+source_chapter: Kaufman (2020)第二章、第五章E3、第十章10.1模型一；外部图像史：Bridgman, Cummings & Ballard (2019), “Who Built Maslow’s Pyramid?,” Academy of Management Learning & Education, 18(1), 81–98, DOI 10.5465/amle.2017.0351
 tags: [model, metaphor, critique, strategy, communication]
 related_skills: [cangjie-m238-integration-over-attainment, cangjie-m238-concept-attribution-audit, cangjie-m238-emergence-discipline]
 ---
@@ -29,7 +29,7 @@ related_skills: [cangjie-m238-integration-over-attainment, cangjie-m238-concept-
 三问（拿到任何模型图都先问）：
 1. **它让什么可见？让什么不可见？** 金字塔让"顺序"可见，让"共存、回退、整合"不可见。
 2. **它奖励哪种行为？** 闯关图奖励"逐级打勾"，航海图奖励"持续调帆"。
-3. **它服务谁的利益？** 金字塔图源于管理咨询（以最低成本激励员工），考据见 Bridgman 等 2019。
+3. **它服务谁的利益？** 金字塔图像进入管理传播与咨询语境；其早期版本可追溯至Davis（1957）阶梯式直角三角图，等边金字塔见McDermid（1960）。考据见Bridgman等（2019）。
 
 四种常见图的偏向：
 - **金字塔／阶梯**：强调顺序与不可逆 → 易生「不达顶层即失败」。
@@ -49,7 +49,7 @@ related_skills: [cangjie-m238-integration-over-attainment, cangjie-m238-concept-
 ### 案例 1：金字塔的来历（第二章；第五章 E1）
 - **问题**：大众以为金字塔是马斯洛原作。
 - **方法论的使用**：查图源（作者官网＋Bridgman 2019＋多馆书目）。
-- **结论**：图为 1957 教科书阶梯图与 1960 年管理顾问三角图的产物。
+- **结论**：图像传播链包括Davis（1957）阶梯式直角三角图与McDermid（1960）等边金字塔图。
 - **结果**：图像考古成为全书起点。
 
 ### 案例 2：帆船替换（第五章 E3）
