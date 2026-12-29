@@ -39,3 +39,27 @@
 - 尚不足以完成所有卡片的逐项原著案例、具体论断、章节页码与引文核验。尤其是幸福副产品引语、伪超越分类、quiet ego与psychological entropy在本书中的精确位置，仍须保持“部分核验/待核”。
 - 不得将非官方扫描站、二手书评、摘要、配套课程PDF当作完整英文原著。
 - 下一轮继续寻找作者本人公开访谈、出版商试读、图书馆公开片段和原始论文；按卡片补齐可核证据。M238保持进行中，M239不得启动。
+
+
+## 五、2026-12-29后续公开检索补充
+
+本轮新增检索命中以下页面。来源等级必须区分，不能把搜索引擎收录页面等同于出版社授权原文：
+
+1. 作者官网正式页面仍为最高优先级入口：https://scottbarrykaufman.com/transcend/ 。页面确认全书四部分结构：Security、Growth、The Whole Person、Transcendence，并概述帆船模型及超越的涌现性质。
+2. 出版社 Hachette / Sheldon Press 的正式电子版与试读页：https://www.sheldonpress.co.uk/titles/scott-barry-kaufman/transcend/9781399805599/ 。确认电子版 ISBN 9781399805599，提供 Read Excerpt，但公开页面未在本轮检索结果中呈现足以覆盖11张卡的完整章节正文。
+3. Google Books 正式书目页：https://books.google.com/books?id=JimrDwAAQBAJ 。确认2020年出版、432页，并开放目录、索引及有限预览。目录可帮助定位章节，不能替代正文核验。
+4. 本轮搜索还出现FlipHTML5第三方整书上传页面（页面自称e-library上传）。其授权状态无法确认，故**不作为验收证据、不引用其正文、不以其页码作为已核实页码**。该页面仅提示可能的检索方向：psychological entropy位于Safety相关章节，quiet ego位于Love相关章节，Theory Z论述位于全书后段。须通过合法公开试读或作者/出版社材料独立验证后才能采纳。
+5. Maslow“幸福是副产品”引语的来源链仍需谨慎处理。公开网络材料把该表述归于Maslow，并有资料将相近的“the only happy people...”句子追溯至Maslow关于工作的演讲/文章及后来的 *The Maslow Business Reader*。但本轮没有取得足以独立确认“epiphenomenon”整句原始出处和逐字版本的Maslow原始出版页。因此M238的byproduct-relocation仍标记为部分核验，不得把转引链写成已核对Maslow原始手稿。
+6. 本轮可确认的来源层级：
+   - A：Kaufman作者官网的“The Sailboat Metaphor”与正式书目页；出版社试读中实际可见的正文。
+   - B：Google Books有限预览中实际可见的页面。
+   - C：学术论文、作者早期公开文章及Maslow原始公开文献，用于概念来源和外部归属核验。
+   - D：二手书评、摘要、未经确认授权的第三方整书上传，仅作为检索线索，不用于通过原著验收。
+
+### 本轮结论更新
+
+- 新增了可定位的公开线索，但没有取得合法、完整、可逐页核验的全书正文。
+- psychological entropy与quiet ego的精确章节定位目前仍不能凭未经授权的第三方上传页直接判定为通过；此前“待核”状态维持。
+- 健康超越的核心定义仍由作者官网公开节选支持；作者官网书籍页可确认全书结构。
+- byproduct-relocation的Maslow引语原始出处仍未闭合。
+- 11张卡继续逐项验收；本轮没有足够证据关闭M238。M239继续冻结。
