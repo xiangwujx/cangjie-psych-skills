@@ -10,7 +10,9 @@ related_skills: [cangjie-m272-three-disputations, cangjie-m272-half-learned-rebt
 
 # 辩得赢，也可能把人推远
 
-## R — 原著风格与外部临床证据分层
+## R — 原文 (Reading)
+
+**本节来源说明：** 原著风格与外部临床证据分层
 
 原著 **Chapter 4: The Therapy Process** 讨论治疗过程、治疗师的工作方式与改变机制；**Chapter 5: Evaluation** 讨论理论和实践的评价。REBT通常具有主动、直接、教育性和挑战性，但治疗师风格不能机械复制Ellis个人的表达方式。
 
@@ -33,7 +35,9 @@ related_skills: [cangjie-m272-three-disputations, cangjie-m272-half-learned-rebt
 
 ---
 
-## A1 — 临床沟通示例（构造场景，非原著案例）
+## A1 — 书中的应用 (Past Application)
+
+**本节应用说明：** 临床沟通示例（构造场景，非原著案例）
 
 ### 示例：治疗师模仿Ellis的强硬辩论风格
 - **表现**：来访者感到被羞辱，减少表达或中断治疗。
