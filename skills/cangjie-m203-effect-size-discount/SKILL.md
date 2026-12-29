@@ -5,7 +5,7 @@ description: |
 source_book: 《积极心理学入门》（中译本《打开积极心理学之门》） 克里斯托弗·彼得森
 source_chapter: 第4节「解析本书方法论」·教材纪律与七法；第5节「全书框架与论证结构审计」·三、最强与最弱 与 四、逻辑谬误风险清单；第7节「理性批判反思」·具名反方
 tags: [effect-size, replication, audit, taxonomy, critical-reading]
-related_skills: [cangjie-m203-explanatory-style-rewrite, cangjie-m203-signature-strengths-use, cangjie-m203-enabling-institution-check, cangjie-m203-pleasure-engagement-meaning]
+related_skills: [cangjie-m203-peterson-explanatory-style-three-dimensions, cangjie-m203-signature-strengths-use, cangjie-m203-enabling-institution-check, cangjie-m203-pleasure-engagement-meaning]
 ---
 
 # 效应量打折：每句「研究发现」后面补三问
@@ -62,7 +62,7 @@ related_skills: [cangjie-m203-explanatory-style-rewrite, cangjie-m203-signature-
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m203-signature-strengths-use` 的区别：后者把 VIA 清单变成动作；本 skill 审计其因子结构是否稳定复现，第3节把「六美德结构具有跨文化普遍性」列为「存疑」。
-- 与 `cangjie-m203-explanatory-style-rewrite` 的区别：归因训练有「可重复的短期效果」，长期追踪与复现属「未来需要的证据」；本 skill 标折扣。
+- 与 `cangjie-m203-peterson-explanatory-style-three-dimensions` 的区别：归因训练有「可重复的短期效果」，长期追踪与复现属「未来需要的证据」；本 skill 标折扣。
 
 ---
 
@@ -108,7 +108,7 @@ related_skills: [cangjie-m203-explanatory-style-rewrite, cangjie-m203-signature-
 ## 相关 skills
 
 - audited-by: `cangjie-m203-signature-strengths-use`（VIA 非定论）
-- audited-by: `cangjie-m203-explanatory-style-rewrite`（归因训练折扣）
+- audited-by: `cangjie-m203-peterson-explanatory-style-three-dimensions`（归因训练折扣）
 - composes-with: `cangjie-m203-enabling-institution-check`（制度层证据）
 
 ## 审计信息
