@@ -5,7 +5,7 @@ description: |
 source_book: External literature map about Maturana & Varela, *Autopoiesis and Cognition* (1980); no such “Chapter VII, section 7.2” exists in the 1980 volume.
 source_chapter: Distiller's external literature synthesis; not a chapter in the 1980 book.
 tags: [autopoiesis, criticism, literature-review, scope, theory-evaluation]
-related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-living-is-cognition, cangjie-m284-beer-and-luhmann-overreach, cangjie-m284-four-consequences]
+related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-living-is-cognition, cangjie-m284-beer-and-luhmann-overreach, cangjie-m284-four-consequences, cangjie-m284-recursive-description-self]
 ---
 
 # 自创生理论争论地图：区分定义、认知、适应性与社会外推
@@ -168,6 +168,9 @@ related_skills: [cangjie-m284-autopoiesis-three-clauses, cangjie-m284-living-is-
 - composes-with: cangjie-m284-living-is-cognition
 - composes-with: cangjie-m284-beer-and-luhmann-overreach
 - related-to: cangjie-m284-four-consequences
+- audits: cangjie-m284-autopoiesis-three-clauses
+- audits: cangjie-m284-living-is-cognition
+- audits: cangjie-m284-recursive-description-self
 
 ## 审计信息
 
