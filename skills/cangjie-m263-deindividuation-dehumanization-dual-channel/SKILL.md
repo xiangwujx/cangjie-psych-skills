@@ -75,6 +75,9 @@ related_skills: [cangjie-m263-role-installation-symbol-checklist, cangjie-m263-v
 
 ---
 
+### 跨书方法分工
+- 与跨书M191 `dual-channel-empathy` 的区别：本卡分析制度层面的匿名化与去人性化机制；M191处理具体互动中的非言语情绪接收和反映式倾听。若问题来自流程和角色设计，先用本卡定位制度通道；若进入具体沟通，再用M191改善情绪接收，不能把制度性伤害缩减为沟通技巧不足。
+
 ## E — 可执行步骤 (Execution)
 
 1. **画流程**：谁处理谁。
