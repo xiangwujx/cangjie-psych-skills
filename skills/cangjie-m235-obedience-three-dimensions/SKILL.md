@@ -2,7 +2,7 @@
 name: cangjie-m235-obedience-three-dimensions
 description: |
   当你要分析某个流程为何容易出现服从时使用：按三个观察领域整理证据——受害者／后果距离、权威关系、同伴行为。三领域是本Skill从Milgram多个实验变式归纳的比较框架，不是原著正式三维量表；不打1—3分，不把各项相加成服从风险概率。适用于制度设计、指挥链、远程业务与事故复盘；不适用于给个人贴“容易服从”标签。英文触发：victim proximity / authority conditions / peer influence.
-source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Harper & Row, 1974 (U.S. first edition); Tavistock Publications, 1974 (U.K. first edition), ISBN 0-422-74580-4
+source_book: Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974 (U.K. first edition; ISBN 0-422-74580-4); U.S. first edition: Harper & Row, 1974
 source_chapter: Chapters 4, 7, 8 and 9, pp.32–122; dimensions are a distiller synthesis of separate experimental variations
 tags: [risk, organization, structure, prediction, design]
 related_skills: [cangjie-m235-distance-restore, cangjie-m235-peer-dissent-lever, cangjie-m235-agentic-state-audit]
