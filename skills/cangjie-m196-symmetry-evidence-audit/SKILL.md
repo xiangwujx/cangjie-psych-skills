@@ -109,7 +109,7 @@ related_skills: [cangjie-m196-six-receptor-tuning-map, cangjie-m196-description-
 
 ## 相关 skills
 
-- audited-by: `cangjie-m196-six-receptor-tuning-map`（被审计的调音描述）
+- audits: `cangjie-m196-six-receptor-tuning-map`（本卡审查六基础调音描述的等权假设、效应量与跨文化外推；调音地图反向标记为 audited-by）
 - composes-with: `cangjie-m196-description-defense-separation`（接越界审计）
 - contrasts-with: `cangjie-m196-hive-switch-double-edge`（解释透镜 vs 争议核验）
 - contrasts-with: `cangjie-m196-moral-blindspot-four-questions`（证据核验 vs 自查）
