@@ -29,7 +29,7 @@ related_skills: [cangjie-m271-efficacy-vs-outcome-expectation, cangjie-m271-caus
 
 两条纪律：
 - **每词配一个可观察判据**。
-- **判据相同就合并**。
+- **指标重叠先查区分效度，不因重叠就合并构念**。
 
 ---
 
