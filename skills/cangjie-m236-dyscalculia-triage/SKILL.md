@@ -77,7 +77,7 @@ related_skills: [cangjie-m236-number-sense-foundation, cangjie-m236-subitizing-c
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m236-number-sense-foundation` 的区别：那张给三层结构，本 skill 给障碍判据。
+- 与 `cangjie-m236-number-sense-foundation` 的区别：那张给三层结构，本Skill做初筛与转介提示，不作诊断。
 - 与 `cangjie-m236-subitizing-counting-triage` 的区别：那张定位通路，本 skill 判性质。
 - 与 `cangjie-m236-intuition-before-symbol-order` 的区别：那张排教学，本 skill 定是否需特殊干预。
 
