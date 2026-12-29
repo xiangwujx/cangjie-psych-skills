@@ -44,7 +44,9 @@ related_skills: [cangjie-m233-social-field-reading, cangjie-m233-verifiability-c
 
 ---
 
-## A1 — 原著依据与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著依据与应用定位 (Source & Application)
 
 ### 原著依据：第16章群体力量与判断改变
 - **文本位置**：Asch, *Social Psychology*（1952），第16章 “Group Forces in the Modification and Distortion of Judgments”, pp.450–501。
@@ -102,7 +104,9 @@ related_skills: [cangjie-m233-social-field-reading, cangjie-m233-verifiability-c
 
 形成一份团队诊断表：问题类型、四变量评分及证据、NA项、拟调整的一个结构变量、观察指标和复测日期。另注明本工具是工作性评分，不是经验证量表。
 
-## B — 边界与应用风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与应用风险
 
 ### 不要在以下情况使用此 skill
 
