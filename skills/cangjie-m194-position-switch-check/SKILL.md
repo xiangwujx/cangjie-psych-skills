@@ -105,6 +105,7 @@ M2「位置检查」把它压成三问：一，我这句话的主语是「我」
 - composes-with: `cangjie-m194-slow-down-four-beats`（位置一换，动作就是停问复核）
 - contrasts-with: `cangjie-m194-uniqueness-framing`（换位 vs 取细节）
 - audited-by: `cangjie-m194-virtue-micro-action-rotation`（「接纳」挡「逼」，防把位置检查变成催人好）
+- composes-with: `cangjie-m194-dark-side-three-questions`（换位理解同时检查自身盲点与可能造成的伤害）
 
 ## 审计信息
 
