@@ -14,7 +14,7 @@ related_skills: [cangjie-m278-cross-species-translation-audit, cangjie-m278-deat
 
 【转述·推断】第七章把课堂中的失败经验与控制感联系起来，同时通过特殊学生被行政安排、资源不足和教学缺失的案例，显示无助可能由制度性条件制造。
 
-— 原著锚点：Chapter 7: The classroom；Victor案例回指Chapter 1；Kozol案例与学校行政安排。；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
+— 原著锚点：Chapter 7: The classroom；Victor案例回指Chapter 1；Kozol案例与学校行政安排；底本为 W. H. Freeman 1975 年英文版（Internet Archive 馆藏扫描及可检索全文转录）。本段采用精准转述，不冒充逐字引文。
 
 ## I — 方法论骨架 (Interpretation)
 
@@ -115,7 +115,7 @@ related_skills: [cangjie-m278-cross-species-translation-audit, cangjie-m278-deat
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（Chapter 7: The classroom；Victor案例回指Chapter 1；Kozol案例与学校行政安排。；正文转述已对照1975年英文全文转录）／V2 ✓（用于学校诊断、教师培训和教育政策审查。把学生失败链条拆为任务可达性、反馈时效、教师支持、同伴环境和制度资源，先修复系统提供的学习机会，再讨论个体差异。）／V3 ✓（反直觉判据：1975年原著中的种族、贫困和教育论述带有特定时代语境；应结合当代教育研究与当地制度数据复核。不能把结构性不平等心理化，也不能把个案故事当作群体因果证据。）。
+- **三重验证**：V1 ✓（Chapter 7: The classroom；Victor案例回指Chapter 1；Kozol案例与学校行政安排；正文转述已对照1975年英文全文转录）／V2 ✓（用于学校诊断、教师培训和教育政策审查。把学生失败链条拆为任务可达性、反馈时效、教师支持、同伴环境和制度资源，先修复系统提供的学习机会，再讨论个体差异。）／V3 ✓（反直觉判据：1975年原著中的种族、贫困和教育论述带有特定时代语境；应结合当代教育研究与当地制度数据复核。不能把结构性不平等心理化，也不能把个案故事当作群体因果证据。）。
 - **证据边界说明**：已取得1975年英文版可检索全文转录，核对版权页、目录及对应章节正文；转录含OCR错误可能，重要引文应回到扫描页核对。本技能中的执行步骤为蒸馏者设计，不冒充作者原文流程。
 - **来源文件**：Internet Archive 馆藏条目 helplessnessonde00seli；全文转录页 martin-seligman-helplessness；心理学库原有M278解析稿仅作审计线索，未取得本地 LY.md 原文件。
 - **蒸馏时间**：2026-12-28
