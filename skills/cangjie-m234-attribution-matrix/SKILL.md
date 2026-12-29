@@ -10,7 +10,9 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 
 # 归因矩阵：换人还会发生吗
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Leahey在第1章“Explanation”部分区分行动者给出的理由（reasons）与造成行为的原因（causes），并以Hinckley枪击里根事件说明两种解释可能分离；历史解释应同时检查行动者理由与因果条件（p.11 ff.）。
 >
@@ -43,7 +45,9 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 
 ---
 
-## A1 — 原著依据与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著依据与应用定位 (Source & Application)
 
 ### 原著例子：原因与理由的区分
 - **文本位置**：第1章，“Explanation”，p.11 ff.
@@ -104,7 +108,9 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-long-past-short-hist
 
 形成一份归因矩阵：行动者理由、个人因素、社会条件、反事实测试、各项证据权重，以及什么新证据会改变当前归因。
 
-## B — 边界与失效风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与失效风险
 
 ### 不要在以下情况使用此 skill
 - 对纯自然事件强行套用个人动机解释。
