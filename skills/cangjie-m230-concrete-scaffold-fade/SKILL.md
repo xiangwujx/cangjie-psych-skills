@@ -5,6 +5,7 @@ description: |
 source_book: 《人脑如何学数学》 戴维·A.苏泽
 source_chapter: 第 2 章（计算学习）；第 4–6 章（分学段教学）；第 7 节纠偏 3
 tags: [scaffolding, math, curriculum, progression, teaching]
+related_skills: [cangjie-m230-number-sense-bridge, cangjie-m230-working-memory-load-control]
 ---
 
 # 脚手架撤除：桥是过的，不是住的
