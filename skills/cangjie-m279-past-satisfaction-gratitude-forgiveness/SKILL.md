@@ -55,8 +55,8 @@ related_skills: [cangjie-m279-optimistic-explanatory-style-two-dimensions, cangj
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：本卡处理“过去的积极情绪：感恩、宽恕与记忆重评”的具体问题；相邻卡处理相关但不同的幸福机制。
-- 与 `cangjie-m279-pleasure-gratification-flow` 的区别：同一实践可以串联调用，但必须分别记录各自证据与结论。
+- 与 `cangjie-m279-optimistic-explanatory-style-two-dimensions` 的区别：乐观解释卡处理失败归因的持久性与普遍性；本卡处理过去事件中的感恩、宽恕、责任和关系边界。
+- 与 `cangjie-m279-pleasure-gratification-flow` 的区别：愉悦与满足卡处理当下感官体验、投入和心流；本卡处理过去事件的记忆重评及其情绪影响。
 
 ## E — 可执行步骤 (Execution)
 
