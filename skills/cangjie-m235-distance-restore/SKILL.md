@@ -99,6 +99,10 @@ related_skills: [cangjie-m235-obedience-three-dimensions, cangjie-m235-just-foll
 
 ---
 
+### 最终交付
+
+形成一份距离条件对照表：四种原著实验条件、服从率、现实情境对应项、信息缺口和可检验调整。
+
 ## B — 边界 (Boundary)
 
 ### 不要在以下情况使用此 skill
@@ -120,6 +124,7 @@ related_skills: [cangjie-m235-obedience-three-dimensions, cangjie-m235-just-foll
 
 ## 审计信息
 
-- **三重验证**：V1 ✓（距离各章三档条件；表 5-1 距离变体边界；第 3 节模型 2 失效条件与迁移场景 2 的纠偏做法；第 4 节步骤 3 的距离评级与检查点「区分物理距离与信息距离」；第 6 节原则之四；第 7 节批评 5）／V2 ✓（可外推至远程业务、审批考核、隔层岗位管理、干群沟通）／V3 ✓（「信息距离常比物理距离更远」，与「人在现场就等于贴近」的直觉相反）
-- **来源文件**：斯坦利·米尔格拉姆《服从权威》LY.md
-- **蒸馏时间**：2026-12-23
+- **版本基准**：Stanley Milgram, *Obedience to Authority: An Experimental View*, Tavistock Publications, 1974（英国初版，ISBN 0-422-74580-4）；美国Harper & Row版同年出版。
+- **原文范围**：本轮已读取1974年英文Tavistock版全文；文中页码按该版原书页码定位。
+- **来源归属**：实验程序、数据和理论概念按Milgram原文标注；组织治理、审计表、退出通道和研究设计流程均明确作为Skill的应用加工。
+- **本轮复核**：2026-12-29；修正来源章节、数据解释、方法边界与执行输出。
