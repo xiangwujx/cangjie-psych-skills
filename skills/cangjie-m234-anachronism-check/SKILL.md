@@ -10,7 +10,9 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-historiography-four-
 
 # 别用今天的胜负评判过去
 
-## R — 原文依据 (Reading)
+## R — 原文 (Reading)
+
+### 原文依据
 
 > Leahey指出，传统的科学史常把历史写成通向当下知识的进步阶梯，把不符合今天知识的旧理论视为理性偏差；新的历史研究则要求进入一个时代的思想处境，而不是从当前学科状态倒推过去（第1章，“Understanding History”及相关史学讨论，pp.23–27）。
 >
@@ -43,7 +45,9 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-historiography-four-
 
 ---
 
-## A1 — 原著依据与应用定位 (Source & Application)
+## A1 — 书中的应用 (Past Application)
+
+### 原著依据与应用定位 (Source & Application)
 
 ### 原著论述：自由主义史学与现时主义
 - **文本位置**：第1章，“Understanding History”及相关史学讨论，pp.23–27。
@@ -101,7 +105,9 @@ related_skills: [cangjie-m234-context-dossier, cangjie-m234-historiography-four-
 
 形成一份双层评价记录：当时可得信息、问题与对手、可用工具、语境内合理性判断、跨时代评价及伦理责任边界。
 
-## B — 边界与失效风险 (Boundary)
+## B — 边界 (Boundary) ★
+
+### 边界与失效风险
 
 ### 不要在以下情况使用此 skill
 - 涉及明确伤害、违法或伦理底线时，用语境还原为行为免责。
