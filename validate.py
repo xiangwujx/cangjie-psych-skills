@@ -75,6 +75,45 @@ def graph_components(nodes, edges):
     return components, isolated
 
 
+
+def cyclic_components(nodes, graph):
+    """Tarjan SCC；返回含多个节点的强连通分量，供人工判断是否为错误循环。"""
+    index = 0
+    stack = []
+    on_stack = set()
+    indices, lowlinks = {}, {}
+    cycles = []
+
+    def visit(node):
+        nonlocal index
+        indices[node] = lowlinks[node] = index
+        index += 1
+        stack.append(node)
+        on_stack.add(node)
+        for nxt in graph.get(node, set()):
+            if nxt not in nodes:
+                continue
+            if nxt not in indices:
+                visit(nxt)
+                lowlinks[node] = min(lowlinks[node], lowlinks[nxt])
+            elif nxt in on_stack:
+                lowlinks[node] = min(lowlinks[node], indices[nxt])
+        if lowlinks[node] == indices[node]:
+            component = []
+            while True:
+                item = stack.pop()
+                on_stack.remove(item)
+                component.append(item)
+                if item == node:
+                    break
+            if len(component) > 1:
+                cycles.append(component)
+
+    for node in nodes:
+        if node not in indices:
+            visit(node)
+    return cycles
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("root", nargs="?", default=".", help="仓库根目录")
@@ -176,6 +215,7 @@ def main():
     all_edges = set()
     isolated_by_book = {}
     components_by_book = {}
+    cycles_by_book = {}
     label_counts = collections.Counter()
     missing_body_labels = []
     duplicate_targets = []
@@ -234,6 +274,8 @@ def main():
         comps, isolated = graph_components(nodes, edges)
         components_by_book[book] = len(comps)
         isolated_by_book[book] = isolated
+        local_graph = {n: directed.get(n, set()) for n in nodes}
+        cycles_by_book[book] = cyclic_components(set(nodes), local_graph)
 
     sizes_list = list(sizes.values())
     print(f"books: {len(catalog)}; catalog skills: {len(expected)}; actual SKILL.md: {len(actual)}")
@@ -242,6 +284,7 @@ def main():
     print(f"file bytes: <6KB={sum(x < 6144 for x in sizes_list)}, 6-9KB={sum(6144 <= x <= 9216 for x in sizes_list)}, >9KB={sum(x > 9216 for x in sizes_list)}")
     print(f"books with disconnected relation graph: {sum(n > 1 for n in components_by_book.values())}")
     print(f"books with isolated nodes: {sum(bool(v) for v in isolated_by_book.values())}")
+    print(f"books with directed cycles (SCC>1; manual review required): {sum(bool(v) for v in cycles_by_book.values())}")
     print(f"problems: {len(problems)}; warnings: {len(warnings)}")
     for item in problems[:100]:
         print("ERROR:", item)
@@ -249,6 +292,9 @@ def main():
         print("WARN:", item)
     if duplicate_targets:
         print("duplicate relation targets:", sorted(duplicate_targets))
+    for book, cycles in cycles_by_book.items():
+        if cycles:
+            print("CYCLE CANDIDATES", book, cycles)
     if missing_body_labels:
         print("relation lines requiring label review:", missing_body_labels[:100])
     if args.strict and problems:
