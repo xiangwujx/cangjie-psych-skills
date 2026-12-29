@@ -114,7 +114,7 @@ related_skills: [cangjie-m272-four-pairs-emotion-grading, cangjie-m272-e-must-be
 ## 相关 skills
 
 - composes-with: `cangjie-m272-four-pairs-emotion-grading`（懊悔 vs 罪疚）
-- composes-with: `cangjie-m272-e-must-be-weaker`（信念降级）
+- composes-with: `cangjie-m272-e-must-be-weaker`（信念灵活化）
 - composes-with: `cangjie-m272-three-disputations`（驳斥）
 
 ## 审计信息
