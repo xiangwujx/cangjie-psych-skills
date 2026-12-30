@@ -6709,3 +6709,53 @@ M256提供权威线索、问责、内群体合一性和多元无知的应用防�
 - Cialdini, R. B. *Influence: The Psychology of Persuasion*（按M256所用版本书目记录；权威原则与第七版联盟原则须分别标注版本范围）。
 
 **本节结论：** 修正M256权威线索卡对Milgram研究的过度概括，并移除执法现场的无条件“先配合后申诉”指令。M256其余权威问责、内群体线索和多元无知卡，以及M233声望效应与社会场卡，通过本轮概念边界抽查。社会身份规范影响的独立诊断流程仍属跨书覆盖缺口。
+
+
+## 二百三十四、社会规范、社会证明与承诺一致机制审计（2026-12-30）
+
+### 一、审计范围
+
+继续检查M256《影响力》相关卡片，核对社会证明、描述性规范、命令性规范、多元无知、承诺一致、登门槛、拒绝—后撤和稀缺线索之间是否存在概念合并：
+- `trigger-scan-six-clues`
+- `pluralistic-ignorance-break`
+- `leading-the-record-break-silence`
+- `foot-in-the-door-commitment-ladder`
+- `principle-over-consistency`
+- `door-in-the-face-audit`
+- `scarcity-true-vs-fake`
+
+### 二、审计判定
+
+1. **社会证明与规范性影响**：M256触发扫描卡将“大家都这么做”归入社会认同／社会证明线索，将头衔服从、承诺一致、稀缺、互惠和喜好分开列示，没有把六类影响原则统称为从众。M256多元无知卡进一步区分描述性规范（他人实际上怎么做）和命令性规范（他人认为应该怎么做），并要求分别测量私人态度、规范估计和实际群体分布。通过概念边界抽查。
+2. **多元无知与社会证明**：社会证明是把他人行为或群体分布当作判断线索；多元无知是成员对他人私人态度或群体规范产生系统性误估。前者不必然包含误估，后者也不等于所有社会证明。现有M256卡已保留此边界。
+3. **描述性、命令性与个人规范**：现有卡已区分描述性和命令性规范，但未形成完整的三类规范测量与规范显著性干预工具。个人规范（个体对自身行为的认可／不认可）不能简单等同于社会命令性规范，也不能把“大家都这么做”当成“大家都赞成”。
+4. **登门槛与承诺一致**：M256 `foot-in-the-door-commitment-ladder` 原有案例把“行为改变态度、自我形象被锚定”写成单一结论，容易把多重顺从机制压成承诺一致一种解释。Burger（1999）对登门槛程序的综述指出，自我知觉、心理抗拒、从众、一致性、归因和承诺等过程都可能参与，具体效应取决于条件。已修订该卡：将自我形象锚定降为可能机制之一，补充机制复核要求，并明确登门槛程序不能直接等同于多数压力或身份规范。
+   
+   文件已写回并回读：`skills/cangjie-m256-foot-in-the-door-commitment-ladder/SKILL.md`。新文件SHA：`543087777cc08b51ade17ce2bfe1f446ecdbcdbb`；提交：`6615e665dafc7e02cfa7659057854a3aae4ca479`。
+5. **承诺一致与原则优先**：`principle-over-consistency` 关注既有承诺与当前原则冲突时如何重新判断；登门槛卡关注请求序列如何逐步形成承诺压力。二者相互协作但不重复，且都保留合同义务和法定义务边界。
+6. **拒绝—后撤与登门槛**：`door-in-the-face-audit` 关注先提出大请求、被拒后退到较小请求，核心线索是互惠／让步感知；登门槛则是先小请求后大请求，核心问题是承诺与一致压力。方向和机制不同，不合并。
+7. **稀缺线索**：`scarcity-true-vs-fake` 要求核验资源或时间窗口是否真实，并将竞争资格与资源本身的稀缺区分；没有把稀缺压力归为群体从众。
+8. **主持与破沉默**：`leading-the-record-break-silence` 以降低表达成本、明确记录未表态和可撤回试行为主；与多元无知测量卡互补，不将沉默本身作为同意证据。
+
+### 三、必须保持的概念边界
+
+- **社会证明／描述性规范**：他人实际上怎么做，可作为判断有效性或适应性的线索；也可能被伪造或被错误抽样。
+- **命令性规范**：重要他人或群体认为何种行为应被赞成或反对，涉及认可与社会制裁预期。
+- **个人规范**：个体对自身行为应当如何的认可判断；不等同于群体期待。
+- **多元无知**：私人态度与对他人态度／规范的估计出现系统性错位；必须用私人态度和规范估计的独立测量检验。
+- **登门槛**：请求顺序由小到大；承诺一致是可能机制之一，不能单凭行为顺序推断认知失调或自我知觉机制。
+- **拒绝—后撤**：请求顺序由大到小；让步互惠和对比是主要分析线索，不等于登门槛。
+- **稀缺**：资源或机会的有限性线索；不等于社会证明，也不自动证明机会有价值。
+
+### 四、覆盖缺口与下一步
+
+现有M256技能已覆盖社会证明、多元无知、承诺一致、稀缺、权威和内群体线索，但缺少一张完整的社会规范诊断工具，将描述性规范、命令性规范、个人规范、规范显著性、群体身份和行为结果串联起来。后续可考虑以Cialdini、Kallgren与Reno的规范焦点理论为独立理论来源蒸馏，而不是塞入《影响力》单书的某一张原著卡。
+
+### 五、外部研究依据
+
+- Cialdini, R. B., Reno, R. R., & Kallgren, C. A. (1990). A Focus Theory of Normative Conduct: Recycling the Concept of Norms to Reduce Littering in Public Places. *Journal of Personality and Social Psychology*, 58(6), 1015–1026. DOI: 10.1037/0022-3514.58.6.1015.
+- Cialdini, R. B., Kallgren, C. A., & Reno, R. R. (1991). A Focus Theory of Normative Conduct: A Theoretical Refinement and Reevaluation of the Role of Norms in Human Behavior. *Advances in Experimental Social Psychology*, 24, 201–234. DOI: 10.1016/S0065-2601(08)60330-5.
+- Kallgren, C. A., Reno, R. R., & Cialdini, R. B. (2000). A Focus Theory of Normative Conduct: When Norms Do and Do Not Affect Behavior. *Personality and Social Psychology Bulletin*, 26(8). DOI: 10.1177/01461672002610009.
+- Burger, J. M. (1999). The Foot-in-the-Door Compliance Procedure: A Multiple-Process Analysis and Review. *Personality and Social Psychology Review*, 3(4). DOI: 10.1207/s15327957pspr0304_2.
+
+**本节结论：** M256各卡基本区分了社会证明、规范误判、承诺一致、互惠式让步与稀缺线索；发现并修正登门槛卡将多重心理机制压缩为单一承诺一致解释的问题。描述性、命令性与个人规范尚缺完整独立工具，列入后续跨书覆盖。
