@@ -8586,7 +8586,7 @@ Costenbader等（2019）指出，规范测量需同时考虑行为、可接受�
 ### 六、跨 Skill 调用与边界
 
 - M254 description-vs-norm-guard：分开经验描述与应然判断。
-- M233 group-not-sum：检查群体层指标是否有充分的群体内一致性，避免将个体得分简单相加后宣称存在共享群体属性。
+- M233 group-not-sum：分析群体规模、意见一致性、任务清晰度与团队互动结构，不把人数或简单相加当作群体机制；M248 group-average-not-individual：防止把群体均值和分布差异直接推断为个体属性。
 - M233 social-field-reading：只用于明确互动场景中的位置与评价权，不替代规范量表或群体层数据。
 - M260 three-mechanism-influence-sort：在已观察到行为遵从后，区分依从、认同和内化；不用于定义规范本身。
 - M203 enabling-institution-check：测量制度规则是否提供实际行为机会和奖惩条件。
@@ -8603,4 +8603,87 @@ Costenbader等（2019）指出，规范测量需同时考虑行为、可接受�
 - Costenbader, E., et al. (2019). *Social Norms Measurement: Catching up With Programs and Moving the Field Forward*. Journal of Adolescent Health, 64(4S), S4–S6. DOI: 10.1016/j.jadohealth.2019.01.001.
 - Cislaghi, B., & Heise, L. (2018). *Four Avenues of Normative Influence: A Research Agenda for Health Promotion in Low and Mid-Income Countries*. Health Psychology, 37(6), 562–573. DOI: 10.1037/hea0000618.
 - Bicchieri, C. (2006). *The Grammar of Society: The Nature and Dynamics of Social Norms*. Cambridge University Press.
-- Anderson, J. E., & Dunning, D. (2015). *Behavioral Norms: Variants and Their Identification*. Social and Personality Psychology Compass, 8(12), 721–738. DOI: 10.1111/spc3.12146.
+- Anderson, J. E., & Dunning, D. (2014). *Behavioral Norms: Variants and Their Identification*. Social and Personality Psychology Compass, 8(12), 721–738. DOI: 10.1111/spc3.12146.
+
+
+## 二百六十二、社会规范干预的因果识别与长期效果评估（2026-12-30）
+
+### 一、审计问题
+
+规范信息与行为变化之间存在多条可能路径。干预后行为改善，不能直接证明规范改变；规范知觉变化，也不能单独证明它导致了行为变化。本节检查怎样识别规范机制的因果作用，并区分规范纠正、规范转型和一般行为促进。
+
+### 二、因果结构
+
+至少区分以下路径：
+
+- 干预→规范信息曝光→规范感知变化→行为动机变化→实际行为；
+- 干预→知识、技能、资源或服务可及性变化→实际行为；
+- 干预→制度规则、奖惩或执行概率变化→实际行为；
+- 干预→群体身份、关系信任或权力关系变化→规范感知与行为；
+- 网络溢出→未直接接受干预者的规范感知或行为变化。
+
+因此，干预对行为的总效果不等于规范机制的间接效果。若没有测量中介变量、替代路径和网络暴露，就不能把行为变化归因于规范转型。
+
+### 三、证据设计分级
+
+1. **横断面相关**：可以发现规范知觉与行为的关联，不能确定因果方向；行为也可能反过来改变个体对群体规范的估计。
+2. **无对照前后比较**：可以描述变化，但无法排除政策变化、季节、媒体事件、样本组成和同期项目的影响。
+3. **有对照的纵向研究**：可改善时间顺序和组间比较，但仍需检查选择偏差、基线差异和差异化流失。
+4. **集群随机试验**：适合学校、社区、团队等群体层干预；需报告集群数量、组内相关、执行忠实度和组间污染。
+5. **网络随机化或两阶段随机化**：适合信息会沿关系扩散的干预；应分别估计直接暴露、间接暴露和覆盖比例的效果。
+6. **长期随访**：检查干预撤除后行为是否维持、规范期待是否改变、制裁结构是否变化，以及新成员进入后是否继续再生产。
+
+### 四、机制检验的最低要求
+
+- 干预前后分别测量描述性规范、命令性规范、个人态度、行为意向和实际行为；
+- 明确参照群体与行为情境，不能把不同群体混成一个平均值；
+- 检查干预是否真的改变了预定的规范变量（操纵检验）；
+- 记录知识、技能、资源、制度执行和服务可及性等竞争性解释；
+- 对中介分析说明时间顺序和识别假设；仅凭“中介效应显著”不能自动证明因果机制；
+- 报告无效结果、异质性、退出和副作用，不只报告成功案例。
+
+### 五、规范纠正与规范转型的验收差异
+
+**规范纠正**主要针对对既有群体规范的错误认知。验收重点是：原有规范的真实分布是否被可靠测量；感知偏差是否缩小；行为是否随之改变；纠正信息是否产生反弹或污名化。
+
+**规范转型**涉及规范内容、群体期待、权力关系、制裁结构或制度规则本身发生变化。验收不能只看目标行为增加，还要检查：谁有权定义规范；谁承担遵从成本；反对者是否能安全表达；旧有制裁是否减弱；新的规范是否获得不同群体的支持；制度是否把变化稳定下来。
+
+若只有行为服从法律或管理要求，而私人态度、群体期待和制裁结构未变，应报告为行为／制度执行变化，不直接称为规范内化或规范转型。
+
+### 六、副作用与公平性检查
+
+Wenzel与Woodyatt（2025）指出，命令性规范能够通过内化或正式、非正式执行影响行为，但也可能威胁个体自主、道德判断和价值感，损害内在动机、信任与真诚；个体还可能通过选择性参照群体和时间段重新解释规范信息。因此，评估时应记录心理逆反、关系信任、参与者自主感、群体污名和不同群体的成本分布。
+
+干预者还应检查规范改变是否只要求弱势群体适应，而不触动掌握资源和规则制定权的一方。若制度结构持续惩罚目标行为，单纯的态度或规范宣传不足以构成可行干预。
+
+### 七、验收判据
+
+只有同时满足以下条件，才可作较强的规范因果结论：
+
+1. 目标规范及参照群体定义明确；
+2. 规范感知或社会期待确实发生可测变化；
+3. 研究设计支持干预与变化之间的因果归因；
+4. 规范变化在时间上先于或合理解释行为变化；
+5. 已评估知识、资源、制度和网络溢出等替代路径；
+6. 随访支持变化具有一定持续性；
+7. 未发现被忽略的重大伤害、不平等成本或群体排斥。
+
+未达到上述条件时，应将结论降级为“行为改变”“规范知觉变化”或“与规范机制一致的证据”，不作规范转型的强因果表述。
+
+### 八、跨 Skill 调用与结论
+
+- M254 description-vs-norm-guard：阻止相关结果直接转为规范命令。
+- M203 enabling-institution-check：核对制度规则、资源与行为成本。
+- M233 verifiability-consistency-ally：检查公开表达、多数一致性和独立意见条件；不能用公开表态代替私人态度。
+- M260 three-mechanism-influence-sort：区分依从、认同、内化，避免把短期服从写成内化。
+- M256 ethical-influence-transparency-test：检查干预知情、透明和退出空间。
+- M248 group-average-not-individual：阻止将群体平均效果直接套用于个体。
+
+本节结论：规范干预的因果评估必须同时测量规范、行为、制度和网络层变量。短期行为变化不等于规范转型；规范知觉变化也不自动等于长期内化。当前不创建新Skill，保留现有技能分工与证据分级。
+
+### 九、来源记录
+
+- Wenzel, M., & Woodyatt, L. (2025). *The Power and Pitfalls of Social Norms*. Annual Review of Psychology, 76, 583–606. DOI: 10.1146/annurev-psych-020124-120310.
+- Cislaghi, B., & Heise, L. (2018). *Four Avenues of Normative Influence: A Research Agenda for Health Promotion in Low and Mid-Income Countries*. Health Psychology, 37(6), 562–573. DOI: 10.1037/hea0000618.
+- Costenbader, E., et al. (2019). *Social Norms Measurement: Catching up With Programs and Moving the Field Forward*. Journal of Adolescent Health, 64(4S), S4–S6. DOI: 10.1016/j.jadohealth.2019.01.001.
+- Gelfand, M. J., Gavrilets, S., & Nunn, N. (2024). *Norm Dynamics: Interdisciplinary Perspectives on Social Norm Emergence, Persistence, and Change*. Annual Review of Psychology, 75, 341–378. DOI: 10.1146/annurev-psych-033020-013319.
