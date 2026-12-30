@@ -6576,3 +6576,79 @@ van Zomeren、Postmes与Spears（2008）对182个效应量进行定量综合，�
 - *Social movements and collective behavior: an integration of meta-analysis and systematic review of social psychology studies* (2023). *Frontiers in Psychology*. DOI: 10.3389/fpsyg.2023.1096877.
 
 **本节结论：** 现有Skills分别覆盖群际认同、少数派影响、权威情境中的同伴异议、旁观者帮助和集体效能；它们彼此相关但不能拼接成未经验证的单一理论。心理动员与组织资源、机会结构及实际参与必须分层分析。本轮完成覆盖边界审计，未制造无必要的正文改写。
+
+
+## 二百三十二、从众、服从、少数派影响与群体极化的机制边界审计（2026-12-30）
+
+### 一、审计范围
+
+核对README索引及以下技能正文：
+- M232：`conformity-dual-motive`、`group-polarization-guard`；
+- M233：`minority-influence-route`、`verifiability-consistency-ally`；
+- M235：`agentic-state-audit`、`behavior-not-belief-guard`、`obedience-three-dimensions`、`one-factor-variant-design`、`peer-dissent-lever`；
+- M201：`five-step-intergroup-analysis`、`permeability-legitimacy-strategy-map`、`superordinate-category-rebound-check`。
+
+审计重点是区分规范性影响、信息性影响、身份规范、权威服从、少数派影响、群体极化和群体思维；检查技能是否将可观察行为、公开表达、私人判断和身份内化混为一谈。
+
+### 二、发现并修正的实质性问题
+
+**1. M232 `conformity-dual-motive`：公开／私下表达被用作过强的二分判据。**
+
+原卡把公开表达与匿名表达的差异直接判为规范性影响占主导，并将规范性影响描述为“怕被排斥，所以表面顺从”。这容易遗漏两个机制边界：
+- 规范性动机除寻求接纳、避免排斥外，也可能来自与重视群体、群体原型或自我标准保持一致；它不必然只产生表面顺从。
+- 信息性影响与规范性影响可以并存；公开／私下表达差异是诊断线索，不足以单独证明私人信念是否改变，也不能把公开顺从与私人接受机械对应到两类动机。
+
+同时，原卡把“同一信息来源”写成“伪共识”，容易把信息来源不独立误判为共识虚假。共同来源会降低证据独立性、提高误差相关性，但共识是否错误仍须核验来源质量和独立证据。
+
+已修订：
+- 扩展规范性影响定义，纳入重要群体身份与自我标准的一致性动机；
+- 将公开／私下差异改为提示性证据，要求结合拒绝成本、私人判断、群体身份和信息判断核验；
+- 将“一个异议者显著降低从众”限定在阿希实验条件内，不泛化为现实组织的普遍规律；
+- 将“同一来源＝伪共识”改为“来源独立性降低”，并要求另行核验共识真实性；
+- 明确区分公开顺从、私人接受与身份规范内化。
+
+文件已写回并回读：`skills/cangjie-m232-conformity-dual-motive/SKILL.md`。新文件SHA：`421191e6930e8863629c355b9cf16637b3cde1e5`；提交：`511fefb078b49772a4c28c57f3bbd1bef7ec967b`。
+
+**2. M232 `group-polarization-guard`：原有机制说明未完整呈现社会身份路径。**
+
+原卡已经区分群体极化（讨论前后立场变化）与群体思维（决策过程中的一致性压力和审查缺陷），也包含说服性论据与社会比较两条路径；但社会身份机制只作为“身份强化可能加剧表达”的旁注，容易低估群体规范和身份原型对极化方向的作用。
+
+已补入第三条解释路径：当某一群体身份变得显著，成员可能依据所认同群体的规范性立场调整判断；并明确社会身份路径、社会比较和说服性论据交换可以共同作用，但不能相互替代。另补充边界：身份认同增强本身不等于已发生群体极化，仍须比较讨论前后的个人立场变化。
+
+文件已写回并回读：`skills/cangjie-m232-group-polarization-guard/SKILL.md`。新文件SHA：`1662c5aca5c4d5b0f62051d1e911f519a9f52969`；提交：`64d7d153673346b44de819b32cc5316c7f125507`。
+
+### 三、其余技能验收结论
+
+1. **M233从众与少数派影响**：`verifiability-consistency-ally` 已区分阿希研究中的知觉扭曲、判断扭曲与行动／表达扭曲，并明确任务清晰度、多数一致性和支持者条件不是一个可以计算假共识概率的统一模型。它没有把公开表态直接当作私人信念改变。`minority-influence-route` 明确把Moscovici等（1969）的一致性实验与Moscovici（1980）后续转化理论分开，也将自主、灵活标为后续理论概括，而非1969实验一次性验证的固定配方；并记录了后续转化实验复制争议。未发现需要修改的实质性概念错误。
+2. **M235权威服从**：`agentic-state-audit` 区分背景先行条件、四项即时先行条件、代理状态、binding factors与strain；没有把代理状态当作人格类型、意识消失或法律免责。四项即时条件也被标明不是全有／全无诊断量表。`behavior-not-belief-guard` 区分行为记录、被试对实验真实性的信念和外推效度。`obedience-three-dimensions` 明确“距离—权威—同伴”是蒸馏者对多个实验变式的比较归纳，不是Milgram原著正式量表。`one-factor-variant-design` 已说明Milgram并非每个变式都严格只改变一个变量。`peer-dissent-lever` 准确限定为两名同伴公开拒绝的实验条件，不将其误写成单一异议者即可带动全组。未发现需要修改的实质性概念错误。
+3. **M201社会认同**：现有技能覆盖群际分类、社会比较、身份边界、地位策略和上位共同身份设计；这些内容不能直接替代自我范畴化理论中“群体身份显著性—群体规范—影响”的专门过程分析，也不能把一般群体认同等同于政治化身份或集体行动。
+
+### 四、必须保持的概念边界
+
+- **规范性影响**：个体回应重要他人或群体的期待，动机可包括接纳、避免排斥、关系协调、维护自我评价，以及与重视群体身份和规范保持一致；不能窄化为单纯害怕排斥或表面顺从。
+- **信息性影响**：个体将他人判断或信息作为关于现实的证据；任务不确定性会增加信息依赖，但不能只凭任务模糊就判定动机。
+- **顺从与内化**：公开表态、私人判断和身份规范内化是不同层次。公开同意不等于私人信念改变；私人接受也可能包含身份认同和规范内化，不必然是纯粹的信息准确性判断。
+- **从众与服从**：从众通常涉及同伴、多数或群体规范；服从涉及被感知为有权威的命令关系。现实中二者可能叠加，应分别记录规范压力、身份认同、命令来源和权威合法性。
+- **少数派影响**：Moscovici研究考察少数派如何影响多数，不能与阿希多数影响研究合并；少数派一致性有实验依据，但不保证在所有议题、群体和权力结构中成功。
+- **群体极化**：结果定义是讨论后个人立场沿群体讨论前平均倾向的方向变得更极端；需要比较讨论前后的立场，不能只看共识、群体均值或身份强度。
+- **群体极化机制**：说服性论据交换、社会比较和社会身份过程是相关但可区分的解释路径；其相对作用受加工能力、动机、任务和身份显著性调节。
+- **群体思维**：关注一致性压力如何削弱替代方案、风险信息和反对意见审查；不是群体极化的同义词，也不能仅凭高凝聚或决策失败诊断。
+
+### 五、覆盖缺口
+
+当前仍缺少一张专门整合“群体身份显著性—群体原型／规范—身份认同强度—影响与内化结果”的社会身份影响技能。M201提供社会认同与群际关系基础，M232已补入群体极化中的身份路径，但两者尚未形成可独立执行的身份规范影响诊断流程。
+
+此外，线上平台的可见性、匿名性、算法排序和网络结构会改变规范线索与身份显著性；现有M232教材技能的时代边界已作提示，尚未覆盖为完整的线上社会影响专门工具。
+
+本轮不为填补缺口而将社会身份理论强塞入阿希或Milgram原著卡片。后续若新增，应作为跨书综合技能，并明确来源理论和适用边界。
+
+### 六、外部研究依据
+
+- Deutsch, M., & Gerard, H. B. (1955). A Study of Normative and Informational Social Influences upon Individual Judgment. *Journal of Abnormal and Social Psychology*, 51, 629–636.
+- Prislin, R., & Wood, W. (2005). Social Influence in Attitudes and Attitude Change: The Role of Social Consensus. In *The Handbook of Attitudes*.
+- Spears, R. (2021). Social Influence and Group Identity. *Annual Review of Psychology*, 72, 367–390. DOI: 10.1146/annurev-psych-070620-111818.
+- Bond, R. (2005). Group Size and Conformity. *Group Processes & Intergroup Relations*, 8(4). DOI: 10.1177/1368430205056464.
+- Wood, W., Lundgren, S., Ouellette, J. A., Busceme, S., & Blackstone, T. (1994). Minority Influence: A Meta-Analytic Review of Social Influence Processes. *Psychological Bulletin*, 115(3), 323–345. DOI: 10.1037/0033-2909.115.3.323.
+- Ziegler, R., & colleagues (2019). Group Polarization Revisited: A Processing Effort Account. Research article. DOI: 10.1177/0146167219833389.
+
+**本节结论：** 本轮发现并修正M232从众双动机卡的公开／私下二分、规范性影响窄化和共同来源误判问题；补全群体极化的社会身份解释路径。M233少数派影响和M235权威服从相关卡通过概念边界抽查。M201与M232仍缺少一张可执行的身份规范影响专门技能，列为跨书综合覆盖缺口。
