@@ -6876,3 +6876,75 @@ M256多元无知卡现已吸收规范焦点理论的必要测量维度，但仍�
 - Schultz, P. W., Nolan, J. M., Cialdini, R. B., Goldstein, N. J., & Griskevicius, V. (2007). The Constructive, Destructive, and Reconstructive Power of Social Norms. *Psychological Science*, 18(5), 429–434. DOI: 10.1111/j.1467-9280.2007.01917.x.
 
 **本节结论：** 本轮修正M256多元无知卡的规范类型与干预评估缺口；补入个人规范、规范焦点和描述性规范信息反弹风险。主持破沉默、社会影响扫描及描述／规范推论边界卡通过抽查。规范干预的长期效果、权力制裁和制度执行仍需后续审计。
+
+
+## 二百三十七、社会规范执行、权威服从与影响内化过程审计（2026-12-30）
+
+### 一、审计范围
+
+本轮沿社会规范焦点继续检查规范如何被维持和执行，重点回读：
+- M232 `conformity-dual-motive`；
+- M235 `just-following-orders-check`、`exit-channel-design`、`structure-explain-not-excuse`、`agentic-state-audit`；
+- M256 `authority-credential-vs-power`、`expert-answerable-to-whom`、`ethical-influence-transparency-test`。
+
+审计问题：规范影响、社会制裁、正式权力、权威命令、群体身份认同和个人价值内化是否被当成同一机制。
+
+### 二、发现并修正的实质性问题
+
+**M232 `conformity-dual-motive`：影响动机与影响接受过程原本没有完整区分，且对阿希同盟者作用的表述过于绝对。**
+
+原卡已有信息性影响与规范性影响的区分，也已明确公开／私下表达差异不能单独证明私人信念改变。但仍存在两个问题：
+
+1. 原著简明说明容易被读成规范性影响只有“怕被排斥、表面顺从”一种形式，不能充分覆盖关系维持、身份认同和自我标准一致等动机。
+2. 原卡的“同盟者的存在比任何说服都有效”是无条件比较，超出了阿希实验支持范围。
+
+已修订：
+- 将规范性影响定义扩展为回应重要他人或群体期待，并说明重要关系、群体身份与自我标准一致也可能构成动机；
+- 将“同盟者比任何说服都有效”改为实验条件限定：支持者可削弱多数一致性压力，但效果受任务、支持者立场与实验情境影响；
+- 引入Kelman（1958）的顺从、认同、内化三种影响接受过程；
+- 明确Kelman三过程与信息性／规范性影响不是同一分类轴：前者解释影响如何被接受和维持，后者分析影响动机与信息来源；
+- 增加诊断要求：观察奖惩变化、影响者不在场、身份线索变化及个人价值一致性，不凭一次行为推断内化；
+- 补齐Kelman（1958、2006）外部理论来源，明确它们不是迈尔斯原著模型。
+
+文件已写回并两次回读验证：
+`skills/cangjie-m232-conformity-dual-motive/SKILL.md`。
+最新文件SHA：`38eee2263365fedd2c26f10bb2b4c993eed9140b`；
+最近一次提交：`1ab03cfba386cbc5782656d32bb9a8516cb4a864`。
+
+### 三、其余技能验收结论
+
+1. **M235权威服从与退出通道**：`just-following-orders-check`、`agentic-state-audit`区分命令来源、权威关系、代理状态、责任体验和维持服从的binding factors；`exit-channel-design`区分异议表达与真正不服从，并把组织退出通道明确标注为蒸馏者的治理迁移。未将权威服从简单归为同伴从众。
+2. **M235结构解释与责任归属**：`structure-explain-not-excuse`将行为机制解释与道德／法律归责分开；未以结构约束替代个人责任。
+3. **M256知识权威与权力权威**：`authority-credential-vs-power`区分知识合法性与权力合法性；`expert-answerable-to-whom`检查可证伪记录、后果承担和第三方复核；二者不等同于社会规范的非正式制裁机制。
+4. **M256影响伦理**：`ethical-influence-transparency-test`检查知情、拒绝空间和影响者意图；不能替代组织反报复制度或正式问责机制。
+
+### 四、必须保持的概念边界
+
+- **从众／规范性影响**：个体回应同伴、群体规范或重要关系的期待；不要求存在明确的上级命令。
+- **顺从（Kelman compliance）**：为获得奖励、认可或避免惩罚而接受影响；行为可依赖外部奖惩条件。
+- **认同（Kelman identification）**：为维持与重要人物或群体的自我定义关系而接受影响；关系和身份显著性是关键条件。
+- **内化（Kelman internalization）**：因影响内容与个人价值体系相容而接受；不能仅凭公开表态、持续行为或无人监督时的单次表现直接判定。
+- **权威服从**：涉及被感知为有权威的命令关系、角色授权和责任体验；可以与群体规范叠加，但须分别记录。
+- **非正式社会制裁**：可能表现为赞许、否定、嘲笑、流言、排斥等群体反应；它与正式纪律、法律处罚或组织奖惩不是同一制度层级。
+- **正式权力**：取决于授权、管辖范围、程序与问责；头衔或专业知识本身不能自动推出对某项事务的决定权。
+- **规范内化与制度执行**：制度惩罚能带来行为合规，但不证明个体认同规范；个人价值认同也不能代替制度保障。
+
+### 五、覆盖缺口与下一步
+
+现有M232、M235和M256已能分别分析同伴影响、权威服从、组织退出和知识／权力合法性，但仍缺少一张专门的**社会制裁与规范执行诊断工具**，用于检查：
+- 谁在执行规范（同伴、群体领袖、组织、国家机构）；
+- 制裁形式（赞许、否定、羞辱、排斥、奖励、正式惩罚）；
+- 制裁对象、执行者与旁观者的权力差异；
+- 制裁成本、报复风险和规范例外；
+- 行为变化究竟来自外部制裁、关系认同还是价值内化。
+
+下一步继续审计非正式制裁与正式制度执行的边界，并检查制裁是否会挤出内在动机、损害信任或强化不平等规范。不要将Kelman三过程直接当作规范执行模型；它是影响接受过程的分类框架。
+
+### 六、外部研究依据
+
+- Kelman, H. C. (1958). Compliance, Identification, and Internalization: Three Processes of Attitude Change. *Journal of Conflict Resolution*, 2(1), 51–60. DOI: 10.1177/002200275800200106.
+- Kelman, H. C. (2006). Interests, Relationships, and Identities: Three Central Issues for Individuals and Groups in Negotiating Their Social Environment. *Annual Review of Psychology*, 57, 1–26. DOI: 10.1146/annurev.psych.57.102904.190156.
+- Wenzel, M., & Woodyatt, L. (2025). The Power and Pitfalls of Social Norms. *Annual Review of Psychology*, 76, 583–606. DOI: 10.1146/annurev-psych-020124-120310.
+- Douglas, B. D., Holley, K., Isenberg, N., Kennedy, K. R., & Brauer, M. (2024). Social Sanctions in Response to Injunctive Norm Violations. *Current Opinion in Psychology*, 59, 101850. DOI: 10.1016/j.copsyc.2024.101850.
+
+**本节结论：** 修正M232从众卡中规范性动机的窄化、同盟者作用的绝对化，以及影响动机与接受过程未分层的问题。M235权威服从和组织退出卡、M256权威双合法性与影响伦理卡通过本轮抽查。社会制裁的执行者、制裁形式、权力不对称和内化后果仍需独立工具覆盖。
