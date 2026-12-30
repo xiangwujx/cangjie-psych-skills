@@ -5,7 +5,7 @@ description: |
 source_book: 《社会心理学》（第 11 版） 戴维·G.迈尔斯
 source_chapter: 第 12 章（助人）；模型六
 tags: [bystander, helping, emergency, responsibility, design]
-related_skills: [cangjie-m232-prejudice-three-source, cangjie-m232-situation-first-attribution, cangjie-m232-conformity-dual-motive]
+related_skills: [cangjie-m232-prejudice-three-source, cangjie-m232-situation-first-attribution, cangjie-m232-conformity-dual-motive, cangjie-m256-pluralistic-ignorance-break]
 ---
 
 # 旁观者五步：把「没人管」拆开
