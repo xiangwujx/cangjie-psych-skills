@@ -8216,3 +8216,59 @@ Vetterlein与Schmidtke（2025）研究国际组织政策规范，提出耐久性
 - Muraki et al. (2026). *Impact of ban and ordinances against indoor smoking on the proportion of smoke-free establishments in restaurants, izakaya, and bars in Japan*. Public Health. DOI: 10.1016/j.puhe.2026.106146.
 
 第254节完成第二个案例与制度结构对照。当前证据支持“案例闭环”和有限的跨制度对照；不支持全球普遍性或所有心理机制均已验证。
+
+
+## 二百五十五、跨领域案例验收：芬兰 KiVa 学校反欺凌规范（2026-12-30）
+
+### 一、案例选择与调用目标
+
+本节从公共卫生转向教育场景，选取芬兰 KiVa 反欺凌项目。核心问题是：社会规范动态框架能否解释班级同伴角色、教师规范信号、学生保护行为和学校制度之间的关系。项目效果不直接等于规范内化。
+
+### 二、核心证据
+
+1. Kärnä等（2011）集群随机试验纳入78所学校、8,237名四至六年级学生；九个月后11项结果变量中的7项出现一致有利效果，包括自报和同伴报告受害、自报欺凌。
+2. Saarento、Boulton与Salmivalli（2015）分析7,491名学生、421个班级、77所学校的纵向数据。学生反欺凌态度、对同伴保护行为的感知和对教师反欺凌态度的感知，参与解释项目效果；班级层面对教师反欺凌态度的集体感知中介了自报和同伴报告欺凌变化。
+3. Garandeau等（2023）对5,731名儿童的随机试验数据进行机制分析，发现项目对保护行为的部分积极影响可由学生介入责任感和“保护行为能减少欺凌”的结果预期解释。
+4. 2009—2015年覆盖1,221所学校的实施研究发现，执行推荐个案处理方式并进行后续跟进与较好的处理效果相关；学校自行改造且无法说明方法时，效果较弱。
+5. 全国推广研究纳入888所学校、约15万学生，提供大规模实施的非随机证据，报告首九个月欺凌和受害均下降。其因果证据等级低于随机试验。
+
+### 三、七节点闭环
+
+1. **识别**：区分欺凌行为、受害、旁观者助长／沉默／保护、反欺凌态度、教师信号、学校制度和规范内化。
+2. **诊断**：同伴角色和行为回报影响欺凌持续；教师态度的集体感知与欺凌变化有关；责任感和结果预期有助于解释保护行为。
+3. **传播**：通过全体学生课程、同伴示范、课堂讨论和保护行为可见化传播；不把教师指定的学生自动视为社会参照人物。
+4. **正当性**：保护受害者、维护平等与安全；区分否定伤害行为和羞辱学生身份；不能强迫受害者和解，也不能把保护责任交给学生。
+5. **制度化**：学校团队、课程、教师训练、报告程序、个案处理和后续跟进形成组织机制。
+6. **再生产**：通过日常课堂、同伴互动、教师一致行动和家校沟通维持；现有研究尚不能证明学生离开原班级后仍长期内化。
+7. **反馈**：监测年龄差异、实施偏差、事件报告意愿、重复受害、保护行为、助长行为、教师响应和高风险群体差异。
+
+### 四、跨Skill实际调用
+
+心理学库：
+- 总体社会规范动态审计；
+- M233群体结构；
+- M232旁观者五步（仅有限参考；原模型针对急性助人行为，不能替代欺凌群体过程）；
+- M281社会学习教学（仅用于课堂互动设计）；
+- M203赋能机构（制度与责任配置）。
+
+教育学库：
+- M142学校共同体（杜威）：真实角色、真实后果、可修订规则；
+- M142课程社会索引（杜威）：只在课程设计与社会处境分析中调用；
+- M90学校作为社会器官（涂尔干相关解析）：只在学校与家庭、社区、社会制度的系统分析中调用。
+
+关键路由纠偏：教育方法论可帮助设计真实共同体实践，但不能代替随机试验或纵向研究的效果证据；旁观者助人五步不能直接当作欺凌规范模型；学生参与规则制定不等于学校可以转移成人保护责任。
+
+### 五、验收结论
+
+达到“跨领域案例闭环（教育场景，有限范围）”。本案支持框架从公共卫生政策迁移到学校群体规范分析；尚未证明规范长期内化或跨年龄、跨国家普遍稳健。现有证据要求严格区分心理机制、教育实践设计、学校制度和干预效果。
+
+### 六、来源记录
+
+- Kärnä et al. (2011). *A Large-Scale Evaluation of the KiVa Antibullying Program: Grades 4–6*. Child Development, 82(1), 311–330. DOI: 10.1111/j.1467-8624.2010.01557.x.
+- Saarento, S., Boulton, A. J., & Salmivalli, C. (2015). *Reducing bullying and victimization: student- and classroom-level mechanisms of change*. Journal of Abnormal Child Psychology, 43, 61–76. DOI: 10.1007/s10802-013-9841-x.
+- Garandeau, C. F., Turunen, T., Saarento-Zaprudin, S., & Salmivalli, C. (2023). *Effects of the KiVa anti-bullying program on defending behavior: Investigating individual-level mechanisms of change*. Journal of School Psychology, 99, 101226. DOI: 10.1016/j.jsp.2023.101226.
+- *Different Approaches to Address Bullying in KiVa Schools: Adherence to Guidelines, Strategies Implemented, and Outcomes Obtained* (2021). Journal of Youth and Adolescence, 50, 299–310. 2009—2015年1,221所学校实施数据。
+- Kärnä et al. (2011). *Going to scale: a nonrandomized nationwide trial of the KiVa antibullying program for grades 1-9*. Journal of Consulting and Clinical Psychology. DOI: 10.1037/a0025740.
+- National Academies (2016). *Preventing Bullying Through Science, Policy, and Practice*, relevant chapter on school-based prevention and peer-group interventions.
+
+第255节完成。当前已有美国、日本公共政策和芬兰学校教育三个案例，初步显示框架能跨领域迁移；尚不支持普遍性或长期内化的结论。
