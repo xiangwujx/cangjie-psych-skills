@@ -7604,3 +7604,124 @@ Lane、Nosenzo与Sonderegger（2023）通过英国、美国和中国约7000名�
 规范竞争涉及多来源、多受益结构和情境显著性；规范生命周期是分析规范涌现、维持、侵蚀和消退的研究地图，不是统一阶段定律；代际传递通过家庭、教育、组织和同伴等多条路径发生，并可能在重复传递中改变规范内容。
 
 本节完成三项主题的首轮审计和Skill扩展，仍需进一步检查教育社会化、代际传递中的权力不对称、规范记忆与文化错配，不宣布社会规范动态主题结案。
+
+
+## 二百四十六、家庭教育社会化、代际权力与文化记忆审计（2026-12-30）
+
+### 一、审计目标
+
+继续检查规范跨代延续的微观与宏观机制：
+1. 家庭价值传递是否单向、是否稳定；
+2. 教育如何从规则服从走向自主内化；
+3. 代际关系中的资源、解释和叙事权力如何影响规范接受；
+4. 家庭与公共文化记忆如何筛选和重构规范；
+5. 低效规范为何可能在环境变化后继续存在。
+
+本轮实际读取教育学库 README、SKILL-INDEX 及五个相关 Skill：`cangjie-m123-internalization-ladder`、`cangjie-m118-culture-nine-step-loop`、`cangjie-m66-hidden-curriculum-reader`、`cangjie-m66-counter-memory`、`cangjie-m78-caring-relation`。跨库调用用于方法接口，不将教育原著理论归属转移到社会规范研究中。
+
+### 二、家庭价值传递：选择性与双向性
+
+**Min, Silverstein & Lendon（2012）**
+- 研究：*Intergenerational Transmission of Values over the Family Life Course*, Advances in Life Course Research, 17(3), 112–120, DOI: 10.1016/j.alcr.2012.05.001。
+- 设计：1971与2000年两轮代际生命历程数据，775组亲子配对。
+- 发现：成年子女价值相似性与早期传递有关；亲子关系质量影响不同价值内容的传递强度，宗教信念和性别角色态度的稳定性不同。
+- 边界：长期关联不自动排除共同环境和选择性相似等解释。
+
+**Pinquart & Silbereisen（2004）**
+- 研究：*Transmission of Values from Adolescents to Their Parents: The Role of Value Content and Authoritative Parenting*, Adolescence, 39(153), 83–100。
+- 设计：431组母子／母女配对与346组父子／父女配对，一年间隔追踪。
+- 发现：青少年会在新技术、传统生活方式和宗教等议题上影响父母价值观；父母接纳和支持与反向传递有关。
+- 边界：反向传递取决于议题显著性和关系条件，不意味着家庭权力不对称消失。
+
+**Cipriani, Giuliano & Jeanne（2013）**
+- 研究：*Like Mother Like Son? Experimental Evidence on the Transmission of Values from Parents to Children*, Journal of Economic Behavior & Organization, 100, 100–111, DOI: 10.1016/j.jebo.2013.03.002。
+- 公共品实验没有发现亲子合作程度之间显著相关；数据不能拒绝相关系数为零的假设。
+- 审计意义：代际传递不是必然规律；不能把家庭价值相似视为普遍因果机制。
+
+### 三、教育社会化：服从与自主内化
+
+**Williams & Ciarrochi（2020）**
+- 研究：*Perceived Parenting Styles and Values Development: A Longitudinal Study of Adolescents and Emerging Adults*, Journal of Research on Adolescence, 30(2), 541–558, DOI: 10.1111/jora.12542。
+- 纵向研究区分价值优先级、受控／自主调节和价值实践。
+- 发现：早期权威型教养与青年后期更高的价值重要性和自主调节相关；青春期后期专制型教养与更受控制的价值调节相关。
+- 边界：纵向预测不等于随机实验因果。
+
+**Jang, Kim & Reeve（2012）**
+- 研究：*Longitudinal Test of Self-Determination Theory’s Motivation Mediation Model in a Naturally Occurring Classroom Context*, Journal of Educational Psychology, 104(4), 1175–1188, DOI: 10.1037/a0028089。
+- 设计：韩国500名八年级学生，学期内三阶段纵向测量。
+- 发现：早期教师自主支持与中期自主需要满足相关，中期需要满足与后期课堂投入相关，后期投入又预测课程成绩。
+- 边界：自然课堂纵向路径不是对所有规范内化的通用因果模型。
+
+教育规范审计分为五层：
+1. 行为服从；
+2. 规则理解；
+3. 理由认同；
+4. 低监督条件下的自主内化；
+5. 对不合理规范进行有理由的反思和修订。
+
+跨库接口：
+- M123内化阶梯：外摄、认同、整合；
+- M66隐性课程：识别日常安排可能传递的未明言规则，并以学生经验验证；
+- M66反记忆：追溯被淘汰的教育替代方案；
+- M118文化教育闭环：文化教育设计与复盘；
+- M78关怀关系：检查学习者是否有真实回应和拒绝空间。
+
+### 四、代际权力与异议成本
+
+本节新增权力审计字段：
+- 年龄、知识和经验差异；
+- 资源控制与经济依赖；
+- 奖励、惩罚和机会分配权；
+- 规则解释权与议程设置权；
+- 历史叙事和合法记忆的选择权；
+- 接收者表达异议、退出关系和提出替代方案的真实成本。
+
+区分权威影响、制度权力、关系依赖、叙事权力和协商能力。不得把所有传递都解释为压迫，也不得把表面同意当作自由认同。
+
+### 五、文化记忆：选择、压缩与重构
+
+**Dessí（2008）**
+- 研究：*Collective Memory, Cultural Transmission, and Investments*, American Economic Review, 98(1), 534–560, DOI: 10.1257/aer.98.1.534。
+- 理论模型：年轻一代对制度、规范和价值的判断受集体记忆影响；群体可能强调正面记忆、压低负面记忆。
+- 模型结果：记忆偏差可能造成文化过度乐观或悲观，并导致过度或不足投资；文化异质性限制操纵记忆的空间。
+- 边界：理论模型不证明所有社会记忆均由精英有意操纵。
+
+**Hirst, Yamashiro & Coman（2018）**
+- 研究：*Collective Memory from a Psychological Perspective*, Trends in Cognitive Sciences, 22(5), 438–451, DOI: 10.1016/j.tics.2018.02.010。
+- 综述指出集体记忆既可能自上而下塑造，也可能自下而上形成；个人记忆、家庭叙事和历史表征相互作用。
+- 边界：集体记忆没有单一统一心理机制。
+
+**Luminet等（2020）**
+- 研究：*Intergenerational Transmission of World War II Family Historical Memories of the Resistance*, Journal of Applied Social Psychology, 24(3), 302–314, DOI: 10.1111/ajsp.12436。
+- 设计：20个法语比利时家庭、三代访谈。
+- 发现：故事跨代传递会丢失细节，但不会完全消失；某些家族神话可跨代保留。
+- 边界：特定历史与家庭情境不能直接推广到所有社会记忆。
+
+### 六、文化错配与低效规范持续
+
+**Belloc & Bowles（2013）**
+- 研究：*The Persistence of Inferior Cultural-Institutional Conventions*, American Economic Review, 103(3), 93–98, DOI: 10.1257/aer.103.3.93。
+- 理论模型说明，即使某种文化—制度配置在帕累托意义上劣于替代方案，也可能因个体非协调更新和文化—制度相互依赖而长期持续。
+- 模型中的持续与转型并不依赖精英权力发挥作用。
+- 边界：该模型说明精英强制不是必要解释，不证明现实权力不重要。
+
+文化错配审计要同时检验协调成本、制度互补、身份认同、沉没成本、利益分配和权力保护；不得把所有持续都归因于既得利益，也不得忽略现实权力。
+
+### 七、Skill更新
+
+已更新 `skills/cangjie-social-norm-dynamics-audit/SKILL.md`，新增第14—18步：
+14. 家庭传递方向与选择性；
+15. 教育内化与隐性课程；
+16. 代际权力与异议成本；
+17. 文化记忆的选择与变形；
+18. 文化错配与持续机制。
+
+新增跨库接口说明，并区分原著理论与审计工具化编排。
+
+更新提交：`8d184c800e7308dad5324527c18f20e6428a0550`。
+
+### 八、本节结论
+
+家庭价值传递具有选择性和双向性，且不同价值内容的稳定程度不同；教育规范传递必须区分服从、理解、认同、内化和修订；代际权力不仅体现为惩罚和资源，也体现为解释权与叙事权；集体记忆会被筛选和重构；低效规范可能因协调与制度互补而持续，不一定需要精英强制。
+
+本节完成五个扩展模块及跨库方法接口核验。下一轮继续检查文化错配的实证边界、规范传递中的代际断裂，以及教育制度如何同时塑造规范与保留批判能力。本主题仍不结案。
