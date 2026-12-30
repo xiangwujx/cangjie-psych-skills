@@ -5,7 +5,7 @@ description: |
 source_book: 跨来源研究工具；核心综述：Gelfand, Gavrilets & Nunn (2024)；Tankard & Paluck (2016)
 source_chapter: Gelfand et al. (2024), Annual Review of Psychology, 75, 341–378, DOI: 10.1146/annurev-psych-033020-013319；Tankard & Paluck (2016), Social Issues and Policy Review, 10(1), 181–211, DOI: 10.1111/sipr.12022；Centola (2010), Science, 329(5996), 1194–1197, DOI: 10.1126/science.1185231；Paluck & Shepherd (2012), Journal of Personality and Social Psychology, 103(6), 899–915；Lane, Nosenzo & Sonderegger (2023), American Economic Review, 113(5), 1255–1293, DOI: 10.1257/aer.20210970；Kuran (1995), Private Truths, Public Lies
 tags: [social-norms, norm-dynamics, network-diffusion, institutional-signals, social-change]
-related_skills: [cangjie-m256-pluralistic-ignorance-break, cangjie-m233-minority-influence-route, cangjie-m232-conformity-dual-motive, cangjie-m232-group-polarization-guard, cangjie-m233-group-not-sum, cangjie-m233-social-field-reading, cangjie-m201-five-step-intergroup-analysis, cangjie-m256-ethical-influence-transparency-test, cangjie-m281-cooperation-prosocial-behavior, cangjie-m203-enabling-institution-check, cangjie-m206-social-contract-audit, cangjie-m262-correlation-to-institution-jump-audit, cangjie-m254-description-vs-norm-guard, cangjie-m279-descriptive-normative-ethics-boundary]
+related_skills: [cangjie-m256-pluralistic-ignorance-break, cangjie-m233-minority-influence-route, cangjie-m232-conformity-dual-motive, cangjie-m232-group-polarization-guard, cangjie-m233-group-not-sum, cangjie-m233-social-field-reading, cangjie-m201-five-step-intergroup-analysis, cangjie-m256-ethical-influence-transparency-test, cangjie-m281-cooperation-prosocial-behavior, cangjie-m203-enabling-institution-check, cangjie-m206-social-contract-audit, cangjie-m262-correlation-to-institution-jump-audit, cangjie-m254-description-vs-norm-guard, cangjie-m279-descriptive-normative-ethics-boundary, cangjie-m232-bystander-five-step, cangjie-m281-social-learning-teaching, cangjie-m233-group-not-sum]
 ---
 
 # 社会规范动态审计：纠偏、扩散与转型
@@ -1252,3 +1252,98 @@ Strong等（2026）使用1992—2022年美国50州、约150万受访者的代表
 - Sansone, G., et al. (2020). Secondhand Smoke Exposure in Public Places and Support for Smoke-Free Laws in Japan: Findings from the 2018 ITC Japan Survey. *International Journal of Environmental Research and Public Health*, 17(3), 979. DOI: 10.3390/ijerph17030979. N=4,684基线调查。
 - ITC Japan Survey研究组（2024 online; 2026 issue）, Impacts of revised smoke-free regulations under the 2020 Japan Health Promotion Act on cigarette smoking and heated tobacco product use in indoor public places and homes. *Tobacco Control*, 35(1), 43–51. DOI: 10.1136/tc-2024-058697. 2018—2021队列研究。
 - Muraki等（2026）. Impact of ban and ordinances against indoor smoking on the proportion of smoke-free establishments in restaurants, izakaya, and bars in Japan: Interrupted time-series analysis of restaurant database. *Public Health*. DOI: 10.1016/j.puhe.2026.106146. 2016—2022场所数据中断时间序列分析。
+
+
+## 跨领域案例验收：芬兰 KiVa 学校反欺凌项目
+
+### 五十六、案例对象与结果变量
+
+本案例用于检验社会规范动态框架能否从公共政策迁移到学校共同体。分析对象是芬兰学校实施的 KiVa 反欺凌项目及其同伴群体干预，不把项目成效直接等同于社会规范已全面转型。
+
+必须分开记录：
+1. **欺凌与受害行为**：自我报告、同伴报告的欺凌和受害发生情况；
+2. **旁观者角色**：助长／强化欺凌、旁观不介入、支持受害者；
+3. **规范态度与感知**：学生对欺凌的态度、对同伴支持行为的感知、对教师反欺凌态度的集体感知；
+4. **学校制度与执行**：课程、教师培训、KiVa团队、个案处理和后续跟进；
+5. **内化**：在缺少教师监督时，学生是否仍持续反对欺凌并保护受害者。
+
+Kärnä等（2011）的集群随机对照试验纳入78所学校、8,237名四至六年级学生；实施九个月后，11项结果变量中的7项出现一致有利效果，包括自我报告和同伴报告的受害、学生自我报告的欺凌。该研究支持项目在相应年龄段和实施条件下减少欺凌与受害，不单独证明学校规范已经内化。
+
+### 五十七、七节点案例运行记录
+
+**1. 识别：从“欺凌事件”转向群体角色与规范期待**
+- 欺凌不是只有施害者和受害者两方。旁观者可能助长、强化、保持沉默、退出现场或支持受害者。
+- KiVa的核心设计假设是：同伴的反应会影响欺凌者获得的社会奖励；改变旁观者的行为和态度，能够减少欺凌的群体回报。
+- 规范命题可表述为：在班级共同体中，欺凌是否获得同伴认可、关注和支持；支持受害者是否成为被接受且可执行的群体行为。
+- 不能把所有冲突都定义为欺凌。具体判断仍须考虑重复性、权力不对等和受害者处境，避免把普通争执与持续性欺凌混为一谈。
+
+**2. 诊断：行为奖励、教师信号与旁观者责任**
+- Saarento、Boulton与Salmivalli（2015）分析7,491名学生、421个班级、77所学校的纵向数据，发现反欺凌态度、对同伴保护行为的感知、对教师反欺凌态度的感知，参与解释项目对学生自报欺凌的影响；在班级层面，学生对教师反欺凌态度的集体感知中介了自报和同伴报告的欺凌变化。
+- 该研究中，学生感知到的助长行为可以预测欺凌，但没有成为显著中介。故不能把“旁观者奖励”写成所有效果的唯一机制。
+- 诊断时要区分：学生认为同伴赞成欺凌、学生认为教师容忍欺凌、学生害怕介入后遭到报复，以及学生不知道如何安全求助。这些机制需要不同的干预。
+- 不应把受害者要求其自行反击或自行解决作为规范转型的前提；学校和成人仍承担保护与处置责任。
+
+**3. 传播：课堂讨论、同伴示范与可见的支持行为**
+- KiVa包含面向全体学生的普遍性预防课程，也包含针对具体欺凌事件的指向性处理。普遍性活动面向班级群体，个案处理则针对涉事学生。
+- 2023年一项纳入5,731名儿童的随机试验机制分析发现，项目在九个月后对保护行为的积极影响，部分可由五个月时学生介入责任感，以及“保护行为能够减少或停止欺凌”的结果预期解释。
+- 这支持责任感和行动效能预期是可干预的个体层机制；它不证明仅靠公开宣传或一次同伴示范就能形成稳定规范。
+- 传播过程应观察班级中具有社会影响力的学生是否真实示范支持行为，以及这些行为是否被同伴看见、认可和重复。不能仅凭教师指定的“优秀学生”身份推断其为有效社会参照人物。
+
+**4. 正当性：保护权利、避免羞辱与程序公平**
+- 反欺凌规范的正当性基础是保护学生免受持续性伤害，维护平等参与和受教育权。
+- 对施害行为应明确制止并承担责任，但必须区分“否定伤害行为”与“给学生贴永久身份标签”。羞辱、公开围观、集体报复和无程序的惩罚可能制造新的伤害。
+- 受害者的陈述、隐私、安全评估和后续保护必须进入程序；不能把调解或和解强加给权力不对等的双方。
+- 学生参与制定班级规则有助于理解规则，但成人不能把保护责任外包给儿童自治。安全底线、报告渠道和正式处置仍由学校承担。
+
+**5. 制度化：学校团队、课程与个案跟进**
+- KiVa将普遍性预防和针对性个案干预结合起来。学校设置KiVa团队，由多名成人成员处理被报告的欺凌事件；项目材料提供具体的谈话方法，并建议安排后续检查。
+- 2009—2015年覆盖1,221所学校的实施研究发现，教师和学校人员对推荐程序的执行方式存在差异。按项目建议采用对质、非对质或根据个案选择方法，报告的处理效果相近；学校自行改造且无法说明方法时，效果较弱。系统性后续跟进与较高的感知效果相关。
+- 这表明项目扩散后会出现实施偏离。制度化不只是发布反欺凌政策，还包括团队责任、教师训练、明确的报告路径、记录、跟进和质量监督。
+- 该实施研究主要依赖学校人员与受害学生报告的处理效果，不等于对每个学校进行独立现场观察，也不能证明所有适配都无效。
+
+**6. 再生产：学校共同体与日常行为**
+- 反欺凌规范要通过课堂教学、同伴互动、教师一致行动、家校沟通和日常处置持续再生产。
+- 杜威教育 Skill cangjie-m142-school-community 的相关方法强调真实角色、真实后果和可修订规则。迁移到本案时，可让学生参与明确班级支持规范和安全求助程序，但不能让学生投票决定受害者是否值得保护。
+- 心理学库 M281 cangjie-m281-social-learning-teaching 仅在设计课堂互动、同伴讨论和角色练习时触发；社会互动必须服务于明确学习目标，不能把小组活动本身当作规范内化证据。
+- 当前试验和实施数据能支持短中期行为与态度机制，但尚不足以证明学生离校后、进入新群体或失去教师监督后，反欺凌规范仍稳定维持。长期内化必须单独追踪。
+
+**7. 反馈：年龄、情境、执行偏差与副作用**
+- KiVa不同年龄阶段和不同旁观者结果并非完全一致。有关低年级及高年级学生的研究曾发现保护行为结果不如预期，提示不能把某一年龄组的结果无条件外推到全部学段。
+- 学校应同时监测自报与同伴报告、重复受害、保护行为、助长行为、学生安全感、报告意愿、教师响应时效和跟进完成率。
+- 若事件报告增加，可能代表欺凌增加，也可能代表学生更愿意报告；必须结合匿名调查、同伴提名和个案记录判别。
+- 若项目课程完成率很高，但教师不处理个案、学生担心报复或报告后没有跟进，则形式合规不能证明学校规范改变。
+- 反馈还应检查不同性别、年级、残障状态、语言和社会地位学生的受害与保护机会差异；总体平均效果可能掩盖高风险群体。
+
+### 五十八、跨 Skill 调用路由：心理学库与教育学库
+
+**心理学库实际读取与调用：**
+- cangjie-social-norm-dynamics-audit：七节点闭环、规范与行为变量分离。
+- cangjie-m233-group-not-sum：识别群体角色、规范和信息关系，避免把班级影响简化为人数。
+- cangjie-m232-bystander-five-step：仅在学生遇到模糊求助、责任不清和不知道如何安全行动时作为有限诊断参照。其原模型解释紧急助人行为，不能直接替代欺凌中的社会制裁或同伴规范模型。
+- cangjie-m281-social-learning-teaching：课堂互动、同伴讨论和角色练习设计；不能作为规范改变本身的证据。
+- M232从众、M256多元无知和M233少数派影响：本案例可提出相关假设，但现有主要证据直接支持的是教师态度感知、反欺凌态度、责任感和结果预期；不得把其他机制当作已证实主因。
+- M203赋能机构：学校是否提供可执行的保护规则、责任和资源；不把系统责任推给学生。
+
+**教育学库实际读取与调用：**
+- cangjie-m142-school-community（《道德教育原理》杜威）：真实角色、真实后果、可修订规则，用于设计班级共同体与责任实践；必须保留成人保护责任和权力边界。
+- cangjie-m142-curriculum-social-index（《道德教育原理》杜威）：只有在把反欺凌议题纳入学科课程、分析具体社会处境时调用；不作为处理个案欺凌的直接程序。
+- cangjie-m90-school-as-social-organ（《教育思想的演进》涂尔干相关解析）：当分析学校制度与家庭、社区、社会规范之间的系统联系时调用；不用于替代班级层面的干预评估。
+
+**本案路由纠偏：**
+1. 旁观者五步模型是急性助人行为模型；欺凌是可能持续的群体过程。不能把两者合并。
+2. 社会学习教学关注学习活动和认知结果；社会规范转型关注共享期待、制裁和行为回报。课堂互动不自动等于规范改变。
+3. 学校共同体方法提供教育实践设计原则；KiVa的随机试验和纵向机制研究才提供本案例的效果证据。哲学／教育方法论不能替代效果评估。
+4. 反欺凌规则由学生参与制定，不意味着把保护责任交给学生自治；成人权责必须明确。
+
+### 五十九、跨领域迁移验收结论
+
+**达到：跨领域案例闭环（教育场景，有限范围）**。与美国、日本控烟案例相比，本案的主要变化机制更集中于班级同伴角色、教师规范信号、学生责任感和行动结果预期。现有随机试验、纵向机制研究和大规模实施数据支持对这些机制作有限判断。
+
+**尚未达到：规范内化与跨情境稳健**。原因：
+1. 随机试验验证的是特定项目及实施期内的结果，不证明永久改变；
+2. 部分机制研究使用学生感知变量，不能等同于直接观察到的共享规范；
+3. 年龄、学校层级和旁观者行为结果存在异质性；
+4. 大规模推广后的实施偏差会影响效果；
+5. 学生离开原班级、进入新群体后的规范持续性仍需纵向追踪。
+
+本案支持现有跨Skill框架可以从公共卫生政策迁移到学校群体规范问题，但也显示必须按任务区分心理学解释、教育实践设计和干预效果证据。当前没有足够依据把这些不同来源压缩为一套单一模型。
