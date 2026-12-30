@@ -1,11 +1,11 @@
 ---
 name: cangjie-m256-pluralistic-ignorance-break
 description: |
-  当现场出现"没人动、大家都不说话、都以为别人知道"的僵局时使用（紧急救助、会议沉默、群体违规、集体观望）：破除多元无知——三招：把求助指向具体某一个人（"穿蓝衣服的先生，请你打 120"）；把"没人反对"改判为"尚未表态"而不是"一致同意"；主动说出自己真实判断，给沉默者一个跟随的锚。适用于街头急救、乡村突发事件、单位会议表决、群体性围观、舆情初期沉默。不适用于已经明确的安全撤离指令（那先撤），也不能把"沉默"一律读成"另有深意"。语言信号：「没人说话，我以为大家都同意」「那么多人看着应该有人管」「我不确定，所以没提」。英文触发：pluralistic ignorance。
+  当群体成员私下态度与其对他人态度的估计出现系统性错位，导致公开沉默、表面顺从或规范延续时使用：通过私密态度测量、透明信息和可安全表达的异议渠道，检验并纠正多元无知。适用于会议沉默、校园或组织中的错误规范认知、群体违规被误认为普遍接受等场景。紧急救助现场若需处理注意、紧急判断、责任承担与行动步骤，优先调用M232旁观者五步；只有确有“把他人不行动误读为无需帮助”的规范误判时，才调用本卡。不适用于已经明确的安全撤离指令（那先撤），也不能把"沉默"一律读成"另有深意"。语言信号：「没人说话，我以为大家都同意」「那么多人看着应该有人管」「我不确定，所以没提」。英文触发：pluralistic ignorance。
 source_book: 《影响力》 罗伯特·B·西奥迪尼
 source_chapter: 第 4 节（一）第四章；（二）6 多元无知；第 9 节 模型 3
 tags: [social-proof, group, emergency, method, facilitation]
-related_skills: [cangjie-m256-unity-in-group-boundary, cangjie-m256-leading-the-record-break-silence, cangjie-m256-trigger-scan-six-clues]
+related_skills: [cangjie-m256-unity-in-group-boundary, cangjie-m256-leading-the-record-break-silence, cangjie-m256-trigger-scan-six-clues, cangjie-m232-bystander-five-step]
 ---
 
 # 没人说话，不等于大家都同意
@@ -108,7 +108,7 @@ related_skills: [cangjie-m256-unity-in-group-boundary, cangjie-m256-leading-the-
 ### 作者在书中警告的失败模式
 
 - **社会认同可被伪造的统计数据、排队人群等社会证据操纵**（第 4 节 第四章）。
-- **"维特效应"是极端形态**（第 4 节 第四章）。
+- **维特效应不是多元无知的极端形态**；它指媒体相关的自杀模仿／传播风险，属于不同研究对象。
 - **社会认同可被机器人账号与算法伪造，其规模与速度远超传统排队人群**（第 8 节 2）。
 - **集体主义文化中"社会认同"的权重可能更高**（第 8 节 1）。
 
