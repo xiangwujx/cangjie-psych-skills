@@ -8687,3 +8687,85 @@ Wenzel与Woodyatt（2025）指出，命令性规范能够通过内化或正式�
 - Cislaghi, B., & Heise, L. (2018). *Four Avenues of Normative Influence: A Research Agenda for Health Promotion in Low and Mid-Income Countries*. Health Psychology, 37(6), 562–573. DOI: 10.1037/hea0000618.
 - Costenbader, E., et al. (2019). *Social Norms Measurement: Catching up With Programs and Moving the Field Forward*. Journal of Adolescent Health, 64(4S), S4–S6. DOI: 10.1016/j.jadohealth.2019.01.001.
 - Gelfand, M. J., Gavrilets, S., & Nunn, N. (2024). *Norm Dynamics: Interdisciplinary Perspectives on Social Norm Emergence, Persistence, and Change*. Annual Review of Psychology, 75, 341–378. DOI: 10.1146/annurev-psych-033020-013319.
+
+
+## 二百六十三、规范遵从的维持机制：制裁、合法性与内化（2026-12-30）
+
+### 一、审计问题
+
+规范被识别、测量并经干预后，还要解释它如何维持。遵从可能来自外部奖惩、声誉顾虑、关系期待、规则合法性或个人内化。若把所有遵从都归因于“害怕惩罚”，就无法解释无监督情境中的持续行为；若把所有遵从都称为内化，也会把习惯、便利和利益计算误判为价值认同。
+
+### 二、维持机制分层
+
+1. **正式制裁**：法律、组织规章、纪律程序和经济处罚。
+2. **非正式制裁**：赞许、反对、排斥、关系损失、声誉评价和群体压力。
+3. **声誉机制**：行为者预期他人会据此调整未来合作、信任或资源分配。
+4. **内化机制**：个体将规范转为个人判断和自我约束，在外部监督弱或不可见时仍愿意遵从。
+5. **习惯与默认机制**：行为因重复、熟悉或低认知成本而持续；不能仅凭持续行为就断定规范内化。
+
+Wenzel与Woodyatt（2025）指出，命令性规范可通过内化，也可通过正式或非正式执行影响行为。规范影响因此同时包含自我调节和外部社会调节。
+
+### 三、制裁并非越强越好
+
+- Traxler与Winter（2012）的调查证据显示，人们是否愿意对违规者表达反对或实施社会排斥，会受到其对违规普遍程度的判断影响；当违规被认为更常见时，受访者的制裁意愿较低。这说明规范执行者本身也受规范认知影响。
+- Tyran与Feld（2006）的实验发现，外部强加的轻度法律未必能提高公共品合作；当规则由参与者自己选择时，合作表现更好，作者将其与合作期待的形成联系起来。规则的形成程序会影响后续遵从。
+- 2023年一项预注册在线实验（N=1,038，工作论文）报告，制度执行不公平会降低规则遵从；公平和不公平执行都可能降低规范极化，但不公平执行仍损害遵从。该研究为实验性证据，不能直接外推为所有现实制度的普遍规律。
+- 规范执行还可能带来逆反、信任损害和内在动机削弱。惩罚有效性必须与合法性、比例性和长期副作用同时评估。
+
+### 四、规范维持的反馈回路
+
+违规行为的可见程度、他人制裁意愿、规则执行可信度和个人遵从彼此影响：
+
+- 违规被认为普遍→制裁意愿下降→违规成本预期降低→更多人可能违规；
+- 规则被认为公平且一致→遵从预期提高→更多人愿意遵从→规则获得稳定支持；
+- 执法被认为偏袒或选择性执行→制度信任下降→规则遵从减弱→群体间规范分化可能扩大。
+
+这是一组待逐案检验的反馈机制，不是所有制度变化都会沿单一方向演化的确定性定律。
+
+### 五、区分遵从与内化的检查程序
+
+1. 记录目标行为及其实际发生情境。
+2. 明确行为者面对的正式制裁、非正式评价和声誉后果。
+3. 检查规则制定和执行是否被认为正当、公平、可申诉。
+4. 分别测量公开遵从、私人态度、个人规范和对他人期待的判断。
+5. 在监督、奖惩或关键关系线索改变时观察行为是否持续。
+6. 排除习惯、便利、资源约束和其他激励解释。
+7. 只有在私人认同、规范自我约束和跨情境持续性获得独立证据后，才谨慎使用“内化”概念。
+
+撤除监督后的持续行为只是内化的一个线索，不是充分证明；行为也可能由习惯、便利或未被识别的隐性制裁维持。
+
+### 六、制度与伦理审计
+
+规范执行制度至少检查：
+
+- 规则是否公开、明确且可理解；
+- 制定过程是否允许受影响者表达意见；
+- 执行是否一致、比例适当、可申诉；
+- 是否对不同群体实行双重标准；
+- 制裁是否使目标行为更可行，还是把遵从成本转嫁给资源不足者；
+- 是否保留异议、修正规则和退出不合理安排的空间；
+- 是否监测信任、内在动机、关系损害和非预期排斥。
+
+规范执行不能只问“有没有处罚”，还要问“谁制定规则、谁执行、对谁执行、依据什么执行，以及被执行者是否认为程序正当”。
+
+### 七、跨 Skill 调用与边界
+
+- M260 three-mechanism-influence-sort：区分依从、认同、内化；不把三者当成必然递进的固定发展阶段。
+- M203 enabling-institution-check：核对制度规则是否让目标行为成为现实可行的默认选项。
+- M254 description-vs-norm-guard：避免从违规率或遵从率直接推出道德评价。
+- M256 ethical-influence-transparency-test：审查动员、惩罚和影响策略的透明性及拒绝空间。
+- M233 verifiability-consistency-ally：检查多数一致性、公开表达和异议条件，不以公开遵从推断私人认同。
+
+### 八、验收结论
+
+规范维持至少涉及正式制裁、非正式制裁、声誉、合法性、内化和习惯等不同机制。公平程序和可信执行可能支持规则遵从；偏袒执行、过度控制和不透明惩罚可能损害遵从与信任。短期服从不等于规范内化，监督撤除后仍遵从也不能单独证明内化。
+
+本节不新建综合Skill。已有技能能够分别处理影响接受机制、制度条件、规范越界和影响伦理；本节提供机制分层与检查路由，不构成新的独立理论。
+
+### 九、来源记录
+
+- Wenzel, M., & Woodyatt, L. (2025). *The Power and Pitfalls of Social Norms*. Annual Review of Psychology, 76, 583–606. DOI: 10.1146/annurev-psych-020124-120310.
+- Traxler, C., & Winter, J. (2012). *Survey Evidence on Conditional Norm Enforcement*. European Journal of Political Economy, 28(3), 390–398. DOI: 10.1016/j.ejpoleco.2012.03.001.
+- Tyran, J.-R., & Feld, L. P. (2006). *Achieving Compliance when Legal Sanctions are Non-deterrent*. Scandinavian Journal of Economics, 108(1), 135–156. DOI: 10.1111/j.1467-9442.2006.00444.x.
+- Rablen, M. D., et al. (2023). *Behavioural Responses to Unfair Institutions: Experimental Evidence on Rule Compliance, Norm Polarisation, and Trust*. IZA Discussion Paper No. 16346. Working paper; evidence status remains provisional.
+- Stanford Encyclopedia of Philosophy. *Social Norms* (sections on sanctions and internalization).
