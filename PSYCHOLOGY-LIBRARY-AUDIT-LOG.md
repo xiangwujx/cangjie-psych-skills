@@ -8538,3 +8538,69 @@ Skill与日志已更新。本次为定向案例验收，不代表心理学库1,0
 - Dannals, J. E., & Li, Y. (2024). *A theoretical framework for social norm perception*. Research in Organizational Behavior, 44, 100211. DOI: 10.1016/j.riob.2024.100211.
 - Hertz, U. (2024). *A cognitive approach to learning, monitoring, and shifting social norms*. Current Opinion in Psychology, 60, 101917. DOI: 10.1016/j.copsyc.2024.101917.
 - Gelfand, M. J., Gavrilets, S., & Nunn, N. (2024). *Norm Dynamics: Interdisciplinary Perspectives on Social Norm Emergence, Persistence, and Change*. Annual Review of Psychology, 75, 341–378. DOI: 10.1146/annurev-psych-033020-013319.
+
+
+## 二百六十一、社会规范测量：从行为频率到共享期待（2026-12-30）
+
+### 一、审计问题
+
+第260节区分了实际规范与个体的规范感知。本节检查如何判断一个行为模式是否确实受到社会规范调节，避免只凭行为普遍性、公开表态或个人态度推断群体规范。
+
+### 二、测量构念
+
+测量至少应明确以下变量：
+
+1. **描述性规范／经验期待**：受访者认为参照群体中有多少人实际做某行为。
+2. **命令性规范／规范期待**：受访者认为参照群体赞成什么，或期待自己做什么。
+3. **个人态度**：受访者自己赞成或反对什么。
+4. **个人行为**：受访者实际做了什么，须明确行为、场景和时间窗口。
+5. **参照群体**：受访者认为哪些人对该行为具有实际影响力，不能默认“社会”“同龄人”或“社区成员”就是有效参照群体。
+6. **制裁预期**：遵从或违反规范会带来什么正面或负面反应，包括公开惩罚、排斥、赞许、关系损失和隐性评价。
+
+Costenbader等（2019）指出，规范测量需同时考虑行为、可接受性判断、参照群体和制裁；个体可能同时属于多个群体，并面对相互冲突的规范期待。只使用笼统的“社区成员”容易识别错参照群体。
+
+### 三、测量程序
+
+1. **界定目标行为**：写清行为主体、行为内容、发生情境和时间窗口；避免使用“更文明”“更负责”等抽象标签。
+2. **识别参照群体**：先通过访谈、开放题或社会网络提名了解谁的行为和评价真正重要，再确定调查对象。
+3. **分别测量期待**：分别询问“你认为多少参照群体成员这样做”“你认为他们是否赞成这样做”“你认为他们期待你怎么做”。
+4. **测量个人态度与行为**：与群体期待分开提问，避免把“我赞成”当作“大家赞成”。
+5. **测量制裁和条件性**：询问不遵从会发生什么，以及个体是否会因预期群体行为或评价而改变选择。
+6. **取得行为基线**：在可能时使用直接观察、行政记录或可靠代理指标；行为数据不能单独证明规范存在，但可检验受访者对行为普遍性的判断是否准确。
+7. **交叉验证**：结合访谈、情境短文（vignettes）、问卷、网络提名和实际行为数据；在干预前后重复测量，分开报告规范认知变化和行为变化。
+
+### 四、核心诊断判据
+
+只有行为普遍性还不足以证明存在社会规范。需要进一步检验行为是否受到共享期待和社会反应的调节。对某些协调问题，经验期待可能已经足以影响行为；在涉及价值冲突或违规惩罚的情境中，规范期待与制裁预期可能更关键。不同理论对规范构成的定义并不完全相同，研究必须明示采用哪一种定义。
+
+### 五、常见测量错误
+
+- 把“我认为这样做正确”误测成“我认为群体赞成这样做”；
+- 把行为频率直接当成命令性规范；
+- 把公开表达当成私人态度；
+- 使用预设的泛化参照群体，忽略实际重要群体；
+- 只问态度与意向，不问制裁、条件性和实际行为；
+- 将不同参照群体的答案平均成一个“社会规范”，掩盖群体内部和群体之间的分歧；
+- 只做干预前后行为比较，却没有测量规范认知，因而无法判断行为变化是否由规范机制产生。
+
+### 六、跨 Skill 调用与边界
+
+- M254 description-vs-norm-guard：分开经验描述与应然判断。
+- M233 group-not-sum：检查群体层指标是否有充分的群体内一致性，避免将个体得分简单相加后宣称存在共享群体属性。
+- M233 social-field-reading：只用于明确互动场景中的位置与评价权，不替代规范量表或群体层数据。
+- M260 three-mechanism-influence-sort：在已观察到行为遵从后，区分依从、认同和内化；不用于定义规范本身。
+- M203 enabling-institution-check：测量制度规则是否提供实际行为机会和奖惩条件。
+- M256 ethical-influence-transparency-test：规范测量与干预应说明目的、数据用途和参与者退出权。
+
+### 七、验收结论
+
+本节形成规范测量的最小闭环：行为界定→参照群体识别→经验期待／规范期待测量→个人态度与行为分离→制裁与条件性检查→行为基线→多方法交叉验证。该程序有助于判断规范机制是否存在及其变化，但不能保证所有文化、群体和行为类型都能使用同一量表。跨情境比较前必须重新验证参照群体、题项含义和测量等值性。
+
+不新建综合Skill。现有技能足以支持构念分离、群体聚合审查、情境分析和制度诊断；本节新增的是测量流程整合，不构成需要独立来源归属的全新理论模型。
+
+### 八、来源记录
+
+- Costenbader, E., et al. (2019). *Social Norms Measurement: Catching up With Programs and Moving the Field Forward*. Journal of Adolescent Health, 64(4S), S4–S6. DOI: 10.1016/j.jadohealth.2019.01.001.
+- Cislaghi, B., & Heise, L. (2018). *Four Avenues of Normative Influence: A Research Agenda for Health Promotion in Low and Mid-Income Countries*. Health Psychology, 37(6), 562–573. DOI: 10.1037/hea0000618.
+- Bicchieri, C. (2006). *The Grammar of Society: The Nature and Dynamics of Social Norms*. Cambridge University Press.
+- Anderson, J. E., & Dunning, D. (2015). *Behavioral Norms: Variants and Their Identification*. Social and Personality Psychology Compass, 8(12), 721–738. DOI: 10.1111/spc3.12146.
