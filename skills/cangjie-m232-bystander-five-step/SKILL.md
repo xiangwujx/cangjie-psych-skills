@@ -24,6 +24,8 @@ related_skills: [cangjie-m232-prejudice-three-source, cangjie-m232-situation-fir
 
 ## I — 方法论骨架 (Interpretation)
 
+**研究边界补充**：本卡的五步模型解释旁观者帮助行为何处中断，不是所有“旁观者效应”的通用模型。旁观者面对他人违反社会规范时，是否出面表达否定或实施非正式制裁，属于社会控制行为；它同样可能受在场人数影响，但个人涉入程度、旁观者与违规者的权力关系、与受害者的关系及制裁成本会改变结果。不能把助人五步直接套到规范制裁场景。
+
 「怎么没人管」是一句归因，不是一个诊断。真正要问的是：**卡在第几步**。
 
 五步与对应堵法：
@@ -146,3 +148,10 @@ related_skills: [cangjie-m232-prejudice-three-source, cangjie-m232-situation-fir
 - **三重验证**：V1 ✓（第 12 章助人与旁观者效应；第 2.3 节模型六含五步、失效条件、常见误用；第 2.6 节论点七与「旁观者效应」概念辨析；第 2.7 节误读一、文化争议；第 2.5 节最脆弱一环）／V2 ✓（可外推至公共应急、线上求助、告警值守、流程设计）／V3 ✓（「指名到人」，与「喊大家帮忙」的直觉相反）
 - **来源文件**：戴维·迈尔斯《社会心理学》.md
 - **蒸馏时间**：2026-12-23
+
+
+## 外部研究边界补充
+
+- Chekroun, P., & Brauer, M. (2002). The Bystander Effect and Social Control Behavior: The Effect of the Presence of Others on People's Reactions to Norm Violations. *European Journal of Social Psychology*, 32, 853–867. DOI: 10.1002/ejsp.126.
+
+该研究显示，旁观者人数对社会控制行为的抑制受个人涉入程度调节；这与紧急助人情境中的五步中断分析相关，但不能互相替代。
