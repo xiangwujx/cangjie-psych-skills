@@ -6499,5 +6499,6 @@ M271集体效能卡可用于评估成员对“我们能否共同完成任务”�
 - Ostrom, E. (1999). Coping with Tragedies of the Commons. *Annual Review of Political Science*, 2, 493–535. DOI: 10.1146/annurev.polisci.2.1.493.
 - Ostrom, E. (2008). Polycentric Systems as One Approach for Solving Collective-Action Problems.
 - Wilson, D. S., Ostrom, E., & Cox, M. E. (2013). Generalizing the Core Design Principles for the Efficacy of Groups. *Journal of Economic Behavior & Organization*, 90, S21–S32. DOI: 10.1016/j.jebo.2012.12.010.
+- van Zomeren, M., Postmes, T., & Spears, R. (2008). Toward an Integrative Social Identity Model of Collective Action: A Quantitative Research Synthesis of Three Socio-Psychological Perspectives. *Psychological Bulletin*, 134(4), 504–535. DOI: 10.1037/0033-2909.134.4.504.
 
 **本节结论：** 社会惰化、搭便车、公共物品供给、共有资源治理和大规模集体行动是相互关联但不可合并的分析对象。现有心理学技能已覆盖部分课堂合作、合作动机、有限参与者冲突和集体效能；专门理论覆盖仍有缺口。本轮完成概念边界审计与覆盖判定，不以无必要的正文改写制造提交。
