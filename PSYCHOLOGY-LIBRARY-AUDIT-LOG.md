@@ -6649,6 +6649,6 @@ van Zomeren、Postmes与Spears（2008）对182个效应量进行定量综合，�
 - Spears, R. (2021). Social Influence and Group Identity. *Annual Review of Psychology*, 72, 367–390. DOI: 10.1146/annurev-psych-070620-111818.
 - Bond, R. (2005). Group Size and Conformity. *Group Processes & Intergroup Relations*, 8(4). DOI: 10.1177/1368430205056464.
 - Wood, W., Lundgren, S., Ouellette, J. A., Busceme, S., & Blackstone, T. (1994). Minority Influence: A Meta-Analytic Review of Social Influence Processes. *Psychological Bulletin*, 115(3), 323–345. DOI: 10.1037/0033-2909.115.3.323.
-- Ziegler, R., & colleagues (2019). Group Polarization Revisited: A Processing Effort Account. *Group Processes & Intergroup Relations*, 45(10), 1482–1498. DOI: 10.1177/0146167219833389.
+- Ziegler, R., & colleagues (2019). Group Polarization Revisited: A Processing Effort Account. *Personality and Social Psychology Bulletin*, 45(10), 1482–1498. DOI: 10.1177/0146167219833389.
 
 **本节结论：** 本轮发现并修正M232从众双动机卡的公开／私下二分、规范性影响窄化和共同来源误判问题；补全群体极化的社会身份解释路径。M233少数派影响和M235权威服从相关卡通过概念边界抽查。M201与M232仍缺少一张可执行的身份规范影响专门技能，列为跨书综合覆盖缺口。
