@@ -9015,6 +9015,6 @@ Teekens、Giardini与Wittek（2025）研究荷兰疫情封锁初期的医疗实�
 
 - McDonald, R. I., Fielding, K. S., & Louis, W. R. (2013). *Energizing and De-Motivating Effects of Norm-Conflict*. Personality and Social Psychology Bulletin, 39(1), 57–72. DOI: 10.1177/0146167212464234. 三项研究；结果重点涉及感知有效性与行为意向。
 - Teekens, T., Giardini, F., & Wittek, R. (2025). *Competing norms and shifting saliences: How norm beliefs affected behavior among Dutch health care interns during the COVID-19 lockdown*. Rationality and Society, 37(2), 201–229. DOI: 10.1177/10434631251315324. 样本55人，定性比较分析；情境特定。
-- *How Norms Can Generate Conflict: An Experiment on the ...*（实验研究，规范内容与规范承诺程度是不同冲突来源；记录具体引文时须先确认完整书目信息，不能仅凭搜索结果补全作者和刊名）。
+- Winter, F., Rauhut, H., & Helbing, D. (2012). *How Norms Can Generate Conflict: An Experiment on the Failure of Cooperative Micro-motives on the Macro-level*. Social Forces, 90(3), 919–948. DOI: 10.1093/sf/sor028. 区分规范内容（应遵循哪条规则）与规范承诺（规范应在多大程度上约束自利），并用最后通牒博弈检验规范冲突。
 - Cislaghi, B., & Heise, L. (2020). *Gender norms and social norms: differences, similarities and why they matter in prevention science*. Sociology of Health & Illness, 42(2), 407–422. DOI: 10.1111/1467-9566.13008.
 - *Recontextualizing the social norms construct as applied to health promotion*（关于规范多重性、策略性运用和公开／私人行为差异的概念性讨论；用于提出问题，不作为单独的因果证据）。
