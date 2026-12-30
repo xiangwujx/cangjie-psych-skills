@@ -155,3 +155,11 @@ related_skills: [cangjie-m232-group-polarization-guard, cangjie-m232-two-path-pe
 - **三重验证**：V1 ✓（第 6 章从众与服从、阿希实验；第 2.3 节模型三与迁移演示二；第 2.6 节论点四与概念辨析「信息性影响与规范性影响」；第 2.7 节误读三、文化争议；第 2.2 节限度；第 2.5 节最脆弱一环）／V2 ✓（可外推至会议决策、群体沉默、舆论判断、意见征集设计）／V3 ✓（「先造匿名再问意见」，与「会上问一圈就算收集」的惯例相反）
 - **来源文件**：戴维·迈尔斯《社会心理学》.md
 - **蒸馏时间**：2026-12-23
+
+
+## 外部理论补充来源
+
+- Kelman, H. C. (1958). Compliance, Identification, and Internalization: Three Processes of Attitude Change. *Journal of Conflict Resolution*, 2(1), 51–60. DOI: 10.1177/002200275800200106.
+- Kelman, H. C. (2006). Interests, Relationships, and Identities: Three Central Issues for Individuals and Groups in Negotiating Their Social Environment. *Annual Review of Psychology*, 57, 1–26. DOI: 10.1146/annurev.psych.57.102904.190156.
+
+以上理论用于补充影响接受与维持的过程分类；不属于《社会心理学》（迈尔斯）本书原有模型，也不替代信息性／规范性影响的区分。
