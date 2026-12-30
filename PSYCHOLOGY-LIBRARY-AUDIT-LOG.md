@@ -7774,7 +7774,7 @@ Lane、Nosenzo与Sonderegger（2023）通过英国、美国和中国约7000名�
 
 已更新 skills/cangjie-social-norm-dynamics-audit/SKILL.md，新增第19—21步：代际断裂识别、教育双重任务审计、文化错配机制识别。新增研究来源及适用边界，明确本模块是跨来源工具化编排，不归属于单一原著。
 
-本节更新提交：待写入后回填。
+Skill文件更新提交：2ae28b7a4c3d8642a2f1de74c152da24834b4ea7。
 
 ### 六、本节结论
 
