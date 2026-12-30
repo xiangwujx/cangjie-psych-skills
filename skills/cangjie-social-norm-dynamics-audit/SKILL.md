@@ -444,3 +444,94 @@ Legros & Cislaghi（2019/2020）对既有社会规范综述进行整合，归纳
 - Belloc, M., & Bowles, S. (2013). The Persistence of Inferior Cultural-Institutional Conventions. *American Economic Review*, 103(3), 93–98. DOI: 10.1257/aer.103.3.93. 文化—制度共同演化理论模型。
 
 本模块是跨来源审计编排。教育学库Skills提供相邻方法接口，不改变各自原著理论归属，也不把家庭、教育、文化记忆和制度持续归并成单一理论。
+
+
+## 扩展审计模块：代际断裂、教育批判能力与文化错配实证边界
+
+### 九、代际断裂：拒绝、修订、替代与偏离
+
+必须区分四种结果：
+1. **规范拒绝**：接收者明确不认可原规范的正当性，并拒绝以其作为行动理由；可能仍因依赖或制裁而暂时遵守。
+2. **规范修订**：保留规范的部分目标或价值，但改变适用对象、条件、边界或执行方式。
+3. **规范替代**：新的共享期待、认可/谴责标准逐渐取代旧规范；需有群体层面证据，单个子女反对不构成替代。
+4. **行为偏离**：行为不符合旧规范，但行动者可能仍认可旧规范，或只是受情境、资源和执行条件影响。
+
+**代际差异不能直接等同于规范拒绝。** 子女与父母态度不同，可能来自同伴影响、学校教育、职业经历、制度变化、生活阶段或测量误差。需要同时测量私人态度、公开表达、行为、理由陈述、制裁预期和关系依赖。
+
+**研究证据与边界**
+- Pinquart & Silbereisen（2004），*Transmission of Values from Adolescents to Their Parents: The Role of Value Content and Authoritative Parenting*, *Adolescence*, 39(153), 83–100：一年追踪431组母子女和346组父子女，发现青少年会在新技术、传统生活方式、宗教等议题上影响父母；反向传递与议题内容及家庭教养关系有关。它证明传递可双向，不证明所有代际冲突均由子女自主拒绝造成。
+- Williams & Ciarrochi（2020），*Perceived Parenting Styles and Values Development*, *Journal of Research on Adolescence*, 30(2), 541–558, DOI: 10.1111/jora.12542：纵向结果显示早期权威型教养与青年后期自主价值调节相关，青春期后期专制型教养与较受控制的价值调节相关。纵向预测不等于随机因果，也不等于规范拒绝的直接测量。
+- Do & Telzer（2024），*Longitudinal Changes in the Value and Influence of Parent and Peer Attitudes about Externalizing Behaviors across Adolescence*：三波预注册研究，N=172，年龄11—16岁。研究发现，在特定外化行为态度任务中，同伴态度的价值感知与个体态度变化相关，父母态度未出现同样的个体内关联；结果具有议题和样本边界，不能概括为同伴总比父母影响大。
+- Min, Silverstein & Lendon（2012）的三代纵向研究显示，不同价值类型的跨代稳定性不同；宗教信念与性别角色态度的传递强度和时间模式并不相同。不能用单一的“代际传递率”概括所有规范。
+
+**诊断程序**
+- 先确认差异对象：价值目标、行为规则、适用范围、制裁标准，还是对权威的信任。
+- 再确认变化来源：家庭互动、同伴网络、教育、媒介、职业/制度环境或重大生活事件。
+- 检查拒绝成本：经济依赖、住房/照护依赖、关系惩罚、声誉损失和机会控制。
+- 检查替代规范是否形成：是否出现可复述的新理由、稳定实践、同伴支持和新的认可/谴责预期。
+- 追踪变化是否跨场景持续；若只在特定情境偏离，暂不判定规范替代。
+
+### 十、学校规范传递与批判能力的双重任务
+
+学校至少同时处理两类目标：
+- **共同生活所需的规范能力**：尊重他人权利、安全、诚实、合作、公共责任和程序公平。
+- **规范审议能力**：理解规则理由，识别利益分配与权力影响，提出证据和反例，听取受影响者意见，并通过正当程序修订规则。
+
+二者不应被设计成“服从”与“反抗”的二选一。可执行的教育流程：
+1. **公开规范**：明确规则内容、适用范围、制定主体和违规后果。
+2. **说明理由**：说明规则保护的权利、公共利益或协调条件；允许学生追问理由。
+3. **辨认影响**：检查规则对不同学生群体的成本、机会和发言权是否对称。
+4. **练习异议**：设置安全、可预期的质疑渠道；区分有理由的异议、事实错误和人身攻击。
+5. **共同审议**：让学生参与规则解释、情境判断和可行替代方案讨论。
+6. **程序性修订**：明确谁有权提案、如何听证、如何决定、如何申诉和复核。
+7. **复盘结果**：检验规则是否实现原定目标，是否产生隐性排斥或新的不公平。
+
+**研究证据与边界**
+- Dijkstra等（2023/2024），*Practicing Voice: Student Voice Experiences, Democratic School Culture and Students’ Attitudes towards Voice*：荷兰81所中学、240个班级、5,297名学生的多层分析显示，学生本人及同学在学校获得发声机会，与民主表达和倾听态度正相关。研究支持提供实际发声练习的价值，但关联结果不能证明单一学校参与机制必然产生批判思维或制度改革。
+- Geboers et al.（2013），*Review of the Effects of Citizenship Education*, *Educational Research Review*, 9, 158–173, DOI: 10.1016/j.edurev.2012.02.001：对2003—2009年28项公民教育效果研究的综述指出，开放、民主的课堂气候及正式课程/项目与学生公民发展相关；作者也讨论了研究质量限制。
+- Ito, Kubota & Ohtake（2020 online; 2022 issue），*Long-term Consequences of the Hidden Curriculum on Social Preferences*, *Japanese Economic Review*, 73, 269–297：日本数据分析发现，小学参与式、合作式学习经历与成年后的利他、合作和互惠偏好相关；属于观察性估计，不能把相关性直接解释为课堂实践的确定因果效果。
+
+**教育审计的防误用规则**
+- 共同规范必须接受权利、公平和受影响者视角的审查；“共同”不自动意味着正当。
+- 批判能力不是鼓励学生无差别反对规则，而是要求其提出可检验理由、理解他人立场并承担论证责任。
+- 学生发声不等于学生拥有最终决策权；必须说明参与范围、决策权限和反馈机制，避免象征性参与。
+- 不能把课堂开放讨论的相关性夸大为对所有学校、文化和年龄段都成立的因果定律。
+
+### 十一、文化错配的实证识别：四种机制分开检验
+
+“文化错配”只能作为待解释现象的总称，不能直接当作原因。至少区分：
+1. **环境错配（environmental mismatch）**：规范形成时适应的环境条件已经变化，旧规范与当前风险、技术、人口或资源条件不再匹配。证据重点是环境变化的时间顺序，以及旧规范效果是否随环境条件变化。
+2. **协调失败（coordination failure）**：成员可能都偏好新安排，但单独改变会承担损失，因而等待他人先动。证据重点是相互依赖、对他人预期、单边转变成本，以及可信协调或共同承诺是否能改变结果。
+3. **制度锁定（institutional lock-in）**：规则、基础设施、专业分工、法律程序或互补制度使转换成本累积。证据重点是沉没成本、路径依赖、互补资产、退出成本及制度调整的时间滞后。
+4. **分配性阻碍（distributional conflict）**：新规范会改变收益、地位、资源或豁免权，受损者因此有动力阻止转型。证据重点是收益/成本分布、组织化能力、议程控制、制裁和豁免权。
+
+这些机制可以并存，但不能互相替代。尤其不能仅凭规范长期存在，就推断存在精英操纵；也不能仅凭一个协调模型，就排除现实中的利益和权力冲突。
+
+**实证识别建议**
+- 建立时间线：环境变化、规则制定、规范形成、利益重分配和改革尝试的先后关系。
+- 比较群体：受益者、受损者、低权力者和高权力者对新旧规范的态度与行动是否不同。
+- 检查单边与集体行动：若个体愿意改变但等待他人，协调机制更可信；若关键受益者主动阻断、惩罚或控制议程，分配性阻碍更可信。
+- 检查制度替代：若提供可行替代制度后转换仍受阻，需进一步查权力、身份和执行机制；若替代方案一旦协调即快速采纳，协调失败解释力增强。
+- 采用过程追踪、自然实验、政策变化前后比较、群体差异和行为数据交叉验证；单一访谈或横截面相关不足以确认机制。
+
+**理论边界**
+- Belloc & Bowles（2013），*The Persistence of Inferior Cultural-Institutional Conventions*, *American Economic Review*, 103(3), 93–98, DOI: 10.1257/aer.103.3.93：理论模型说明，非协调更新和文化—制度互补可以使帕累托劣势配置持续；模型中精英权力不是必要条件。它不能证明现实中的精英权力、利益冲突或强制机制不存在。
+- 本模块将环境错配、协调失败、制度锁定和分配性阻碍作为经验诊断类别；它们不是Belloc与Bowles提出的统一四分法，也不宣称来自某一篇原著。
+
+### 十二、更新后的执行步骤
+
+在原第1—18步后增加：
+19. **代际断裂识别**：区分拒绝、修订、替代和行为偏离；测量私人态度、公开表达、行为、理由及异议成本。
+20. **教育双重任务审计**：同时检查共同规范的正当性、理由透明度、学生发声、异议保护和规则修订程序。
+21. **文化错配机制识别**：分别检验环境变化、协调失败、制度锁定和分配性阻碍，提出能够区分竞争解释的证据。
+
+### 新增来源与证据层级
+
+- Pinquart, M., & Silbereisen, R. K. (2004). Transmission of Values from Adolescents to Their Parents: The Role of Value Content and Authoritative Parenting. *Adolescence*, 39(153), 83–100. 一年期亲子双向价值传递研究。
+- Williams, K. E., & Ciarrochi, J. (2020). Perceived Parenting Styles and Values Development: A Longitudinal Study of Adolescents and Emerging Adults. *Journal of Research on Adolescence*, 30(2), 541–558. DOI: 10.1111/jora.12542. 纵向价值内化研究。
+- Do, K. T., & Telzer, E. H. (2024). Longitudinal Changes in the Value and Influence of Parent and Peer Attitudes about Externalizing Behaviors across Adolescence. 三波预注册纵向研究，N=172。
+- Dijkstra, A. B., et al. (2023; issue publication 2024). Practicing Voice: Student Voice Experiences, Democratic School Culture and Students’ Attitudes towards Voice. *Educational Review*, 76, 560–580. 学校发声机会与民主态度的多层分析。
+- Geboers, E., Geijsel, F., Admiraal, W., & ten Dam, G. (2013). Review of the Effects of Citizenship Education. *Educational Research Review*, 9, 158–173. DOI: 10.1016/j.edurev.2012.02.001. 公民教育效果综述。
+- Ito, T., Kubota, K., & Ohtake, F. (2022). Long-term Consequences of the Hidden Curriculum on Social Preferences. *Japanese Economic Review*, 73, 269–297. 日本观察性数据分析。
+
+本节是跨来源审计工具化扩展。代际发展研究、学生声音研究、批判教育学与文化—制度模型保持各自理论归属，不拼接成单一因果理论。
