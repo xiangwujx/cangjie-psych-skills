@@ -8128,3 +8128,51 @@ Vetterlein与Schmidtke（2025）研究国际组织政策规范，提出耐久性
 ### 六、本节结论
 
 现有技能体系可以通过明确的调用路由形成互补结构。核心改进是术语分层、分析层级识别、机制与结果分离、证据链约束和停止规则。定向审计未发现需要批量合并或重写的重大冲突；但本轮并未完成心理学库全部1,097张技能卡的全文语义审计。第252节完成跨Skill路由与闭环验收规则写回，后续应在具体案例中检验这些路由是否能正确触发，而非继续无边界扩展概念清单。
+
+
+## 二百五十三、真实案例验收：美国室内公共场所控烟规范转型（2026-12-30）
+
+### 一、案例范围
+
+选取美国室内公共场所、工作场所、餐馆和酒吧无烟政策及其相关社会规范变化。范围不扩展到所有烟草政策，也不将美国经验视为普遍规律。将政策覆盖、吸烟行为、公众对场所禁烟的规范态度、规范内化与正当性分开测量。
+
+### 二、七节点闭环运行
+
+1. **识别**：目标规范是室内公共场所是否应允许吸烟；目标行为是遵守场所无烟规则。政策覆盖、实际吸烟、公众支持、私人态度和长期内化不是同一变量。
+2. **诊断**：1972年美国卫生总监报告开始强调二手烟风险，1986年报告确认被动吸烟危害；非吸烟者权利组织和地方倡议推动公共议题形成。现有历史材料不足以证明多元无知、从众或经典少数派影响是本案主机制，因此这些Skills只列为候选，不强行触发。
+3. **传播**：1975年明尼苏达州通过较全面的室内空气法；1977年伯克利通过现代地方控烟条例。地方创新逐步扩散，部分地方政策成为州级政策参考。政策扩散还受到立法权限和政治制度约束，不能简化为人际网络传播。
+4. **正当性**：保护非吸烟者免受二手烟暴露是核心理由；同时需审查吸烟者污名化、羞辱和不成比例的排斥。苏格兰纵向质性研究提示污名副作用，但不能当作美国效应估计。
+5. **制度化**：美国逐步形成州与地方不同层级的无烟规则。CDC Community Preventive Services Task Force依据系统综述，认定无烟政策对减少二手烟暴露、烟草使用和相关健康影响具有强证据。法规仍需落实到标识、投诉、监督、执行责任和豁免规则。
+6. **再生产**：Strong等（2026）分析1992—2022年约150万受访者的代表性调查，发现公众对更多场所禁烟的支持总体上升；Rayens等（2007）县域调查显示政策实施后支持度上升，但成人吸烟行为和家庭吸烟规则没有同步变化。现有证据不证明代际传递和无监督条件下的规范内化已经完成。
+7. **反馈**：2025年研究显示州级预先排除可能限制地方进一步立法；同时应监测污名风险、社会经济群体差异、戒烟服务可及性和地方政策自主空间。
+
+### 三、跨 Skill 实际调用验收
+
+读取并按职责应用：
+- `cangjie-social-norm-dynamics-audit`：总体闭环；
+- `cangjie-m203-enabling-institution-check`：制度环境与执行条件；
+- `cangjie-m254-description-vs-norm-guard`：健康证据与政策应然结论分离；
+- `cangjie-m256-ethical-influence-transparency-test`：倡议和传播伦理；
+- M232从众、M256多元无知、M233少数派影响：作为候选机制检查，因缺少直接机制证据，不判定为本案主解释；
+- M281社会学习教学：本案例缺乏课堂／互教过程证据，不作为主调用。
+
+本次关键验收结论：调用路由必须允许“检查后不触发”。关联关系不是强制调用清单；若为了覆盖所有关联Skill而硬套机制，会产生虚假的解释。
+
+### 四、验收等级
+
+达到“案例闭环（有限范围）”：七个节点均有对应证据或明确缺口，且政策、行为、态度和内化得到区分。
+
+未达到“跨情境稳健”：美国联邦制和地方自治背景特殊；公众支持与吸烟率关联不能单独证明因果方向；缺少个体私人态度与长期内化数据；污名研究来自苏格兰，只作为风险提示。
+
+### 五、来源记录
+
+- U.S. DHHS (1986), *The Health Consequences of Involuntary Smoking: A Report of the Surgeon General*.
+- Tatalovich et al. (2017), *A geo-view into historical patterns of smoke-free policy coverage in the USA*, Tobacco Prevention & Cessation 3:134, DOI 10.18332/tpc/80135.
+- CDC Community Preventive Services Task Force, *Tobacco Use: Smoke-Free Policies*.
+- Rayens et al. (2007), *Public Opinion and Smoke-Free Laws*, Policy, Politics, & Nursing Practice 8(4):262–270, DOI 10.1177/1527154407312736.
+- Kelly et al. (2018), *Denormalization, smoke-free air policy, and tobacco use among young adults*, Social Science & Medicine, DOI 10.1016/j.socscimed.2018.05.051.
+- Strong et al. (2026), *Social norms and the decline in US cigarette smoking: evidence from 30 years of US representative surveys*, BMJ Public Health 4(2):e002389.
+- Chakraborty et al. (2025), *State Preemption and Local Tobacco Control: Constraints and Opportunities for Innovation in the US*, IJERPH 22(6):827, DOI 10.3390/ijerph22060827.
+- Haines et al. (2010), *“But it just has that sort of feel about it, a leper”—stigma, smoke-free legislation and public health*, BMC Public Health.
+
+第253节完成案例运行与Skill扩展。当前跨Skill路由获得一个有限范围的真实案例检验，尚不能宣称跨情境稳健。
