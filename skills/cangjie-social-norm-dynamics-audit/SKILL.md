@@ -535,3 +535,113 @@ Legros & Cislaghi（2019/2020）对既有社会规范综述进行整合，归纳
 - Ito, T., Kubota, K., & Ohtake, F. (2022). Long-term Consequences of the Hidden Curriculum on Social Preferences. *Japanese Economic Review*, 73, 269–297. 日本观察性数据分析。
 
 本节是跨来源审计工具化扩展。代际发展研究、学生声音研究、批判教育学与文化—制度模型保持各自理论归属，不拼接成单一因果理论。
+
+
+## 扩展审计模块：身份威胁、群体情绪与规范干预反弹
+
+### 十三、身份威胁：规范争议何时变成“我们是谁”的争议
+
+规范干预可能同时触及行为规则和身份意义。必须区分：
+1. **行为评价威胁**：行动者认为自己的某项行为受到批评。
+2. **道德自我威胁**：行动者把批评理解为“我是坏人/不道德的人”。
+3. **群体身份威胁**：行动者认为所属群体的历史、价值、地位或正当性遭到否定。
+4. **地位/资源威胁**：行动者担心规范改变会损害群体的权力、声誉、资源或特权。
+
+四者可以叠加，但干预方式不同。若把行为批评表达成对整个人或整个群体的定性谴责，可能把可讨论的行为问题升级为身份防御；反过来，行动者也可能借身份受威胁之名回避具体责任。审计必须分别测量威胁感、实际利益变化、群体认同强度和责任归因。
+
+**研究证据与边界**
+- Wenzel et al.（2020），*The Effects of Moral/Social Identity Threats and Affirmations on Psychological Defensiveness Following Wrongdoing*, *British Journal of Social Psychology*, 59(4), 1062–1081, DOI: 10.1111/bjso.12378：两项研究（N=202、N=143）发现社会/道德身份威胁会增强对过错的防御；在第二项研究中，针对身份威胁的价值肯定与更多道德参与和修复相关。样本与任务情境有限，不能推断所有价值肯定都有效，也不能替代问责。
+- Vescio et al.（2021），*The Affective Consequences of Threats to Masculinity*, *Journal of Experimental Social Psychology*, DOI: 10.1016/j.jesp.2021.104195：三项实验（N=1,083）显示，特定男性气质威胁可增加男性的愤怒、内疚、羞耻和公开不适，并在实验任务中影响共情/观点采择。该结果针对特定性别身份威胁，不应泛化为所有群体身份。
+- Crawford（2007），*The Renegotiation of Social Identities in Response to a Threat to Self-Evaluation Maintenance*, *Journal of Experimental Social Psychology*, 43, 39–47, DOI: 10.1016/j.jesp.2005.12.011：两项实验显示，自我评价威胁可引发身份疏离或重新归类，自我肯定机会会改变这一反应。实验室任务不能直接代表大规模群体规范转型。
+
+**身份威胁诊断**
+- 批评对象究竟是行为、道德自我、群体历史/身份，还是群体资源与地位？
+- 被批评者是否承认行为事实，却拒绝接受对其整体身份的否定？
+- 是否存在可验证的地位/资源损失，还是主要是象征性身份威胁？
+- 是否出现责任转移、否认事实、攻击批评者、群体边界收紧或身份重新定义？
+- 价值肯定是否帮助行动者承认具体责任并修复，还是被用作免除责任的安慰性程序？
+
+### 十四、情绪动员：情绪类型、评价对象与行动倾向
+
+情绪不是规范变化的单向发动机。分析时至少区分情绪类型、指向对象、评价判断和行动结果。
+
+| 情绪 | 常见评价焦点 | 可能行动倾向 | 主要误判风险 |
+|---|---|---|---|
+| 愤怒 | 认为某主体造成不公或违规 | 对抗、抗议、惩罚、要求改变 | 将愤怒直接等同于改革动机 |
+| 群体内疚 | 认为自己所属群体造成伤害 | 承认责任、补偿、修复 | 将内疚等同于公开抗议 |
+| 群体羞耻 | 群体形象/道德地位受到负面评价 | 可能推动改进，也可能导致隐藏、否认或防御 | 忽略群体认同和身份防御的调节 |
+| 恐惧/焦虑 | 预期损失、惩罚或不确定性 | 回避、顺从、沉默，也可能推动防御性动员 | 把沉默误判为认同 |
+| 厌恶 | 将对象评价为污染、越界或不可接受 | 排斥、隔离、污名化 | 将道德边界争议自然化 |
+| 敬佩/道德提升感 | 观察到被认为有价值的行动 | 模仿、支持、传播新实践 | 把短期赞赏等同于持久规范内化 |
+
+**研究证据与边界**
+- Shepherd, Spears & Manstead（2013），*‘This Will Bring Shame on Our Nation’: The Role of Anticipated Group-Based Emotions on Collective Action*, *Journal of Experimental Social Psychology*, 49(1), 42–57, DOI: 10.1016/j.jesp.2012.07.011：三项研究（N=179、186、128）发现，预期群体羞耻和愤怒可与反对群体不当行为的集体行动意愿相关；群体内疚在研究中更独特地关联补偿/修复。高群体认同者在特定条件下可能因预期羞耻而减少行动。不可把“羞耻”简单视为促进改革或阻碍改革的固定变量。
+- 2024年跨56个社会的预注册研究（*Anger and Disgust Shape Judgments of Social Sanctions across Cultures*, *Scientific Reports*, 14, 5591, DOI: 10.1038/s41598-024-55815-x）发现，对规范违规的愤怒和厌恶与支持对质、排斥及流言等制裁判断相关；愤怒尤其能预测对质。该研究主要测量制裁判断，不等于真实制裁行为或规范转型。
+- 2021年跨土耳其、以色列和美国的研究（*Expressive Suppression as an Obstacle to Social Change*, *Journal of Social Issues*, 77(3), 661–682）发现，表达抑制会调节系统正当化、负面情绪与集体行动意愿之间的关系；情绪表达受到压制时，不能简单由外显情绪水平推断内在态度或行动意愿。
+- 2022年群体情绪与赔偿支持元分析总结了群体内疚、羞耻和愤怒与对受害群体补偿政策支持之间的关系；不同情绪有不同评价焦点，结果限定于群际伤害与补偿政策场景。
+
+**情绪审计程序**
+- 记录情绪由谁体验、指向谁、针对何种事件，以及行动者认为谁负有责任。
+- 区分个人情绪、群体共享情绪、对未来情绪的预期和公开情绪表达。
+- 分别测量抗议、惩罚、补偿、修复、回避、沉默、模仿等结果，不用单一“支持改变”指标代替。
+- 检查情绪表达的社会成本和表达抑制；无公开表达不代表没有情绪。
+- 追踪情绪能否转化为持续行动、制度调整或规范内化；一次性动员不等于规范转型。
+
+### 十五、心理反抗与规范干预反弹
+
+**心理反抗（reactance）**是个体感知到行动或判断自由受到威胁后，出现的动机性抵抗，通常包含愤怒和反驳性认知。它不同于基于证据的异议、利益冲突、身份防御或单纯不信任。
+
+需区分至少五种反弹结果：
+1. **态度反弹**：态度向信息所反对的方向移动，或对信息来源更负面。
+2. **行为反弹**：目标行为增加或以其他方式恶化。
+3. **象征性抵制**：公开反对干预，以维护自主或群体身份。
+4. **策略性规避**：表面遵守，转入隐蔽、替代或规避行为。
+5. **制度性反弹**：干预引发反向动员、规则撤销或对执行机构的信任下降。
+
+这些结果不可互相替代。反弹可能来自自由受威胁，也可能来自信息不可信、政策成本、身份威胁、既得利益或实施不公。必须检验中介机制，不能把所有反对意见归为心理反抗。
+
+**研究证据与边界**
+- Rains（2013），*The Nature of Psychological Reactance Revisited: A Meta-Analytic Review*, *Human Communication Research*, 39(1), 47–73, DOI: 10.1111/j.1468-2958.2012.01443.x：对20项研究、N=4,942的元分析支持将心理反抗理解为愤怒与反驳性认知交织的状态；测量时不能只问“是否生气”。
+- Li & Shi（2026卷期；2025年6月在线发表），*Message Effects on Psychological Reactance: Meta-Analyses*, *Human Communication Research*, 52(1), 38–52, DOI: 10.1093/hcr/hqaf016：综合28篇文章、33项研究、146个效应量（2005—2024），高自由威胁语言相较低威胁语言提高愤怒、负面认知和心理反抗；效应受行为重复性和传播媒介调节。增益/损失框架未显示稳定差异。
+- Zhuang & Richards（2025在线；2026卷期），*When Is Injunctive Norms Messaging Counterproductive?*, *Health Communication*, 41(2), 336–348, DOI: 10.1080/10410236.2025.2514149：实验N=424发现“必须”式命令相较描述性规范和“应该”式表达引发更强的自由威胁感、心理反抗和较弱行为意向；该结果针对特定健康传播主题和语言操纵。
+- Snyder & Wicklund（1976），*Prior Exercise of Freedom and Reactance*, *Journal of Experimental Social Psychology*, 12(2), 120–130, DOI: 10.1016/0022-1031(76)90063-9：实验研究讨论高压劝服可能出现反向说服效应，并发现先表达意见等程序可能影响反抗；属于早期实验室证据，不应视为通用干预配方。
+
+**反弹审计流程**
+- 明确干预目标：改变认知、公开态度、行为频率、制度执行，还是规范内化？
+- 评估信息是否使用强制语气、羞辱、威胁、标签化或剥夺选择的表达。
+- 分别测量感知自由威胁、愤怒、反驳性认知、身份威胁、利益损失和信任。
+- 观察短期与长期结果；短期服从可能伴随长期抵制，短期反弹也可能随解释、协商和程序修正而消退。
+- 对反对者的异议先分类：事实争议、价值冲突、身份防御、自由受威胁、利益损失或执行不公；不以“反抗”标签压制正当异议。
+- 评估是否出现目标行为反弹、替代行为、地下化、信任损害或反向集体动员。
+
+### 十六、规范干预的设计校验
+
+规范干预的最小校验清单：
+1. **事实校验**：描述性规范信息真实、样本和参照群体清楚，不制造虚假多数。
+2. **自主性校验**：说明理由和后果，提供可理解的选择空间，避免无必要的强制语言。
+3. **身份校验**：批评具体行为与制度安排，不把可改变的行为问题扩展成对整个人或群体的本质定性。
+4. **责任校验**：价值肯定和关系修复不能替代事实核验、责任承担和受害者权益。
+5. **情绪校验**：不把羞辱、恐惧和愤怒当作可无限加码的动员燃料；区分促成修复的情绪与导致排斥的情绪。
+6. **程序校验**：给受影响者表达、申诉和参与修订的渠道。
+7. **结果校验**：同时追踪行为、态度、信任、公开表达、制裁、内化与反弹，必要时设置对照或分阶段评估。
+
+### 十七、更新后的执行步骤
+
+在原第1—21步后增加：
+22. **身份威胁识别**：区分行为评价、道德自我、群体身份和地位/资源威胁，检查身份防御与真实利益损失。
+23. **情绪动员识别**：区分愤怒、群体内疚、羞耻、恐惧、厌恶等情绪的对象、评价焦点和行动结果。
+24. **反弹机制识别**：区分心理反抗、态度反弹、行为反弹、象征抵制、策略规避和制度性反弹，并识别竞争性原因。
+25. **干预设计校验**：核对事实、自主性、身份、责任、情绪、程序和结果七个维度。
+
+### 新增来源与证据层级
+
+- Wenzel, M., et al. (2020). The Effects of Moral/Social Identity Threats and Affirmations on Psychological Defensiveness Following Wrongdoing. *British Journal of Social Psychology*, 59(4), 1062–1081. DOI: 10.1111/bjso.12378. 两项实验。
+- Vescio, T. K., Schermerhorn, N. E. C., Gallegos, J. M., & Laubach, M. L. (2021). The Affective Consequences of Threats to Masculinity. *Journal of Experimental Social Psychology*. DOI: 10.1016/j.jesp.2021.104195. 三项实验，N=1,083。
+- Crawford, M. T. (2007). The Renegotiation of Social Identities in Response to a Threat to Self-Evaluation Maintenance. *Journal of Experimental Social Psychology*, 43, 39–47. DOI: 10.1016/j.jesp.2005.12.011.
+- Shepherd, L., Spears, R., & Manstead, A. S. R. (2013). ‘This Will Bring Shame on Our Nation’: The Role of Anticipated Group-Based Emotions on Collective Action. *Journal of Experimental Social Psychology*, 49(1), 42–57. DOI: 10.1016/j.jesp.2012.07.011. 三项研究。
+- Rains, S. A. (2013). The Nature of Psychological Reactance Revisited: A Meta-Analytic Review. *Human Communication Research*, 39(1), 47–73. DOI: 10.1111/j.1468-2958.2012.01443.x. 20项研究，N=4,942。
+- Li, Z., & Shi, J. (2026). Message Effects on Psychological Reactance: Meta-Analyses. *Human Communication Research*, 52(1), 38–52. DOI: 10.1093/hcr/hqaf016. 28篇文章、33项研究、146个效应量；2025年6月在线发表。
+- Zhuang, J., & Richards, A. (2026). When Is Injunctive Norms Messaging Counterproductive? Exploring the Effect of Language Variation in Social Norms Messaging on Psychological Reactance. *Health Communication*, 41(2), 336–348. DOI: 10.1080/10410236.2025.2514149. 实验N=424；2025年6月在线发表。
+- Snyder, M. L., & Wicklund, R. A. (1976). Prior Exercise of Freedom and Reactance. *Journal of Experimental Social Psychology*, 12(2), 120–130. DOI: 10.1016/0022-1031(76)90063-9.
+
+本节为跨来源审计工具化扩展。身份威胁、群体情绪、心理反抗和社会规范干预研究保持各自理论归属，不将相关性、实验室效应和跨文化判断研究混为同一因果结论。
