@@ -300,3 +300,147 @@ Legros & Cislaghi（2019/2020）对既有社会规范综述进行整合，归纳
 - Gelfand, M. J., Gavrilets, S., & Nunn, N. (2024). Norm Dynamics: Interdisciplinary Perspectives on Social Norm Emergence, Persistence, and Change. *Annual Review of Psychology*, 75, 341–378. DOI: 10.1146/annurev-psych-033020-013319. 跨学科综述。
 
 以上模块是按不同机制编排的跨来源审计工具，不代表这些作者共同提出了单一规范竞争、生命周期或代际传递理论。
+
+
+## 扩展审计模块：家庭教育社会化、代际权力与文化记忆
+
+### 十四、家庭社会化：传递具有选择性，并非单向复制
+
+**Min, Silverstein & Lendon（2012）**
+- 研究：*Intergenerational Transmission of Values over the Family Life Course*, Advances in Life Course Research, 17(3), 112–120. DOI: 10.1016/j.alcr.2012.05.001。
+- 设计：美国代际生命历程研究（LSOG）1971与2000年两轮数据，775组亲子配对。
+- 发现：成年子女价值观相似性在很大程度上与早期价值传递有关；亲子关系质量影响宗教信念和性别角色态度的传递强度，且不同价值内容的稳定性不同。
+- 边界：长期关联不能自动排除共同环境、社会地位和选择性相似等解释；价值内容不同，不能推断所有规范都同样稳定。
+
+**Pinquart & Silbereisen（2004）**
+- 研究：*Transmission of Values from Adolescents to Their Parents: The Role of Value Content and Authoritative Parenting*, Adolescence, 39(153), 83–100。
+- 设计：431组母子／母女配对与346组父子／父女配对，一年间隔追踪。
+- 发现：青少年会在新技术、传统生活方式和宗教等与其生活相关的议题上影响父母价值观；父母接纳和支持程度与反向传递有关。
+- 边界：反向传递取决于议题显著性和关系条件，不能推断家庭中的权力不对称已经消失。
+
+**Cipriani, Giuliano & Jeanne（2013）**
+- 研究：*Like Mother Like Son? Experimental Evidence on the Transmission of Values from Parents to Children*, Journal of Economic Behavior & Organization, 100, 100–111. DOI: 10.1016/j.jebo.2013.03.002。
+- 设计：亲子参与公共品博弈，检验亲子亲社会合作行为关联。
+- 结果：研究数据不能拒绝亲子合作程度相关系数为零的假设；未发现亲社会价值从父母传递到子女的有力证据。
+- 审计意义：代际价值传递不能当作必然规律；实验任务、价值测量与现实生活中的规范遵守并非同一对象。
+
+**家庭社会化的审计原则**
+- 分开测量传递者的价值、接收者感知到的价值和接收者自己的价值；
+- 检查传递发生在何种年龄阶段、议题类型和关系质量之下；
+- 追踪传递方向，允许子女反向影响父母；
+- 区分价值相似、行为模仿、明确教学和因果传递；
+- 允许传递失败、选择性接受和代际反向影响，不预设家庭必然复制父母价值。
+
+### 十五、教育社会化：规则服从不等于自主内化
+
+本模块与教育学库已有 Skills 建立跨库协作关系，不把教育理论归属到社会规范研究作者名下：
+
+- `cangjie-m123-internalization-ladder`：区分外摄、认同与整合，检查外部要求是否转化为自主认可的行动理由。
+- `cangjie-m66-hidden-curriculum-reader`：识别学校日常安排可能传递的未明言规则；须以学生经验和行为证据验证，不能仅凭分析者意图推断内化。
+- `cangjie-m66-counter-memory`：追溯被淘汰的教育替代方案，防止把现行规范误认为唯一可能。
+- `cangjie-m118-culture-nine-step-loop`：在文化教育设计和复盘中识别课程所守护或挑战的规范。
+- `cangjie-m78-caring-relation`：检查教育者是否为学习者的真实回应与拒绝保留空间。
+
+**Williams & Ciarrochi（2020）**
+- 研究：*Perceived Parenting Styles and Values Development: A Longitudinal Study of Adolescents and Emerging Adults*, Journal of Research on Adolescence, 30(2), 541–558. DOI: 10.1111/jora.12542。
+- 设计：追踪青少年时期的教养感知及高中后价值发展，区分价值优先级、调节方式（受控／自主）和价值实践。
+- 发现：早期权威型教养与青年后期更高的价值重要性和自主调节相关；青春期后期的专制型教养与更受控制的价值调节相关。
+- 边界：纵向预测不等于随机实验因果；不同父母角色和价值内容的结果不能混为一谈。
+
+**Jang, Kim & Reeve（2012）**
+- 研究：*Longitudinal Test of Self-Determination Theory’s Motivation Mediation Model in a Naturally Occurring Classroom Context*, Journal of Educational Psychology, 104(4), 1175–1188. DOI: 10.1037/a0028089。
+- 设计：韩国500名八年级学生，学期内三阶段纵向测量。
+- 发现：早期感知到的教师自主支持与中期自主需要满足相关，中期需要满足与后期课堂投入相关，后期投入又预测课程成绩。
+- 边界：研究支持自然课堂中的纵向中介路径，不意味着所有规范内化都必须通过相同心理链条，也不能将相关路径视为完全排除混杂的因果证明。
+
+**教育审计五层**
+1. 行为服从：是否按要求行动；
+2. 规则理解：能否解释规则及其适用条件；
+3. 理由认同：是否认可规则的理由；
+4. 自主内化：低监督条件下是否持续按自我认可的理由行动；
+5. 反思修订：能否识别规则的不适用、不公或与更高原则冲突，并提出有理由的修订。
+
+教育者需要同时提供清晰边界、理由解释、真实选择和质疑空间。自主支持不等于取消规则；规范内化也不等于无条件服从。
+
+### 十六、代际权力：不能把传递差异全部归因于长辈意图
+
+规范传递发生在权力不对称关系中，但权力不对称有多种来源：
+- 年龄、知识和经验差异；
+- 资源控制与经济依赖；
+- 惩罚、奖励和机会分配权；
+- 对规则的解释权和议程设置权；
+- 对历史叙事、群体身份和合法记忆的选择权；
+- 接收者表达异议、退出关系或提出替代方案的实际成本。
+
+审计时须区分：
+1. **权威影响**：接收者认为传递者有知识或经验优势；
+2. **制度权力**：传递者能配置资源、评价或惩罚；
+3. **关系依赖**：接收者因情感、经济或身份依赖而服从；
+4. **叙事权力**：传递者决定哪些历史被记住、哪些经验被忽略；
+5. **协商能力**：接收者能否安全质疑、解释和修订规范。
+
+不要把所有传递都说成压迫，也不要把家庭或学校中的表面同意视为自由认同。判断自主性需检查拒绝成本、异议保护、信息可得性和真实选择。
+
+### 十七、文化记忆：历史叙事会筛选、压缩并重构规范
+
+**Dessí（2008）**
+- 研究：*Collective Memory, Cultural Transmission, and Investments*, American Economic Review, 98(1), 534–560. DOI: 10.1257/aer.98.1.534。
+- 理论模型：年轻一代对制度、规范和价值的判断受其接收的集体记忆影响；群体可能强调正面记忆、压低负面记忆，以影响文化投资和制度评价。
+- 模型结论：记忆偏差可能带来文化过度乐观或悲观，以及过度或不足投资；文化异质性会限制操纵集体记忆的空间。
+- 边界：这是理论模型，不能当作所有社会记忆都由精英有意操纵的实证证明。
+
+**Hirst, Yamashiro & Coman（2018）**
+- 研究：*Collective Memory from a Psychological Perspective*, Trends in Cognitive Sciences, 22(5), 438–451. DOI: 10.1016/j.tics.2018.02.010。
+- 综述指出，集体记忆既可能自上而下由公共叙事塑造，也可能自下而上由群体互动形成；个人自传记忆、家庭叙事与历史表征之间存在相互作用。
+- 边界：集体记忆没有单一统一心理机制；不同研究测量的记忆表征、身份功能和传播过程不可直接等同。
+
+**Luminet等（2020）**
+- 研究：*Intergenerational Transmission of World War II Family Historical Memories of the Resistance*, Journal of Applied Social Psychology, 24(3), 302–314. DOI: 10.1111/ajsp.12436。
+- 设计：访谈20个法语比利时家庭、跨三代，考察二战抵抗运动家族记忆。
+- 发现：故事在代际传递中会丢失细节，但不会完全消失；某些家族神话可跨代保留。
+- 边界：样本是特定历史与家庭情境，不能直接推广到所有国家、历史记忆或家庭。
+
+**文化记忆审计**
+- 谁选择值得记住的事件、人物和因果解释？
+- 哪些受害、失败、协作或抵抗经验被强调或省略？
+- 传递的是事实、评价、身份认同还是行为教训？
+- 下一代是否能接触不同来源、交叉核验和提出异议？
+- 记忆内容如何在家庭讲述、学校教材、纪念仪式和媒体中发生变化？
+- 记忆是促进责任与理解，还是制造单一身份叙事和对外群体的固定敌意？
+
+### 十八、文化错配与规范持续：低效规范不一定靠精英强制维持
+
+**Belloc & Bowles（2013）**
+- 研究：*The Persistence of Inferior Cultural-Institutional Conventions*, American Economic Review, 103(3), 93–98. DOI: 10.1257/aer.103.3.93。
+- 理论模型：文化与制度共同演化；即使某种文化—制度配置在帕累托意义上劣于替代方案，也可能长期持续。
+- 重要结论：在其模型中，低效配置的持续并不需要精英权力发挥作用；个体非协调更新和既有合同／规范之间的相互依赖即可造成持续。
+- 边界：模型不证明现实中的精英权力不重要；它只说明精英强制不是解释低效规范持续的必要条件。
+
+**审计结论**
+- 文化错配是规范与当前环境、技术、人口结构或制度条件之间的适配下降；
+- 规范持续可能来自协调成本、预期互相依赖、学习成本、沉没成本、身份认同、制度互补或权力保护；
+- 不得把所有持续都解释为既得利益者操纵，也不得因模型显示内生持续就忽视现实权力；
+- 判断规范是否过时，应比较其当前功能、成本分配、替代方案和环境变化，而不是只看其历史来源。
+
+### 十九、扩展执行步骤
+
+在原十三步基础上增加：
+14. **家庭传递方向与选择性**：同时追踪父母对子女、子女对父母及家庭成员之间的影响；按价值内容和发展阶段分层。
+15. **教育内化与隐性课程**：分别测量服从、理解、认同、内化和修订能力；以学习者经验验证隐性规则。
+16. **代际权力与异议成本**：识别资源、评价、惩罚、解释和叙事权力，并记录接收者拒绝、质疑或退出的真实成本。
+17. **文化记忆的选择与变形**：追踪事件选择、叙事压缩、事实核验、身份功能及跨代细节流失。
+18. **文化错配与持续机制**：比较规范与当下环境的适配程度，分别检验协调成本、制度互补、身份、利益和权力机制。
+
+### 新增来源与证据层级
+
+- Min, J., Silverstein, M., & Lendon, J. P. (2012). Intergenerational Transmission of Values over the Family Life Course. *Advances in Life Course Research*, 17(3), 112–120. DOI: 10.1016/j.alcr.2012.05.001. 代际生命历程纵向研究。
+- Pinquart, M., & Silbereisen, R. K. (2004). Transmission of Values from Adolescents to Their Parents: The Role of Value Content and Authoritative Parenting. *Adolescence*, 39(153), 83–100. 双向家庭价值传递研究。
+- Cipriani, M., Giuliano, P., & Jeanne, O. (2013). Like Mother Like Son? Experimental Evidence on the Transmission of Values from Parents to Children. *Journal of Economic Behavior & Organization*, 100, 100–111. DOI: 10.1016/j.jebo.2013.03.002. 公共品实验，报告未发现亲子合作程度的显著相关。
+- Williams, K. E., & Ciarrochi, J. (2020). Perceived Parenting Styles and Values Development: A Longitudinal Study of Adolescents and Emerging Adults. *Journal of Research on Adolescence*, 30(2), 541–558. DOI: 10.1111/jora.12542. 价值内化纵向研究。
+- Jang, H., Kim, E. J., & Reeve, J. (2012). Longitudinal Test of Self-Determination Theory’s Motivation Mediation Model in a Naturally Occurring Classroom Context. *Journal of Educational Psychology*, 104(4), 1175–1188. DOI: 10.1037/a0028089. 自然课堂纵向研究。
+- Dessí, R. (2008). Collective Memory, Cultural Transmission, and Investments. *American Economic Review*, 98(1), 534–560. DOI: 10.1257/aer.98.1.534. 理论模型。
+- Hirst, W., Yamashiro, J. K., & Coman, A. (2018). Collective Memory from a Psychological Perspective. *Trends in Cognitive Sciences*, 22(5), 438–451. DOI: 10.1016/j.tics.2018.02.010. 心理学综述。
+- Luminet, O., et al. (2020). Intergenerational Transmission of World War II Family Historical Memories of the Resistance. *Journal of Applied Social Psychology*, 24(3), 302–314. DOI: 10.1111/ajsp.12436. 三代家庭访谈。
+- Belloc, M., & Bowles, S. (2013). The Persistence of Inferior Cultural-Institutional Conventions. *American Economic Review*, 103(3), 93–98. DOI: 10.1257/aer.103.3.93. 文化—制度共同演化理论模型。
+
+本模块是跨来源审计编排。教育学库Skills提供相邻方法接口，不改变各自原著理论归属，也不把家庭、教育、文化记忆和制度持续归并成单一理论。
