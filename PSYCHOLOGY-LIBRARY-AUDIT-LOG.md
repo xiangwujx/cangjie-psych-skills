@@ -8272,3 +8272,58 @@ Vetterlein与Schmidtke（2025）研究国际组织政策规范，提出耐久性
 - National Academies (2016). *Preventing Bullying Through Science, Policy, and Practice*, relevant chapter on school-based prevention and peer-group interventions.
 
 第255节完成。当前已有美国、日本公共政策和芬兰学校教育三个案例，初步显示框架能跨领域迁移；尚不支持普遍性或长期内化的结论。
+
+
+## 二百五十六、组织安全发声规范转型：航空 CRM 与 NASA ASRS（2026-12-30）
+
+### 一、案例与研究证据
+
+选取航空安全治理，分为现场机组互动（CRM）和组织安全报告（NASA ASRS）两个层面。区分员工建言、安全发声、安全事件报告和吹哨，避免把不同渠道与责任规则合并。
+
+- Edmondson（1999）对制造企业51个团队的多方法现场研究发现，团队心理安全与团队学习行为相关；不是随机干预试验。
+- Detert & Burris（2007）对3,149名员工、223名管理者的两阶段研究发现，管理者开放行为与员工建言相关，员工感知心理安全部分中介该关系。
+- Morrison（2014、2023）综述员工建言与沉默研究，强调人际风险、预期效用、领导回应与组织情境。
+- FAA CRM指导文件要求沟通、询问／倡议／坚定表达、冲突处理、团队复盘、持续训练和反馈与SOP整合。
+- NASA ASRS自1976年运行，采用自愿、保密、非惩罚和独立第三方管理机制；FAA对符合条件的非故意违规报告提供有限执法处罚豁免。
+- NASA明确说明ASRS数据属于自愿提交的软数据，存在自我选择偏差，报告未经逐项独立核实，不能用报告数量推断整个航空系统的风险发生率。
+- 医疗行业一项纳入34项研究的系统叙述性综述发现，员工发声干预结果多数不明确，层级关系、跨专业文化与心理安全影响实施。
+
+### 二、七节点闭环
+
+1. **识别**：区分员工建言、安全发声、安全事件报告、吹哨；区分现场异议、报告渠道、整改结果和长期内化。
+2. **诊断**：识别人际风险、无效预期、权威梯度、信息性／规范性从众和权威服从；沉默不能直接推断为认同。
+3. **传播**：CRM通过简报、标准化沟通、询问／倡议／坚定表达、冲突处理、复盘与情境演练传播；ASRS通过去标识化案例、安全通讯和风险警示扩散经验。
+4. **正当性**：以生命安全和系统纠错为依据；区分诚实差错、系统诱发错误、冒险行为和故意违规；保密与非惩罚不等于普遍免责，也不应封堵外部吹哨。
+5. **制度化**：CRM与SOP、复训、反馈、升级路径结合；报告系统需有保密、反报复、调查、整改责任人、时限和关闭验证。
+6. **再生产**：通过重复训练、管理者示范、飞行前简报、复盘、报告案例反馈和新员工培养维持；现有材料不足以证明所有层级和无监督情境下均已内化。
+7. **反馈**：同时监测发声机会、管理者回应、报告质量、整改时效、重复风险、报复事件和安全结果。报告量上升或下降都不能脱离暴露量、渠道信任和报告类型解释。
+
+### 三、跨 Skill 实际调用
+
+读取并应用：
+- 总体社会规范动态审计：七节点与变量分离；
+- M203赋能机构：制度成本、权力不对等和管理责任；
+- M232从众双动机：从众与权威服从分离；
+- M233群体结构：角色、规范、共同目标和信息关系；
+- M254描述与规范边界：相关证据不能自动变成员工道德义务；
+- M256影响伦理透明性：仅用于管理层动员与制度沟通的知情、透明和拒绝空间。
+
+未将M264作为主调用；未把吹哨、从众、服从和心理安全合并为一个机制。
+
+### 四、验收结论
+
+达到“案例闭环（组织安全场景，有限范围）”。核心结论：发声规范需要行为训练、管理者回应、可信报告渠道、纠错反馈和反报复保护共同维持。只培训员工勇敢表达或只开设匿名邮箱，都不足以证明组织规范已转型。
+
+不判定为跨情境稳健：团队研究不能直接证明航空事故率因心理安全下降；FAA CRM通告不是单一方案的随机对照评估；ASRS不能用于估算风险发生率；医疗行业干预综述提示跨行业实施效果不确定。本节未对特定航空公司改革前后结果进行因果评估。
+
+### 五、来源
+
+- Edmondson (1999), *Psychological Safety and Learning Behavior in Work Teams*, ASQ 44(2), 350–383. DOI: 10.2307/2666999.
+- Detert & Burris (2007), *Leadership Behavior and Employee Voice: Is the Door Really Open?*, AMJ 50(4), 869–884. DOI: 10.5465/AMJ.2007.26279183.
+- Morrison (2014), *Employee Voice and Silence*, Annual Review of Organizational Psychology and Organizational Behavior 1, 173–197. DOI: 10.1146/annurev-orgpsych-031413-091328.
+- Morrison (2023), *Employee Voice and Silence: Taking Stock a Decade Later*, Annual Review of Organizational Psychology and Organizational Behavior 10, 79–107. DOI: 10.1146/annurev-orgpsych-120920-054654.
+- FAA, *AC 120-51D: Crew Resource Management Training*.
+- NASA ASRS, official program overview, confidentiality, outputs and data-limit documentation.
+- 2021 systematic narrative review of 34 healthcare speaking-up intervention studies.
+
+Skill与日志已更新。此次为定向跨Skill案例验收，不代表心理学库1,097张卡全部完成全文语义审计。
