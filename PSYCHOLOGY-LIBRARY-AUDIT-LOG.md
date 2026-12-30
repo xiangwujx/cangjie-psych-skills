@@ -7013,3 +7013,72 @@ M256多元无知卡现已吸收规范焦点理论的必要测量维度，但仍�
 - Douglas, B. D., Holley, K., Isenberg, N., Kennedy, K. R., & Brauer, M. (2024). Social Sanctions in Response to Injunctive Norm Violations. *Current Opinion in Psychology*, 59, 101850. DOI: 10.1016/j.copsyc.2024.101850.
 
 **本节结论：** 修正M281社会自我卡的分类层级问题；确认M281自我控制、M275社会兴趣／犯罪预防／平等合作卡已有相关覆盖。全库仍缺少独立的社会制裁与规范执行诊断流程，下一轮转向正式与非正式制裁、制裁成本及内在动机挤出效应。
+
+
+## 二百三十九、正式惩罚、非正式制裁与奖励动机挤出审计（2026-12-30）
+
+### 一、审计范围
+
+继续检查规范执行与组织激励，回读：
+- M281 `social-reward-workplace-design`；
+- M275 `school-cooperation-design`；
+- M235 `exit-channel-design`、`slippery-slope-breakpoint`；
+- 并结合M281 `self-harmonizing-group-influence` 与 `social-self-control-panoptic`。
+
+### 二、发现并修正的问题
+
+**M281 `social-reward-workplace-design`：原有设计强调薪酬、公平、认可和归属，但缺少奖励控制感与内在动机挤出风险的明确审查。**
+
+原卡已要求：
+- 先检查薪酬、工作量、安全和程序公平；
+- 认可应具体、真实、与贡献相称；
+- 避免公开羞辱、强制社交和只奖励可见劳动；
+- 同时观察绩效、公平、压力与员工福祉。
+
+但仍未区分奖励的控制性与信息性，也未要求检查奖励撤除后的行为变化。
+
+已修订：
+- 新增“激励的控制感与动机风险”，区分提供能力信息的积极反馈与控制性奖励条件；
+- 补入预期奖励、参与／完成／绩效绑定、有趣任务等条件变量；
+- 增加奖励撤除后的自由选择、兴趣、工作质量和福祉复测；
+- 明确奖励挤出效应是条件性风险，不可泛化为所有奖励必然有害；
+- 补入Deci、Koestner与Ryan（1999）以及Cerasoli等（2014）的外部元分析来源，并标明不属于Lieberman原著。
+
+文件已写回并回读：`skills/cangjie-m281-social-reward-workplace-design/SKILL.md`。新文件SHA：`99e2d982dca0180bf77f36ee8787b196d2246987`；提交：`56bf01c82faa6d8c4a5ee3889fc9259768145162`。
+
+### 三、其余技能验收结论
+
+1. **M275 `school-cooperation-design`**：明确反对羞辱、公开攻击和单纯服从；强调真实互赖任务、个体贡献、学生选择权和共同责任，并要求先检查任务意义、安全与资源条件。其目标是课堂合作结构，不是正式纪律处分或非正式社会制裁流程。通过本轮边界抽查。
+2. **M235 `exit-channel-design`**：重点是权威命令下暂停、拒绝、升级和反报复保护；它不能替代群体成员对规范违反者的日常非正式制裁分析。通过本轮边界抽查。
+3. **M235 `slippery-slope-breakpoint`**：追踪行动序列、承诺和退出成本，不负责判断某项社会规范是否正当，也不等同于制裁机制。通过本轮边界抽查。
+
+### 四、必须保持的概念边界
+
+- **正式惩罚**：由具有制度授权的主体依规则、程序和申诉机制实施；合法性、比例性、程序正义与可复核性是核心检查点。
+- **非正式社会制裁**：同伴或群体成员通过赞许、否定、嘲笑、流言、排斥等反应执行命令性规范；执行者未必拥有正式授权。
+- **奖励与制裁**：奖励可以强化某些行为，制裁可以提高违规成本；二者都不能单独证明规范已被内化。
+- **规范内化**：行为者因价值认同而遵守，与因监控、奖惩或关系压力而遵守不同。
+- **社会认可与控制性激励**：具体、可信的正向反馈可能支持能力感；预期且与任务绑定的有形奖励在部分条件下可能削弱自由选择动机。不能把所有表扬、奖金或激励一概而论。
+- **规范正当性与执行有效性**：某项规范被稳定执行，不代表它正当；某种制裁短期有效，也不代表其长期社会后果可接受。
+- **制度信任与执法**：信任不能取代对严重违规的公正执行；正式执行也不能替代规范建设和自愿认同。应分别处理规范形成、违规调查、程序保障与制裁实施。
+
+### 五、覆盖缺口与下一步
+
+现有技能已经分别覆盖：
+- 规范类型与焦点（M256）；
+- 规范信息干预反弹（M256）；
+- 影响接受与内化过程（M232／M281）；
+- 组织奖赏与公平（M281）；
+- 权威服从、退出和反报复机制（M235）；
+- 教育中的合作与反羞辱设计（M275）。
+
+仍缺少独立的“社会制裁与规范执行”流程，特别是制裁者／旁观者的角色、制裁成本、权力差异、程序正义、申诉和制裁副作用。现阶段不应把这些内容硬塞进M235米尔格拉姆实验卡或M281社会奖赏卡。
+
+### 六、外部研究依据
+
+- Deci, E. L., Koestner, R., & Ryan, R. M. (1999). A Meta-Analytic Review of Experiments Examining the Effects of Extrinsic Rewards on Intrinsic Motivation. *Psychological Bulletin*, 125(6), 627–668. DOI: 10.1037/0033-2909.125.6.627.
+- Cerasoli, C. P., Nicklin, J. M., & Ford, M. T. (2014). Intrinsic Motivation and Extrinsic Incentives Jointly Predict Performance: A 40-Year Meta-Analysis. *Psychological Bulletin*, 140(4), 980–1008. DOI: 10.1037/a0035661.
+- Wenzel, M., & Woodyatt, L. (2025). The Power and Pitfalls of Social Norms. *Annual Review of Psychology*, 76, 583–606. DOI: 10.1146/annurev-psych-020124-120310.
+- Douglas, B. D., Holley, K., Isenberg, N., Kennedy, K. R., & Brauer, M. (2024). Social Sanctions in Response to Injunctive Norm Violations. *Current Opinion in Psychology*, 59, 101850. DOI: 10.1016/j.copsyc.2024.101850.
+
+**本节结论：** 修正M281工作激励卡遗漏奖励控制感与内在动机风险的问题。M275课堂合作和M235组织退出卡通过边界抽查。社会制裁与规范执行仍需独立流程，下一轮应进一步审计制裁的执行者、旁观者、成本、权力不对称和程序正义。
