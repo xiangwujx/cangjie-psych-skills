@@ -41,6 +41,7 @@ related_skills: [cangjie-m232-prejudice-three-source, cangjie-m232-situation-fir
 三条纪律：
 - **不给群体下指令**。群体不会执行，个人会。
 - **不羞辱未行动者**。责任扩散是可设计的环境问题。
+- **不把所有旁观者不行动都归为责任扩散**。模糊情境中还可能出现多元无知（把他人不行动误读为无需帮助）或评价顾虑；须按中断步骤分别判断。
 - **限定能力边界**。不鼓励无保护的专业救援，只做呼叫、隔离、基础支持。
 
 ---
@@ -129,6 +130,7 @@ related_skills: [cangjie-m232-prejudice-three-source, cangjie-m232-situation-fir
 - 与「责任扩散」同源：本 skill 是其五步化操作。
 - 与「高危行业告警设计（如核电站）」互补：那给工程规范，本 skill 给心理依据。
 - 与「心理安全感」互补：那管说真话，本 skill 管动手帮。
+- 与M256 `pluralistic-ignorance-break` 分工：本卡是旁观者助人五步流程，涵盖责任扩散等多个中断点；M256专门分析多元无知这一群体层面的规范误判，不可将其等同于整个旁观者效应。
 
 ---
 
@@ -137,6 +139,7 @@ related_skills: [cangjie-m232-prejudice-three-source, cangjie-m232-situation-fir
 - composes-with: `cangjie-m232-prejudice-three-source`（谁能得到帮助也受偏见影响）
 - composes-with: `cangjie-m232-situation-first-attribution`（归因次序）
 - contrasts-with: `cangjie-m232-conformity-dual-motive`（不作为 vs 不发言）
+- contrasts-with: `cangjie-m256-pluralistic-ignorance-break`（助人流程多机制 vs 多元无知特定机制）
 
 ## 审计信息
 
