@@ -5,7 +5,7 @@ description: |
 source_book: 跨来源研究工具；核心综述：Gelfand, Gavrilets & Nunn (2024)；Tankard & Paluck (2016)
 source_chapter: Gelfand et al. (2024), Annual Review of Psychology, 75, 341–378, DOI: 10.1146/annurev-psych-033020-013319；Tankard & Paluck (2016), Social Issues and Policy Review, 10(1), 181–211, DOI: 10.1111/sipr.12022；Centola (2010), Science, 329(5996), 1194–1197, DOI: 10.1126/science.1185231；Paluck & Shepherd (2012), Journal of Personality and Social Psychology, 103(6), 899–915；Lane, Nosenzo & Sonderegger (2023), American Economic Review, 113(5), 1255–1293, DOI: 10.1257/aer.20210970；Kuran (1995), Private Truths, Public Lies
 tags: [social-norms, norm-dynamics, network-diffusion, institutional-signals, social-change]
-related_skills: [cangjie-m256-pluralistic-ignorance-break, cangjie-m233-minority-influence-route]
+related_skills: [cangjie-m256-pluralistic-ignorance-break, cangjie-m233-minority-influence-route, cangjie-m232-conformity-dual-motive, cangjie-m232-group-polarization-guard, cangjie-m233-group-not-sum, cangjie-m233-social-field-reading, cangjie-m201-five-step-intergroup-analysis, cangjie-m256-ethical-influence-transparency-test, cangjie-m281-cooperation-prosocial-behavior, cangjie-m203-enabling-institution-check, cangjie-m206-social-contract-audit, cangjie-m262-correlation-to-institution-jump-audit, cangjie-m254-description-vs-norm-guard, cangjie-m279-descriptive-normative-ethics-boundary]
 ---
 
 # 社会规范动态审计：纠偏、扩散与转型
@@ -962,4 +962,115 @@ Vetterlein与Schmidtke（2025）研究国际组织中的政策规范，提出耐
 - Barnes, J., & Burke, T. F. (2006). The Diffusion of Rights: From Law on the Books to Organizational Rights Practices. *Law & Society Review*, 40(3), 493–524. DOI: 10.1111/j.1540-5893.2006.00271.x. 六个组织案例，研究法律如何转化为组织标准流程和非正式惯例。
 - Bromley, P., & Powell, W. W. (2012). From Smoke and Mirrors to Walking the Talk: Decoupling in the Contemporary World. *Academy of Management Annals*, 6(1), 483–530. DOI: 10.5465/19416520.2012.684462. 组织脱钩理论综述，区分政策—实践与手段—目的脱钩。
 - Vetterlein, A., & Schmidtke, T. (2025). Contextualizing Norms: International Organizations and the Creation of Resilient Policy Norms. *Journal of International Relations and Development*, 28, 402–428. DOI: 10.1057/s41268-025-00355-8. 四个国际组织政策案例；提出规范韧性类型和组织内部自下而上的重要性。
+
+
+
+## 整体闭环审计模块：与心理学库既有 Skills 的职责边界和调用路由
+
+### 四十二、先区分研究对象、分析层级与变化结果
+
+社会规范动态分析与相邻心理学技能存在交叉，但交叉不等于重复。启动时先写出三个字段：
+
+1. **研究对象**：个人判断、群体互动、共享行为期待、组织规则、制度信号或社会再生产。
+2. **分析层级**：个体、互动关系、小群体、组织、跨组织网络、社会制度。
+3. **待解释结果**：判断改变、公开表达改变、行为改变、规范感知改变、共享规范改变、制度化或长期内化。
+
+若三项未明确，不直接选择理论机制。特别注意：
+- **从众**是个体判断或行为受到群体影响的过程；**规范转型**是共享期待、认可／谴责标准或适用边界的持续改变。
+- **群体极化**是讨论后立场沿初始倾向变得更极端；它可能影响规范变化，但不能单凭立场极化断言规范已改变。
+- **群体思维**是决策过程中的异议审查受损；它不等同于规范一致，也不等同于群体极化。
+- **少数派影响**解释少数意见如何影响多数判断；它不是完整的社会运动、网络扩散或制度化理论。
+- **合作、服从、从众和规范遵守**可能表现相似，动机和权力关系却不同，必须分别识别。
+
+### 四十三、既有 Skills 的分工路由表
+
+| 任务与触发条件 | 优先调用 Skill | 本工具的职责 |
+|---|---|---|
+| 错估他人私人态度或群体支持，公开表达与私人判断不一致 | `cangjie-m256-pluralistic-ignorance-break`；必要时补查Kuran偏好伪装 | 评估认知纠偏是否推动真实规范变化 |
+| 判断受信息性影响、规范性影响或群体接纳压力驱动 | `cangjie-m232-conformity-dual-motive` | 不把一次从众行为直接当作规范内化 |
+| 讨论后立场更极端，或决策过程压制异议 | `cangjie-m232-group-polarization-guard` | 判断它是否进一步改变共享期待与规范边界 |
+| 群体规模、意见一致性、角色和信息关系影响互动 | `cangjie-m233-group-not-sum` | 将群体结构作为传播和执行的条件，不以人数代替机制 |
+| 解释某次沉默、表达或互动在具体情境中的功能 | `cangjie-m233-social-field-reading` | 仅在跨时段、跨场域规范变化需要解释时接管 |
+| 少数派提出新规范或挑战既有惯例 | `cangjie-m233-minority-influence-route` | 追踪主张是否进入网络扩散、制度承认与日常实践 |
+| 部门、专业、代际等群际边界与资源冲突 | `cangjie-m201-five-step-intergroup-analysis` | 追踪边界干预是否改变规范及其受益／受损分布 |
+| 设计说服、动员或规范倡议，需审查操纵与拒绝权 | `cangjie-m256-ethical-influence-transparency-test` | 评价影响策略的伦理边界，不把有效传播等同于正当转型 |
+| 反操纵导致过度不信任或关系隔离 | `cangjie-m256-influence-immunity-not-island` | 审查防御策略是否损害合理合作和规范沟通 |
+| 自愿合作、助人、互惠与群体贡献 | `cangjie-m281-cooperation-prosocial-behavior` | 区分合作行为、服从和规范性压力，追踪合作规范的制度条件 |
+| 课堂、同伴学习、互教与教育社会化 | `cangjie-m281-social-learning-teaching` | 只在教育场景审查规范传递，不把教学互动外推为一般社会化定律 |
+| 规则环境是否支持正直、公平和亲社会行为 | `cangjie-m203-enabling-institution-check` | 将规范目标落实为制度环境审计，并检查权力不对等边界 |
+| 合作中受益、代价、条件和作弊漏洞 | `cangjie-m206-social-contract-audit` | 检查互惠规则是否支撑规范遵守，不把所有不公归结为作弊 |
+| 从经验相关或行为研究推导制度改革 | `cangjie-m262-correlation-to-institution-jump-audit` | 逐级检查相关、机制、干预、制度与价值选择 |
+| 把经验描述直接转成道德命令或政策要求 | `cangjie-m254-description-vs-norm-guard`；幸福科学场景可补查M279 | 分离经验描述与规范性主张；本工具中的“社会规范”是研究对象，不等于“应该”命题 |
+| 把评价标准与人的实际心理过程混为一谈 | `cangjie-m264-norm-vs-process-separation` | 仅用于评价标准／认知过程混淆；不得把它当作社会规范理论 |
+
+此表是调用路由，不要求每次同时调用所有 Skills。按任务触发最小充分组合，避免技能堆叠。
+
+### 四十四、调用顺序：从对象识别到制度闭环
+
+建议按以下顺序运行，遇到不适用的分支即可跳过：
+
+1. **对象识别**：确定共享期待、行为、私人态度、公开表达、制度规则和群体边界中究竟哪一项发生变化。
+2. **微观机制识别**：必要时调用从众、社会影响、少数派影响、群体极化或群际分析 Skill。
+3. **传播机制识别**：检查直接观察、社会强化、关系网络、桥接者、信息来源和身份认同；不把不同扩散机制合并。
+4. **规范与制度区分**：检查正式规则、执行成本、制度信号、组织惯例与非正式制裁是否一致。
+5. **正当性与伦理检查**：审查规范的权利影响、程序公平、差异化成本、发声机会和拒绝权。
+6. **组织嵌入与社会再生产**：检查责任、资源、流程、培训、日常示范和代际传递。
+7. **结果评估**：分别测量行为、规范感知、私人态度、公开表达、制度执行、合法性和长期稳定性。
+8. **反馈修订**：检查不良后果、反弹、例外扩张和规范本身是否需要改变。
+
+调用顺序不是理论上的单向因果链。现实中制度、行为、身份和规范感知可能相互反馈；本流程用于避免遗漏变量和概念跳级。
+
+### 四十五、跨 Skill 冲突检查与概念纠偏
+
+本轮抽查发现的重点不是理论互相否定，而是相似词汇容易诱发错误调用。设置以下纠偏规则：
+
+- **“规范”至少有三种含义**：社会共享的行为期待；规范性评价标准；组织正式规则。引用时必须标注具体含义。
+- **描述性规范与规范性主张不同**：前者是“人们通常怎么做”的群体期待信息；后者是“人们应该怎么做”的价值判断。经验研究对前者的测量不能自动证明后者正当。
+- **规范与过程分离不等于社会规范与个人行为分离**：M264处理评价标准和心理推理过程，不能替代本工具对共享期待、制裁和制度化的分析。
+- **合作不等于服从**：自愿互惠、身份驱动从众、权威命令、利益交换和制度性合规须分别记录；外显行为相同不意味着机制相同。
+- **制度化不等于正当化**：法律有效、组织采纳、执行稳定和公众服从都不能单独证明规范正当。
+- **传播成功不等于伦理合格**：操纵性动员即使改变行为或公开态度，也不能据此认定规范转型正当。
+- **行为改变不等于内化**：若行为依赖监控、奖励或强制，须检查这些条件撤除后的持续性，并询问行动者理由。
+- **局部群体共识不等于社会共识**：必须报告群体、阶层、地区、组织层级和受影响对象之间的分布差异。
+
+### 四十六、证据链与推论纪律
+
+对每个跨模块结论建立最短证据链：
+
+**来源与设计 → 观察到的变量 → 支持的机制 → 适用情境 → 外推限制 → 规范／制度建议。**
+
+逐项检查：
+1. 原著论点、后续理论、实证研究、综述、应用性操作化是否明确区分；
+2. 实验、观察性调查、纵向网络数据、现场研究、案例研究是否被正确标注；
+3. 相关关系是否被误写成因果机制；
+4. 个体实验是否被直接推广到组织或社会制度；
+5. 一个国家、学校或行业的结论是否被无条件外推；
+6. 经验结果转成政策建议时，价值前提、受益者、成本承担者和副作用是否明确；
+7. 研究未测量的私人态度、规范内化或长期持续性是否被擅自补写。
+
+Gelfand、Gavrilets与Nunn（2024）的综述明确指出规范研究横跨多个学科与分析层级，仍存在学术分隔；其框架适合组织问题地图，不意味着不同学科的变量、测量和因果证据可直接互换。Otten等（2024）关于群体成员更替与合作规范的综述也指出相关研究数量有限，不能把新成员融入过程假定为自动、同速或无摩擦。
+
+### 四十七、整体闭环验收与停止规则
+
+每个规范转型案例至少检查以下七个节点：
+1. **识别**：规范命题、群体、场景和目标行为清楚；
+2. **诊断**：区分感知误差、偏好伪装、从众、权力强制、资源冲突与规范本身的争议；
+3. **传播**：明确倡议者、关系网络、社会参照人物、群体边界与传播证据；
+4. **正当性**：明确价值前提、受影响者参与、程序公平和差异化成本；
+5. **制度化**：正式规则、责任、资源、执行、申诉和问责到位；
+6. **再生产**：组织惯例、社会学习、代际传递与人员更替后的持续性有证据；
+7. **反馈**：监测反弹、形式主义、选择性执行、权利损害和长期结果，并允许修订规范本身。
+
+**验收结论分四档**：
+- 结构完整：概念和路由清楚，但关键机制证据不足；
+- 机制可用：关键机制有对应证据，能指导有限情境分析；
+- 案例闭环：至少一个具体案例完成从识别到反馈的证据追踪；
+- 跨情境稳健：在不同群体、组织或制度环境中有独立验证，且报告异质性和边界。
+
+停止规则：
+- 若技能职责可区分、路由无冲突、关键概念没有互相替代，停止重复定义审计；
+- 若只有元数据相关而无实际调用需求，不强行建立更多关联；
+- 若原著或数据不足，保留“待证”而不补写推论；
+- 若发现实质性错误，只修正相关技能及其关系，不为统一术语而批量重写其他技能；
+- 本轮抽查属于高相关 Skills 的定向交叉审计，不等于已对心理学库全部1097张 Skill 完成全文语义验收。
 
