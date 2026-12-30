@@ -6948,3 +6948,68 @@ M256多元无知卡现已吸收规范焦点理论的必要测量维度，但仍�
 - Douglas, B. D., Holley, K., Isenberg, N., Kennedy, K. R., & Brauer, M. (2024). Social Sanctions in Response to Injunctive Norm Violations. *Current Opinion in Psychology*, 59, 101850. DOI: 10.1016/j.copsyc.2024.101850.
 
 **本节结论：** 修正M232从众卡中规范性动机的窄化、同盟者作用的绝对化，以及影响动机与接受过程未分层的问题。M235权威服从和组织退出卡、M256权威双合法性与影响伦理卡通过本轮抽查。社会制裁的执行者、制裁形式、权力不对称和内化后果仍需独立工具覆盖。
+
+
+## 二百三十八、社会自我、规范监督与制裁机制的跨书覆盖复核（2026-12-30）
+
+### 一、审计范围
+
+为避免把社会制裁覆盖缺口判断得过宽，进一步回读：
+- M281 `self-harmonizing-group-influence`
+- M281 `social-self-control-panoptic`
+- M275 `social-interest-evidence-check`、`crime-prevention-cooperation`、`equal-partnership-cooperation`
+- 对照M232从众、M235服从和M256规范焦点技能。
+
+### 二、发现并修正的实质性问题
+
+**M281 `self-harmonizing-group-influence`：原有“四种社会影响形态”把不同分析层级并列成一组，看起来像互斥、同层级的类型学。**
+
+原四项分别是信息学习、规范协调、身份认同、强制性服从。其中：
+- 信息学习描述信息来源和判断修正；
+- 规范协调描述关系与行为适应；
+- 身份认同描述自我概念整合；
+- 强制性服从描述权力约束。
+
+它们不是同一分类轴，也不必互斥。若按“四种形态”理解，容易把信息来源、行为结果、身份过程和权力条件误当成同一层级的竞争解释。
+
+已修订为“社会影响的四个分析入口（不同层次，可叠加）”，逐项说明各自分析对象，并明确这不是Lieberman原著提出的正式四分模型。其余三个结果层次（公开行为一致、私人态度改变、自我概念整合）保持不变。
+
+文件已写回并回读：`skills/cangjie-m281-self-harmonizing-group-influence/SKILL.md`。新文件SHA：`5d4fd4c99d7b94f6e4197eb5a6e43d8fbf407027`；提交：`ad5721de74f73b0daaf310bbe8e9f2116cde56eb`。
+
+### 三、其余技能验收结论
+
+1. **M281 `social-self-control-panoptic`**：已区分外部观察、预期评价、内化规范；并区分即时顺从、自主调节、规范内化和长期行为维持。它明确禁止把监控等同于自律、把被观察时的行为改善当作内化证据。通过本轮抽查。
+2. **M275 `social-interest-evidence-check`**：要求区分合作能力、服从、讨好和社交频率，并检查权力不平等；拒绝不公平要求不应自动解释为缺乏社会兴趣。通过本轮抽查。
+3. **M275 `crime-prevention-cooperation`**：将合作、社会排斥与预防支持结合，但保留法律责任、受害者安全及多层风险因素；没有把惩罚作为唯一干预。通过本轮抽查。
+4. **M275 `equal-partnership-cooperation`**：明确检查资源依赖、隐形劳动、财务控制、决策权与胁迫；有暴力或控制时停止普通合作练习，优先安全。通过本轮抽查。
+5. **M232／M235／M256**：分别覆盖同伴从众与影响内化、正式权威命令和责任转移、规范信息与影响伦理。它们不能互相替代。
+
+### 四、当前跨书结构判断
+
+现有技能并非完全缺少社会制裁相关内容：
+- M281提供群体价值进入自我概念、权力依赖和退出成本分析；
+- M281社会性自我控制卡区分外部观察、预期评价与内化规范；
+- M232提供同伴规范影响与Kelman影响接受过程；
+- M235提供权威命令、责任转移与制度退出通道；
+- M256提供规范类型、规范焦点和影响伦理。
+
+但这些工具分布于不同书目和应用情境，仍没有一张以“规范违反—制裁执行者—制裁形式—权力关系—行为与内化后果”为主线的完整流程。故缺口应精确表述为：**缺少独立的社会制裁与规范执行诊断流程**，而非“全库没有制裁、内化或权力相关内容”。
+
+### 五、下一步
+
+下一轮继续检查非正式社会制裁与正式制度惩罚的边界，特别是：
+- 制裁者是否拥有合法授权；
+- 群体成员是否承担制裁成本；
+- 制裁是否产生羞辱、排斥或报复；
+- 正式惩罚是否挤出合作和内在动机；
+- 规范本身是否正当，是否存在例外与申诉机制。
+
+重点审计M281社会奖赏与工作设计、M275学校合作设计，以及M235退出通道之间是否存在机制混淆或重复。
+
+### 六、外部研究依据
+
+- Kelman, H. C. (2006). Interests, Relationships, and Identities: Three Central Issues for Individuals and Groups in Negotiating Their Social Environment. *Annual Review of Psychology*, 57, 1–26. DOI: 10.1146/annurev.psych.57.102904.190156.
+- Wenzel, M., & Woodyatt, L. (2025). The Power and Pitfalls of Social Norms. *Annual Review of Psychology*, 76, 583–606. DOI: 10.1146/annurev-psych-020124-120310.
+- Douglas, B. D., Holley, K., Isenberg, N., Kennedy, K. R., & Brauer, M. (2024). Social Sanctions in Response to Injunctive Norm Violations. *Current Opinion in Psychology*, 59, 101850. DOI: 10.1016/j.copsyc.2024.101850.
+
+**本节结论：** 修正M281社会自我卡的分类层级问题；确认M281自我控制、M275社会兴趣／犯罪预防／平等合作卡已有相关覆盖。全库仍缺少独立的社会制裁与规范执行诊断流程，下一轮转向正式与非正式制裁、制裁成本及内在动机挤出效应。
